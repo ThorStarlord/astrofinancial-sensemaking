@@ -1,0 +1,52 @@
+# Astrofinancial Sensemaking — Skill-first composition 0.3.1
+
+A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
+
+## Use the skill
+
+Install or load `skills/astrofinancial-sensemaking/` in an Agent Skills-compatible host. Ask for an integrated market review, historical reconstruction, or explicit hypothesis test. The skill uses available data and tools, with bundled source-linked methods and optional upstream composition. Qualitative research does not require a backtest. See [composition](skills/astrofinancial-sensemaking/references/composition.md) and [examples](skills/astrofinancial-sensemaking/references/examples.md). Native hosted installation remains unverified.
+
+Optional standard-library route planning (no NumPy or network):
+
+```sh
+python skills/astrofinancial-sensemaking/scripts/compose.py plan --request skills/astrofinancial-sensemaking/assets/composition-request.json --output plan.json
+```
+
+## Run offline
+
+Python 3.11+ and NumPy are needed for numerical studies; no keys, paid data or network are needed for the synthetic demo. From the repository root:
+
+```sh
+python skills/astrofinancial-sensemaking/scripts/run_research.py demo --output demo.json
+python -m unittest discover -s tests -v
+```
+
+For local packaging: `python -m pip install .` (when build dependencies are available), then `astrofinancial demo --output demo.json`. The skill directory is directly usable in compatible Agent Skills hosts. A standalone `skill.zip` is supplied separately. Optional Skyfield requires local BSP data and a qualified dependency environment. See [skill instructions](skills/astrofinancial-sensemaking/SKILL.md) and [research protocol](skills/astrofinancial-sensemaking/references/research.md).
+
+## Status
+
+- Selected, licensed Hermetic Alpha and Aryaminus source components integrated; eight candidate upstreams remain pinned in [registry](upstream/registry.json). Whole upstream runtimes are not qualified.
+- Ten-model single-instrument lunar research, multi-horizon descriptive event summaries, optional release-time controls, calendar normalization and supplied-position geometry. No third-party market dataset or ephemeris kernel bundled.
+- Positive and null synthetic controls and a replay of the same historical GOOG probe. No real-market predictive advantage established. Approximate Aryaminus phase timing was compared with retained USNO observations, not general JPL/Skyfield accuracy.
+- See [skill-first qualification](docs/skill-first-qualification.md), [v0.2 qualification](docs/workspace-qualification.md), [v0.1 receipt](docs/foundation-qualification.md), [workspace protocol](skills/astrofinancial-sensemaking/references/workspace-protocol.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+## Additional CLI commands
+
+```sh
+python skills/astrofinancial-sensemaking/scripts/run_research.py demo --scenario positive --output demo.json
+python skills/astrofinancial-sensemaking/scripts/run_research.py qualify-lunar --reference research/evidence/lunar-reference-comparison.json --output lunar.json
+```
+
+Use `normalize-market` and `geometry` for local inputs; see workspace protocol. For calendars, install the optional `calendars` extra when permitted.
+
+## Canonical development
+
+This repository is the canonical source. Read [canonical repository setup](docs/canonical-repository.md), [agent operating instructions](AGENTS.md), and [pilot program](research/pilot-program.md) before further development. Preserve the initial [BBAS3/PETR4 pilot](research/2026-11-30-bbas3-petr4-pilot.md) as a historical discovery record, not a new test or validation.
+
+Build the portable skill from tracked files (no network or dependencies needed):
+
+```sh
+python tools/package_skill.py --output dist/skill.zip
+```
+
+The archive includes the single skill directory and license notices, not repository research records, local environments or credentials. Native host loading, upstream invocation and financial predictive validity remain separate qualification targets.

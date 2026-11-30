@@ -1,0 +1,17 @@
+{
+  "id": null,
+  "registered_at_utc": null,
+  "tradition_or_feature": null,
+  "exposure_definition": null,
+  "outcome_definition": null,
+  "instrument_universe": [],
+  "horizon": null,
+  "null_hypothesis": null,
+  "expected_direction": null,
+  "financial_baselines": [],
+  "confounders": [],
+  "sample_and_split": null,
+  "test_family": null,
+  "practical_effect_threshold": null,
+  "status": "draft"
+}

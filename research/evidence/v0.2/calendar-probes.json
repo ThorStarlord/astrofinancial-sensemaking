@@ -1,0 +1,41 @@
+{
+  "data_class": "synthetic prices, actual calendar library schedules; not provider data",
+  "results": [
+    {
+      "calendar": "XNYS",
+      "provider": "exchange_calendars 4.13.1",
+      "utc_cutoff": null,
+      "first_session": "2024-03-01",
+      "last_session": "2024-03-28",
+      "matched_sessions": 20,
+      "scope": "exact session coverage within supplied date range; not price quality, timestamp authenticity, historical vintage or usage rights"
+    },
+    {
+      "calendar": "BVMF",
+      "provider": "exchange_calendars 4.13.1",
+      "utc_cutoff": null,
+      "first_session": "2024-03-01",
+      "last_session": "2024-03-28",
+      "matched_sessions": 20,
+      "scope": "exact session coverage within supplied date range; not price quality, timestamp authenticity, historical vintage or usage rights"
+    },
+    {
+      "calendar": "XTKS",
+      "provider": "exchange_calendars 4.13.1",
+      "utc_cutoff": null,
+      "first_session": "2024-03-01",
+      "last_session": "2024-03-29",
+      "matched_sessions": 20,
+      "scope": "exact session coverage within supplied date range; not price quality, timestamp authenticity, historical vintage or usage rights"
+    },
+    {
+      "calendar": "XBOM",
+      "provider": "exchange_calendars 4.13.1",
+      "utc_cutoff": null,
+      "first_session": "2024-03-01",
+      "last_session": "2024-03-28",
+      "matched_sessions": 18,
+      "scope": "exact session coverage within supplied date range; not price quality, timestamp authenticity, historical vintage or usage rights"
+    }
+  ]
+}

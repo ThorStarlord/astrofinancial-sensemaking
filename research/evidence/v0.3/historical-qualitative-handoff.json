@@ -1,0 +1,179 @@
+{
+  "request": {
+    "mode": "historical",
+    "instrument": "US broad equities (market context; no price series)",
+    "as_of": "2024-09-18T20:00:00Z",
+    "horizon": "same-day context; no future returns",
+    "capabilities": {
+      "verified_geometry": true,
+      "financial_observations": true
+    }
+  },
+  "plan": {
+    "scope": {
+      "mode": "historical",
+      "instrument": "US broad equities (market context; no price series)",
+      "as_of": "2024-09-18T20:00:00Z",
+      "horizon": "same-day context; no future returns"
+    },
+    "empirical_requested": false,
+    "routes": {
+      "astronomy": {
+        "primary": "bundled",
+        "upstream": null,
+        "revision": null,
+        "fallback": "inspect supplied geometry and conventions",
+        "requires": []
+      },
+      "western": {
+        "primary": "bundled",
+        "upstream": null,
+        "revision": null,
+        "fallback": "bundled source-linked interpretation within supplied geometry scope",
+        "requires": []
+      },
+      "vedic": {
+        "primary": "bundled",
+        "upstream": null,
+        "revision": null,
+        "fallback": "bundled source-linked interpretation within supplied geometry scope",
+        "requires": []
+      },
+      "finance": {
+        "primary": "bundled",
+        "upstream": null,
+        "revision": null,
+        "fallback": "collect or inspect source-dated observations with independent bundled financial workflow",
+        "requires": []
+      },
+      "empirical": {
+        "primary": "not-requested",
+        "upstream": null,
+        "revision": null,
+        "fallback": "retain testable hypotheses; no mandatory study",
+        "requires": []
+      }
+    },
+    "status": "planning-only; host declarations are not verification",
+    "plan_id": "5a1f2a0c3b915763bae685fa28eb8ee81b4a878bc3d930ad6311137c60e0bbd8"
+  },
+  "receipts": [
+    {
+      "plan_id": "5a1f2a0c3b915763bae685fa28eb8ee81b4a878bc3d930ad6311137c60e0bbd8",
+      "role": "astronomy",
+      "route": "bundled",
+      "status": "complete",
+      "sources": [
+        "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-08-31&format=p&nump=8&submit=Get+Data",
+        "research/evidence/lunar-reference-comparison.json"
+      ],
+      "gaps": []
+    },
+    {
+      "plan_id": "5a1f2a0c3b915763bae685fa28eb8ee81b4a878bc3d930ad6311137c60e0bbd8",
+      "role": "western",
+      "route": "bundled",
+      "status": "partial",
+      "sources": [
+        "https://github.com/aryaminus/astro/blob/82df4c1c285cb470625373a716bab86c343e4b6e/skills/astrology/references/western.md#L43-L50",
+        "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-08-31&format=p&nump=8&submit=Get+Data"
+      ],
+      "gaps": [
+        "only Sun-Moon phase; no full chart"
+      ]
+    },
+    {
+      "plan_id": "5a1f2a0c3b915763bae685fa28eb8ee81b4a878bc3d930ad6311137c60e0bbd8",
+      "role": "vedic",
+      "route": "bundled",
+      "status": "partial",
+      "sources": [
+        "skills/astrofinancial-sensemaking/references/astrology.md",
+        "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-08-31&format=p&nump=8&submit=Get+Data"
+      ],
+      "gaps": [
+        "only phase boundary; no local sunrise or sourced sidereal chart"
+      ]
+    },
+    {
+      "plan_id": "5a1f2a0c3b915763bae685fa28eb8ee81b4a878bc3d930ad6311137c60e0bbd8",
+      "role": "finance",
+      "route": "bundled",
+      "status": "partial",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm"
+      ],
+      "gaps": [
+        "no dated market prices, valuations, or broader financial series"
+      ]
+    }
+  ],
+  "reconciliation": {
+    "plan_id": "5a1f2a0c3b915763bae685fa28eb8ee81b4a878bc3d930ad6311137c60e0bbd8",
+    "scope": {
+      "mode": "historical",
+      "instrument": "US broad equities (market context; no price series)",
+      "as_of": "2024-09-18T20:00:00Z",
+      "horizon": "same-day context; no future returns"
+    },
+    "branches": {
+      "astronomy": {
+        "status": "complete",
+        "route": "bundled",
+        "sources": [
+          "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-08-31&format=p&nump=8&submit=Get+Data",
+          "research/evidence/lunar-reference-comparison.json"
+        ],
+        "gaps": []
+      },
+      "western": {
+        "status": "partial",
+        "route": "bundled",
+        "sources": [
+          "https://github.com/aryaminus/astro/blob/82df4c1c285cb470625373a716bab86c343e4b6e/skills/astrology/references/western.md#L43-L50",
+          "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-08-31&format=p&nump=8&submit=Get+Data"
+        ],
+        "gaps": [
+          "only Sun-Moon phase; no full chart"
+        ]
+      },
+      "vedic": {
+        "status": "partial",
+        "route": "bundled",
+        "sources": [
+          "skills/astrofinancial-sensemaking/references/astrology.md",
+          "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-08-31&format=p&nump=8&submit=Get+Data"
+        ],
+        "gaps": [
+          "only phase boundary; no local sunrise or sourced sidereal chart"
+        ]
+      },
+      "finance": {
+        "status": "partial",
+        "route": "bundled",
+        "sources": [
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm"
+        ],
+        "gaps": [
+          "no dated market prices, valuations, or broader financial series"
+        ]
+      },
+      "empirical": {
+        "status": "not-requested",
+        "route": "not-returned",
+        "sources": [],
+        "gaps": []
+      }
+    },
+    "empirical_status": "not-requested",
+    "status": "handoff structure checked; findings and evidence still require agent review"
+  },
+  "data_class": "historical source-limited qualitative example",
+  "reference_observation": {
+    "reference_utc": "2024-09-18T02:34",
+    "phase_deg": 180,
+    "angle_error_deg": -0.00461495657168598,
+    "phase_time_error_minutes": 0.46759888529777527
+  },
+  "scope_limit": "Retained USNO rounded observation; fresh web retrieval of the USNO URL timed out. FOMC statement was retrieved from its official page. Author-operated exercise, not fresh independent agent or native host."
+}

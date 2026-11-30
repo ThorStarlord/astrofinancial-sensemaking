@@ -1,0 +1,31 @@
+{
+  "scope": "local structural skill validation, freshly extracted skill null/positive execution, wheel build and freshly extracted wheel positive execution; not native host/hosted CI",
+  "python": "3.13.5",
+  "versions": {
+    "numpy": "2.3.5",
+    "exchange-calendars": "4.13.1",
+    "setuptools": "82.0.1",
+    "matplotlib": "3.10.8",
+    "pyswisseph": "2.10.3.2"
+  },
+  "tests": {
+    "passed": 19,
+    "skipped": 0
+  },
+  "skill_outputs_byte_identical": [
+    "null",
+    "positive"
+  ],
+  "wheel_positive_byte_identical": true,
+  "wheel_vendored_notices_present": true,
+  "artifacts": {
+    "skill.zip": {
+      "sha256": "7c4b7ce46569b4f73636f4f3c0543595db3d4c830abfc47de750dcccd9c1b118",
+      "size_bytes": 39813
+    },
+    "astrofinancial_sensemaking-0.2.0-py3-none-any.whl": {
+      "sha256": "0e5a297070bfd697c726d5bb0458ec1222ba1cb8942d9d45b35ec27546e3d2a6",
+      "size_bytes": 25432
+    }
+  }
+}

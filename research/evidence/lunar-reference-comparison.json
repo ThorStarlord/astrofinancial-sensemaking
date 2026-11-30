@@ -1,0 +1,168 @@
+{
+  "scope": "local-only Moshier/Swiss comparison, not Skyfield or JPL Horizons qualification; primary phase timing only",
+  "swisseph_version": "2.10.03",
+  "reference_current": [
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2023-12-27&format=p&nump=5&submit=Get+Data",
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-01-21&format=p&nump=5&submit=Get+Data",
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-02-09&format=p&nump=5&submit=Get+Data",
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-08-31&format=p&nump=8&submit=Get+Data"
+  ],
+  "reference_legacy": "https://aa.usno.navy.mil/downloads/Circular_169_coverupdate.pdf, printed p.5, historical DE200 TDT; superseded, not UTC",
+  "recent": [
+    {
+      "reference_utc": "2024-01-04T03:30",
+      "phase_deg": 270,
+      "angle_error_deg": -0.0036018650496316695,
+      "phase_time_error_minutes": 0.4734145849943161
+    },
+    {
+      "reference_utc": "2024-01-11T11:57",
+      "phase_deg": 0,
+      "angle_error_deg": -0.0039577303415967435,
+      "phase_time_error_minutes": 0.41703924536705017
+    },
+    {
+      "reference_utc": "2024-01-18T03:52",
+      "phase_deg": 90,
+      "angle_error_deg": -0.004931594283391405,
+      "phase_time_error_minutes": 0.5581200867891312
+    },
+    {
+      "reference_utc": "2024-01-25T17:54",
+      "phase_deg": 180,
+      "angle_error_deg": -0.0002907321019165465,
+      "phase_time_error_minutes": 0.03743089735507965
+    },
+    {
+      "reference_utc": "2024-02-02T23:18",
+      "phase_deg": 270,
+      "angle_error_deg": -0.00015808184286925098,
+      "phase_time_error_minutes": 0.020005255937576294
+    },
+    {
+      "reference_utc": "2024-02-09T22:59",
+      "phase_deg": 0,
+      "angle_error_deg": -0.00152600214710219,
+      "phase_time_error_minutes": 0.15522010624408722
+    },
+    {
+      "reference_utc": "2024-02-16T15:01",
+      "phase_deg": 90,
+      "angle_error_deg": 0.0008808633908188312,
+      "phase_time_error_minutes": -0.10287076234817505
+    },
+    {
+      "reference_utc": "2024-02-24T12:30",
+      "phase_deg": 180,
+      "angle_error_deg": -0.003539297353654547,
+      "phase_time_error_minutes": 0.4695213586091995
+    },
+    {
+      "reference_utc": "2024-03-03T15:23",
+      "phase_deg": 270,
+      "angle_error_deg": -0.0040644388628265915,
+      "phase_time_error_minutes": 0.4892268776893616
+    },
+    {
+      "reference_utc": "2024-09-03T01:55",
+      "phase_deg": 0,
+      "angle_error_deg": -0.004842084387973955,
+      "phase_time_error_minutes": 0.6348413228988647
+    },
+    {
+      "reference_utc": "2024-09-11T06:05",
+      "phase_deg": 90,
+      "angle_error_deg": -0.005408096185050226,
+      "phase_time_error_minutes": 0.6646433472633362
+    },
+    {
+      "reference_utc": "2024-09-18T02:34",
+      "phase_deg": 180,
+      "angle_error_deg": -0.00461495657168598,
+      "phase_time_error_minutes": 0.46759888529777527
+    },
+    {
+      "reference_utc": "2024-09-24T18:50",
+      "phase_deg": 270,
+      "angle_error_deg": 0.0009795366808020844,
+      "phase_time_error_minutes": -0.11525452136993408
+    },
+    {
+      "reference_utc": "2024-10-02T18:49",
+      "phase_deg": 0,
+      "angle_error_deg": -0.0021033850036928925,
+      "phase_time_error_minutes": 0.2805456519126892
+    },
+    {
+      "reference_utc": "2024-10-10T18:55",
+      "phase_deg": 90,
+      "angle_error_deg": -0.0009811951478013725,
+      "phase_time_error_minutes": 0.11570043861865997
+    },
+    {
+      "reference_utc": "2024-10-17T11:26",
+      "phase_deg": 180,
+      "angle_error_deg": -0.004475634880236612,
+      "phase_time_error_minutes": 0.4534066468477249
+    },
+    {
+      "reference_utc": "2024-10-24T08:03",
+      "phase_deg": 270,
+      "angle_error_deg": -0.0007604129598348663,
+      "phase_time_error_minutes": 0.09376533329486847
+    }
+  ],
+  "historical": [
+    {
+      "reference_mjd_tdt": 54708.8327,
+      "phase_deg": 0,
+      "angle_error_deg": -0.0003992436707562774,
+      "phase_time_error_minutes": 0.045400410890579224
+    },
+    {
+      "reference_mjd_tdt": 54716.5869,
+      "phase_deg": 90,
+      "angle_error_deg": -0.0006515142094940529,
+      "phase_time_error_minutes": 0.08611030876636505
+    },
+    {
+      "reference_mjd_tdt": 54724.385,
+      "phase_deg": 180,
+      "angle_error_deg": -0.00042585263591377043,
+      "phase_time_error_minutes": 0.04843801259994507
+    },
+    {
+      "reference_mjd_tdt": 54731.2121,
+      "phase_deg": 270,
+      "angle_error_deg": -0.00016237726748613568,
+      "phase_time_error_minutes": 0.01775220036506653
+    },
+    {
+      "reference_mjd_tdt": 54738.3426,
+      "phase_deg": 0,
+      "angle_error_deg": -0.00010143916620108939,
+      "phase_time_error_minutes": 0.012222826480865479
+    },
+    {
+      "reference_mjd_tdt": 54746.3787,
+      "phase_deg": 90,
+      "angle_error_deg": 0.0001398669210175285,
+      "phase_time_error_minutes": -0.018414705991744995
+    },
+    {
+      "reference_mjd_tdt": 54753.8358,
+      "phase_deg": 180,
+      "angle_error_deg": 0.0002182003042321412,
+      "phase_time_error_minutes": -0.023338571190834045
+    },
+    {
+      "reference_mjd_tdt": 54760.4971,
+      "phase_deg": 270,
+      "angle_error_deg": 0.0008954590336998081,
+      "phase_time_error_minutes": -0.10006047785282135
+    }
+  ],
+  "max_recent_abs_minutes": 0.6646433472633362,
+  "max_historical_abs_minutes": 0.10006047785282135,
+  "limitations": "Reference precision rounded to minutes or 0.0001 day; phase difference only; legacy model superseded; no independent absolute planetary longitude, sidereal, houses or stations validation."
+}

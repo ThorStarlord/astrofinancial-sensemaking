@@ -1,0 +1,39 @@
+name: Foundation validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline-probe:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.11', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install ".[calendars]"
+      - run: python -m unittest discover -s tests -v
+      - run: astrofinancial demo --output demo.json
+      - run: astrofinancial demo --scenario positive --output positive.json
+      - run: astrofinancial qualify-lunar --reference research/evidence/lunar-reference-comparison.json --output lunar.json
+      - run: astrofinancial-compose plan --request skills/astrofinancial-sensemaking/assets/composition-request.json --output plan.json
+  portable-skill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/package_skill.py --output dist/skill.zip
+      - run: python tools/package_skill.py --output dist/repeat.zip
+      - run: python -c "from pathlib import Path; assert Path('dist/skill.zip').read_bytes() == Path('dist/repeat.zip').read_bytes()"
+      - run: python -m zipfile -e dist/skill.zip dist/extracted
+      - run: python -S dist/extracted/astrofinancial-sensemaking/scripts/compose.py plan --request dist/extracted/astrofinancial-sensemaking/assets/composition-request.json --output dist/plan.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: astrofinancial-sensemaking-skill
+          path: dist/skill.zip
+          if-no-files-found: error

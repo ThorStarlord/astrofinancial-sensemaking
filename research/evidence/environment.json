@@ -1,0 +1,9 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "dependency_resolution": "local existing NumPy; Skyfield install failed; no transitive lock produced",
+  "qualification": "local standard-library tests and numerical smoke only",
+  "packaged_skill_fresh_extract": "demo byte-identical to local receipt",
+  "wheel_build": "passed with existing setuptools and --no-build-isolation --no-deps"
+}

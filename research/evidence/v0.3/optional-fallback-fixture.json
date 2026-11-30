@@ -1,0 +1,135 @@
+{
+  "data_class": "synthetic routing fixture; no actual optional invocation",
+  "request": {
+    "mode": "historical",
+    "instrument": "FICTIONAL smoke-test scope",
+    "as_of": "2024-09-18T20:00:00Z",
+    "horizon": "same-day context; no future returns",
+    "capabilities": {
+      "verified_geometry": true,
+      "financial_observations": true
+    },
+    "upstreams": {
+      "wvanderen": {
+        "revision": "a9339b3c7151313530aa5002572c6612a2cfd59f",
+        "invocable": true,
+        "data_permitted": true
+      }
+    }
+  },
+  "plan": {
+    "scope": {
+      "mode": "historical",
+      "instrument": "FICTIONAL smoke-test scope",
+      "as_of": "2024-09-18T20:00:00Z",
+      "horizon": "same-day context; no future returns"
+    },
+    "empirical_requested": false,
+    "routes": {
+      "astronomy": {
+        "primary": "bundled",
+        "upstream": null,
+        "revision": null,
+        "fallback": "inspect supplied geometry and conventions",
+        "requires": []
+      },
+      "western": {
+        "primary": "optional-upstream",
+        "upstream": "wvanderen",
+        "revision": "a9339b3c7151313530aa5002572c6612a2cfd59f",
+        "fallback": "bundled source-linked interpretation within supplied geometry scope",
+        "requires": []
+      },
+      "vedic": {
+        "primary": "bundled",
+        "upstream": null,
+        "revision": null,
+        "fallback": "bundled source-linked interpretation within supplied geometry scope",
+        "requires": []
+      },
+      "finance": {
+        "primary": "bundled",
+        "upstream": null,
+        "revision": null,
+        "fallback": "collect or inspect source-dated observations with independent bundled financial workflow",
+        "requires": []
+      },
+      "empirical": {
+        "primary": "not-requested",
+        "upstream": null,
+        "revision": null,
+        "fallback": "retain testable hypotheses; no mandatory study",
+        "requires": []
+      }
+    },
+    "status": "planning-only; host declarations are not verification",
+    "plan_id": "4808e49d8d497c999c41bcccce768d5c9fc382c63c9d83d18dd6d4e55ee69112"
+  },
+  "receipts": [
+    {
+      "plan_id": "4808e49d8d497c999c41bcccce768d5c9fc382c63c9d83d18dd6d4e55ee69112",
+      "role": "western",
+      "route": "bundled",
+      "status": "partial",
+      "sources": [
+        "bundled interpretive guidance"
+      ],
+      "gaps": [
+        "simulated optional skill failure; no real chart"
+      ]
+    }
+  ],
+  "reconciliation": {
+    "plan_id": "4808e49d8d497c999c41bcccce768d5c9fc382c63c9d83d18dd6d4e55ee69112",
+    "scope": {
+      "mode": "historical",
+      "instrument": "FICTIONAL smoke-test scope",
+      "as_of": "2024-09-18T20:00:00Z",
+      "horizon": "same-day context; no future returns"
+    },
+    "branches": {
+      "western": {
+        "status": "partial",
+        "route": "bundled",
+        "sources": [
+          "bundled interpretive guidance"
+        ],
+        "gaps": [
+          "simulated optional skill failure; no real chart"
+        ]
+      },
+      "astronomy": {
+        "status": "not-evaluable",
+        "route": "not-returned",
+        "sources": [],
+        "gaps": [
+          "no branch receipt"
+        ]
+      },
+      "vedic": {
+        "status": "not-evaluable",
+        "route": "not-returned",
+        "sources": [],
+        "gaps": [
+          "no branch receipt"
+        ]
+      },
+      "finance": {
+        "status": "not-evaluable",
+        "route": "not-returned",
+        "sources": [],
+        "gaps": [
+          "no branch receipt"
+        ]
+      },
+      "empirical": {
+        "status": "not-requested",
+        "route": "not-returned",
+        "sources": [],
+        "gaps": []
+      }
+    },
+    "empirical_status": "not-requested",
+    "status": "handoff structure checked; findings and evidence still require agent review"
+  }
+}
