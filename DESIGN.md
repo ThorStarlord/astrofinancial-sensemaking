@@ -15,3 +15,7 @@ The new minimal upstream modules are contained in `_vendor` with original licens
 ## Skill-first reconciliation (v0.3)
 
 The primary deliverable is the portable Agent Skill, not the CLI/library. The existing numerical core remains one supporting implementation. The agent selects the responsibility, composes available scoped upstreams or uses bundled methods, develops independent branches, then synthesizes. A qualitative invocation does not require backtesting. For empirical questions, numerical research remains conditional on qualified data and a frozen protocol. The optional standard-library composition planner and handoff validator make route selection and gaps inspectable without NumPy or network; they do not execute upstream tools or certify findings. No server, UI, additional database, or brokerage integration. See ADR 0003 and skill composition references.
+
+## Research-driven development (v0.4)
+
+The skill evolves through useful beneficiary research rather than a predetermined feature/pilot checklist. Ordinary agent judgment selects research methods and sources; composition machinery is optional and is not a product objective. The corporate-anchor inquiry made shared-sky versus issuer-specific exposure and date-only uncertainty decision-relevant, so these methods now live in the portable skill. The numerical library remains unchanged except version metadata. The previous fixed-axis protocols and frozen calendar remain independent research records.

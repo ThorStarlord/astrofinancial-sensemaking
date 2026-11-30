@@ -12,6 +12,10 @@ Use these as documented examples of astrological traditions, not as scientific s
 - [Aryaminus Vedic rules, sections 1–3](https://github.com/aryaminus/astro/blob/82df4c1c285cb470625373a716bab86c343e4b6e/skills/astrology/references/vedic.md#L1-L34) distinguishes the Moon's sidereal sign, lunar mansion and ascendant, and interprets graha significations within a Parashari-oriented framework. A source-defined symbolic association with commerce is not an expected-return direction.
 - [Muhurta examples](https://github.com/aryaminus/astro/blob/82df4c1c285cb470625373a716bab86c343e4b6e/skills/astrology/references/specialty-systems.md#L135-L149) discusses combinations of lunar mansion, ascendant and planetary conditions for business beginnings. A single Nakshatra classification is not a complete electional judgment. Require qualified location, event time and any missing chart factors before giving a full interpretation.
 
+## Corporate or recurring-pattern questions
+
+Use [corporate anchors and comparative interpretation](anchor-analysis.md) to distinguish shared-sky, sector-conditioned and issuer-anchored hypotheses; apply sourced planetary roles and Vedic lordship/dignity/mansion distinctions independently. Do not flatten them into a generic zodiac score.
+
 ## Turn a source into an investigable proposition
 
 Retain source, school, exact observation, interpretive scope, competing interpretation, and separate falsifiable hypothesis. Example: a mundane symbolic interpretation about instability could motivate a hypothesis about future absolute returns; select the time window and comparison before seeing reserved data. This mapping is a new research proposition, not a traditional rule, statistical result or financial recommendation. Omit the interpretation when the necessary chart factors or source are absent.
