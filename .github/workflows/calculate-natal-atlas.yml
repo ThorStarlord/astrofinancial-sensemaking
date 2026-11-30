@@ -1,0 +1,26 @@
+name: Bounded natal geometry and resonance atlas
+on:
+  push:
+    branches: [research/corporate-natal-resonance]
+    paths:
+      - '.github/workflows/calculate-natal-atlas.yml'
+      - 'research/corporate-natal-resonance/calculate_atlas.py'
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'numpy==2.3.5' 'exchange-calendars==4.13.1' 'pyswisseph==2.10.3.2'
+      - run: python research/fixed-axis-reentry/reproduce_ephemeris.py --output "$RUNNER_TEMP/ephemeris.csv"
+      - name: Calculate date-uncertainty charts and outcome-blind network activation
+        run: python research/corporate-natal-resonance/calculate_atlas.py --catalog research/corporate-natal-resonance/cvm-candidate-catalog.json --supplement research/corporate-natal-resonance/supplemental-anchors.json --ephemeris "$RUNNER_TEMP/ephemeris.csv" --output "$RUNNER_TEMP/atlas.json"
+      - if: always()
+        run: rm -f "$RUNNER_TEMP/ephemeris.csv" "$RUNNER_TEMP/atlas.json"
