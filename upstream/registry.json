@@ -35,13 +35,14 @@
         "src/hermetic_alpha/models/market.py",
         "src/hermetic_alpha/models/astro.py"
       ],
-      "finding": "0.1.8, Python >=3.11, no mandatory dependencies, optional pyswisseph. Exact timestamp joins and validated summaries; Yahoo chart endpoint. Market timestamp/rights and optional licensing need review.",
-      "scope": "Q4 for extracted geometry, return labels and descriptive event summaries; Q1 for whole package and remaining components",
-      "decision": "adopt minimal pinned MIT source extracts with original license; full library installation and comparison deferred",
+      "finding": "0.1.8, Python >=3.11, no mandatory dependencies, optional pyswisseph. Exact timestamp joins and validated summaries; Yahoo chart endpoint. Market timestamp/rights and optional licensing need review. Hosted run 46512179046: 201 selected tests passed; full synthetic example executed. Local extrema include ties, resampling is observation-level, splitter lacks purge. No live provider qualification.",
+      "scope": "Q4 selected extracts; Q2 selected complete upstream event-study, validation, provider fixture tests and synthetic example",
+      "decision": "retain strict frozen research definitions; reuse external executed helpers for new compatible inquiries; no mandatory upstream dependency",
       "evidence": [
         "tests/test_workspace.py",
         "research/evidence/v0.2/synthetic-null.json",
-        "research/evidence/v0.2/historical-replay.json"
+        "research/evidence/v0.2/historical-replay.json",
+        "https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46512179046/job/142178127720"
       ],
       "qualification_limits": "Exact full math and license blob hashes; adapted function subsets source-compared, not complete upstream execution. No upstream timestamp join or bootstrap integration."
     },
@@ -127,6 +128,66 @@
       "finding": "API key and credit-based hosted access; catalog availability and terms need verification.",
       "scope": "Q1 documentation",
       "decision": "optional connector candidate; not connected"
+    },
+    {
+      "repository": "cosinekitty/astronomy",
+      "commit": "865d3da7d8112bbc7911238052c6af4aaf877181",
+      "declared_license": "MIT",
+      "scope": "Q3 sampled tropical coordinates; optional adapter uses pinned module",
+      "decision": "external dependency, no code bundled",
+      "finding": "Hosted 35/35 retained JPL values within 60 arcseconds; all tropical signs agree; maximum 20.629729892209525 arcsec. No general time-span, speed, or sidereal qualification.",
+      "evidence": [
+        "https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46512179046/job/142178126940"
+      ]
+    },
+    {
+      "repository": "wilsonfreitas/brasa",
+      "commit": "1dc90fd191d26e419517f71eb0824f53c838b799",
+      "declared_license": "MIT",
+      "scope": "Q2 selected local imports and adjustment tests",
+      "decision": "external data preparation using authorized files; no automated B3 acquisition",
+      "finding": "15 selected upstream tests passed; real inputs and rights unresolved.",
+      "evidence": [
+        "https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46512179046/job/142178127494"
+      ]
+    },
+    {
+      "repository": "wilsonfreitas/brasa-templates",
+      "commit": "fc1bb4ede84b6a0b9e32a511eff95a92525115de",
+      "declared_license": "MIT",
+      "scope": "Q1 relevant equity and index templates inspected",
+      "decision": "review and apply externally only to permitted data",
+      "finding": "Nonfilled adjusted equity template, official index-close input; audit null oscillations mapped to zero and source rights."
+    },
+    {
+      "repository": "chethandvg/vedic-astrology-toolkit",
+      "commit": "93dc5897e667e485a1cfb73c990cc86d481d7f61",
+      "declared_license": "AGPL-3.0",
+      "scope": "Q1 benchmark and methodology source; retained JPL reference values reused in local/hosted numerical comparisons",
+      "decision": "reference only, no implementation copied",
+      "finding": "Local Moshier 35/35 sampled tolerances, max 1.202 arcsec; not a fresh JPL kernel execution. Strength conventions can differ.",
+      "evidence": [
+        "research/upstream-recovery/local-comparison.json"
+      ]
+    },
+    {
+      "repository": "naturalstupid/PyJHora",
+      "commit": "96caab20215b84046c352ee9e1d0b8f73c69c58f",
+      "declared_license": "AGPL-3.0",
+      "scope": "Q1 source rules inspected and independent arithmetic comparison",
+      "decision": "reference only; no runtime or code copied",
+      "finding": "Seven-body sign-contact counts agree; 1008 modular pair checks and 126 directed historical body-pair comparisons. Distinguish Graha and Rashi Drishti.",
+      "evidence": [
+        "research/upstream-recovery/local-comparison.json"
+      ]
+    },
+    {
+      "repository": "anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "declared_license": "Inspect component license before adoption",
+      "scope": "Q1 skill-creator evaluation workflow inspected",
+      "decision": "adapt paired fresh-agent methodology in prose; no code copied",
+      "finding": "Independent A/B evaluation remains pending an available fresh-agent execution host."
     }
   ],
   "rights_status": "Original MIT notices verified for selected vendored subsets; no raw market data or ephemeris kernel redistributed. Full transitive and third-party data/reference rights audit remains open."

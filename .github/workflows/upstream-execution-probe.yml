@@ -1,11 +1,11 @@
-name: Bounded upstream execution
+name: Portable upstream adapter execution
 on:
   push:
     branches: [research/upstream-execution-20261130]
 permissions:
   contents: read
 jobs:
-  astronomy:
+  adapter:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
@@ -27,48 +27,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Compare retained JPL reference observations with Astronomy Engine
+      - name: Compare portable adapter with JPL and prior research snapshots
         env:
-          PYTHONPATH: _upstream/astronomy/source/python
-          PYTHONDONTWRITEBYTECODE: '1'
-        run: python research/upstream-recovery/astronomy_probe.py _upstream/vedic/independent_astronomy_results.json
-  hermetic:
-    runs-on: ubuntu-latest
-    timeout-minutes: 6
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          repository: wauputr4/hermetic-alpha-library
-          ref: ce8d6d169c8188de3592841e1a9f0ddeb32c9a48
-          path: _upstream/hermetic
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python -m pip install 'pytest>=8,<9'
-      - name: Exercise complete upstream event-study and validation modules
-        working-directory: _upstream/hermetic
-        env:
-          PYTHONPATH: src
+          PYTHONPATH: _upstream/astronomy/source/python:skills/astrofinancial-sensemaking/scripts
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
-          python -m pytest -q tests/test_event_study.py tests/test_validation.py tests/test_market_providers.py
-          python examples/synthetic_astronomy_return_case.py
-  brasa:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          repository: wilsonfreitas/brasa
-          ref: 1dc90fd191d26e419517f71eb0824f53c838b799
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python -m pip install . 'pytest>=8,<9' pytest-timeout
-      - name: Local-file imports and adjustment arithmetic only
-        run: python -m pytest -q --no-integration tests/test_import_marketdata.py tests/test_local_file_import.py tests/test_adjust_prices_step.py
+          python research/upstream-recovery/verify_tropical_adapter.py _upstream/vedic/independent_astronomy_results.json research/institutional-transmission/astronomy.json
+          python -S skills/astrofinancial-sensemaking/scripts/calculate_tropical.py --timestamp 2024-03-08T17:30:00-03:00 --output positions.json
+          python skills/astrofinancial-sensemaking/scripts/run_research.py geometry --input positions.json --output geometry.json
