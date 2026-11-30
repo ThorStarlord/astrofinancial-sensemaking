@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.4.4
+# Astrofinancial Sensemaking — Research-driven skill 0.5.0
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -61,8 +61,13 @@ The [institutional transmission inquiry](research/institutional-transmission/REA
 
 [Adjusted-equity input recovery](research/equity-input-recovery/README.md) exercised the authorized anonymous PETR4 sandbox: full date coverage and arithmetic, but all ten observed cash factor transitions occur one session after event flags. The concurrent [BovDB archive audit](research/equity-provider-qualification/README.md) established insufficient coverage. The original frozen two-stock study remains blocked by authenticated BBAS3 and unresolved adjustment semantics; do not treat either dataset as qualified.
 
-The [bounded independent instruction comparison](research/beneficiary-comparison-v1/REVIEW.md) records actual small-model outputs, their failures, and the incomplete evaluation boundary. No general beneficiary advantage or native-host qualification is claimed.
+The [bounded independent instruction comparison](research/beneficiary-comparison-v1/REVIEW.md) records actual small-model outputs, their failures, and the limited evaluation boundary. No general beneficiary advantage or native-host qualification is claimed.
 
 ## Corporate natal atlas
 
 The [Corporate Natal Harmonics and Transit Resonance atlas](research/corporate-natal-resonance/README.md) contains an executed date-uncertainty calculation for all 74 issuers in the September–December 2026 Ibovespa portfolio (76 securities), including [readable company-by-company charts](research/corporate-natal-resonance/issuer-atlas.md), declared security-date candidates, alternative legal anchors and outcome-blind joint-transit activation. Use the [portable method](skills/astrofinancial-sensemaking/references/natal-resonance.md) for source-qualified chart interpretation. This is geometrical and symbolic evidence, not an established financial forecasting advantage or a historical constituent panel. CVM-derived database material has separate ODbL attribution and terms in the atlas.
+
+
+## Integrated research realization (v0.5.0)
+
+The [Petrobras, gold and global-equity inquiry](research/integrated-realization/README.md) applies dated financial sources, separate Western and Lahiri methods, calculated 90-day sky observations and natal-anchor sensitivity. The [prospective observation record](research/integrated-realization/prospective-observations.md) is a descriptive forward follow-up, not a confirmatory test. The new [integrated prospective reference](skills/astrofinancial-sensemaking/references/integrated-prospective.md) distinguishes astronomical, market-session and economic-event clocks, repeated passes from independent trials, and conditional financial mechanisms. No equity panel or predictive fit was substituted. The empirical-only small-model comparison completed; its [observed review](research/beneficiary-comparison-v1/REVIEW.md) retains both outputs and limitations rather than claiming skill advantage.

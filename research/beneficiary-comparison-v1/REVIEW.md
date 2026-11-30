@@ -19,3 +19,13 @@ A narrowly scoped CPU instruction ablation is not a native skill/agent benchmark
 The [follow-up empirical-only execution](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46517307595) uses the previously unexecuted third question with the same frozen v0.4.3 instruction texts, evidence packet, model and decoding. The timeout alone was extended and the mapping retention repaired. Its source is `0f7e3903178e2f906e2e9db31aa80dab521c1c98`. This record reports only the already observed initial outputs; consult the linked execution for its actual disposition. Do not claim the follow-up succeeded without retrieving and reviewing its results.
 
 No private information, model weights, inference API credentials, market observations or new production dependencies were added to main. The temporary workflow is confined to its research branch. The original historical equity protocol remains unchanged.
+
+
+## Completed empirical-only follow-up (observed)
+
+[Successful job 142196304949](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46517307595/job/142196304949), revision `0f7e3903178e2f906e2e9db31aa80dab521c1c98`, returned both responses and the saved mapping (A = skill, B = control). The [exact receipt](empirical-result.json) retains all output, prompt fingerprints and mapping. This was the previously unexecuted third question; the first-run anchor pair remains incomplete and its mapping unrecovered.
+
+- A (skill, 558 completion tokens): recognizes missing prices in its conclusion but invents a data extraction path from an ephemeris receipt, labels Libra fixed, suggests a fixed Moon sign throughout the period, and replaces the strict centered peak with a one-session price change. No actual analysis or meaningful discriminating next action.
+- B (control, 54 tokens): correctly states the dataset is missing and the requested empirical analysis cannot be performed. It does not develop the permissible next action or recover the supplied protocol.
+
+The skill arm is more elaborate but materially less accurate on this question. No quantitative score or general model-effect claim is warranted. This is tool-free Qwen2.5-1.5B CPU inference with supplied text, not native skill loading or a full tool-capable agent evaluation. The v0.5.0 core/reference changes respond narrowly: use computed classifications, distinguish fixed signs and exact peak definition, and explicitly recognize ephemeris versus market-input identity. No rerun to select a favorable answer; these changes have not yet been evaluated on a fresh tool-capable beneficiary.

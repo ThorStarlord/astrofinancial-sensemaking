@@ -1,0 +1,1453 @@
+{
+  "engine": "2.10.03",
+  "time_scale": "UTC treated as UT; date reference, not exchange close",
+  "frame": "apparent geocentric ecliptic of date; sidereal Lahiri separately calculated",
+  "start_utc": "2026-12-01T00:00:00+00:00",
+  "end_exclusive_utc": "2027-03-01T00:00:00+00:00",
+  "grid_hours": 6,
+  "roots": "sign-changing brackets bisected to about one second; rounded UTC; no completeness guarantee for tangencies",
+  "snapshot_as_of_utc": "2026-11-30T20:00:00Z",
+  "snapshot_tropical": {
+    "Sun": {
+      "longitude_deg": 248.622888,
+      "sign": "Sagittarius",
+      "speed_deg_per_day": 1.013176
+    },
+    "Moon": {
+      "longitude_deg": 153.30709,
+      "sign": "Virgo",
+      "speed_deg_per_day": 13.665351
+    },
+    "Mercury": {
+      "longitude_deg": 231.803622,
+      "sign": "Scorpio",
+      "speed_deg_per_day": 1.447092
+    },
+    "Venus": {
+      "longitude_deg": 207.906314,
+      "sign": "Libra",
+      "speed_deg_per_day": 0.555172
+    },
+    "Mars": {
+      "longitude_deg": 151.871976,
+      "sign": "Virgo",
+      "speed_deg_per_day": 0.372299
+    },
+    "Jupiter": {
+      "longitude_deg": 146.7824,
+      "sign": "Leo",
+      "speed_deg_per_day": 0.039372
+    },
+    "Saturn": {
+      "longitude_deg": 8.024954,
+      "sign": "Aries",
+      "speed_deg_per_day": -0.018376
+    },
+    "Uranus": {
+      "longitude_deg": 63.470517,
+      "sign": "Gemini",
+      "speed_deg_per_day": -0.041828
+    },
+    "Neptune": {
+      "longitude_deg": 1.654927,
+      "sign": "Aries",
+      "speed_deg_per_day": -0.006911
+    },
+    "Pluto": {
+      "longitude_deg": 303.554856,
+      "sign": "Aquarius",
+      "speed_deg_per_day": 0.020532
+    }
+  },
+  "snapshot_lahiri": {
+    "Sun": {
+      "longitude_deg": 224.387286,
+      "sign": "Scorpio",
+      "speed_deg_per_day": 1.013146
+    },
+    "Moon": {
+      "longitude_deg": 129.071488,
+      "sign": "Leo",
+      "speed_deg_per_day": 13.665321
+    },
+    "Mercury": {
+      "longitude_deg": 207.56802,
+      "sign": "Libra",
+      "speed_deg_per_day": 1.447061
+    },
+    "Venus": {
+      "longitude_deg": 183.670712,
+      "sign": "Libra",
+      "speed_deg_per_day": 0.555142
+    },
+    "Mars": {
+      "longitude_deg": 127.636374,
+      "sign": "Leo",
+      "speed_deg_per_day": 0.372268
+    },
+    "Jupiter": {
+      "longitude_deg": 122.546798,
+      "sign": "Leo",
+      "speed_deg_per_day": 0.039342
+    },
+    "Saturn": {
+      "longitude_deg": 343.789352,
+      "sign": "Pisces",
+      "speed_deg_per_day": -0.018406
+    }
+  },
+  "events": [
+    {
+      "utc": "2026-12-10T23:31:02Z",
+      "frame": "tropical",
+      "kind": "station",
+      "body": "Saturn",
+      "transition": "retrograde_to_direct",
+      "longitude_deg": 7.931023,
+      "sign": "Aries"
+    },
+    {
+      "utc": "2026-12-12T22:17:21Z",
+      "frame": "tropical",
+      "kind": "station",
+      "body": "Neptune",
+      "transition": "retrograde_to_direct",
+      "longitude_deg": 1.612811,
+      "sign": "Aries"
+    },
+    {
+      "utc": "2026-12-13T00:56:36Z",
+      "frame": "tropical",
+      "kind": "station",
+      "body": "Jupiter",
+      "transition": "direct_to_retrograde",
+      "longitude_deg": 147.024652,
+      "sign": "Leo"
+    },
+    {
+      "utc": "2026-12-21T20:50:14Z",
+      "frame": "tropical",
+      "kind": "solar_ingress",
+      "body": "Sun",
+      "sign": "Capricorn"
+    },
+    {
+      "utc": "2027-01-10T12:59:27Z",
+      "frame": "tropical",
+      "kind": "station",
+      "body": "Mars",
+      "transition": "direct_to_retrograde",
+      "longitude_deg": 160.429016,
+      "sign": "Virgo"
+    },
+    {
+      "utc": "2027-01-15T09:30:36Z",
+      "frame": "tropical",
+      "kind": "slow_pair_exact",
+      "bodies": [
+        "Uranus",
+        "Neptune"
+      ],
+      "angle_deg": 60
+    },
+    {
+      "utc": "2027-01-24T20:01:43Z",
+      "frame": "lahiri",
+      "kind": "rashi_boundary",
+      "body": "Jupiter",
+      "from_sign": "Leo",
+      "to_sign": "Cancer"
+    },
+    {
+      "utc": "2027-01-24T20:01:43Z",
+      "frame": "lahiri",
+      "kind": "nakshatra_boundary",
+      "body": "Jupiter",
+      "from_nakshatra": "Magha",
+      "to_nakshatra": "Ashlesha"
+    },
+    {
+      "utc": "2027-02-06T15:59:40Z",
+      "frame": "shared",
+      "kind": "eclipse",
+      "eclipse_type": "solar_eclipse",
+      "flags": 9,
+      "sun_tropical_deg": 317.629614,
+      "moon_tropical_deg": 317.65648,
+      "sun_lahiri_deg": 293.390537,
+      "moon_lahiri_deg": 293.417403
+    },
+    {
+      "utc": "2027-02-08T02:21:27Z",
+      "frame": "lahiri",
+      "kind": "nakshatra_boundary",
+      "body": "Saturn",
+      "from_nakshatra": "Uttara_Bhadrapada",
+      "to_nakshatra": "Revati"
+    },
+    {
+      "utc": "2027-02-08T12:29:28Z",
+      "frame": "tropical",
+      "kind": "station",
+      "body": "Uranus",
+      "transition": "retrograde_to_direct",
+      "longitude_deg": 61.682626,
+      "sign": "Gemini"
+    },
+    {
+      "utc": "2027-02-09T17:36:09Z",
+      "frame": "tropical",
+      "kind": "station",
+      "body": "Mercury",
+      "transition": "direct_to_retrograde",
+      "longitude_deg": 335.981273,
+      "sign": "Pisces"
+    },
+    {
+      "utc": "2027-02-20T23:12:51Z",
+      "frame": "shared",
+      "kind": "eclipse",
+      "eclipse_type": "lunar_eclipse",
+      "flags": 64,
+      "sun_tropical_deg": 332.085548,
+      "moon_tropical_deg": 151.982875,
+      "sun_lahiri_deg": 307.845913,
+      "moon_lahiri_deg": 127.74324
+    }
+  ],
+  "uranus_neptune_sextile_2025_2027": [
+    "2025-08-29T00:08:49Z",
+    "2025-11-20T14:38:58Z",
+    "2026-07-15T20:32:06Z",
+    "2027-01-15T09:30:36Z",
+    "2027-06-06T10:07:39Z"
+  ],
+  "natal_joint_contacts": [
+    {
+      "anchor": "1954-04-02",
+      "natal_edge": [
+        "Mars",
+        "Pluto",
+        120
+      ],
+      "max_natal_deviation_deg": 3.514051,
+      "transit": "Jupiter",
+      "active_days": 23,
+      "runs": [
+        [
+          "2027-01-10",
+          "2027-02-01"
+        ]
+      ],
+      "endpoint_angle_pairs": [
+        "120/0"
+      ]
+    },
+    {
+      "anchor": "1954-04-02",
+      "natal_edge": [
+        "Mars",
+        "Pluto",
+        120
+      ],
+      "max_natal_deviation_deg": 3.514051,
+      "transit": "Saturn",
+      "active_days": 0,
+      "runs": [],
+      "endpoint_angle_pairs": []
+    },
+    {
+      "anchor": "1954-04-02",
+      "natal_edge": [
+        "Venus",
+        "Neptune",
+        180
+      ],
+      "max_natal_deviation_deg": 3.436,
+      "transit": "Jupiter",
+      "active_days": 43,
+      "runs": [
+        [
+          "2026-12-01",
+          "2027-01-12"
+        ]
+      ],
+      "endpoint_angle_pairs": [
+        "120/60"
+      ]
+    },
+    {
+      "anchor": "1954-04-02",
+      "natal_edge": [
+        "Venus",
+        "Neptune",
+        180
+      ],
+      "max_natal_deviation_deg": 3.436,
+      "transit": "Saturn",
+      "active_days": 0,
+      "runs": [],
+      "endpoint_angle_pairs": []
+    },
+    {
+      "anchor": "1953-10-03",
+      "natal_edge": [
+        "Jupiter",
+        "Saturn",
+        120
+      ],
+      "max_natal_deviation_deg": 1.512386,
+      "transit": "Jupiter",
+      "active_days": 50,
+      "runs": [
+        [
+          "2026-12-01",
+          "2027-01-19"
+        ]
+      ],
+      "endpoint_angle_pairs": [
+        "60/60"
+      ]
+    },
+    {
+      "anchor": "1953-10-03",
+      "natal_edge": [
+        "Jupiter",
+        "Saturn",
+        120
+      ],
+      "max_natal_deviation_deg": 1.512386,
+      "transit": "Saturn",
+      "active_days": 0,
+      "runs": [],
+      "endpoint_angle_pairs": []
+    },
+    {
+      "anchor": "1953-10-03",
+      "natal_edge": [
+        "Saturn",
+        "Uranus",
+        90
+      ],
+      "max_natal_deviation_deg": 4.976056,
+      "transit": "Jupiter",
+      "active_days": 0,
+      "runs": [],
+      "endpoint_angle_pairs": []
+    },
+    {
+      "anchor": "1953-10-03",
+      "natal_edge": [
+        "Saturn",
+        "Uranus",
+        90
+      ],
+      "max_natal_deviation_deg": 4.976056,
+      "transit": "Saturn",
+      "active_days": 0,
+      "runs": [],
+      "endpoint_angle_pairs": []
+    }
+  ],
+  "vedic_gochar": [
+    {
+      "anchor": "1954-04-02",
+      "target": "Sun",
+      "natal_sign": "Pisces",
+      "transit": "Jupiter",
+      "inclusive_counts": [
+        9
+      ],
+      "active_days": 35,
+      "runs": [
+        [
+          "2027-01-25",
+          "2027-02-28"
+        ]
+      ]
+    },
+    {
+      "anchor": "1954-04-02",
+      "target": "Sun",
+      "natal_sign": "Pisces",
+      "transit": "Mars",
+      "inclusive_counts": [
+        8
+      ],
+      "active_days": 90,
+      "runs": [
+        [
+          "2026-12-01",
+          "2027-02-28"
+        ]
+      ]
+    },
+    {
+      "anchor": "1954-04-02",
+      "target": "Venus",
+      "natal_sign": "Aries",
+      "transit": "Jupiter",
+      "inclusive_counts": [
+        9
+      ],
+      "active_days": 55,
+      "runs": [
+        [
+          "2026-12-01",
+          "2027-01-24"
+        ]
+      ]
+    },
+    {
+      "anchor": "1954-04-02",
+      "target": "Mars",
+      "natal_sign": "Sagittarius",
+      "transit": "Jupiter",
+      "inclusive_counts": [
+        5
+      ],
+      "active_days": 55,
+      "runs": [
+        [
+          "2026-12-01",
+          "2027-01-24"
+        ]
+      ]
+    },
+    {
+      "anchor": "1954-04-02",
+      "target": "Mars",
+      "natal_sign": "Sagittarius",
+      "transit": "Saturn",
+      "inclusive_counts": [
+        10
+      ],
+      "active_days": 90,
+      "runs": [
+        [
+          "2026-12-01",
+          "2027-02-28"
+        ]
+      ]
+    },
+    {
+      "anchor": "1953-10-03",
+      "target": "Sun",
+      "natal_sign": "Virgo",
+      "transit": "Saturn",
+      "inclusive_counts": [
+        7
+      ],
+      "active_days": 90,
+      "runs": [
+        [
+          "2026-12-01",
+          "2027-02-28"
+        ]
+      ]
+    }
+  ],
+  "reference_time_example_count": 39,
+  "reference_time_examples": [
+    {
+      "date": "2026-12-02",
+      "reference_signs": [
+        [
+          "Asia",
+          "Virgo",
+          "Leo"
+        ],
+        [
+          "Europe",
+          "Virgo",
+          "Virgo"
+        ],
+        [
+          "Brazil",
+          "Virgo",
+          "Virgo"
+        ],
+        [
+          "US",
+          "Libra",
+          "Virgo"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "reference_signs": [
+        [
+          "Asia",
+          "Libra",
+          "Virgo"
+        ],
+        [
+          "Europe",
+          "Libra",
+          "Virgo"
+        ],
+        [
+          "Brazil",
+          "Libra",
+          "Libra"
+        ],
+        [
+          "US",
+          "Libra",
+          "Libra"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "reference_signs": [
+        [
+          "Asia",
+          "Scorpio",
+          "Scorpio"
+        ],
+        [
+          "Europe",
+          "Sagittarius",
+          "Scorpio"
+        ],
+        [
+          "Brazil",
+          "Sagittarius",
+          "Scorpio"
+        ],
+        [
+          "US",
+          "Sagittarius",
+          "Scorpio"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "reference_signs": [
+        [
+          "Asia",
+          "Sagittarius",
+          "Scorpio"
+        ],
+        [
+          "Europe",
+          "Sagittarius",
+          "Sagittarius"
+        ],
+        [
+          "Brazil",
+          "Sagittarius",
+          "Sagittarius"
+        ],
+        [
+          "US",
+          "Sagittarius",
+          "Sagittarius"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "reference_signs": [
+        [
+          "Asia",
+          "Capricorn",
+          "Capricorn"
+        ],
+        [
+          "Europe",
+          "Aquarius",
+          "Capricorn"
+        ],
+        [
+          "Brazil",
+          "Aquarius",
+          "Capricorn"
+        ],
+        [
+          "US",
+          "Aquarius",
+          "Capricorn"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "reference_signs": [
+        [
+          "Asia",
+          "Aquarius",
+          "Capricorn"
+        ],
+        [
+          "Europe",
+          "Aquarius",
+          "Capricorn"
+        ],
+        [
+          "Brazil",
+          "Aquarius",
+          "Aquarius"
+        ],
+        [
+          "US",
+          "Aquarius",
+          "Aquarius"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "reference_signs": [
+        [
+          "Asia",
+          "Pisces",
+          "Pisces"
+        ],
+        [
+          "Europe",
+          "Aries",
+          "Pisces"
+        ],
+        [
+          "Brazil",
+          "Aries",
+          "Pisces"
+        ],
+        [
+          "US",
+          "Aries",
+          "Pisces"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "reference_signs": [
+        [
+          "Asia",
+          "Aries",
+          "Pisces"
+        ],
+        [
+          "Europe",
+          "Aries",
+          "Aries"
+        ],
+        [
+          "Brazil",
+          "Aries",
+          "Aries"
+        ],
+        [
+          "US",
+          "Taurus",
+          "Aries"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "reference_signs": [
+        [
+          "Asia",
+          "Taurus",
+          "Aries"
+        ],
+        [
+          "Europe",
+          "Taurus",
+          "Taurus"
+        ],
+        [
+          "Brazil",
+          "Taurus",
+          "Taurus"
+        ],
+        [
+          "US",
+          "Taurus",
+          "Taurus"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "reference_signs": [
+        [
+          "Asia",
+          "Gemini",
+          "Taurus"
+        ],
+        [
+          "Europe",
+          "Gemini",
+          "Gemini"
+        ],
+        [
+          "Brazil",
+          "Gemini",
+          "Gemini"
+        ],
+        [
+          "US",
+          "Gemini",
+          "Gemini"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "reference_signs": [
+        [
+          "Asia",
+          "Cancer",
+          "Gemini"
+        ],
+        [
+          "Europe",
+          "Cancer",
+          "Cancer"
+        ],
+        [
+          "Brazil",
+          "Cancer",
+          "Cancer"
+        ],
+        [
+          "US",
+          "Cancer",
+          "Cancer"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "reference_signs": [
+        [
+          "Asia",
+          "Leo",
+          "Cancer"
+        ],
+        [
+          "Europe",
+          "Leo",
+          "Leo"
+        ],
+        [
+          "Brazil",
+          "Leo",
+          "Leo"
+        ],
+        [
+          "US",
+          "Leo",
+          "Leo"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "reference_signs": [
+        [
+          "Asia",
+          "Virgo",
+          "Leo"
+        ],
+        [
+          "Europe",
+          "Virgo",
+          "Virgo"
+        ],
+        [
+          "Brazil",
+          "Virgo",
+          "Virgo"
+        ],
+        [
+          "US",
+          "Virgo",
+          "Virgo"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "reference_signs": [
+        [
+          "Asia",
+          "Libra",
+          "Libra"
+        ],
+        [
+          "Europe",
+          "Scorpio",
+          "Libra"
+        ],
+        [
+          "Brazil",
+          "Scorpio",
+          "Libra"
+        ],
+        [
+          "US",
+          "Scorpio",
+          "Libra"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "reference_signs": [
+        [
+          "Asia",
+          "Scorpio",
+          "Libra"
+        ],
+        [
+          "Europe",
+          "Scorpio",
+          "Scorpio"
+        ],
+        [
+          "Brazil",
+          "Scorpio",
+          "Scorpio"
+        ],
+        [
+          "US",
+          "Sagittarius",
+          "Scorpio"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "reference_signs": [
+        [
+          "Asia",
+          "Sagittarius",
+          "Sagittarius"
+        ],
+        [
+          "Europe",
+          "Capricorn",
+          "Sagittarius"
+        ],
+        [
+          "Brazil",
+          "Capricorn",
+          "Sagittarius"
+        ],
+        [
+          "US",
+          "Capricorn",
+          "Sagittarius"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "reference_signs": [
+        [
+          "Asia",
+          "Capricorn",
+          "Sagittarius"
+        ],
+        [
+          "Europe",
+          "Capricorn",
+          "Capricorn"
+        ],
+        [
+          "Brazil",
+          "Capricorn",
+          "Capricorn"
+        ],
+        [
+          "US",
+          "Capricorn",
+          "Capricorn"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "reference_signs": [
+        [
+          "Asia",
+          "Aquarius",
+          "Aquarius"
+        ],
+        [
+          "Europe",
+          "Pisces",
+          "Aquarius"
+        ],
+        [
+          "Brazil",
+          "Pisces",
+          "Aquarius"
+        ],
+        [
+          "US",
+          "Pisces",
+          "Aquarius"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "reference_signs": [
+        [
+          "Asia",
+          "Pisces",
+          "Aquarius"
+        ],
+        [
+          "Europe",
+          "Pisces",
+          "Pisces"
+        ],
+        [
+          "Brazil",
+          "Pisces",
+          "Pisces"
+        ],
+        [
+          "US",
+          "Pisces",
+          "Pisces"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "reference_signs": [
+        [
+          "Asia",
+          "Aries",
+          "Pisces"
+        ],
+        [
+          "Europe",
+          "Aries",
+          "Pisces"
+        ],
+        [
+          "Brazil",
+          "Aries",
+          "Aries"
+        ],
+        [
+          "US",
+          "Aries",
+          "Aries"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "reference_signs": [
+        [
+          "Asia",
+          "Taurus",
+          "Taurus"
+        ],
+        [
+          "Europe",
+          "Gemini",
+          "Taurus"
+        ],
+        [
+          "Brazil",
+          "Gemini",
+          "Taurus"
+        ],
+        [
+          "US",
+          "Gemini",
+          "Taurus"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "reference_signs": [
+        [
+          "Asia",
+          "Gemini",
+          "Gemini"
+        ],
+        [
+          "Europe",
+          "Cancer",
+          "Gemini"
+        ],
+        [
+          "Brazil",
+          "Cancer",
+          "Gemini"
+        ],
+        [
+          "US",
+          "Cancer",
+          "Gemini"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "reference_signs": [
+        [
+          "Asia",
+          "Cancer",
+          "Cancer"
+        ],
+        [
+          "Europe",
+          "Leo",
+          "Cancer"
+        ],
+        [
+          "Brazil",
+          "Leo",
+          "Cancer"
+        ],
+        [
+          "US",
+          "Leo",
+          "Cancer"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "reference_signs": [
+        [
+          "Asia",
+          "Leo",
+          "Leo"
+        ],
+        [
+          "Europe",
+          "Virgo",
+          "Leo"
+        ],
+        [
+          "Brazil",
+          "Virgo",
+          "Leo"
+        ],
+        [
+          "US",
+          "Virgo",
+          "Leo"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "reference_signs": [
+        [
+          "Asia",
+          "Virgo",
+          "Virgo"
+        ],
+        [
+          "Europe",
+          "Libra",
+          "Virgo"
+        ],
+        [
+          "Brazil",
+          "Libra",
+          "Virgo"
+        ],
+        [
+          "US",
+          "Libra",
+          "Virgo"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "reference_signs": [
+        [
+          "Asia",
+          "Libra",
+          "Virgo"
+        ],
+        [
+          "Europe",
+          "Libra",
+          "Libra"
+        ],
+        [
+          "Brazil",
+          "Scorpio",
+          "Libra"
+        ],
+        [
+          "US",
+          "Scorpio",
+          "Libra"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-30",
+      "reference_signs": [
+        [
+          "Asia",
+          "Scorpio",
+          "Libra"
+        ],
+        [
+          "Europe",
+          "Scorpio",
+          "Scorpio"
+        ],
+        [
+          "Brazil",
+          "Scorpio",
+          "Scorpio"
+        ],
+        [
+          "US",
+          "Scorpio",
+          "Scorpio"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-02",
+      "reference_signs": [
+        [
+          "Asia",
+          "Sagittarius",
+          "Sagittarius"
+        ],
+        [
+          "Europe",
+          "Capricorn",
+          "Sagittarius"
+        ],
+        [
+          "Brazil",
+          "Capricorn",
+          "Sagittarius"
+        ],
+        [
+          "US",
+          "Capricorn",
+          "Sagittarius"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-04",
+      "reference_signs": [
+        [
+          "Asia",
+          "Capricorn",
+          "Sagittarius"
+        ],
+        [
+          "Europe",
+          "Capricorn",
+          "Sagittarius"
+        ],
+        [
+          "Brazil",
+          "Capricorn",
+          "Capricorn"
+        ],
+        [
+          "US",
+          "Capricorn",
+          "Capricorn"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-07",
+      "reference_signs": [
+        [
+          "Asia",
+          "Aquarius",
+          "Aquarius"
+        ],
+        [
+          "Europe",
+          "Aquarius",
+          "Aquarius"
+        ],
+        [
+          "Brazil",
+          "Pisces",
+          "Aquarius"
+        ],
+        [
+          "US",
+          "Pisces",
+          "Aquarius"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-09",
+      "reference_signs": [
+        [
+          "Asia",
+          "Pisces",
+          "Aquarius"
+        ],
+        [
+          "Europe",
+          "Pisces",
+          "Pisces"
+        ],
+        [
+          "Brazil",
+          "Pisces",
+          "Pisces"
+        ],
+        [
+          "US",
+          "Pisces",
+          "Pisces"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-12",
+      "reference_signs": [
+        [
+          "Asia",
+          "Aries",
+          "Aries"
+        ],
+        [
+          "Europe",
+          "Taurus",
+          "Aries"
+        ],
+        [
+          "Brazil",
+          "Taurus",
+          "Aries"
+        ],
+        [
+          "US",
+          "Taurus",
+          "Aries"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-14",
+      "reference_signs": [
+        [
+          "Asia",
+          "Taurus",
+          "Taurus"
+        ],
+        [
+          "Europe",
+          "Gemini",
+          "Taurus"
+        ],
+        [
+          "Brazil",
+          "Gemini",
+          "Taurus"
+        ],
+        [
+          "US",
+          "Gemini",
+          "Taurus"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-16",
+      "reference_signs": [
+        [
+          "Asia",
+          "Gemini",
+          "Taurus"
+        ],
+        [
+          "Europe",
+          "Gemini",
+          "Gemini"
+        ],
+        [
+          "Brazil",
+          "Cancer",
+          "Gemini"
+        ],
+        [
+          "US",
+          "Cancer",
+          "Gemini"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-18",
+      "reference_signs": [
+        [
+          "Asia",
+          "Cancer",
+          "Gemini"
+        ],
+        [
+          "Europe",
+          "Cancer",
+          "Cancer"
+        ],
+        [
+          "Brazil",
+          "Leo",
+          "Cancer"
+        ],
+        [
+          "US",
+          "Leo",
+          "Cancer"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-20",
+      "reference_signs": [
+        [
+          "Asia",
+          "Leo",
+          "Cancer"
+        ],
+        [
+          "Europe",
+          "Leo",
+          "Leo"
+        ],
+        [
+          "Brazil",
+          "Virgo",
+          "Leo"
+        ],
+        [
+          "US",
+          "Virgo",
+          "Leo"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-22",
+      "reference_signs": [
+        [
+          "Asia",
+          "Virgo",
+          "Leo"
+        ],
+        [
+          "Europe",
+          "Virgo",
+          "Virgo"
+        ],
+        [
+          "Brazil",
+          "Virgo",
+          "Virgo"
+        ],
+        [
+          "US",
+          "Virgo",
+          "Virgo"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-24",
+      "reference_signs": [
+        [
+          "Asia",
+          "Libra",
+          "Virgo"
+        ],
+        [
+          "Europe",
+          "Libra",
+          "Libra"
+        ],
+        [
+          "Brazil",
+          "Libra",
+          "Libra"
+        ],
+        [
+          "US",
+          "Libra",
+          "Libra"
+        ]
+      ]
+    },
+    {
+      "date": "2027-02-27",
+      "reference_signs": [
+        [
+          "Asia",
+          "Scorpio",
+          "Scorpio"
+        ],
+        [
+          "Europe",
+          "Sagittarius",
+          "Scorpio"
+        ],
+        [
+          "Brazil",
+          "Sagittarius",
+          "Scorpio"
+        ],
+        [
+          "US",
+          "Sagittarius",
+          "Scorpio"
+        ]
+      ]
+    }
+  ],
+  "reference_utc_hours": [
+    [
+      "Asia",
+      6.5
+    ],
+    [
+      "Europe",
+      16.5
+    ],
+    [
+      "Brazil",
+      20
+    ],
+    [
+      "US",
+      21
+    ]
+  ],
+  "limits": [
+    "No price inputs or outcome fit",
+    "Sampled uncertainty envelope; no exact natal time, no houses or Dasha",
+    "Daily noon UTC sampling can miss short contacts; durations are not independent trials",
+    "Sidereal convention not independently validated for these epochs",
+    "Astronomy calculations are not financial predictions"
+  ]
+}

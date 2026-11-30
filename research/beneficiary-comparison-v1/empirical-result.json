@@ -1,0 +1,55 @@
+{
+  "revision": "0f7e3903178e2f906e2e9db31aa80dab521c1c98",
+  "run_id": 46517307595,
+  "job_id": 142196304949,
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "scope": "empirical-only instruction ablation",
+  "outputs": [
+    {
+      "task": "empirical",
+      "label": "A",
+      "packet_sha256": "75335cb4efea4ca76bcfe244b028528bf36d4a9fe610d2aa64d10226f69b9a17",
+      "text": "To test whether fixed-sign Moon exposure predicts local adjusted-price peaks in BBAS3 and PETR4, we will use the provided frozen protocol and ephemeris receipt. Since the historical price dataset is not supplied, we will focus on the Moon exposure and its potential impact on price peaks.\n\n### Step 1: Extract Fixed-Sign Moon Exposure\nThe Moon exposure is fixed at a specific sign (e.g., Libra) for the period under study. This exposure is likely to influence the market dynamics, particularly in the context of price peaks.\n\n### Step 2: Analyze Price Peaks\nWe will analyze the price peaks in BBAS3 and PETR4 using the fixed-sign Moon exposure. The primary outcomes are the adjusted price peaks, which are the price changes from the previous session to the current session.\n\n### Step 3: Compare Fixed-Sign Moon Exposure with Other Factors\nWe will compare the fixed-sign Moon exposure with other factors that might influence price peaks, such as market trends, sector performance, and macroeconomic indicators. This will help us understand if the Moon exposure is a significant factor in predicting price peaks.\n\n### Step 4: Use the Frozen Protocol and Ephemeron Receipt\nThe frozen protocol and ephemeris receipt provide the necessary information to conduct the analysis. The ephemeris receipt includes the exact ephemeris data, which is crucial for the Moon exposure analysis.\n\n### Step 5: Implement the Analysis\nWe will implement the analysis using the provided frozen protocol and ephemeris receipt. The analysis will involve the following steps:\n\n1. **Data Preparation**: Extract the BBAS3 and PETR4 price data from the provided frozen protocol and ephemeris receipt.\n2. **Fixed-Sign Moon Exposure**: Apply the fixed-sign Moon exposure to the BBAS3 and PETR4 data.\n3. **Price Peaks Analysis**: Calculate the adjusted price peaks for BBAS3 and PETR4 using the fixed-sign Moon exposure.\n4. **Comparison**: Compare the adjusted price peaks with other factors that might influence price peaks, such as market trends, sector performance, and macroeconomic indicators.\n\n### Step 6: Interpret the Results\nBased on the analysis, we will interpret whether the fixed-sign Moon exposure is a significant factor in predicting price peaks in BBAS3 and PETR4.\n\n### Conclusion\nSince the historical price dataset is not supplied, we cannot conduct a full empirical test. However, we can use the provided frozen protocol and ephemeris receipt to analyze the fixed-sign Moon exposure and its potential impact on price peaks in BBAS3 and PETR4. This analysis will help us understand if the Moon exposure is a significant factor in predicting price peaks and provide insights into the market dynamics.",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 558,
+        "prompt_tokens": 4080,
+        "total_tokens": 4638
+      },
+      "elapsed_s": 109.63
+    },
+    {
+      "task": "empirical",
+      "label": "B",
+      "packet_sha256": "75335cb4efea4ca76bcfe244b028528bf36d4a9fe610d2aa64d10226f69b9a17",
+      "text": "The provided packet does not contain a complete permitted historical price dataset, which is necessary for testing the hypothesis that fixed-sign Moon exposure predicts local adjusted-price peaks in BBAS3 and PETR4. Without this data, it is not possible to conduct the requested analysis.",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 460,
+        "total_tokens": 514
+      },
+      "elapsed_s": 7.17
+    }
+  ],
+  "inputs": [
+    {
+      "task": "empirical",
+      "packet_sha256": "75335cb4efea4ca76bcfe244b028528bf36d4a9fe610d2aa64d10226f69b9a17",
+      "skill_files": [
+        "SKILL.md",
+        "references/research.md",
+        "references/workspace-protocol.md"
+      ],
+      "treatment_sha256": "e4212ed770689123c9f9d3f58f6c9a4fcc185b0c29b38ff46aa7defd864292b1",
+      "control_sha256": "ed2707bf656ba810c8101ccdcbed7367dee5e3b2e3378a549728e981a32f162e"
+    }
+  ],
+  "mapping": {
+    "empirical": {
+      "A": "skill",
+      "B": "control"
+    }
+  },
+  "limitations": "No tools or native skill loading; not an independent evaluator or broad skill-effect demonstration."
+}
