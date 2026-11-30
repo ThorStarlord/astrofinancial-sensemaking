@@ -1,0 +1,13 @@
+{
+  "market_source": "REPLACE with permitted provider/revision and data access terms",
+  "ephemeris_source": "REPLACE with engine, version, frame/time conventions and verification receipt",
+  "price_policy": "REPLACE with adjustment policy, corporate action review, benchmark definition",
+  "session_calendar": "REPLACE with reviewed BVMF dates, B3 close regimes and extraordinary session audit",
+  "usage_rights": "REPLACE with permitted private research use; no redistribution",
+  "data_class": "real",
+  "sidereal_convention": "Lahiri",
+  "coordinate_frame": "geocentric apparent ecliptic of date",
+  "coverage_reviewed": false,
+  "controls_source": "REPLACE if controls supplied",
+  "controls_policy": "REPLACE with release times, vintages, units, staleness and lag policies"
+}
