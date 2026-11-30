@@ -1,0 +1,138 @@
+{
+  "protocol": "market-wide-fixed-axis-control",
+  "instrument": "IBOV",
+  "evidence_status": "exploratory-only",
+  "source": {
+    "series": "GM366_IBVSP366",
+    "name": "Índice de ações - Ibovespa - fechamento",
+    "period": "Diária",
+    "source": "Bolsa de Valores, Mercadorias e Futuros (BM&FBovespa)",
+    "units": "-",
+    "last_source_update": "2026-11-30T07:08:04.743-03:00",
+    "retrieved_at": "2026-11-30T21:10:09.702828+00:00",
+    "metadata_sha256": "24ab34747ff3623c49fff0bb86e4a4a09af67faa8fd479c3a45e7963d2a076ba",
+    "response_sha256": "651137cb25f121c01157a9f05e1c6353996319cd3d44df2d937d7b8cbb0295f0",
+    "non_null_rows": 506,
+    "request": "https://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='GM366_IBVSP366')?%24filter=VALDATA+ge+2024-01-01T00%3A00%3A00-03%3A00+and+VALDATA+lt+2026-01-01T00%3A00%3A00-03%3A00"
+  },
+  "ephemeris_sha256": "3e1eb851f86e93bfae197798dce8a5a7fadcec1ba238b88f4af25f9879320a05",
+  "market_private_sha256": "0066e0b6b337de4022f23b376740c1f079ff878c2eaad155bb969a4558a76c2a",
+  "runner_sha256": "3eff90e1f565eb40e1b5c1a00a1757e73d6f9b81a63eddbd13256228e40db6a6",
+  "historical_helper_sha256": "02938bd67421f3de0e6f47e72f5e121ff0cd64486836ae19be957ca8c5a3d717",
+  "versions": {
+    "skill": "0.3.1",
+    "numpy": "2.3.5",
+    "calendar": "4.13.1"
+  },
+  "coverage": {
+    "sessions": 501,
+    "training": 326,
+    "purged": 6,
+    "holdout": 143,
+    "first": "2024-01-02",
+    "last": "2025-12-30",
+    "year_end_reference_checks": 2,
+    "excluded_non_session_dates": [
+      "2024-04-13",
+      "2024-05-01",
+      "2024-06-15",
+      "2024-11-03",
+      "2025-03-08"
+    ],
+    "source_non_null_rows": 506,
+    "integer_levels": 501,
+    "holdout_equal_neighbor_windows": 0
+  },
+  "holdout_peaks": 7,
+  "results": {
+    "tropical": {
+      "peak": {
+        "baseline_loss": 0.051312231405670775,
+        "augmented_loss": 0.051427764708847974,
+        "relative_improvement": -0.0022515743325173397,
+        "exploratory_interval_99_375": [
+          -0.002159040264151753,
+          0.001769854668686993
+        ],
+        "meets_5pct_loss_threshold": false,
+        "fixed": {
+          "n": 51,
+          "mean": 0.0784313725490196,
+          "peak_count": 4
+        },
+        "nonfixed": {
+          "n": 92,
+          "mean": 0.03260869565217391,
+          "peak_count": 3
+        },
+        "positive_direction": true
+      },
+      "absolute_return": {
+        "baseline_loss": 0.000037923049925741034,
+        "augmented_loss": 0.000037959366743274394,
+        "relative_improvement": -0.000957644957472199,
+        "exploratory_interval_99_375": [
+          -2.315920473614849e-7,
+          1.5866091936834738e-7
+        ],
+        "meets_5pct_loss_threshold": false,
+        "fixed": {
+          "n": 51,
+          "mean": 0.006764598611989974
+        },
+        "nonfixed": {
+          "n": 92,
+          "mean": 0.0063476162157550375
+        },
+        "positive_direction": true
+      }
+    },
+    "lahiri": {
+      "peak": {
+        "baseline_loss": 0.051312231405670775,
+        "augmented_loss": 0.051257647594806804,
+        "relative_improvement": 0.0010637582768994673,
+        "exploratory_interval_99_375": [
+          -0.0005137754122084991,
+          0.0005825065973598325
+        ],
+        "meets_5pct_loss_threshold": false,
+        "fixed": {
+          "n": 41,
+          "mean": 0.04878048780487805,
+          "peak_count": 2
+        },
+        "nonfixed": {
+          "n": 102,
+          "mean": 0.049019607843137254,
+          "peak_count": 5
+        },
+        "positive_direction": false
+      },
+      "absolute_return": {
+        "baseline_loss": 0.000037923049925741034,
+        "augmented_loss": 0.00003817754157480714,
+        "relative_improvement": -0.006710737917030129,
+        "exploratory_interval_99_375": [
+          -6.846507869509123e-7,
+          1.8971635125451715e-7
+        ],
+        "meets_5pct_loss_threshold": false,
+        "fixed": {
+          "n": 41,
+          "mean": 0.005430119409348504
+        },
+        "nonfixed": {
+          "n": 102,
+          "mean": 0.006924905149781014
+        },
+        "positive_direction": false
+      }
+    }
+  },
+  "limits": [
+    "Historical exploratory index-only comparison; no independent replication.",
+    "No external macro controls. No inference about equities, ownership or trade decisions.",
+    "Index precision may affect strict extrema. Shared geometry is not independent evidence."
+  ]
+}
