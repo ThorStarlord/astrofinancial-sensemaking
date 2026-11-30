@@ -1,0 +1,92 @@
+{
+  "version": "0.1.0",
+  "manifest": {
+    "instrument": "SYNTHETIC-NOT-A-SECURITY",
+    "market_source": "seeded synthetic AR(1) returns; no lunar signal",
+    "ephemeris_source": "synthetic mean-rate phase clock; not observed astronomy",
+    "coordinate_frame": "geocentric apparent ecliptic of date",
+    "price_policy": "synthetic close",
+    "session_calendar": "fictional weekday-only UTC cutoff",
+    "coverage_reviewed": true,
+    "data_class": "synthetic",
+    "usage_rights": "original generated software fixture"
+  },
+  "data_sha256": {
+    "market": "69b30b3a4a303315205d2855fe205405b3216547dce6ab844c2a6a57c15adc83",
+    "ephemeris": "e630dc9059401d41f790c95d8522c2151a2bdb0ebb3bc5c39380d4cb6166c285",
+    "manifest": "9cce5e3cb18ae70e0585b451229ae633a3838443e803ba05e505b1df77b0bfae"
+  },
+  "evidence_status": "software-probe-only",
+  "sample": {
+    "raw_sessions": 2606,
+    "usable": 2585,
+    "training": 1808,
+    "purged": 1,
+    "holdout": 776,
+    "train_end": "2023-01-03T21:00:00+00:00",
+    "holdout_start": "2023-01-05T21:00:00+00:00",
+    "holdout_end": "2025-12-25T21:00:00+00:00"
+  },
+  "models": {
+    "return": {
+      "holdout_mse": {
+        "mean": 0.00012551167797658812,
+        "F": 0.000123518539899085,
+        "W": 0.00012519839419811241,
+        "V": 0.00012703175950192055,
+        "WV": 0.0001272253761521461,
+        "FW": 0.00012326212679056995,
+        "FV": 0.00012538693980936605,
+        "FWV": 0.0001254722990411026
+      },
+      "F_minus_FWV_mse": -1.9537591420175904e-06,
+      "relative_improvement": -0.015817537542249262,
+      "paired_block_bootstrap_interval_97_5": [
+        -4.150503346653073e-06,
+        1.4075829087962263e-07
+      ]
+    },
+    "absolute_return": {
+      "holdout_mse": {
+        "mean": 4.415626197561448e-05,
+        "F": 4.448602871328288e-05,
+        "W": 4.427888140883819e-05,
+        "V": 4.5041926403895136e-05,
+        "WV": 4.505328277458183e-05,
+        "FW": 4.4584781021359916e-05,
+        "FV": 4.5343725831936814e-05,
+        "FWV": 4.534691587599079e-05
+      },
+      "F_minus_FWV_mse": -8.608871627079024e-07,
+      "relative_improvement": -0.019351854674563344,
+      "paired_block_bootstrap_interval_97_5": [
+        -1.9007570945659888e-06,
+        5.0991633954145256e-08
+      ]
+    }
+  },
+  "descriptive_crossing_studies": {
+    "0": {
+      "event_count": 37,
+      "other_count": 739,
+      "event_mean_next_log_return": -0.003737730556018952,
+      "other_mean_next_log_return": -0.0005829245133978346,
+      "difference": -0.0031548060426211176
+    },
+    "180": {
+      "event_count": 36,
+      "other_count": 740,
+      "event_mean_next_log_return": 0.00039356045530139185,
+      "other_mean_next_log_return": -0.0007881694896818258,
+      "difference": 0.0011817299449832176
+    }
+  },
+  "limitations": [
+    "One instrument; no macro/factor data or investment strategy.",
+    "UTC calendar proxies; supplied calendar review not independently certified.",
+    "W and V encode the same lunar geometry.",
+    "Held-out evaluation is not preregistered; exploratory intervals use fixed circular blocks.",
+    "No causal or trading inference; absolute return is a noisy volatility proxy.",
+    "No transaction costs, survivorship correction or independent replication."
+  ]
+}

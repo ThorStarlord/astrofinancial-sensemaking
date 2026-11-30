@@ -1,0 +1,14 @@
+test_duplicate_and_nonfinite (test_foundation.ContractTests.test_duplicate_and_nonfinite) ... ok
+test_manifest (test_foundation.ContractTests.test_manifest) ... ok
+test_mismatched_timestamps (test_foundation.ContractTests.test_mismatched_timestamps) ... ok
+test_synthetic_end_to_end (test_foundation.ContractTests.test_synthetic_end_to_end) ... ok
+test_utc_and_naive (test_foundation.ContractTests.test_utc_and_naive) ... ok
+test_crossings (test_foundation.GeometryTests.test_crossings) ... ok
+test_invalid_coordinates (test_foundation.GeometryTests.test_invalid_coordinates) ... ok
+test_shared_rotation (test_foundation.GeometryTests.test_shared_rotation) ... ok
+test_tithi_boundaries (test_foundation.GeometryTests.test_tithi_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.288s
+
+OK

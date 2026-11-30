@@ -1,0 +1,4 @@
+interface:
+  display_name: Astrofinancial Sensemaking
+  short_description: Integrate Western, Vedic and conventional financial research
+  default_prompt: Analyze a market independently through conventional finance, Western astrology and Vedic astrology, separating hypotheses from evidence.

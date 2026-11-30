@@ -1,0 +1,94 @@
+{
+  "version": "0.1.0",
+  "manifest": {
+    "instrument": "GOOG historical Matplotlib example (unverified vendor)",
+    "market_source": "Matplotlib 3.10.8 mpl-data/sample_data/goog.npz, sha256 400917cf30e6b664f7b0da93d7c745860d3aa9008da8b7f160d2dd12e6a318b1; original vendor not independently established",
+    "ephemeris_source": "local Swiss Ephemeris 2.10.03, Moshier flag, temporary observations; not a distributed dependency",
+    "coordinate_frame": "geocentric apparent ecliptic of date",
+    "price_policy": "adj_close column; actual adjustment methodology not independently verified",
+    "session_calendar": "exchange_calendars 4.13.1 XNAS; exact session date match",
+    "coverage_reviewed": true,
+    "data_class": "real",
+    "usage_rights": "local installed sample, research probe only; raw data and derived rows not redistributed; provider rights not qualified"
+  },
+  "data_sha256": {
+    "market": "7635ea3db9144d20a66af377f6ac2d89a37a66783a70d2f850e684a958eabc82",
+    "ephemeris": "b58b7d269e564bf3a012f608745c832ebbe64fe5f47efb88989f0758614b9889",
+    "manifest": "7ab9632039aef2ef3aa54e7f4304c31e9dda61708dbbac09e664b8efc00d20c5"
+  },
+  "evidence_status": "local-historical-software-probe-only",
+  "sample": {
+    "raw_sessions": 1047,
+    "usable": 1026,
+    "training": 717,
+    "purged": 1,
+    "holdout": 308,
+    "train_end": "2007-07-24T20:00:00+00:00",
+    "holdout_start": "2007-07-26T20:00:00+00:00",
+    "holdout_end": "2008-10-13T20:00:00+00:00"
+  },
+  "models": {
+    "return": {
+      "holdout_mse": {
+        "mean": 0.0007774308544698233,
+        "F": 0.0007984385316201743,
+        "W": 0.0007750992852298163,
+        "V": 0.0007926122347384318,
+        "WV": 0.0007923001874698689,
+        "FW": 0.0007963639089704987,
+        "FV": 0.000817885083063403,
+        "FWV": 0.0008177842283018601
+      },
+      "F_minus_FWV_mse": -1.934569668168591e-05,
+      "relative_improvement": -0.024229412679308,
+      "paired_block_bootstrap_interval_97_5": [
+        -4.633362472722563e-05,
+        7.932544448913202e-06
+      ]
+    },
+    "absolute_return": {
+      "holdout_mse": {
+        "mean": 0.0004224909181205023,
+        "F": 0.0003914465323879851,
+        "W": 0.00042252275283900364,
+        "V": 0.0004265914526762855,
+        "WV": 0.00042725801156438136,
+        "FW": 0.0003913640605860736,
+        "FV": 0.00039268643964710355,
+        "FWV": 0.0003932302019346339
+      },
+      "F_minus_FWV_mse": -1.7836695466488137e-06,
+      "relative_improvement": -0.004556610926574556,
+      "paired_block_bootstrap_interval_97_5": [
+        -1.3509771420328768e-05,
+        1.416761706148511e-05
+      ]
+    }
+  },
+  "descriptive_crossing_studies": {
+    "0": {
+      "event_count": 15,
+      "other_count": 293,
+      "event_mean_next_log_return": 0.004395737379583054,
+      "other_mean_next_log_return": -0.0013747914381164895,
+      "difference": 0.005770528817699543
+    },
+    "180": {
+      "event_count": 15,
+      "other_count": 293,
+      "event_mean_next_log_return": -0.00581400621588332,
+      "other_mean_next_log_return": -0.0008521083188946614,
+      "difference": -0.0049618978969886585
+    }
+  },
+  "limitations": [
+    "One instrument; no macro/factor data or investment strategy.",
+    "UTC calendar proxies; supplied calendar review not independently certified.",
+    "W and V encode the same lunar geometry.",
+    "Held-out evaluation is not preregistered; exploratory intervals use fixed circular blocks.",
+    "No causal or trading inference; absolute return is a noisy volatility proxy.",
+    "No transaction costs, survivorship correction or independent replication.",
+    "Original market vendor and adjustment/redistribution rights not established. This is not the proposed S&P 500 study and is not research-grade evidence. No raw market or calculated input rows are distributed.",
+    "Swiss/Moshier used locally for this probe only; no runtime dependency or license clearance inferred."
+  ]
+}

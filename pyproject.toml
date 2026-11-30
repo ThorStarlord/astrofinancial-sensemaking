@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astrofinancial-sensemaking"
+version = "0.3.0"
+description = "Tool-enhanced agent skill for interdisciplinary astrofinancial research"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+astronomy = ["skyfield>=1.49,<2"]
+calendars = ["exchange-calendars>=4.5,<5"]
+
+[project.scripts]
+astrofinancial = "astrofinancial.cli:main"
+astrofinancial-compose = "astrofinancial.composition:main"
+
+[tool.setuptools]
+package-dir = {"" = "skills/astrofinancial-sensemaking/scripts"}
+
+[tool.setuptools.packages.find]
+where = ["skills/astrofinancial-sensemaking/scripts"]
+include = ["astrofinancial*"]
+
+[tool.setuptools.package-data]
+"astrofinancial._vendor" = ["HERMETIC_LICENSE.txt", "ARYAMINUS_LICENSE.txt"]

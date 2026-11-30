@@ -1,0 +1,32 @@
+test_empirical_requested_requires_all_inputs (test_composition.CompositionTests.test_empirical_requested_requires_all_inputs) ... ok
+test_fail_closed_receipts (test_composition.CompositionTests.test_fail_closed_receipts) ... ok
+test_missing_geometry_does_not_block_finance (test_composition.CompositionTests.test_missing_geometry_does_not_block_finance) ... ok
+test_missing_geometry_upstream_requires_reroute (test_composition.CompositionTests.test_missing_geometry_upstream_requires_reroute) ... ok
+test_optional_route_and_fallback (test_composition.CompositionTests.test_optional_route_and_fallback) ... ok
+test_qualitative_scope_does_not_force_backtest (test_composition.CompositionTests.test_qualitative_scope_does_not_force_backtest) ... ok
+test_source_access_can_enable_financial_retrieval (test_composition.CompositionTests.test_source_access_can_enable_financial_retrieval) ... ok
+test_standard_library_cli (test_composition.CompositionTests.test_standard_library_cli) ... ok
+test_duplicate_and_nonfinite (test_foundation.ContractTests.test_duplicate_and_nonfinite) ... ok
+test_manifest (test_foundation.ContractTests.test_manifest) ... ok
+test_mismatched_timestamps (test_foundation.ContractTests.test_mismatched_timestamps) ... ok
+test_synthetic_end_to_end (test_foundation.ContractTests.test_synthetic_end_to_end) ... ok
+test_utc_and_naive (test_foundation.ContractTests.test_utc_and_naive) ... ok
+test_crossings (test_foundation.GeometryTests.test_crossings) ... ok
+test_invalid_coordinates (test_foundation.GeometryTests.test_invalid_coordinates) ... ok
+test_shared_rotation (test_foundation.GeometryTests.test_shared_rotation) ... ok
+test_tithi_boundaries (test_foundation.GeometryTests.test_tithi_boundaries) ... ok
+test_calendar_crypto_gap_and_cutoff (test_workspace.DataTests.test_calendar_crypto_gap_and_cutoff) ... ok
+test_controls_split_and_receipt_integration (test_workspace.DataTests.test_controls_split_and_receipt_integration) ... ok
+test_exchange_dst_and_coverage (test_workspace.DataTests.test_exchange_dst_and_coverage) ... ok
+test_point_in_time_alignment (test_workspace.DataTests.test_point_in_time_alignment) ... ok
+test_positive_and_null_control (test_workspace.DataTests.test_positive_and_null_control) ... ok
+test_snapshot_without_ayanamsha_and_with (test_workspace.DataTests.test_snapshot_without_ayanamsha_and_with) ... ok
+test_aryaminus_reference (test_workspace.UpstreamTests.test_aryaminus_reference) ... ok
+test_aspects_and_sidereal (test_workspace.UpstreamTests.test_aspects_and_sidereal) ... ok
+test_event_arithmetic (test_workspace.UpstreamTests.test_event_arithmetic) ... ok
+test_pinned_math_and_notices (test_workspace.UpstreamTests.test_pinned_math_and_notices) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.112s
+
+OK

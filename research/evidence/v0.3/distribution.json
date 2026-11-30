@@ -1,0 +1,16 @@
+{
+  "scope": "local distribution; native host installation not established",
+  "unit_tests": 27,
+  "skill_zip_sha256": "32d81996c7c0501f3f4fd990bc4426a3ba7355be09c9bdf5e9460db5cad92647",
+  "skill_zip_files": 43,
+  "wheel_sha256": "0167b1f09a00dabb20f8bec268de5c1432df9cc9100e8bb4a6c66d7d0f3d6a9c",
+  "wheel_filename": "astrofinancial_sensemaking-0.3.0-py3-none-any.whl",
+  "fresh_zip_standard_library_plan_reconcile": "passed",
+  "fresh_zip_v02_model_and_event_regression": "passed; exact dictionaries for null and positive; version metadata changed",
+  "wheel_install_composition": "passed",
+  "hosted_ci": "not-run",
+  "native_host": "not-run",
+  "optional_upstream_execution": "not-run",
+  "historical_qualitative": "author-operated scoped exercise; no empirical study",
+  "github": "public empty remote; git HTTPS DNS unavailable"
+}

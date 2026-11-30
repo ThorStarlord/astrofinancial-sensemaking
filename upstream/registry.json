@@ -1,0 +1,133 @@
+{
+  "schema_version": 2,
+  "qualification_scale": {
+    "Q0": "discovered",
+    "Q1": "source or selected documentation inspected",
+    "Q2": "executed",
+    "Q3": "independent verification",
+    "Q4": "integrated",
+    "Q5": "qualified for stated scope"
+  },
+  "upstreams": [
+    {
+      "repository": "wauputr4/financial-astrology-skills",
+      "commit": "6f60db6be046f4c39bc9127080ab60a17370c432",
+      "declared_license": "MIT",
+      "inspected": [
+        "skills/financial-astrology-pattern-search/SKILL.md"
+      ],
+      "finding": "Aspect-window event collapse, chronological split, baseline comparisons; requires Hermetic Alpha and market acquisition; no trading claims.",
+      "scope": "Q1",
+      "decision": "method inspiration only; adapt with notices if copying later"
+    },
+    {
+      "repository": "wauputr4/hermetic-alpha-library",
+      "commit": "ce8d6d169c8188de3592841e1a9f0ddeb32c9a48",
+      "declared_license": "MIT",
+      "inspected": [
+        "pyproject.toml",
+        "src/hermetic_alpha/analysis/event_study.py",
+        "src/hermetic_alpha/astro/ephemeris.py",
+        "src/hermetic_alpha/market/providers.py",
+        "LICENSE",
+        "src/hermetic_alpha/astro/math.py",
+        "src/hermetic_alpha/labels/market.py",
+        "src/hermetic_alpha/models/market.py",
+        "src/hermetic_alpha/models/astro.py"
+      ],
+      "finding": "0.1.8, Python >=3.11, no mandatory dependencies, optional pyswisseph. Exact timestamp joins and validated summaries; Yahoo chart endpoint. Market timestamp/rights and optional licensing need review.",
+      "scope": "Q4 for extracted geometry, return labels and descriptive event summaries; Q1 for whole package and remaining components",
+      "decision": "adopt minimal pinned MIT source extracts with original license; full library installation and comparison deferred",
+      "evidence": [
+        "tests/test_workspace.py",
+        "research/evidence/v0.2/synthetic-null.json",
+        "research/evidence/v0.2/historical-replay.json"
+      ],
+      "qualification_limits": "Exact full math and license blob hashes; adapted function subsets source-compared, not complete upstream execution. No upstream timestamp join or bootstrap integration."
+    },
+    {
+      "repository": "aryaminus/astro",
+      "commit": "82df4c1c285cb470625373a716bab86c343e4b6e",
+      "declared_license": "MIT text plus disclaimer; metadata NOASSERTION",
+      "inspected": [
+        "LICENSE",
+        "skills/astrology/SKILL.md",
+        "skills/astrology/scripts/astro_engine.py",
+        "requirements.txt",
+        "skills/astrology/references/western.md",
+        "skills/astrology/references/vedic.md",
+        "skills/astrology/references/specialty-systems.md"
+      ],
+      "finding": "Analytical engine with optional Swiss path, Western and Vedic methods, Lahiri, dasha; time-unknown chart may use noon approximation. Require convention and precision checks.",
+      "scope": "Q4 for extracted analytic Sun/Moon timing probe with 17-event scoped independent reference comparison; Q1 full engine and interpretive methods",
+      "decision": "adopt minimal MIT analytic code for approximate reference timing, not precise-coordinate adapter; source-linked interpretation guidance",
+      "evidence": [
+        "research/evidence/v0.2/aryaminus-lunar-reference.json",
+        "tests/test_workspace.py"
+      ],
+      "qualification_limits": "No general longitude, sidereal, planetary or time-range accuracy claim; full upstream runtime unexecuted."
+    },
+    {
+      "repository": "tradermonty/claude-trading-skills",
+      "commit": "7dbb808417af25a379027cb43231418effe8f4cd",
+      "declared_license": "MIT (repository metadata)",
+      "inspected": [
+        "skills/backtest-expert/SKILL.md",
+        "skills/market-environment-analysis/SKILL.md",
+        "skills/residual-edge-analyzer/SKILL.md",
+        "skills/signal-postmortem/SKILL.md"
+      ],
+      "finding": "Review-oriented backtest workflow consumes supplied metrics, no required API keys. Other financial skills are candidates; not source-audited here.",
+      "scope": "Q1 selected source instructions",
+      "decision": "adapt financial methodology independently with pinned links; not executing upstream scripts or trading logic"
+    },
+    {
+      "repository": "wvanderen/astrology-skill",
+      "commit": "a9339b3c7151313530aa5002572c6612a2cfd59f",
+      "declared_license": "MIT root; AGPL tools unit",
+      "inspected": [
+        "README.md",
+        "tools/NOTICE.md"
+      ],
+      "finding": "Retrieval-first chart interpretation; optional calculator uses pyswisseph. Keep calculation separate from interpretation; verify rights of individual references.",
+      "scope": "Q1 documentation",
+      "decision": "reference only; exclude calculator"
+    },
+    {
+      "repository": "astro-ascendant/skills",
+      "commit": "e6ba6ef39b66e0b2949e3593eb2cd99461a8bab9",
+      "declared_license": "AGPL-3.0-or-later skill; AGPL-3.0 repo metadata",
+      "inspected": [
+        "skills/ascendant/SKILL.md"
+      ],
+      "finding": "KP and Parashari methods explicitly kept separate; chart provenance and persistent record requirements.",
+      "scope": "Q1",
+      "decision": "reference investigation only, no code copied"
+    },
+    {
+      "repository": "skyfielders/python-skyfield",
+      "commit": "31a6ed7584cd09b6e48e07546a4b5921e1cd5bb4",
+      "declared_license": "MIT (metadata and setup)",
+      "inspected": [
+        "setup.py",
+        "skyfield/jpllib.py",
+        "requirements.txt"
+      ],
+      "finding": "Runtime certifi, jplephem, numpy, sgp4. SpiceKernel has close(), no context-manager methods in inspected source.",
+      "scope": "Q1",
+      "decision": "optional adapter authored; installation unavailable, execution and reference comparison pending"
+    },
+    {
+      "repository": "openephemeris/openephemeris-MCP",
+      "commit": "47895e9c5519cf3304cde96a6351c51354076ca3",
+      "declared_license": "MIT (metadata)",
+      "inspected": [
+        "skills/openephemeris-setup/SKILL.md"
+      ],
+      "finding": "API key and credit-based hosted access; catalog availability and terms need verification.",
+      "scope": "Q1 documentation",
+      "decision": "optional connector candidate; not connected"
+    }
+  ],
+  "rights_status": "Original MIT notices verified for selected vendored subsets; no raw market data or ephemeris kernel redistributed. Full transitive and third-party data/reference rights audit remains open."
+}

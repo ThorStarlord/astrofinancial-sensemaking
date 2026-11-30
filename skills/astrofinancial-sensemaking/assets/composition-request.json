@@ -1,0 +1,16 @@
+{
+  "mode": "integrated",
+  "instrument": "EXAMPLE (fictional)",
+  "as_of": "2026-01-02T21:00:00Z",
+  "horizon": "90 days",
+  "empirical_requested": false,
+  "capabilities": {
+    "verified_geometry": false,
+    "financial_observations": false,
+    "numerical_runtime": false,
+    "aligned_research_inputs": false,
+    "research_protocol_frozen": false,
+    "financial_source_access": false
+  },
+  "upstreams": {}
+}
