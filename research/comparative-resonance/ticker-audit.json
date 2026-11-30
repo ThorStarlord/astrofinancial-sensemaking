@@ -1,0 +1,84 @@
+{
+  "as_of": "2026-11-30",
+  "source_catalog_blob_sha": "a78b60cbc186d804d526eedd2dd7e5b0497446ed",
+  "first_pass": {
+    "securities": 413,
+    "issuers": 310,
+    "distinct_dates": 588,
+    "class_counts": {
+      "unit": 9,
+      "ordinary": 299,
+      "preferred": 105
+    },
+    "constitution_differs": 167
+  },
+  "ticker_like": {
+    "securities": 409,
+    "issuers": 306,
+    "distinct_dates": 581,
+    "class_counts": {
+      "ordinary": 296,
+      "preferred": 105,
+      "unit": 8
+    },
+    "constitution_differs": 165
+  },
+  "conventional_class_consistent": {
+    "securities": 408,
+    "issuers": 305,
+    "distinct_dates": 579,
+    "class_counts": {
+      "ordinary": 296,
+      "preferred": 104,
+      "unit": 8
+    },
+    "constitution_differs": 165
+  },
+  "excluded_numeric": [
+    {
+      "identifier": "000000",
+      "issuer": "BCO BTG PACTUAL S.A.",
+      "cnpj": "30.306.294/0001-45",
+      "cvm_code": "022616",
+      "share_class": "unit",
+      "reason": "no letters; cannot qualify as ordinary B3 ticker; do not infer mapping"
+    },
+    {
+      "identifier": "022055",
+      "issuer": "MARISA LOJAS S.A.",
+      "cnpj": "61.189.288/0001-89",
+      "cvm_code": "022055",
+      "share_class": "ordinary",
+      "reason": "no letters; cannot qualify as ordinary B3 ticker; do not infer mapping"
+    },
+    {
+      "identifier": "023175",
+      "issuer": "IGUA SANEAMENTO S.A.",
+      "cnpj": "08.159.965/0001-33",
+      "cvm_code": "023175",
+      "share_class": "ordinary",
+      "reason": "no letters; cannot qualify as ordinary B3 ticker; do not infer mapping"
+    },
+    {
+      "identifier": "25585",
+      "issuer": "CSN MINERAÇÃO S.A.",
+      "cnpj": "08.902.291/0001-15",
+      "cvm_code": "025585",
+      "share_class": "ordinary",
+      "reason": "no letters; cannot qualify as ordinary B3 ticker; do not infer mapping"
+    }
+  ],
+  "class_mismatch": [
+    {
+      "ticker": "MGLU3",
+      "issuer": "MAGAZINE LUIZA S.A.",
+      "share_class": "preferred",
+      "reason": "FCA class disagrees with conventional ticker suffix; hold for primary security verification"
+    }
+  ],
+  "limits": [
+    "Suffix is an anomaly screen, not a definitive listing or class rule.",
+    "No numeric code converted to a presumed ticker.",
+    "Retain first-pass source rows/charts for audit; candidate lookup restricts numeric identifiers and flags class conflicts."
+  ]
+}

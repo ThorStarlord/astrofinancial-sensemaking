@@ -22,6 +22,8 @@ For issuer-specific, fixed-axis, recurrent peak, or inception-chart questions, r
 
 For natal aspect architecture, harmonic astrology, transit-to-natal resonance, or a stock-universe chart atlas, use [corporate natal harmonics and transit resonance](references/natal-resonance.md). Preserve source-qualified issuer and security identities, primitive harmonic families, date uncertainty, and distinct Western and Vedic relationship methods. Separate isolated contacts from joint activation of stable natal aspect networks and assess discriminability before fitting.
 
+For cross-company or institutional synastry, distributed multi-planet activation and long-window recurrence, read [comparative corporate resonance](references/comparative-resonance.md). Qualify the wider issuer/security universe and independent historical event identities; compare coordinated activation with same-body contacts and separate geometry from financial evidence.
+
 For ownership, policy, earnings or cross-sector shocks, use [institutional transmission and relational astrology](references/event-transmission.md) to separate economic channels from symbolic timing and apply explicit Western ruler/aspect and Vedic directed-contact conventions.
 
 For integrated company, commodity or global prospective questions, use [integrated prospective research](references/integrated-prospective.md): trace independent economic mechanisms, keep the sky/session/financial-event clocks separate, select interpretable calculated relationships and record conditional observations for later reconciliation.
