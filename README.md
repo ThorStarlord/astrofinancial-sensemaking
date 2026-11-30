@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.4.2
+# Astrofinancial Sensemaking — Research-driven skill 0.4.3
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -55,4 +55,6 @@ The [corporate-axis feasibility audit](research/corporate-axis-v1/README.md) and
 
 The [institutional transmission inquiry](research/institutional-transmission/README.md) adds historical cross-sector case reconstruction, source-linked classical-ruler and directed Vedic relationship methods, and a practical data acquisition handoff. These are retrospective qualitative comparisons, not evidence of a predictive effect.
 
-[Upstream capability recovery](research/upstream-recovery/README.md) records actual hosted Astronomy Engine, Hermetic Alpha and Brasa probes, a local retained-reference Moshier replay and a PyJHora source-rule comparison. The optional tropical snapshot script delegates to an exact reviewed Astronomy Engine module; no new calculation engine or required dependency. The private Brasa export alignment route is ready for permitted reviewed market data, but the historical study and fresh-agent evaluation are not yet complete.
+[Upstream capability recovery](research/upstream-recovery/README.md) records actual hosted Astronomy Engine, Hermetic Alpha and Brasa probes, a local retained-reference Moshier replay and a PyJHora source-rule comparison. The optional tropical snapshot script delegates to an exact reviewed Astronomy Engine module; no new calculation engine or required dependency. The private Brasa export alignment route is ready for permitted reviewed market data, but the original adjusted-equity study and fresh-agent evaluation are not yet complete.
+
+[Real reference-rate research](research/bcb-reference-rate/RESULTS.md) and the concurrent [index-only comparison](research/ibov-fixed-axis-control/README.md) exercised official BCB and Ipeadata acquisition paths. Neither demonstrated meaningful incremental loss reduction from fixed-sign features. Preserve the original issuer-specific study; the required adjusted equity histories are still missing. The portable skill now records both executed data routes and their limitations.
