@@ -1,0 +1,39 @@
+name: Bounded beneficiary instruction comparison
+on:
+  push:
+    branches: [research/beneficiary-comparison-20261130]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download verified public model and CPU runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/af-model /tmp/af-runtime
+          curl -fL --max-time 180 --retry 1 'https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/dd26da4/qwen2.5-1.5b-instruct-q4_k_m.gguf' -o /tmp/af-model/model.gguf
+          echo '6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e  /tmp/af-model/model.gguf' | sha256sum -c -
+          curl -fL --max-time 60 'https://github.com/ggml-org/llama.cpp/releases/download/b6500/llama-b6500-bin-ubuntu-x64.zip' -o /tmp/af-runtime/runtime.zip
+          echo '716803084e565fe779bc2d01ea576c418be141f8fabac97509bc6d7c3cd786b2  /tmp/af-runtime/runtime.zip' | sha256sum -c -
+          unzip -q /tmp/af-runtime/runtime.zip -d /tmp/af-runtime
+      - name: Run six fresh independent prompt completions
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERVER=$(find /tmp/af-runtime -type f -name llama-server | head -1)
+          test -n "$SERVER"
+          chmod +x "$SERVER"
+          export LD_LIBRARY_PATH="$(dirname "$SERVER")"
+          "$SERVER" -m /tmp/af-model/model.gguf -c 8192 -t 4 -ngl 0 --host 127.0.0.1 --port 18080 > /tmp/af-server.log 2>&1 &
+          PID=$!
+          trap 'kill "$PID" 2>/dev/null || true' EXIT
+          python research/beneficiary-comparison-v1/compare.py
+      - name: Record anonymous mapping separately
+        if: success()
+        run: cat /tmp/af-comparison-mapping.json
