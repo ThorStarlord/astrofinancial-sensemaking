@@ -1,0 +1,149 @@
+{
+  "protocol": "bovdb-archive-inspection",
+  "license": "CC BY-NC 4.0 as described by BovDB authors; private noncommercial analysis; no redistribution",
+  "expected_sessions": 501,
+  "source": "https://github.com/Ginfofinance/BovDbV3repository",
+  "archive": {
+    "bytes": 262721009,
+    "sha256": "d9472a983a5f6193e6e32687f3910a5e5f5ce38e298df88c299bfb370fc56924"
+  },
+  "database_member": {
+    "basename": "Database_define.db",
+    "uncompressed_bytes": 1091792896
+  },
+  "tables": [
+    "company",
+    "event",
+    "eventprice",
+    "price",
+    "price5",
+    "sqlite_sequence",
+    "ticker",
+    "type"
+  ],
+  "columns": {
+    "ticker": [
+      "id_ticker",
+      "id_company",
+      "ticker",
+      "id_type",
+      "codisi",
+      "call",
+      "put",
+      "id_ticker_assist"
+    ],
+    "price": [
+      "id_ticker",
+      "date",
+      "open",
+      "high",
+      "low",
+      "average",
+      "close",
+      "buy_offer",
+      "business",
+      "sell_offer",
+      "amount_stock",
+      "volume",
+      "factor"
+    ],
+    "event": [
+      "id_event",
+      "description",
+      "ds_bovespa"
+    ],
+    "eventprice": [
+      "id_ticker",
+      "date",
+      "id_event",
+      "factor",
+      "applied"
+    ],
+    "type": [
+      "id_type",
+      "ds_type"
+    ]
+  },
+  "series": {
+    "BBAS3": {
+      "matching_ticker_ids": 1,
+      "first_available": "1995-01-04",
+      "last_available": "2024-06-28",
+      "rows": 124,
+      "unique_dates": 124,
+      "missing_expected": 377,
+      "extra_dates": 0,
+      "invalid": 0,
+      "distinct_factors": 6,
+      "split_witness": {
+        "raw_simple_return_pct": -50.56677293659229,
+        "factor_adjusted_simple_return_pct": -1.1335458731845605,
+        "factor_ratio_before_to_after": 2,
+        "raw_matches_reported_closes": true
+      }
+    },
+    "PETR4": {
+      "matching_ticker_ids": 1,
+      "first_available": "1995-01-02",
+      "last_available": "2024-06-28",
+      "rows": 124,
+      "unique_dates": 124,
+      "missing_expected": 377,
+      "extra_dates": 0,
+      "invalid": 0,
+      "distinct_factors": 4
+    },
+    "BNBR3": {
+      "matching_ticker_ids": 1,
+      "first_available": "1995-01-17",
+      "last_available": "2024-06-21",
+      "rows": 52,
+      "unique_dates": 52,
+      "missing_expected": 449,
+      "extra_dates": 0,
+      "invalid": 0,
+      "distinct_factors": 3
+    },
+    "CMIG4": {
+      "matching_ticker_ids": 1,
+      "first_available": "1995-01-02",
+      "last_available": "2024-06-28",
+      "rows": 124,
+      "unique_dates": 124,
+      "missing_expected": 377,
+      "extra_dates": 0,
+      "invalid": 0,
+      "distinct_factors": 4
+    },
+    "ITUB4": {
+      "matching_ticker_ids": 1,
+      "first_available": "2009-05-20",
+      "last_available": "2024-06-28",
+      "rows": 124,
+      "unique_dates": 124,
+      "missing_expected": 377,
+      "extra_dates": 0,
+      "invalid": 0,
+      "distinct_factors": 5
+    },
+    "PRIO3": {
+      "matching_ticker_ids": 1,
+      "first_available": "2015-06-26",
+      "last_available": "2024-06-28",
+      "rows": 124,
+      "unique_dates": 124,
+      "missing_expected": 377,
+      "extra_dates": 0,
+      "invalid": 0,
+      "distinct_factors": 1
+    },
+    "IBOV": {
+      "matching_ticker_ids": 0
+    }
+  },
+  "limits": [
+    "Source documents split/bonus factor, not full cash entitlement adjustment.",
+    "Exact coverage is not a license or independent market validation.",
+    "No historical outcomes fitted, no raw price or factor rows retained."
+  ]
+}
