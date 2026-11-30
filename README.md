@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Skill-first composition 0.3.1
+# Astrofinancial Sensemaking — Research-driven skill 0.4.0
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -6,7 +6,7 @@ A tool-enhanced Agent Skill for independent research combining Western and Vedic
 
 Install or load `skills/astrofinancial-sensemaking/` in an Agent Skills-compatible host. Ask for an integrated market review, historical reconstruction, or explicit hypothesis test. The skill uses available data and tools, with bundled source-linked methods and optional upstream composition. Qualitative research does not require a backtest. See [composition](skills/astrofinancial-sensemaking/references/composition.md) and [examples](skills/astrofinancial-sensemaking/references/examples.md). Native hosted installation remains unverified.
 
-Optional standard-library route planning (no NumPy or network):
+Optional standard-library route planning for repeatable handoffs only (not necessary for ordinary research; no NumPy or network):
 
 ```sh
 python skills/astrofinancial-sensemaking/scripts/compose.py plan --request skills/astrofinancial-sensemaking/assets/composition-request.json --output plan.json
@@ -41,7 +41,7 @@ Use `normalize-market` and `geometry` for local inputs; see workspace protocol. 
 
 ## Canonical development
 
-This repository is the canonical source. Read [canonical repository setup](docs/canonical-repository.md), [agent operating instructions](AGENTS.md), and [pilot program](research/pilot-program.md) before further development. Preserve the initial [BBAS3/PETR4 pilot](research/2026-11-30-bbas3-petr4-pilot.md) as a historical discovery record, not a new test or validation.
+This repository is the canonical source. Read [canonical repository setup](docs/canonical-repository.md), [agent operating instructions](AGENTS.md), and [research inquiry portfolio](research/pilot-program.md) as useful orientation. Start with real research and let observed limitations guide improvements. Preserve the initial [BBAS3/PETR4 pilot](research/2026-11-30-bbas3-petr4-pilot.md) as a historical discovery record, not a new test or validation.
 
 Build the portable skill from tracked files (no network or dependencies needed):
 
@@ -50,3 +50,5 @@ python tools/package_skill.py --output dist/skill.zip
 ```
 
 The archive includes the single skill directory and license notices, not repository research records, local environments or credentials. Native host loading, upstream invocation and financial predictive validity remain separate qualification targets.
+
+The [corporate-axis feasibility audit](research/corporate-axis-v1/README.md) and [supplementary comparative interpretation](research/corporate-anchor-inquiry/README.md) inform comparative issuer reasoning to the skill: alternative dated corporate events, date-only uncertainty, independent Western/Vedic interpretations and financial alternatives. No historical market fit or predictive advantage is claimed.

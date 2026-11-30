@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "astrofinancial-sensemaking"
-version = "0.3.1"
+version = "0.4.0"
 description = "Tool-enhanced agent skill for interdisciplinary astrofinancial research"
 requires-python = ">=3.11"
 readme = "README.md"

@@ -1,0 +1,613 @@
+{
+  "status": "calculated-astronomy-only; exploratory interpretation; real market association not evaluated",
+  "engine": "local Swiss Ephemeris 2.10.03, Moshier, calc_ut, geocentric apparent ecliptic of date; Lahiri SIDM_LAHIRI; checked returned flags",
+  "calendar": "Gregorian date, UT input; no verified historical civil clock convention or event time",
+  "anchor_sampling": "61 half-hour samples from nominal date 00:00 UTC through next day 06:00 UTC (inclusive); deliberately broad date envelope, not a precise event chart or certified continuous bound",
+  "bodies": [
+    "Sun",
+    "Moon",
+    "Jupiter",
+    "Saturn"
+  ],
+  "anchors": [
+    {
+      "instrument": "BBAS3",
+      "anchor_kind": "origin",
+      "event_date": "1808-10-12",
+      "frames": {
+        "tropical": {
+          "Sun": {
+            "start_deg": 198.48666108,
+            "end_deg": 199.72603564,
+            "signs_sampled": [
+              "Libra"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Moon": {
+            "start_deg": 99.44897981,
+            "end_deg": 115.12403277,
+            "signs_sampled": [
+              "Cancer"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Jupiter": {
+            "start_deg": 338.97442071,
+            "end_deg": 338.88498704,
+            "signs_sampled": [
+              "Pisces"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Saturn": {
+            "start_deg": 230.67120518,
+            "end_deg": 230.80528573,
+            "signs_sampled": [
+              "Scorpio"
+            ],
+            "axes_sampled": [
+              "Taurus-Scorpio"
+            ]
+          }
+        },
+        "lahiri": {
+          "Sun": {
+            "start_deg": 177.29647101,
+            "end_deg": 178.53579473,
+            "signs_sampled": [
+              "Virgo"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Moon": {
+            "start_deg": 78.25878974,
+            "end_deg": 93.93379187,
+            "signs_sampled": [
+              "Gemini",
+              "Cancer"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ],
+            "nakshatras_sampled": [
+              "Ardra",
+              "Punarvasu",
+              "Pushya"
+            ]
+          },
+          "Jupiter": {
+            "start_deg": 317.78423064,
+            "end_deg": 317.69474614,
+            "signs_sampled": [
+              "Aquarius"
+            ],
+            "axes_sampled": [
+              "Leo-Aquarius"
+            ]
+          },
+          "Saturn": {
+            "start_deg": 209.48101512,
+            "end_deg": 209.61504482,
+            "signs_sampled": [
+              "Libra"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "instrument": "BBAS3",
+      "anchor_kind": "authorization",
+      "event_date": "1853-07-05",
+      "frames": {
+        "tropical": {
+          "Sun": {
+            "start_deg": 102.81613206,
+            "end_deg": 104.00821778,
+            "signs_sampled": [
+              "Cancer"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Moon": {
+            "start_deg": 86.65198292,
+            "end_deg": 101.71876107,
+            "signs_sampled": [
+              "Gemini",
+              "Cancer"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Jupiter": {
+            "start_deg": 256.68907214,
+            "end_deg": 256.56186459,
+            "signs_sampled": [
+              "Sagittarius"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Saturn": {
+            "start_deg": 57.74901471,
+            "end_deg": 57.87834425,
+            "signs_sampled": [
+              "Taurus"
+            ],
+            "axes_sampled": [
+              "Taurus-Scorpio"
+            ]
+          }
+        },
+        "lahiri": {
+          "Sun": {
+            "start_deg": 81.00919772,
+            "end_deg": 82.20119347,
+            "signs_sampled": [
+              "Gemini"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Moon": {
+            "start_deg": 64.84504858,
+            "end_deg": 79.91173676,
+            "signs_sampled": [
+              "Gemini"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ],
+            "nakshatras_sampled": [
+              "Mrigashira",
+              "Ardra"
+            ]
+          },
+          "Jupiter": {
+            "start_deg": 234.8821378,
+            "end_deg": 234.75484028,
+            "signs_sampled": [
+              "Scorpio"
+            ],
+            "axes_sampled": [
+              "Taurus-Scorpio"
+            ]
+          },
+          "Saturn": {
+            "start_deg": 35.94208037,
+            "end_deg": 36.07131994,
+            "signs_sampled": [
+              "Taurus"
+            ],
+            "axes_sampled": [
+              "Taurus-Scorpio"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "instrument": "PETR4",
+      "anchor_kind": "origin",
+      "event_date": "1953-10-03",
+      "frames": {
+        "tropical": {
+          "Sun": {
+            "start_deg": 189.48551489,
+            "end_deg": 190.71688405,
+            "signs_sampled": [
+              "Libra"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Moon": {
+            "start_deg": 134.72981263,
+            "end_deg": 149.66803902,
+            "signs_sampled": [
+              "Leo"
+            ],
+            "axes_sampled": [
+              "Leo-Aquarius"
+            ]
+          },
+          "Jupiter": {
+            "start_deg": 86.23383693,
+            "end_deg": 86.28130185,
+            "signs_sampled": [
+              "Gemini"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Saturn": {
+            "start_deg": 207.64694163,
+            "end_deg": 207.79368816,
+            "signs_sampled": [
+              "Libra"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          }
+        },
+        "lahiri": {
+          "Sun": {
+            "start_deg": 166.27033396,
+            "end_deg": 167.50168488,
+            "signs_sampled": [
+              "Virgo"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Moon": {
+            "start_deg": 111.51463171,
+            "end_deg": 126.45283984,
+            "signs_sampled": [
+              "Cancer",
+              "Leo"
+            ],
+            "axes_sampled": [
+              "nonfixed",
+              "Leo-Aquarius"
+            ],
+            "nakshatras_sampled": [
+              "Ashlesha",
+              "Magha"
+            ]
+          },
+          "Jupiter": {
+            "start_deg": 63.018656,
+            "end_deg": 63.06610268,
+            "signs_sampled": [
+              "Gemini"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Saturn": {
+            "start_deg": 184.4317607,
+            "end_deg": 184.57848899,
+            "signs_sampled": [
+              "Libra"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "instrument": "PETR4",
+      "anchor_kind": "constitution-approval",
+      "event_date": "1954-04-02",
+      "frames": {
+        "tropical": {
+          "Sun": {
+            "start_deg": 11.71493261,
+            "end_deg": 12.94777595,
+            "signs_sampled": [
+              "Aries"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Moon": {
+            "start_deg": 350.12849753,
+            "end_deg": 9.11544183,
+            "signs_sampled": [
+              "Pisces",
+              "Aries"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Jupiter": {
+            "start_deg": 80.33568514,
+            "end_deg": 80.51686023,
+            "signs_sampled": [
+              "Gemini"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Saturn": {
+            "start_deg": 217.82704715,
+            "end_deg": 217.7462893,
+            "signs_sampled": [
+              "Scorpio"
+            ],
+            "axes_sampled": [
+              "Taurus-Scorpio"
+            ]
+          }
+        },
+        "lahiri": {
+          "Sun": {
+            "start_deg": 348.49250628,
+            "end_deg": 349.72535363,
+            "signs_sampled": [
+              "Pisces"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          },
+          "Moon": {
+            "start_deg": 326.9060712,
+            "end_deg": 345.89301951,
+            "signs_sampled": [
+              "Aquarius",
+              "Pisces"
+            ],
+            "axes_sampled": [
+              "Leo-Aquarius",
+              "nonfixed"
+            ],
+            "nakshatras_sampled": [
+              "Purva Bhadrapada",
+              "Uttara Bhadrapada"
+            ]
+          },
+          "Jupiter": {
+            "start_deg": 57.11325881,
+            "end_deg": 57.29443792,
+            "signs_sampled": [
+              "Taurus"
+            ],
+            "axes_sampled": [
+              "Taurus-Scorpio"
+            ]
+          },
+          "Saturn": {
+            "start_deg": 194.60462082,
+            "end_deg": 194.52386698,
+            "signs_sampled": [
+              "Libra"
+            ],
+            "axes_sampled": [
+              "nonfixed"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "selected_sessions": [
+    {
+      "timestamp": "2026-11-10T21:00:00+00:00",
+      "frames": {
+        "tropical": {
+          "positions_deg": {
+            "Sun": 228.47960175,
+            "Moon": 246.29215369,
+            "Jupiter": 145.40499894,
+            "Saturn": 8.72337539
+          },
+          "moon_sign": "Sagittarius",
+          "moon_axis": "nonfixed"
+        },
+        "lahiri": {
+          "positions_deg": {
+            "Sun": 204.24508139,
+            "Moon": 222.05763332,
+            "Jupiter": 121.17047857,
+            "Saturn": 344.48885503
+          },
+          "moon_sign": "Scorpio",
+          "moon_axis": "Taurus-Scorpio",
+          "moon_rashi_lord": "Mars",
+          "moon_nakshatra": "Anuradha",
+          "moon_nakshatra_lord": "Saturn",
+          "moon_dignity_sign": "debilitation-sign"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-18T21:00:00+00:00",
+      "frames": {
+        "tropical": {
+          "positions_deg": {
+            "Sun": 236.53586451,
+            "Moon": 342.29393133,
+            "Jupiter": 146.09455532,
+            "Saturn": 8.36650919
+          },
+          "moon_sign": "Pisces",
+          "moon_axis": "nonfixed"
+        },
+        "lahiri": {
+          "positions_deg": {
+            "Sun": 212.30092998,
+            "Moon": 318.0589968,
+            "Jupiter": 121.85962079,
+            "Saturn": 344.13157466
+          },
+          "moon_sign": "Aquarius",
+          "moon_axis": "Leo-Aquarius",
+          "moon_rashi_lord": "Saturn",
+          "moon_nakshatra": "Shatabhisha",
+          "moon_nakshatra_lord": "Rahu",
+          "moon_dignity_sign": "neither"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-25T21:00:00+00:00",
+      "frames": {
+        "tropical": {
+          "positions_deg": {
+            "Sun": 243.60427667,
+            "Moon": 81.28242374,
+            "Jupiter": 146.5490124,
+            "Saturn": 8.13723586
+          },
+          "moon_sign": "Gemini",
+          "moon_axis": "nonfixed"
+        },
+        "lahiri": {
+          "positions_deg": {
+            "Sun": 219.36902993,
+            "Moon": 57.047177,
+            "Jupiter": 122.31376566,
+            "Saturn": 343.90198912
+          },
+          "moon_sign": "Taurus",
+          "moon_axis": "Taurus-Scorpio",
+          "moon_rashi_lord": "Venus",
+          "moon_nakshatra": "Mrigashira",
+          "moon_nakshatra_lord": "Mars",
+          "moon_dignity_sign": "exaltation-sign"
+        }
+      }
+    }
+  ],
+  "stable_slow_axis_matches": [
+    {
+      "instrument": "BBAS3",
+      "anchor_kind": "origin",
+      "event_date": "1808-10-12",
+      "frame": "tropical",
+      "anchor_axes": {
+        "Saturn": "Taurus-Scorpio"
+      },
+      "matches": []
+    },
+    {
+      "instrument": "BBAS3",
+      "anchor_kind": "origin",
+      "event_date": "1808-10-12",
+      "frame": "lahiri",
+      "anchor_axes": {
+        "Jupiter": "Leo-Aquarius"
+      },
+      "matches": [
+        {
+          "date": "2026-11-18",
+          "anchor_bodies": [
+            "Jupiter"
+          ]
+        }
+      ]
+    },
+    {
+      "instrument": "BBAS3",
+      "anchor_kind": "authorization",
+      "event_date": "1853-07-05",
+      "frame": "tropical",
+      "anchor_axes": {
+        "Saturn": "Taurus-Scorpio"
+      },
+      "matches": []
+    },
+    {
+      "instrument": "BBAS3",
+      "anchor_kind": "authorization",
+      "event_date": "1853-07-05",
+      "frame": "lahiri",
+      "anchor_axes": {
+        "Jupiter": "Taurus-Scorpio",
+        "Saturn": "Taurus-Scorpio"
+      },
+      "matches": [
+        {
+          "date": "2026-11-10",
+          "anchor_bodies": [
+            "Jupiter",
+            "Saturn"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "anchor_bodies": [
+            "Jupiter",
+            "Saturn"
+          ]
+        }
+      ]
+    },
+    {
+      "instrument": "PETR4",
+      "anchor_kind": "origin",
+      "event_date": "1953-10-03",
+      "frame": "tropical",
+      "anchor_axes": {},
+      "matches": []
+    },
+    {
+      "instrument": "PETR4",
+      "anchor_kind": "origin",
+      "event_date": "1953-10-03",
+      "frame": "lahiri",
+      "anchor_axes": {},
+      "matches": []
+    },
+    {
+      "instrument": "PETR4",
+      "anchor_kind": "constitution-approval",
+      "event_date": "1954-04-02",
+      "frame": "tropical",
+      "anchor_axes": {
+        "Saturn": "Taurus-Scorpio"
+      },
+      "matches": []
+    },
+    {
+      "instrument": "PETR4",
+      "anchor_kind": "constitution-approval",
+      "event_date": "1954-04-02",
+      "frame": "lahiri",
+      "anchor_axes": {
+        "Jupiter": "Taurus-Scorpio"
+      },
+      "matches": [
+        {
+          "date": "2026-11-10",
+          "anchor_bodies": [
+            "Jupiter"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "anchor_bodies": [
+            "Jupiter"
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": "six previously retained rounded Moon positions reproduced within 0.00006 degrees; three supplied-position snapshot classifications checked; agreement is same-engine/regression, not independent astronomical certification",
+  "limitations": [
+    "No exact event time or full chart, houses, Lagna, dasha, or security first-trade anchor.",
+    "Anchor date envelope is sampled, not a certified interval proof.",
+    "No independently qualified absolute JPL longitudes or Lahiri accuracy.",
+    "Selected dates already observed and phase-conditioned; no peak labels, market model or association tested.",
+    "Whole-axis matching is author-selected geometry, not graha or rashi drishti."
+  ]
+}
