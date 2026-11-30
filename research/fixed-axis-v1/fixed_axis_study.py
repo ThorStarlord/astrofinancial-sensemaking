@@ -67,8 +67,8 @@ def compare(base, extra, y, train, hold, binary):
 
 
 def run(market, ephemeris, manifest, controls=None):
-    if skill_version != '0.3.0':
-        raise ValueError('requires installed Astrofinancial Sensemaking 0.3.0; requalify other versions')
+    if skill_version != '0.3.1':
+        raise ValueError('requires Astrofinancial Sensemaking 0.3.1; requalify other versions')
     m=json.loads(Path(manifest).read_text())
     for key in ('market_source','ephemeris_source','price_policy','session_calendar','usage_rights','data_class','sidereal_convention','coordinate_frame'):
         if not isinstance(m.get(key),str) or not m[key].strip(): raise ValueError('missing '+key)
