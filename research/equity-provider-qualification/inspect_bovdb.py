@@ -77,8 +77,10 @@ def main():
             if not {"ticker","price"}<=tables: raise ValueError("Documented database tables absent")
             schemas={t:[row[1] for row in con.execute(f"PRAGMA table_info({t})")] for t in ("ticker","price")}
             report["columns"]=schemas
-            if not {"id_ticker","cd_ticker"}<=set(schemas["ticker"]) or not {"id_ticker","date","close","factor"}<=set(schemas["price"]):
-                raise ValueError("Documented schema mismatch")
+            print("SCHEMA "+json.dumps({"tables":report["tables"],"columns":schemas,"database_member":report["database_member"]}),flush=True)
+            # SQL identifiers are case-insensitive; do not infer renamed fields.
+            if not {"id_ticker","cd_ticker"}<={c.lower() for c in schemas["ticker"]} or not {"id_ticker","date","close","factor"}<={c.lower() for c in schemas["price"]}:
+                raise ValueError("Documented schema mismatch; see actual schema above")
             report["series"]={}
             for ticker in TICKERS:
                 ids=con.execute("SELECT id_ticker FROM ticker WHERE cd_ticker=?",(ticker,)).fetchall()
