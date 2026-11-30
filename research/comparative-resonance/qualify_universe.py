@@ -32,12 +32,21 @@ def read_register():
     reader=csv.DictReader(io.StringIO(raw.decode("latin-1")),delimiter=";")
     needed={"CNPJ_CIA","CD_CVM","SIT","CATEG_REG","DT_CONST","DT_CANCEL"}
     if not needed<=set(reader.fieldnames or []): raise ValueError("CVM register schema: "+str(reader.fieldnames))
-    rows={}
+    rows={};ambiguous=set();invalid=0;duplicates=0;total=0
     for row in reader:
-        c=digits(row["CNPJ_CIA"])
-        if len(c)!=14 or c in rows: raise ValueError("Invalid/duplicate issuer key")
-        rows[c]={k:row[k].strip() for k in needed}
-    return rows,{"url":CAD,"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest(),"last_modified":modified,"rows":len(rows)}
+        total+=1
+        c=digits(row["CNPJ_CIA"]);code=row["CD_CVM"].strip()
+        if len(c)!=14 or not code.isdigit():
+            invalid+=1;continue
+        key=(c,int(code));record={k:row[k].strip() for k in needed}
+        if key in rows:
+            duplicates+=1
+            if rows[key]!=record: ambiguous.add(key)
+        else: rows[key]=record
+    for key in ambiguous: rows.pop(key)
+    return rows,{"url":CAD,"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest(),"last_modified":modified,
+                 "input_rows":total,"unique_cnpj_code_pairs":len(rows),"invalid_keys":invalid,
+                 "duplicate_pair_rows":duplicates,"ambiguous_pairs":len(ambiguous)}
 
 def main():
     gen,sec,latest,sources,malformed=fca.latest_rows()
@@ -69,7 +78,7 @@ def main():
     types=Counter(x["security_type"] for x in broad); categories=Counter(x["fca_category"] for x in broad)
     qualified=[];excluded=[]; reasons=Counter()
     for x in sorted(broad,key=lambda x:x["ticker"]):
-        c=cad.get(digits(x["cnpj"])); klass=KEY_TYPES.get(N(x["security_type"])); why=[]
+        c=cad.get((digits(x["cnpj"]),int(x["cvm_code"]))) if x["cvm_code"].isdigit() else None; klass=KEY_TYPES.get(N(x["security_type"])); why=[]
         if not klass: why.append("not_explicit_share_or_unit_type")
         if not category(x["fca_category"]): why.append("fca_not_category_a")
         if c is None: why.append("missing_cvm_register")
