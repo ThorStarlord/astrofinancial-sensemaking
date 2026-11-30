@@ -1,0 +1,169 @@
+{
+  "rows": 501,
+  "ephemeris_sha256": "3e1eb851f86e93bfae197798dce8a5a7fadcec1ba238b88f4af25f9879320a05",
+  "reference_checks": [
+    {
+      "utc": "2024-01-11T11:57:00+00:00",
+      "phase_deg": 0,
+      "elongation_error_deg": -0.0039577303415967435
+    },
+    {
+      "utc": "2024-01-18T03:52:00+00:00",
+      "phase_deg": 90,
+      "elongation_error_deg": -0.004931594283391405
+    },
+    {
+      "utc": "2024-01-25T17:54:00+00:00",
+      "phase_deg": 180,
+      "elongation_error_deg": -0.0002907321019165465
+    },
+    {
+      "utc": "2024-02-02T23:18:00+00:00",
+      "phase_deg": 270,
+      "elongation_error_deg": -0.00015808184286925098
+    },
+    {
+      "utc": "2024-09-03T01:55:00+00:00",
+      "phase_deg": 0,
+      "elongation_error_deg": -0.004842084387973955
+    },
+    {
+      "utc": "2024-09-11T06:05:00+00:00",
+      "phase_deg": 90,
+      "elongation_error_deg": -0.005408096185050226
+    },
+    {
+      "utc": "2024-09-18T02:34:00+00:00",
+      "phase_deg": 180,
+      "elongation_error_deg": -0.00461495657168598
+    },
+    {
+      "utc": "2024-09-24T18:50:00+00:00",
+      "phase_deg": 270,
+      "elongation_error_deg": 0.0009795366808020844
+    },
+    {
+      "utc": "2024-11-01T12:47:00+00:00",
+      "phase_deg": 0,
+      "elongation_error_deg": -0.000975704417498946
+    },
+    {
+      "utc": "2024-11-09T05:55:00+00:00",
+      "phase_deg": 90,
+      "elongation_error_deg": -0.004061409336657107
+    },
+    {
+      "utc": "2024-11-15T21:28:00+00:00",
+      "phase_deg": 180,
+      "elongation_error_deg": -0.005130735326474678
+    },
+    {
+      "utc": "2024-11-23T01:28:00+00:00",
+      "phase_deg": 270,
+      "elongation_error_deg": 0.0006931964314844663
+    },
+    {
+      "utc": "2025-02-28T00:45:00+00:00",
+      "phase_deg": 0,
+      "elongation_error_deg": 0.0017758958101694589
+    },
+    {
+      "utc": "2025-03-06T16:31:00+00:00",
+      "phase_deg": 90,
+      "elongation_error_deg": -0.005358133445838575
+    },
+    {
+      "utc": "2025-03-14T06:55:00+00:00",
+      "phase_deg": 180,
+      "elongation_error_deg": 0.0024801108138490235
+    },
+    {
+      "utc": "2025-03-22T11:29:00+00:00",
+      "phase_deg": 270,
+      "elongation_error_deg": -0.003616837400670647
+    },
+    {
+      "utc": "2025-09-21T19:54:00+00:00",
+      "phase_deg": 0,
+      "elongation_error_deg": -0.0012538211504704577
+    },
+    {
+      "utc": "2025-09-29T23:54:00+00:00",
+      "phase_deg": 90,
+      "elongation_error_deg": 0.0011976577324901427
+    },
+    {
+      "utc": "2025-10-07T03:47:00+00:00",
+      "phase_deg": 180,
+      "elongation_error_deg": -0.005891132582803493
+    },
+    {
+      "utc": "2025-10-13T18:13:00+00:00",
+      "phase_deg": 270,
+      "elongation_error_deg": 0.002716319949570334
+    },
+    {
+      "utc": "2025-11-20T06:47:00+00:00",
+      "phase_deg": 0,
+      "elongation_error_deg": -0.0019933617793128633
+    },
+    {
+      "utc": "2025-11-28T06:59:00+00:00",
+      "phase_deg": 90,
+      "elongation_error_deg": 0.0017813161120159293
+    },
+    {
+      "utc": "2025-12-04T23:14:00+00:00",
+      "phase_deg": 180,
+      "elongation_error_deg": -0.001126156787279342
+    },
+    {
+      "utc": "2025-12-11T20:52:00+00:00",
+      "phase_deg": 270,
+      "elongation_error_deg": 0.0026010146875705686
+    }
+  ],
+  "mean_abs_elongation_error_deg": 0.002826484006643426,
+  "max_abs_elongation_error_deg": 0.005891132582803493,
+  "source": "Local Swiss Ephemeris 2.10.03 Moshier mode; Lahiri SIDM_LAHIRI; isolated local calculation, no engine bundled",
+  "calendar_corrections": 333,
+  "modality_counts": {
+    "tropical": [
+      162,
+      177,
+      162
+    ],
+    "lahiri": [
+      177,
+      162,
+      162
+    ]
+  },
+  "near_sign_boundary_0_1deg": {
+    "tropical": 5,
+    "lahiri": 6
+  },
+  "november_session_modality_counts": {
+    "tropical": [
+      6,
+      4,
+      8
+    ],
+    "lahiri": [
+      3,
+      8,
+      7
+    ]
+  },
+  "november_rows": 18,
+  "reference_sources": [
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2023-12-27&format=p&nump=5&submit=Get+Data",
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-01-21&format=p&nump=5&submit=Get+Data",
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-08-31&format=p&nump=8&submit=Get+Data",
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2024-10-26&format=p&nump=5&submit=Get+Data",
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2025-02-23&format=p&nump=5&submit=Get+Data",
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2025-09-13&format=p&nump=8&submit=Get+Data",
+    "https://aa.usno.navy.mil/calculated/moon/phases?date=2025-10-06&format=p&nump=50&submit=Get+Data"
+  ],
+  "limitation": "Reference events test relative elongation only; they do not qualify absolute longitude or the ayanamsha independently. Source times rounded to minutes."
+}
