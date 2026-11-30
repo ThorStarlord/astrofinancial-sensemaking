@@ -1,0 +1,37 @@
+name: Bounded Ipeadata index research
+on:
+  push:
+    branches: [research/ibov-fixed-axis-control]
+    paths:
+      - '.github/workflows/ibov-fixed-axis-control.yml'
+      - 'research/ibov-fixed-axis-control/ibov_control.py'
+permissions:
+  contents: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Acquire official daily Ipeadata series
+        run: python research/ibov-fixed-axis-control/ibov_control.py acquire --output "$RUNNER_TEMP/ibov-private.json"
+      - name: Check out frozen historical implementation
+        uses: actions/checkout@v4
+        with:
+          ref: 156bd716aaea1c3d20fd227986d8f4c4a857ab23
+          path: pinned-v1
+          persist-credentials: false
+      - name: Install original calculation versions
+        run: python -m pip install 'numpy==2.3.5' 'exchange-calendars==4.13.1' 'pyswisseph==2.10.3.2'
+      - name: Recover exact astronomical input
+        run: python research/fixed-axis-reentry/reproduce_ephemeris.py --output "$RUNNER_TEMP/ephemeris.csv"
+      - name: Run frozen separate index comparison
+        run: python research/ibov-fixed-axis-control/ibov_control.py study --data "$RUNNER_TEMP/ibov-private.json" --ephemeris "$RUNNER_TEMP/ephemeris.csv" --old-root pinned-v1 --output "$RUNNER_TEMP/aggregate.json"
+      - name: Remove temporary input files
+        if: always()
+        run: rm -f "$RUNNER_TEMP/ibov-private.json" "$RUNNER_TEMP/ephemeris.csv" "$RUNNER_TEMP/aggregate.json"
