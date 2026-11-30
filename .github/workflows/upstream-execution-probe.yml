@@ -1,0 +1,74 @@
+name: Bounded upstream execution
+on:
+  push:
+    branches: [research/upstream-execution-20261130]
+permissions:
+  contents: read
+jobs:
+  astronomy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: cosinekitty/astronomy
+          ref: 865d3da7d8112bbc7911238052c6af4aaf877181
+          path: _upstream/astronomy
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: chethandvg/vedic-astrology-toolkit
+          ref: 93dc5897e667e485a1cfb73c990cc86d481d7f61
+          path: _upstream/vedic
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compare retained JPL reference observations with Astronomy Engine
+        env:
+          PYTHONPATH: _upstream/astronomy/source/python
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python research/upstream-recovery/astronomy_probe.py _upstream/vedic/independent_astronomy_results.json
+  hermetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: wauputr4/hermetic-alpha-library
+          ref: ce8d6d169c8188de3592841e1a9f0ddeb32c9a48
+          path: _upstream/hermetic
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'pytest>=8,<9'
+      - name: Exercise complete upstream event-study and validation modules
+        working-directory: _upstream/hermetic
+        env:
+          PYTHONPATH: src
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python -m pytest -q tests/test_event_study.py tests/test_validation.py tests/test_market_providers.py
+          python examples/synthetic_astronomy_return_case.py
+  brasa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: wilsonfreitas/brasa
+          ref: 1dc90fd191d26e419517f71eb0824f53c838b799
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install . 'pytest>=8,<9' pytest-timeout
+      - name: Local-file imports and adjustment arithmetic only
+        run: python -m pytest -q --no-integration tests/test_import_marketdata.py tests/test_local_file_import.py tests/test_adjust_prices_step.py
