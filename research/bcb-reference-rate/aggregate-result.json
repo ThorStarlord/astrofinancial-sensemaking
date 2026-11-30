@@ -1,0 +1,128 @@
+{
+  "frozen_source_revision": "129bacf772ec3862fe1b8f7b8403a93ace9834ee",
+  "run_id": 46513855979,
+  "job_id": 142184043108,
+  "source": "Banco Central do Brasil SGS 1; ODbL; official API",
+  "retrieved_on_utc": "2026-11-30",
+  "aggregate": {
+    "acquisition": [
+      {
+        "rows": 1254,
+        "sha256": "ed92ce090743fcf1b215aa243ad0e61a7c7dd1c4c77a97cfa60c3ac00a502f2c",
+        "status": 200,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F2016&dataFinal=31%2F12%2F2020"
+      },
+      {
+        "rows": 1256,
+        "sha256": "45095b46a1ed6bb4511b4c0ec253c16df5d0b4bab8313690b8b2a5bbeeac81ba",
+        "status": 200,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F2021&dataFinal=31%2F12%2F2025"
+      }
+    ],
+    "astronomy_crosscheck": {
+      "comparisons": 5020,
+      "max_error_arcsec": 5.083208317705612,
+      "sign_disagreements": 0,
+      "within_60_arcsec": 5020
+    },
+    "data_class": "real_reference_rates",
+    "eligible": 2484,
+    "evidence_status": "retrospective exploratory historical reference-rate inquiry; not the equity study",
+    "first_date": "2016-01-04",
+    "gap_days": {
+      "1": 1941,
+      "2": 47,
+      "3": 481,
+      "4": 29,
+      "5": 11
+    },
+    "holdout": 1000,
+    "holdout_first_target": "2022-01-03",
+    "holdout_last_target": "2025-12-23",
+    "holdout_near_sign_boundary_60_arcsec": {
+      "lahiri": 2,
+      "tropical": 1
+    },
+    "holdout_peak_count": 64,
+    "last_date": "2025-12-31",
+    "observations": 2510,
+    "purged": 5,
+    "results": {
+      "absolute_log_change": {
+        "lahiri": {
+          "augmented_loss": 0.00002786084891079183,
+          "baseline_loss": 0.000027869105486242947,
+          "fixed_mean": 0.0060375810700946005,
+          "fixed_n": 336,
+          "meets_5pct_threshold": false,
+          "nonfixed_mean": 0.005794412463069856,
+          "nonfixed_n": 664,
+          "paired_loss_difference_interval_98_75": [
+            -9.174685266430732e-8,
+            1.0201968985508936e-7
+          ],
+          "relative_improvement": 0.0002962626645910044
+        },
+        "tropical": {
+          "augmented_loss": 0.000027855508109279163,
+          "baseline_loss": 0.000027869105486242947,
+          "fixed_mean": 0.005909642833759826,
+          "fixed_n": 328,
+          "meets_5pct_threshold": false,
+          "nonfixed_mean": 0.005859753371364505,
+          "nonfixed_n": 672,
+          "paired_loss_difference_interval_98_75": [
+            -6.834381123588313e-8,
+            9.120350664067974e-8
+          ],
+          "relative_improvement": 0.00048790144952796336
+        }
+      },
+      "strict_peak": {
+        "lahiri": {
+          "augmented_loss": 0.059982589325976346,
+          "baseline_loss": 0.06002075367597612,
+          "fixed_mean": 0.06845238095238096,
+          "fixed_n": 336,
+          "meets_5pct_threshold": false,
+          "nonfixed_mean": 0.061746987951807226,
+          "nonfixed_n": 664,
+          "paired_loss_difference_interval_98_75": [
+            -0.00013590444084348672,
+            0.00023201767609029502
+          ],
+          "relative_improvement": 0.0006358525620287511
+        },
+        "tropical": {
+          "augmented_loss": 0.060015588939909534,
+          "baseline_loss": 0.06002075367597612,
+          "fixed_mean": 0.04573170731707317,
+          "fixed_n": 328,
+          "meets_5pct_threshold": false,
+          "nonfixed_mean": 0.07291666666666667,
+          "nonfixed_n": 672,
+          "paired_loss_difference_interval_98_75": [
+            -0.000006419900682607416,
+            0.000016572983108003994
+          ],
+          "relative_improvement": 0.00008604917049966841
+        }
+      }
+    },
+    "source": "Banco Central do Brasil SGS 1 / ODbL",
+    "train": 1479,
+    "train_last_target": "2021-12-24",
+    "years": {
+      "2016": 251,
+      "2017": 249,
+      "2018": 250,
+      "2019": 253,
+      "2020": 251,
+      "2021": 251,
+      "2022": 251,
+      "2023": 249,
+      "2024": 253,
+      "2025": 252
+    }
+  }
+}
