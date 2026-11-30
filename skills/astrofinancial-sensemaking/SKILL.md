@@ -20,6 +20,8 @@ Resolve instrument/exchange, as-of time, period, outcome and available evidence.
 
 For issuer-specific, fixed-axis, recurrent peak, or inception-chart questions, read [corporate anchors and comparative interpretation](references/anchor-analysis.md). Ask whether the same sky could distinguish the instruments; compare credible anchor events and uncertainty before choosing a chart. Where the time or convention is uncertain, preserve stable factors, conditional factors and missing factors; omit unwarranted houses, Lagna and Dasha timing.
 
+For ownership, policy, earnings or cross-sector shocks, use [institutional transmission and relational astrology](references/event-transmission.md) to separate economic channels from symbolic timing and apply explicit Western ruler/aspect and Vedic directed-contact conventions.
+
 Use bundled source-linked methods or an actually available and permitted upstream skill/tool. Consult the [upstream catalog](references/upstream-catalog.md) and [composition protocol](references/composition.md) when delegation is useful. Retrieve and apply specific upstream methods rather than merely citing a registry. Do not treat a link as a callable skill, or run arbitrary external code or send user data without permission. Use scoped handoffs and fallback when needed. The optional `scripts/compose.py` planner/validator is for demonstrated repeatable handoff needs, not a prerequisite for research or proof of execution.
 
 ## 3. Synthesize and investigate

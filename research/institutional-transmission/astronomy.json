@@ -1,0 +1,1002 @@
+{
+  "purpose": "Retrospective historical-event symbolic reconstruction, not prediction or a market test.",
+  "engine": "2.10.03",
+  "method": "Isolated local Swiss Ephemeris calc_ut Moshier SPEED, Gregorian UT, geocentric apparent ecliptic of date; SIDM_LAHIRI with SIDEREAL flag. No engine distributed. Absolute positions not independently validated.",
+  "sampling": "20:00, 20:30, 21:00 UTC each date, common late-session sensitivity convention; not an assertion of exact exchange close or disclosure time.",
+  "conventions": "Traditional seven-planet domicile lords in tropical; same classical rashi lord table in Lahiri; sign dignity tags only. 3-degree Western aspect research convention; Vedic sign-count full contacts only, no nodes, partial strengths or houses.",
+  "events": {
+    "2021-02-22": {
+      "tropical": {
+        "samples_utc": [
+          "2021-02-22T20:00:00+00:00",
+          "2021-02-22T20:30:00+00:00",
+          "2021-02-22T21:00:00+00:00"
+        ],
+        "bodies": {
+          "Sun": {
+            "longitude_deg": 334.441229421,
+            "speed_deg_day": 1.006640318,
+            "sign": "Pisces",
+            "modality": "mutable",
+            "sign_lord": "Jupiter",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Pisces",
+              "Pisces",
+              "Pisces"
+            ],
+            "dispositor_path": [
+              "Sun",
+              "Jupiter",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Moon": {
+            "longitude_deg": 98.613838889,
+            "speed_deg_day": 12.554635311,
+            "sign": "Cancer",
+            "modality": "cardinal",
+            "sign_lord": "Moon",
+            "dignity_sign_tags": [
+              "own-sign"
+            ],
+            "sample_signs": [
+              "Cancer",
+              "Cancer",
+              "Cancer"
+            ],
+            "dispositor_path": [
+              "Moon",
+              "Moon"
+            ]
+          },
+          "Mercury": {
+            "longitude_deg": 311.205569154,
+            "speed_deg_day": 0.197382342,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Mercury",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Venus": {
+            "longitude_deg": 326.629985578,
+            "speed_deg_day": 1.2505245,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Venus",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Mars": {
+            "longitude_deg": 54.656007012,
+            "speed_deg_day": 0.57028743,
+            "sign": "Taurus",
+            "modality": "fixed",
+            "sign_lord": "Venus",
+            "dignity_sign_tags": [
+              "detriment-sign"
+            ],
+            "sample_signs": [
+              "Taurus",
+              "Taurus",
+              "Taurus"
+            ],
+            "dispositor_path": [
+              "Mars",
+              "Venus",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Jupiter": {
+            "longitude_deg": 315.200666684,
+            "speed_deg_day": 0.23119782,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Jupiter",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Saturn": {
+            "longitude_deg": 307.797997402,
+            "speed_deg_day": 0.110760212,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [
+              "own-sign"
+            ],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Saturn",
+              "Saturn"
+            ]
+          }
+        },
+        "fixed_body_count": 5,
+        "major_aspects_3deg": [
+          {
+            "pair": [
+              "Venus",
+              "Mars"
+            ],
+            "aspect": "square",
+            "orb_deg": 1.97398,
+            "sample_orbs_deg": [
+              1.95981,
+              1.97398,
+              1.98815
+            ],
+            "within_3deg_all_samples": true,
+            "short_interval_trend": "widening"
+          }
+        ]
+      },
+      "lahiri": {
+        "samples_utc": [
+          "2021-02-22T20:00:00+00:00",
+          "2021-02-22T20:30:00+00:00",
+          "2021-02-22T21:00:00+00:00"
+        ],
+        "bodies": {
+          "Sun": {
+            "longitude_deg": 310.293045331,
+            "speed_deg_day": 1.006581861,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Sun",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Moon": {
+            "longitude_deg": 74.465654799,
+            "speed_deg_day": 12.554576815,
+            "sign": "Gemini",
+            "modality": "mutable",
+            "sign_lord": "Mercury",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Gemini",
+              "Gemini",
+              "Gemini"
+            ],
+            "dispositor_path": [
+              "Moon",
+              "Mercury",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Mercury": {
+            "longitude_deg": 287.057385064,
+            "speed_deg_day": 0.197324046,
+            "sign": "Capricorn",
+            "modality": "cardinal",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Capricorn",
+              "Capricorn",
+              "Capricorn"
+            ],
+            "dispositor_path": [
+              "Mercury",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Venus": {
+            "longitude_deg": 302.481801488,
+            "speed_deg_day": 1.250465901,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Venus",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Mars": {
+            "longitude_deg": 30.507822922,
+            "speed_deg_day": 0.570229084,
+            "sign": "Taurus",
+            "modality": "fixed",
+            "sign_lord": "Venus",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Taurus",
+              "Taurus",
+              "Taurus"
+            ],
+            "dispositor_path": [
+              "Mars",
+              "Venus",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Jupiter": {
+            "longitude_deg": 291.052482593,
+            "speed_deg_day": 0.231139308,
+            "sign": "Capricorn",
+            "modality": "cardinal",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [
+              "debilitation-sign"
+            ],
+            "sample_signs": [
+              "Capricorn",
+              "Capricorn",
+              "Capricorn"
+            ],
+            "dispositor_path": [
+              "Jupiter",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Saturn": {
+            "longitude_deg": 283.649813311,
+            "speed_deg_day": 0.110701717,
+            "sign": "Capricorn",
+            "modality": "cardinal",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [
+              "own-sign"
+            ],
+            "sample_signs": [
+              "Capricorn",
+              "Capricorn",
+              "Capricorn"
+            ],
+            "dispositor_path": [
+              "Saturn",
+              "Saturn"
+            ]
+          }
+        },
+        "fixed_body_count": 3,
+        "full_sign_count_contacts": [
+          {
+            "from": "Jupiter",
+            "to": "Mars",
+            "inclusive_count": 5
+          }
+        ],
+        "moon_nakshatra": "Ardra",
+        "moon_nakshatra_samples": [
+          "Ardra",
+          "Ardra",
+          "Ardra"
+        ],
+        "tithi": 11
+      }
+    },
+    "2024-03-08": {
+      "tropical": {
+        "samples_utc": [
+          "2024-03-08T20:00:00+00:00",
+          "2024-03-08T20:30:00+00:00",
+          "2024-03-08T21:00:00+00:00"
+        ],
+        "bodies": {
+          "Sun": {
+            "longitude_deg": 348.759057633,
+            "speed_deg_day": 1.000170697,
+            "sign": "Pisces",
+            "modality": "mutable",
+            "sign_lord": "Jupiter",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Pisces",
+              "Pisces",
+              "Pisces"
+            ],
+            "dispositor_path": [
+              "Sun",
+              "Jupiter",
+              "Venus",
+              "Saturn",
+              "Jupiter"
+            ]
+          },
+          "Moon": {
+            "longitude_deg": 327.125731427,
+            "speed_deg_day": 15.119304969,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Moon",
+              "Saturn",
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ]
+          },
+          "Mercury": {
+            "longitude_deg": 357.460769863,
+            "speed_deg_day": 1.937213709,
+            "sign": "Pisces",
+            "modality": "mutable",
+            "sign_lord": "Jupiter",
+            "dignity_sign_tags": [
+              "fall-sign",
+              "detriment-sign"
+            ],
+            "sample_signs": [
+              "Pisces",
+              "Pisces",
+              "Pisces"
+            ],
+            "dispositor_path": [
+              "Mercury",
+              "Jupiter",
+              "Venus",
+              "Saturn",
+              "Jupiter"
+            ]
+          },
+          "Venus": {
+            "longitude_deg": 326.216824313,
+            "speed_deg_day": 1.238080982,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Venus",
+              "Saturn",
+              "Jupiter",
+              "Venus"
+            ]
+          },
+          "Mars": {
+            "longitude_deg": 319.008658212,
+            "speed_deg_day": 0.776560303,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Mars",
+              "Saturn",
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ]
+          },
+          "Jupiter": {
+            "longitude_deg": 42.709796155,
+            "speed_deg_day": 0.184407294,
+            "sign": "Taurus",
+            "modality": "fixed",
+            "sign_lord": "Venus",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Taurus",
+              "Taurus",
+              "Taurus"
+            ],
+            "dispositor_path": [
+              "Jupiter",
+              "Venus",
+              "Saturn",
+              "Jupiter"
+            ]
+          },
+          "Saturn": {
+            "longitude_deg": 340.870976867,
+            "speed_deg_day": 0.121480892,
+            "sign": "Pisces",
+            "modality": "mutable",
+            "sign_lord": "Jupiter",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Pisces",
+              "Pisces",
+              "Pisces"
+            ],
+            "dispositor_path": [
+              "Saturn",
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ]
+          }
+        },
+        "fixed_body_count": 4,
+        "major_aspects_3deg": [
+          {
+            "pair": [
+              "Moon",
+              "Venus"
+            ],
+            "aspect": "conjunction",
+            "orb_deg": 0.90891,
+            "sample_orbs_deg": [
+              0.61976,
+              0.90891,
+              1.19815
+            ],
+            "within_3deg_all_samples": true,
+            "short_interval_trend": "widening"
+          },
+          {
+            "pair": [
+              "Jupiter",
+              "Saturn"
+            ],
+            "aspect": "sextile",
+            "orb_deg": 1.83882,
+            "sample_orbs_deg": [
+              1.83751,
+              1.83882,
+              1.84013
+            ],
+            "within_3deg_all_samples": true,
+            "short_interval_trend": "widening"
+          }
+        ]
+      },
+      "lahiri": {
+        "samples_utc": [
+          "2024-03-08T20:00:00+00:00",
+          "2024-03-08T20:30:00+00:00",
+          "2024-03-08T21:00:00+00:00"
+        ],
+        "bodies": {
+          "Sun": {
+            "longitude_deg": 324.565261638,
+            "speed_deg_day": 1.000148417,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Sun",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Moon": {
+            "longitude_deg": 302.931935431,
+            "speed_deg_day": 15.119281517,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Moon",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Mercury": {
+            "longitude_deg": 333.266973867,
+            "speed_deg_day": 1.937191166,
+            "sign": "Pisces",
+            "modality": "mutable",
+            "sign_lord": "Jupiter",
+            "dignity_sign_tags": [
+              "debilitation-sign"
+            ],
+            "sample_signs": [
+              "Pisces",
+              "Pisces",
+              "Pisces"
+            ],
+            "dispositor_path": [
+              "Mercury",
+              "Jupiter",
+              "Mars",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Venus": {
+            "longitude_deg": 302.023028318,
+            "speed_deg_day": 1.238058411,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Venus",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Mars": {
+            "longitude_deg": 294.814862216,
+            "speed_deg_day": 0.776537726,
+            "sign": "Capricorn",
+            "modality": "cardinal",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [
+              "exaltation-sign"
+            ],
+            "sample_signs": [
+              "Capricorn",
+              "Capricorn",
+              "Capricorn"
+            ],
+            "dispositor_path": [
+              "Mars",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Jupiter": {
+            "longitude_deg": 18.516000159,
+            "speed_deg_day": 0.184384783,
+            "sign": "Aries",
+            "modality": "cardinal",
+            "sign_lord": "Mars",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aries",
+              "Aries",
+              "Aries"
+            ],
+            "dispositor_path": [
+              "Jupiter",
+              "Mars",
+              "Saturn",
+              "Saturn"
+            ]
+          },
+          "Saturn": {
+            "longitude_deg": 316.677180871,
+            "speed_deg_day": 0.121458066,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [
+              "own-sign"
+            ],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Saturn",
+              "Saturn"
+            ]
+          }
+        },
+        "fixed_body_count": 4,
+        "full_sign_count_contacts": [
+          {
+            "from": "Mars",
+            "to": "Jupiter",
+            "inclusive_count": 4
+          },
+          {
+            "from": "Saturn",
+            "to": "Jupiter",
+            "inclusive_count": 3
+          }
+        ],
+        "moon_nakshatra": "Dhanishtha",
+        "moon_nakshatra_samples": [
+          "Dhanishtha",
+          "Dhanishtha",
+          "Dhanishtha"
+        ],
+        "tithi": 29
+      }
+    },
+    "2024-05-09": {
+      "tropical": {
+        "samples_utc": [
+          "2024-05-09T20:00:00+00:00",
+          "2024-05-09T20:30:00+00:00",
+          "2024-05-09T21:00:00+00:00"
+        ],
+        "bodies": {
+          "Sun": {
+            "longitude_deg": 49.692715048,
+            "speed_deg_day": 0.967069584,
+            "sign": "Taurus",
+            "modality": "fixed",
+            "sign_lord": "Venus",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Taurus",
+              "Taurus",
+              "Taurus"
+            ],
+            "dispositor_path": [
+              "Sun",
+              "Venus",
+              "Venus"
+            ]
+          },
+          "Moon": {
+            "longitude_deg": 72.444875012,
+            "speed_deg_day": 13.962747216,
+            "sign": "Gemini",
+            "modality": "mutable",
+            "sign_lord": "Mercury",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Gemini",
+              "Gemini",
+              "Gemini"
+            ],
+            "dispositor_path": [
+              "Moon",
+              "Mercury",
+              "Mars",
+              "Mars"
+            ]
+          },
+          "Mercury": {
+            "longitude_deg": 23.502247601,
+            "speed_deg_day": 0.968714825,
+            "sign": "Aries",
+            "modality": "cardinal",
+            "sign_lord": "Mars",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aries",
+              "Aries",
+              "Aries"
+            ],
+            "dispositor_path": [
+              "Mercury",
+              "Mars",
+              "Mars"
+            ]
+          },
+          "Venus": {
+            "longitude_deg": 42.777695169,
+            "speed_deg_day": 1.231149656,
+            "sign": "Taurus",
+            "modality": "fixed",
+            "sign_lord": "Venus",
+            "dignity_sign_tags": [
+              "own-sign"
+            ],
+            "sample_signs": [
+              "Taurus",
+              "Taurus",
+              "Taurus"
+            ],
+            "dispositor_path": [
+              "Venus",
+              "Venus"
+            ]
+          },
+          "Mars": {
+            "longitude_deg": 7.076720482,
+            "speed_deg_day": 0.766235083,
+            "sign": "Aries",
+            "modality": "cardinal",
+            "sign_lord": "Mars",
+            "dignity_sign_tags": [
+              "own-sign"
+            ],
+            "sample_signs": [
+              "Aries",
+              "Aries",
+              "Aries"
+            ],
+            "dispositor_path": [
+              "Mars",
+              "Mars"
+            ]
+          },
+          "Jupiter": {
+            "longitude_deg": 56.200558645,
+            "speed_deg_day": 0.235625804,
+            "sign": "Taurus",
+            "modality": "fixed",
+            "sign_lord": "Venus",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Taurus",
+              "Taurus",
+              "Taurus"
+            ],
+            "dispositor_path": [
+              "Jupiter",
+              "Venus",
+              "Venus"
+            ]
+          },
+          "Saturn": {
+            "longitude_deg": 347.366684368,
+            "speed_deg_day": 0.077106362,
+            "sign": "Pisces",
+            "modality": "mutable",
+            "sign_lord": "Jupiter",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Pisces",
+              "Pisces",
+              "Pisces"
+            ],
+            "dispositor_path": [
+              "Saturn",
+              "Jupiter",
+              "Venus",
+              "Venus"
+            ]
+          }
+        },
+        "fixed_body_count": 3,
+        "major_aspects_3deg": [
+          {
+            "pair": [
+              "Sun",
+              "Saturn"
+            ],
+            "aspect": "sextile",
+            "orb_deg": 2.32603,
+            "sample_orbs_deg": [
+              2.30749,
+              2.32603,
+              2.34457
+            ],
+            "within_3deg_all_samples": true,
+            "short_interval_trend": "widening"
+          }
+        ]
+      },
+      "lahiri": {
+        "samples_utc": [
+          "2024-05-09T20:00:00+00:00",
+          "2024-05-09T20:30:00+00:00",
+          "2024-05-09T21:00:00+00:00"
+        ],
+        "bodies": {
+          "Sun": {
+            "longitude_deg": 25.496880618,
+            "speed_deg_day": 0.966993118,
+            "sign": "Aries",
+            "modality": "cardinal",
+            "sign_lord": "Mars",
+            "dignity_sign_tags": [
+              "exaltation-sign"
+            ],
+            "sample_signs": [
+              "Aries",
+              "Aries",
+              "Aries"
+            ],
+            "dispositor_path": [
+              "Sun",
+              "Mars",
+              "Jupiter",
+              "Venus",
+              "Mars"
+            ]
+          },
+          "Moon": {
+            "longitude_deg": 48.249040581,
+            "speed_deg_day": 13.962670416,
+            "sign": "Taurus",
+            "modality": "fixed",
+            "sign_lord": "Venus",
+            "dignity_sign_tags": [
+              "exaltation-sign"
+            ],
+            "sample_signs": [
+              "Taurus",
+              "Taurus",
+              "Taurus"
+            ],
+            "dispositor_path": [
+              "Moon",
+              "Venus",
+              "Mars",
+              "Jupiter",
+              "Venus"
+            ]
+          },
+          "Mercury": {
+            "longitude_deg": 359.306413171,
+            "speed_deg_day": 0.96863909,
+            "sign": "Pisces",
+            "modality": "mutable",
+            "sign_lord": "Jupiter",
+            "dignity_sign_tags": [
+              "debilitation-sign"
+            ],
+            "sample_signs": [
+              "Pisces",
+              "Pisces",
+              "Pisces"
+            ],
+            "dispositor_path": [
+              "Mercury",
+              "Jupiter",
+              "Venus",
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          "Venus": {
+            "longitude_deg": 18.581860738,
+            "speed_deg_day": 1.231073374,
+            "sign": "Aries",
+            "modality": "cardinal",
+            "sign_lord": "Mars",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Aries",
+              "Aries",
+              "Aries"
+            ],
+            "dispositor_path": [
+              "Venus",
+              "Mars",
+              "Jupiter",
+              "Venus"
+            ]
+          },
+          "Mars": {
+            "longitude_deg": 342.880886052,
+            "speed_deg_day": 0.766158931,
+            "sign": "Pisces",
+            "modality": "mutable",
+            "sign_lord": "Jupiter",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Pisces",
+              "Pisces",
+              "Pisces"
+            ],
+            "dispositor_path": [
+              "Mars",
+              "Jupiter",
+              "Venus",
+              "Mars"
+            ]
+          },
+          "Jupiter": {
+            "longitude_deg": 32.004724215,
+            "speed_deg_day": 0.235549442,
+            "sign": "Taurus",
+            "modality": "fixed",
+            "sign_lord": "Venus",
+            "dignity_sign_tags": [],
+            "sample_signs": [
+              "Taurus",
+              "Taurus",
+              "Taurus"
+            ],
+            "dispositor_path": [
+              "Jupiter",
+              "Venus",
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          "Saturn": {
+            "longitude_deg": 323.170849938,
+            "speed_deg_day": 0.077030334,
+            "sign": "Aquarius",
+            "modality": "fixed",
+            "sign_lord": "Saturn",
+            "dignity_sign_tags": [
+              "own-sign"
+            ],
+            "sample_signs": [
+              "Aquarius",
+              "Aquarius",
+              "Aquarius"
+            ],
+            "dispositor_path": [
+              "Saturn",
+              "Saturn"
+            ]
+          }
+        },
+        "fixed_body_count": 3,
+        "full_sign_count_contacts": [
+          {
+            "from": "Saturn",
+            "to": "Sun",
+            "inclusive_count": 3
+          },
+          {
+            "from": "Saturn",
+            "to": "Venus",
+            "inclusive_count": 3
+          }
+        ],
+        "moon_nakshatra": "Rohini",
+        "moon_nakshatra_samples": [
+          "Rohini",
+          "Rohini",
+          "Rohini"
+        ],
+        "tithi": 2
+      }
+    }
+  }
+}

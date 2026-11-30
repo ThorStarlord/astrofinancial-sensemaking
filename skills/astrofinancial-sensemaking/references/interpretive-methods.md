@@ -16,6 +16,8 @@ Use these as documented examples of astrological traditions, not as scientific s
 
 Use [corporate anchors and comparative interpretation](anchor-analysis.md) to distinguish shared-sky, sector-conditioned and issuer-anchored hypotheses; apply sourced planetary roles and Vedic lordship/dignity/mansion distinctions independently. Do not flatten them into a generic zodiac score.
 
+For relationship-centered readings, use [institutional transmission and relational astrology](event-transmission.md) for a sourced traditional domicile path, Vedic sign-lord paths and a bounded, directed full sign-count graha-drishti convention. These are agent-applied methods from supplied positions, not new CLI features or qualified degree-strength calculations.
+
 ## Turn a source into an investigable proposition
 
 Retain source, school, exact observation, interpretive scope, competing interpretation, and separate falsifiable hypothesis. Example: a mundane symbolic interpretation about instability could motivate a hypothesis about future absolute returns; select the time window and comparison before seeing reserved data. This mapping is a new research proposition, not a traditional rule, statistical result or financial recommendation. Omit the interpretation when the necessary chart factors or source are absent.
