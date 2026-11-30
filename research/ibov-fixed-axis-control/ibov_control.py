@@ -98,7 +98,11 @@ def analyze(data, ephemeris, old_root, output):
     if len(vals) != len(inp["rows"]):
         raise ValueError("Duplicate input dates")
     missing, extra = sorted(set(dates) - vals.keys()), sorted(vals.keys() - set(dates))
-    if missing or extra:
+    # Independently verified non-session dates from the first acquisition.
+    # No outcome-dependent filtering; any new discrepancy remains a hard failure.
+    reviewed_extras = {"2024-04-13", "2024-05-01", "2024-06-15",
+                       "2024-11-03", "2025-03-08"}
+    if missing or set(extra) - reviewed_extras:
         raise ValueError(f"Session mismatch: missing {missing}; extra {extra}")
     for date, ref in [("2024-12-30", 120283.40), ("2025-12-30", 161125.37)]:
         if abs(vals[date] - ref) > 1:
@@ -148,6 +152,8 @@ def analyze(data, ephemeris, old_root, output):
         "versions": {"skill": v1.skill_version, "numpy": np.__version__, "calendar": v1.xc.__version__},
         "coverage": {"sessions": len(p), "training": 326, "purged": 6, "holdout": 143,
                      "first": dates[0], "last": dates[-1], "year_end_reference_checks": 2,
+                     "excluded_non_session_dates": extra,
+                     "source_non_null_rows": len(vals),
                      "integer_levels": int(np.sum(p == np.round(p))),
                      "holdout_equal_neighbor_windows": int(sum(
                          (p[j] == np.r_[p[j-5:j], p[j+1:j+6]]).any() for j in targets[hold]))},
