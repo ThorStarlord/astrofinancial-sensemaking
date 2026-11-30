@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Skill-first composition 0.3.0
+# Astrofinancial Sensemaking — Skill-first composition 0.3.1
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -39,6 +39,14 @@ python skills/astrofinancial-sensemaking/scripts/run_research.py qualify-lunar -
 
 Use `normalize-market` and `geometry` for local inputs; see workspace protocol. For calendars, install the optional `calendars` extra when permitted.
 
-## Repository history
+## Canonical development
 
-Intended remote: `ThorStarlord/astrofinancial-sensemaking`. GitHub now reports an empty public repository. Direct Git network access was unavailable here. The local Git bundle preserves the genesis and subsequent development commits; push that history without overwriting unrelated work. No remote commits or PRs made in this workspace. Review rights and visibility before public redistribution.
+This repository is the canonical source. Read [canonical repository setup](docs/canonical-repository.md), [agent operating instructions](AGENTS.md), and [pilot program](research/pilot-program.md) before further development. Preserve the initial [BBAS3/PETR4 pilot](research/2026-11-30-bbas3-petr4-pilot.md) as a historical discovery record, not a new test or validation.
+
+Build the portable skill from tracked files (no network or dependencies needed):
+
+```sh
+python tools/package_skill.py --output dist/skill.zip
+```
+
+The archive includes the single skill directory and license notices, not repository research records, local environments or credentials. Native host loading, upstream invocation and financial predictive validity remain separate qualification targets.

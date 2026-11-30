@@ -62,6 +62,20 @@ class UpstreamTests(unittest.TestCase):
         self.assertLess(r['max_absolute_error_minutes'],15)
 
 
+    def test_aryaminus_reference_scope_follows_actual_input(self):
+        record={'reference_current':['https://aa.usno.navy.mil/calculated/moon/phases?year=2026'],
+                'recent':[{'reference_utc':'2026-11-24T14:53:00Z','phase_deg':180},
+                          {'reference_utc':'2026-11-09T07:02:00Z','phase_deg':0},
+                          {'reference_utc':'2026-11-17T11:48:00Z','phase_deg':90}]}
+        r=compare_reference(record)
+        self.assertEqual(r['count'],3)
+        self.assertEqual(r['reference_start_utc'],'2026-11-09T07:02:00+00:00')
+        self.assertEqual(r['reference_end_utc'],'2026-11-24T14:53:00+00:00')
+        self.assertNotIn('2024',r['scope'])
+        self.assertEqual(r['within_15_minutes'],3)
+        self.assertIn('no general',r['scope'])
+
+
 class DataTests(unittest.TestCase):
     def test_snapshot_without_ayanamsha_and_with(self):
         r={'timestamp':'2024-01-01T00:00:00Z','source':'synthetic fixture','coordinate_frame':FRAME,'tropical_longitudes':{'Sun':24,'Moon':114}}

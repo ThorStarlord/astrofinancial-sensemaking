@@ -54,4 +54,7 @@ def compare_reference(record):
     return {'source':SOURCE,'coordinate_frame':FRAME,'reference_urls':record['reference_current'],
             'count':len(rows),'mean_absolute_error_minutes':mean(errors),
             'max_absolute_error_minutes':max(errors),'within_15_minutes':sum(x<=15 for x in errors),
-            'rows':rows,'scope':'Retained rounded 2024 USNO UT phase observations only; no general timing, longitude, sidereal, market, or JPL qualification. Legacy TDT excluded.'}
+            'rows':rows,
+            'reference_start_utc':min(row['reference_utc'] for row in rows),
+            'reference_end_utc':max(row['reference_utc'] for row in rows),
+            'scope':'Supplied UT primary-phase reference observations only; no general timing, longitude, sidereal, market, or JPL qualification. Legacy TDT excluded.'}
