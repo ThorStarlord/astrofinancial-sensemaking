@@ -1,0 +1,165 @@
+{
+  "record": "BR-2026-11-04",
+  "base": "aeaa1e10d0aad26c1f2e06519fadb46f8ca58970",
+  "as_of": "2026-11-30",
+  "data_class": "calculated-astronomy-only",
+  "market_evidence_status": "not-evaluable",
+  "engine": "Swiss Ephemeris 2.10.03, local Moshier; Lahiri; no engine bundled",
+  "historical_positions_sha256": "41efb6ddab75feeb8f5a54acf4b884ceca09a882a8620b08e2634a6e9723d4fa",
+  "full_private_receipt_sha256": "5154ebba9fe94bf3e458cdd30d3940cd0af844ab343d623d92bca1e52c2ab896",
+  "sessions": 501,
+  "sampling": {
+    "utc_start_hour": 2,
+    "utc_end_hour_next_day": 4,
+    "minutes": 15,
+    "points": 105,
+    "stable_anchor_bodies": [
+      "sun",
+      "jupiter",
+      "saturn"
+    ],
+    "moon_diagnostic_only": true,
+    "orb_degrees": 5,
+    "scope": "Same fixed axis, modulo-180 distance; robust = all sampled positions for at least one eligible body, possible = any. No continuous bound or absolute coordinate certificate."
+  },
+  "counts_fields": [
+    "tropical_robust",
+    "tropical_possible",
+    "lahiri_robust",
+    "lahiri_possible"
+  ],
+  "counts": [
+    [
+      "BBAS3:heritage",
+      "1808-10-12",
+      26,
+      26,
+      25,
+      25
+    ],
+    [
+      "BBAS3:incorporation",
+      "1853-08-31",
+      0,
+      0,
+      77,
+      81
+    ],
+    [
+      "BBAS3:merger",
+      "1893-01-31",
+      28,
+      32,
+      0,
+      0
+    ],
+    [
+      "BBAS3:statutes",
+      "1905-12-30",
+      40,
+      40,
+      53,
+      53
+    ],
+    [
+      "PETR4:law",
+      "1953-10-03",
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "PETR4:public-session",
+      "1954-03-12",
+      31,
+      31,
+      43,
+      46
+    ],
+    [
+      "PETR4:approval",
+      "1954-04-02",
+      30,
+      30,
+      22,
+      22
+    ],
+    [
+      "PETR4:publication",
+      "1954-04-03",
+      30,
+      30,
+      22,
+      22
+    ],
+    [
+      "both:listing-record-rejected",
+      "1977-07-20",
+      28,
+      29,
+      0,
+      0
+    ]
+  ],
+  "partition_fields": [
+    "both",
+    "BB_only",
+    "PETR_only",
+    "neither"
+  ],
+  "primary_partition": {
+    "tropical": {
+      "all": [
+        0,
+        0,
+        30,
+        471
+      ],
+      "training": [
+        0,
+        0,
+        17,
+        309
+      ],
+      "holdout": [
+        0,
+        0,
+        10,
+        133
+      ]
+    },
+    "lahiri": {
+      "all": [
+        16,
+        61,
+        6,
+        418
+      ],
+      "training": [
+        11,
+        45,
+        5,
+        265
+      ],
+      "holdout": [
+        4,
+        14,
+        1,
+        124
+      ]
+    }
+  },
+  "primary_alt_overlap": {
+    "tropical": {
+      "bb_statutes": 0,
+      "petr_law": 0
+    },
+    "lahiri": {
+      "bb_statutes": 14,
+      "petr_law": 0
+    }
+  },
+  "rejected_record_masks_equal": true,
+  "verdict": "Corporate-specific comparison deferred: absent tropical BB primary exposure and only 1 Lahiri PETR-exclusive holdout session. No market outcomes analyzed."
+}
