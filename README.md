@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.4.1
+# Astrofinancial Sensemaking — Research-driven skill 0.4.2
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -25,7 +25,7 @@ For local packaging: `python -m pip install .` (when build dependencies are avai
 
 ## Status
 
-- Selected, licensed Hermetic Alpha and Aryaminus source components integrated; eight candidate upstreams remain pinned in [registry](upstream/registry.json). Whole upstream runtimes are not qualified.
+- Selected, licensed Hermetic Alpha and Aryaminus source components integrated; the expanded [registry](upstream/registry.json) distinguishes source-only references from observed external execution. Whole upstream runtimes are not qualified.
 - Ten-model single-instrument lunar research, multi-horizon descriptive event summaries, optional release-time controls, calendar normalization and supplied-position geometry. No third-party market dataset or ephemeris kernel bundled.
 - Positive and null synthetic controls and a replay of the same historical GOOG probe. No real-market predictive advantage established. Approximate Aryaminus phase timing was compared with retained USNO observations, not general JPL/Skyfield accuracy.
 - See [skill-first qualification](docs/skill-first-qualification.md), [v0.2 qualification](docs/workspace-qualification.md), [v0.1 receipt](docs/foundation-qualification.md), [workspace protocol](skills/astrofinancial-sensemaking/references/workspace-protocol.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
@@ -54,3 +54,5 @@ The archive includes the single skill directory and license notices, not reposit
 The [corporate-axis feasibility audit](research/corporate-axis-v1/README.md) and [supplementary comparative interpretation](research/corporate-anchor-inquiry/README.md) inform comparative issuer reasoning to the skill: alternative dated corporate events, date-only uncertainty, independent Western/Vedic interpretations and financial alternatives. No historical market fit or predictive advantage is claimed.
 
 The [institutional transmission inquiry](research/institutional-transmission/README.md) adds historical cross-sector case reconstruction, source-linked classical-ruler and directed Vedic relationship methods, and a practical data acquisition handoff. These are retrospective qualitative comparisons, not evidence of a predictive effect.
+
+[Upstream capability recovery](research/upstream-recovery/README.md) records actual hosted Astronomy Engine, Hermetic Alpha and Brasa probes, a local retained-reference Moshier replay and a PyJHora source-rule comparison. The optional tropical snapshot script delegates to an exact reviewed Astronomy Engine module; no new calculation engine or required dependency. The private Brasa export alignment route is ready for permitted reviewed market data, but the historical study and fresh-agent evaluation are not yet complete.

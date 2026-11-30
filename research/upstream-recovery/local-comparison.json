@@ -1,0 +1,317 @@
+{
+  "engine": "2.10.03",
+  "rows": [
+    {
+      "date": "1900-01-01T00:00:00Z",
+      "body": "Sun",
+      "error_arcsec": 0.001354760297544999,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1900-01-01T00:00:00Z",
+      "body": "Moon",
+      "error_arcsec": 0.1605502225629607,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1900-01-01T00:00:00Z",
+      "body": "Mars",
+      "error_arcsec": -0.0028447215527194203,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1900-01-01T00:00:00Z",
+      "body": "Mercury",
+      "error_arcsec": 0.015126935454645718,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1900-01-01T00:00:00Z",
+      "body": "Jupiter",
+      "error_arcsec": -0.13442199826840806,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1900-01-01T00:00:00Z",
+      "body": "Venus",
+      "error_arcsec": 0.041797450671765546,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1900-01-01T00:00:00Z",
+      "body": "Saturn",
+      "error_arcsec": 0.007536864495705231,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1967-03-08T12:10:00Z",
+      "body": "Sun",
+      "error_arcsec": -0.02266683286507032,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1967-03-08T12:10:00Z",
+      "body": "Moon",
+      "error_arcsec": 0.2812050727698079,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1967-03-08T12:10:00Z",
+      "body": "Mars",
+      "error_arcsec": -0.14108428985082355,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1967-03-08T12:10:00Z",
+      "body": "Mercury",
+      "error_arcsec": -0.08885992526757036,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1967-03-08T12:10:00Z",
+      "body": "Jupiter",
+      "error_arcsec": 0.13311309625123613,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1967-03-08T12:10:00Z",
+      "body": "Venus",
+      "error_arcsec": 0.019336552327331447,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "1967-03-08T12:10:00Z",
+      "body": "Saturn",
+      "error_arcsec": -0.10347317416972146,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2000-01-01T12:00:00Z",
+      "body": "Sun",
+      "error_arcsec": 0.0045834440243197605,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2000-01-01T12:00:00Z",
+      "body": "Moon",
+      "error_arcsec": 0.08818348306931512,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2000-01-01T12:00:00Z",
+      "body": "Mars",
+      "error_arcsec": 0.03935730758257705,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2000-01-01T12:00:00Z",
+      "body": "Mercury",
+      "error_arcsec": -0.006440973425014818,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2000-01-01T12:00:00Z",
+      "body": "Jupiter",
+      "error_arcsec": -0.2042211794105242,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2000-01-01T12:00:00Z",
+      "body": "Venus",
+      "error_arcsec": 0.03667827626259168,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2000-01-01T12:00:00Z",
+      "body": "Saturn",
+      "error_arcsec": -0.08714011252095588,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2020-06-21T06:00:00Z",
+      "body": "Sun",
+      "error_arcsec": -0.028221080845014512,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2020-06-21T06:00:00Z",
+      "body": "Moon",
+      "error_arcsec": 0.1272279800105025,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2020-06-21T06:00:00Z",
+      "body": "Mars",
+      "error_arcsec": 0.060101623876107624,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2020-06-21T06:00:00Z",
+      "body": "Mercury",
+      "error_arcsec": -0.06714932533213869,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2020-06-21T06:00:00Z",
+      "body": "Jupiter",
+      "error_arcsec": 0.11380637447473418,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2020-06-21T06:00:00Z",
+      "body": "Venus",
+      "error_arcsec": -0.15462166049928783,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2020-06-21T06:00:00Z",
+      "body": "Saturn",
+      "error_arcsec": -0.02667225749064528,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2026-10-13T12:00:00Z",
+      "body": "Sun",
+      "error_arcsec": -0.027165778362814308,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2026-10-13T12:00:00Z",
+      "body": "Moon",
+      "error_arcsec": -1.2015391827731037,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2026-10-13T12:00:00Z",
+      "body": "Mars",
+      "error_arcsec": 0.0033139135211968096,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2026-10-13T12:00:00Z",
+      "body": "Mercury",
+      "error_arcsec": -0.013237199368631991,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2026-10-13T12:00:00Z",
+      "body": "Jupiter",
+      "error_arcsec": 0.15062776958529867,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2026-10-13T12:00:00Z",
+      "body": "Venus",
+      "error_arcsec": -0.1177101508233136,
+      "within_tolerance": true,
+      "same_sign": true
+    },
+    {
+      "date": "2026-10-13T12:00:00Z",
+      "body": "Saturn",
+      "error_arcsec": -0.0392925973869751,
+      "within_tolerance": true,
+      "same_sign": true
+    }
+  ],
+  "count": 35,
+  "within_tolerance": 35,
+  "same_sign": 35,
+  "max_abs_arcsec": 1.2015391827731037,
+  "reference": {
+    "repository": "chethandvg/vedic-astrology-toolkit",
+    "revision": "93dc5897e667e485a1cfb73c990cc86d481d7f61",
+    "path": "independent_astronomy_results.json",
+    "git_blob": "3e1be6febda75041d3f6b0b466374053d59177e1",
+    "input": "35 numerical reference rows transcribed from exact connector-fetched file; no fresh JPL execution"
+  },
+  "vedic_source_rule_comparison": {
+    "upstream": "naturalstupid/PyJHora@96caab20215b84046c352ee9e1d0b8f73c69c58f",
+    "const_blob": "22db7aaff8bc685c257ce601bf27a45ddfe7f323",
+    "house_blob": "81a1d9900d78e7e6f69e793ff597fded3b290c06",
+    "scope": "Seven classical body rule facts and source-inspected modular formula; independent local arithmetic, not execution of PyJHora",
+    "modular_pair_checks": 1008,
+    "historical_checks": [
+      {
+        "date": "2021-02-22",
+        "ordered_pairs": 42,
+        "contacts": [
+          [
+            "Jupiter",
+            "Mars",
+            5
+          ]
+        ],
+        "matches_retained_receipt": true
+      },
+      {
+        "date": "2024-03-08",
+        "ordered_pairs": 42,
+        "contacts": [
+          [
+            "Mars",
+            "Jupiter",
+            4
+          ],
+          [
+            "Saturn",
+            "Jupiter",
+            3
+          ]
+        ],
+        "matches_retained_receipt": true
+      },
+      {
+        "date": "2024-05-09",
+        "ordered_pairs": 42,
+        "contacts": [
+          [
+            "Saturn",
+            "Sun",
+            3
+          ],
+          [
+            "Saturn",
+            "Venus",
+            3
+          ]
+        ],
+        "matches_retained_receipt": true
+      }
+    ],
+    "source_receipt_git_blob": "ebf53749f68da83c9c5f69d0988156b1d30cdbcb"
+  }
+}
