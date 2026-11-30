@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.4.0
+# Astrofinancial Sensemaking — Research-driven skill 0.4.1
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -52,3 +52,5 @@ python tools/package_skill.py --output dist/skill.zip
 The archive includes the single skill directory and license notices, not repository research records, local environments or credentials. Native host loading, upstream invocation and financial predictive validity remain separate qualification targets.
 
 The [corporate-axis feasibility audit](research/corporate-axis-v1/README.md) and [supplementary comparative interpretation](research/corporate-anchor-inquiry/README.md) inform comparative issuer reasoning to the skill: alternative dated corporate events, date-only uncertainty, independent Western/Vedic interpretations and financial alternatives. No historical market fit or predictive advantage is claimed.
+
+The [institutional transmission inquiry](research/institutional-transmission/README.md) adds historical cross-sector case reconstruction, source-linked classical-ruler and directed Vedic relationship methods, and a practical data acquisition handoff. These are retrospective qualitative comparisons, not evidence of a predictive effect.
