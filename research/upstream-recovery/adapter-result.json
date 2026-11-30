@@ -1,0 +1,359 @@
+{
+  "research_commit": "1620a7e0a9b2b46fe211578ce2d33f361f67bfaa",
+  "workflow_run_id": 46513138969,
+  "job_id": 142181504119,
+  "adapter_blob": "c523f96c84c69cbaac7f6c3044af15e09ea75df7",
+  "reference": "Retained JPL DE440s values and retained Moshier event snapshots, not fresh JPL computation",
+  "jpl_utc_approximation": {
+    "rows": [
+      {
+        "date": "1900-01-01T00:00:00Z",
+        "body": "Sun",
+        "error_arcsec": 0.3514753295576156,
+        "same_sign": true
+      },
+      {
+        "date": "1900-01-01T00:00:00Z",
+        "body": "Moon",
+        "error_arcsec": 2.450011837618149,
+        "same_sign": true
+      },
+      {
+        "date": "1900-01-01T00:00:00Z",
+        "body": "Mars",
+        "error_arcsec": -0.20669578775596165,
+        "same_sign": true
+      },
+      {
+        "date": "1900-01-01T00:00:00Z",
+        "body": "Mercury",
+        "error_arcsec": 0.11231747528199776,
+        "same_sign": true
+      },
+      {
+        "date": "1900-01-01T00:00:00Z",
+        "body": "Jupiter",
+        "error_arcsec": 1.6015272494541932,
+        "same_sign": true
+      },
+      {
+        "date": "1900-01-01T00:00:00Z",
+        "body": "Venus",
+        "error_arcsec": -0.3452596869010449,
+        "same_sign": true
+      },
+      {
+        "date": "1900-01-01T00:00:00Z",
+        "body": "Saturn",
+        "error_arcsec": -6.498655322980085,
+        "same_sign": true
+      },
+      {
+        "date": "1967-03-08T12:10:00Z",
+        "body": "Sun",
+        "error_arcsec": 0.1350592261132988,
+        "same_sign": true
+      },
+      {
+        "date": "1967-03-08T12:10:00Z",
+        "body": "Moon",
+        "error_arcsec": 2.1250332154295393,
+        "same_sign": true
+      },
+      {
+        "date": "1967-03-08T12:10:00Z",
+        "body": "Mars",
+        "error_arcsec": 4.112599049074106,
+        "same_sign": true
+      },
+      {
+        "date": "1967-03-08T12:10:00Z",
+        "body": "Mercury",
+        "error_arcsec": -3.7611792605730443,
+        "same_sign": true
+      },
+      {
+        "date": "1967-03-08T12:10:00Z",
+        "body": "Jupiter",
+        "error_arcsec": -3.5672561280193804,
+        "same_sign": true
+      },
+      {
+        "date": "1967-03-08T12:10:00Z",
+        "body": "Venus",
+        "error_arcsec": 0.539500572574525,
+        "same_sign": true
+      },
+      {
+        "date": "1967-03-08T12:10:00Z",
+        "body": "Saturn",
+        "error_arcsec": -1.892218774014509,
+        "same_sign": true
+      },
+      {
+        "date": "2000-01-01T12:00:00Z",
+        "body": "Sun",
+        "error_arcsec": -0.6622276873940791,
+        "same_sign": true
+      },
+      {
+        "date": "2000-01-01T12:00:00Z",
+        "body": "Moon",
+        "error_arcsec": 0.3268012929197539,
+        "same_sign": true
+      },
+      {
+        "date": "2000-01-01T12:00:00Z",
+        "body": "Mars",
+        "error_arcsec": 2.1366143297882445,
+        "same_sign": true
+      },
+      {
+        "date": "2000-01-01T12:00:00Z",
+        "body": "Mercury",
+        "error_arcsec": -1.336054557918942,
+        "same_sign": true
+      },
+      {
+        "date": "2000-01-01T12:00:00Z",
+        "body": "Jupiter",
+        "error_arcsec": 4.005503335349658,
+        "same_sign": true
+      },
+      {
+        "date": "2000-01-01T12:00:00Z",
+        "body": "Venus",
+        "error_arcsec": -2.016599260059593,
+        "same_sign": true
+      },
+      {
+        "date": "2000-01-01T12:00:00Z",
+        "body": "Saturn",
+        "error_arcsec": 1.659807260261914,
+        "same_sign": true
+      },
+      {
+        "date": "2020-06-21T06:00:00Z",
+        "body": "Sun",
+        "error_arcsec": 0.07594074535290929,
+        "same_sign": true
+      },
+      {
+        "date": "2020-06-21T06:00:00Z",
+        "body": "Moon",
+        "error_arcsec": 1.217283848632178,
+        "same_sign": true
+      },
+      {
+        "date": "2020-06-21T06:00:00Z",
+        "body": "Mars",
+        "error_arcsec": -1.6608421731916678,
+        "same_sign": true
+      },
+      {
+        "date": "2020-06-21T06:00:00Z",
+        "body": "Mercury",
+        "error_arcsec": 8.792632802146727,
+        "same_sign": true
+      },
+      {
+        "date": "2020-06-21T06:00:00Z",
+        "body": "Jupiter",
+        "error_arcsec": 2.0578528926080253,
+        "same_sign": true
+      },
+      {
+        "date": "2020-06-21T06:00:00Z",
+        "body": "Venus",
+        "error_arcsec": 1.0989723722786948,
+        "same_sign": true
+      },
+      {
+        "date": "2020-06-21T06:00:00Z",
+        "body": "Saturn",
+        "error_arcsec": -1.7725819118822983,
+        "same_sign": true
+      },
+      {
+        "date": "2026-10-13T12:00:00Z",
+        "body": "Sun",
+        "error_arcsec": -1.5684091862567584,
+        "same_sign": true
+      },
+      {
+        "date": "2026-10-13T12:00:00Z",
+        "body": "Moon",
+        "error_arcsec": 2.411070643643143,
+        "same_sign": true
+      },
+      {
+        "date": "2026-10-13T12:00:00Z",
+        "body": "Mars",
+        "error_arcsec": -0.37490563122446474,
+        "same_sign": true
+      },
+      {
+        "date": "2026-10-13T12:00:00Z",
+        "body": "Mercury",
+        "error_arcsec": 0.6049129780762996,
+        "same_sign": true
+      },
+      {
+        "date": "2026-10-13T12:00:00Z",
+        "body": "Jupiter",
+        "error_arcsec": -2.1057283526715764,
+        "same_sign": true
+      },
+      {
+        "date": "2026-10-13T12:00:00Z",
+        "body": "Venus",
+        "error_arcsec": -20.623669263807187,
+        "same_sign": true
+      },
+      {
+        "date": "2026-10-13T12:00:00Z",
+        "body": "Saturn",
+        "error_arcsec": -10.40235451589524,
+        "same_sign": true
+      }
+    ],
+    "count": 35,
+    "within_60_arcsec": 35,
+    "same_sign": 35,
+    "max_abs_arcsec": 20.623669263807187
+  },
+  "historical_moshier_agreement": {
+    "rows": [
+      {
+        "date": "2021-02-22T20:30:00+00:00",
+        "body": "Sun",
+        "error_arcsec": -0.402281408082672,
+        "same_sign": true
+      },
+      {
+        "date": "2021-02-22T20:30:00+00:00",
+        "body": "Moon",
+        "error_arcsec": 1.5234516199598147,
+        "same_sign": true
+      },
+      {
+        "date": "2021-02-22T20:30:00+00:00",
+        "body": "Mercury",
+        "error_arcsec": 1.0442454919711963,
+        "same_sign": true
+      },
+      {
+        "date": "2021-02-22T20:30:00+00:00",
+        "body": "Venus",
+        "error_arcsec": -0.7072920378277558,
+        "same_sign": true
+      },
+      {
+        "date": "2021-02-22T20:30:00+00:00",
+        "body": "Mars",
+        "error_arcsec": 1.0883914584951526,
+        "same_sign": true
+      },
+      {
+        "date": "2021-02-22T20:30:00+00:00",
+        "body": "Jupiter",
+        "error_arcsec": -1.8681689829918469,
+        "same_sign": true
+      },
+      {
+        "date": "2021-02-22T20:30:00+00:00",
+        "body": "Saturn",
+        "error_arcsec": 0.5772977940296187,
+        "same_sign": true
+      },
+      {
+        "date": "2024-03-08T20:30:00+00:00",
+        "body": "Sun",
+        "error_arcsec": 0.7020196789198963,
+        "same_sign": true
+      },
+      {
+        "date": "2024-03-08T20:30:00+00:00",
+        "body": "Moon",
+        "error_arcsec": 2.6179952295251496,
+        "same_sign": true
+      },
+      {
+        "date": "2024-03-08T20:30:00+00:00",
+        "body": "Mercury",
+        "error_arcsec": 3.12161992833353,
+        "same_sign": true
+      },
+      {
+        "date": "2024-03-08T20:30:00+00:00",
+        "body": "Venus",
+        "error_arcsec": 0.5059676955170289,
+        "same_sign": true
+      },
+      {
+        "date": "2024-03-08T20:30:00+00:00",
+        "body": "Mars",
+        "error_arcsec": 0.33973182728459506,
+        "same_sign": true
+      },
+      {
+        "date": "2024-03-08T20:30:00+00:00",
+        "body": "Jupiter",
+        "error_arcsec": -4.087801427351678,
+        "same_sign": true
+      },
+      {
+        "date": "2024-03-08T20:30:00+00:00",
+        "body": "Saturn",
+        "error_arcsec": -4.796752884431044,
+        "same_sign": true
+      },
+      {
+        "date": "2024-05-09T20:30:00+00:00",
+        "body": "Sun",
+        "error_arcsec": -0.6047753094094332,
+        "same_sign": true
+      },
+      {
+        "date": "2024-05-09T20:30:00+00:00",
+        "body": "Moon",
+        "error_arcsec": 2.7945477591515555,
+        "same_sign": true
+      },
+      {
+        "date": "2024-05-09T20:30:00+00:00",
+        "body": "Mercury",
+        "error_arcsec": 2.417379133578379,
+        "same_sign": true
+      },
+      {
+        "date": "2024-05-09T20:30:00+00:00",
+        "body": "Venus",
+        "error_arcsec": 0.2992609419152359,
+        "same_sign": true
+      },
+      {
+        "date": "2024-05-09T20:30:00+00:00",
+        "body": "Mars",
+        "error_arcsec": -0.0298106053378433,
+        "same_sign": true
+      },
+      {
+        "date": "2024-05-09T20:30:00+00:00",
+        "body": "Jupiter",
+        "error_arcsec": -3.5556966573267346,
+        "same_sign": true
+      },
+      {
+        "date": "2024-05-09T20:30:00+00:00",
+        "body": "Saturn",
+        "error_arcsec": -6.30504175594524,
+        "same_sign": true
+      }
+    ],
+    "count": 21,
+    "within_60_arcsec": 21,
+    "same_sign": 21,
+    "max_abs_arcsec": 6.30504175594524
+  }
+}
