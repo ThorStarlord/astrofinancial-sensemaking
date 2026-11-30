@@ -75,15 +75,15 @@ def main():
             tables={n for (n,) in con.execute("SELECT name FROM sqlite_master WHERE type='table'")}
             report["tables"]=sorted(tables)
             if not {"ticker","price"}<=tables: raise ValueError("Documented database tables absent")
-            schemas={t:[row[1] for row in con.execute(f"PRAGMA table_info({t})")] for t in ("ticker","price")}
+            schemas={t:[row[1] for row in con.execute(f"PRAGMA table_info({t})")] for t in ("ticker","price","event","eventprice","type") if t in tables}
             report["columns"]=schemas
             print("SCHEMA "+json.dumps({"tables":report["tables"],"columns":schemas,"database_member":report["database_member"]}),flush=True)
-            # SQL identifiers are case-insensitive; do not infer renamed fields.
-            if not {"id_ticker","cd_ticker"}<={c.lower() for c in schemas["ticker"]} or not {"id_ticker","date","close","factor"}<={c.lower() for c in schemas["price"]}:
+            # The actual archive has ticker.ticker, not the documented cd_ticker.
+            if not {"id_ticker","ticker"}<={c.lower() for c in schemas["ticker"]} or not {"id_ticker","date","close","factor"}<={c.lower() for c in schemas["price"]}:
                 raise ValueError("Documented schema mismatch; see actual schema above")
             report["series"]={}
             for ticker in TICKERS:
-                ids=con.execute("SELECT id_ticker FROM ticker WHERE cd_ticker=?",(ticker,)).fetchall()
+                ids=con.execute("SELECT id_ticker FROM ticker WHERE ticker=?",(ticker,)).fetchall()
                 entry={"matching_ticker_ids":len(ids)}
                 if len(ids)==1:
                     tid=ids[0][0]
