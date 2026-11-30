@@ -1,0 +1,339 @@
+{
+  "run_id": 46516853339,
+  "job_id": 142194661061,
+  "revision": "31590bb88384dd8dcca3d1fbb3962415bf2ce05e",
+  "result": {
+    "distinct_total_return_factors": 11,
+    "duplicates": 0,
+    "entitlement_boundary_diagnostics": [
+      {
+        "known_ex_date": "2024-04-26",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      },
+      {
+        "known_ex_date": "2024-05-03",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      },
+      {
+        "known_ex_date": "2024-06-12",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      },
+      {
+        "known_ex_date": "2024-08-22",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      },
+      {
+        "known_ex_date": "2024-12-12",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      },
+      {
+        "known_ex_date": "2024-12-26",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      },
+      {
+        "known_ex_date": "2025-04-17",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      },
+      {
+        "known_ex_date": "2025-06-03",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      },
+      {
+        "known_ex_date": "2025-08-22",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      },
+      {
+        "known_ex_date": "2025-12-23",
+        "window": [
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -2
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": -1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": true,
+            "session_offset_from_ex": 0
+          },
+          {
+            "factor_change_direction": 1,
+            "flag_present": false,
+            "session_offset_from_ex": 1
+          },
+          {
+            "factor_change_direction": 0,
+            "flag_present": false,
+            "session_offset_from_ex": 2
+          }
+        ]
+      }
+    ],
+    "expected_dates": 501,
+    "extra_dates": [],
+    "factor_arithmetic_mismatch_counts": {
+      "split": 0,
+      "total_return": 0
+    },
+    "factor_movements_all_sessions": {
+      "decreases": 0,
+      "increases": 10
+    },
+    "http_status": 200,
+    "invalid_price_or_factor_rows": 0,
+    "known_cash_ex_sessions": 10,
+    "missing_expected_dates": [],
+    "missing_required_fields_rows": 0,
+    "purpose": "provider compatibility only, no financial result",
+    "quality_status_counts": {
+      "OK": 501
+    },
+    "response_sha256": "c7433ea1046e927aeae2335c612c6c8abe5ec529775ced8659c009a6b8e173b7",
+    "rows": 501,
+    "rows_with_event_flags": 10,
+    "same_response_as_first_probe": true,
+    "source": "Lummios documented anonymous integration sandbox; PETR4 only",
+    "split_factor_changes_across_known_cash_ex_sessions": 0,
+    "status": "structural_screen_passed",
+    "total_return_factor_increases_across_known_ex_sessions": 0,
+    "url": "https://developers.lummios.com.br/v1/tickers/PETR4/historico-ajustado?data_inicio=2024-01-02&data_fim=2025-12-30"
+  }
+}
