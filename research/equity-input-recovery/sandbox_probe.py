@@ -62,5 +62,23 @@ else:
     out["known_cash_ex_sessions"]=len(EX)
     out["total_return_factor_increases_across_known_ex_sessions"]=movements
     out["split_factor_changes_across_known_cash_ex_sessions"]=split_changes
+    # Outcome-blind diagnosis of the observed adjustment-boundary mismatch.
+    # Report only movement direction and flags relative to known ex-session dates.
+    prior_sha="c7433ea1046e927aeae2335c612c6c8abe5ec529775ced8659c009a6b8e173b7"
+    out["same_response_as_first_probe"]=out["response_sha256"]==prior_sha
+    factors=[float(by[d]["adj_factor_total_return"]) for d in dates]
+    out["distinct_total_return_factors"]=len(set(factors))
+    delta=[0]+[int(q>p)-int(q<p) for p,q in zip(factors,factors[1:])]
+    out["factor_movements_all_sessions"]={"increases":delta.count(1),"decreases":delta.count(-1)}
+    windows=[]
+    for d in EX:
+        i=dates.index(d)
+        flags=[]
+        for off in [-2,-1,0,1,2]:
+            k=i+off
+            row=by[dates[k]]
+            flags.append({"session_offset_from_ex":off,"factor_change_direction":delta[k],"flag_present":row.get("event_flags_json") not in (None,"",{},[])})
+        windows.append({"known_ex_date":d,"window":flags})
+    out["entitlement_boundary_diagnostics"]=windows
     out["status"]="structural_screen_passed" if not any(arithmetic.values()) else "factor_arithmetic_screen_failed"
 print("EQUITY_PROBE "+json.dumps(out,sort_keys=True))
