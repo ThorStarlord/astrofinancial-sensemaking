@@ -1,0 +1,4 @@
+# Preserve exact portable skill bytes on every checkout.
+skills/astrofinancial-sensemaking/** -text
+# Keep the frozen prospective calendar and hashed research code stable too.
+research/fixed-axis-resonance-v2/** -text
