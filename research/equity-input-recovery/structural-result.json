@@ -1,0 +1,31 @@
+{
+  "run_id": 46516700517,
+  "job_id": 142194115884,
+  "revision": "1bf4a8c0edd1bad8e701b396c30bc0fec8f31690",
+  "result": {
+    "duplicates": 0,
+    "expected_dates": 501,
+    "extra_dates": [],
+    "factor_arithmetic_mismatch_counts": {
+      "split": 0,
+      "total_return": 0
+    },
+    "http_status": 200,
+    "invalid_price_or_factor_rows": 0,
+    "known_cash_ex_sessions": 10,
+    "missing_expected_dates": [],
+    "missing_required_fields_rows": 0,
+    "purpose": "provider compatibility only, no financial result",
+    "quality_status_counts": {
+      "OK": 501
+    },
+    "response_sha256": "c7433ea1046e927aeae2335c612c6c8abe5ec529775ced8659c009a6b8e173b7",
+    "rows": 501,
+    "rows_with_event_flags": 10,
+    "source": "Lummios documented anonymous integration sandbox; PETR4 only",
+    "split_factor_changes_across_known_cash_ex_sessions": 0,
+    "status": "structural_screen_passed",
+    "total_return_factor_increases_across_known_ex_sessions": 0,
+    "url": "https://developers.lummios.com.br/v1/tickers/PETR4/historico-ajustado?data_inicio=2024-01-02&data_fim=2025-12-30"
+  }
+}
