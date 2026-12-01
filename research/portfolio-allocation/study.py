@@ -42,11 +42,11 @@ def load(kind):
     reader=csv.DictReader(io.StringIO(txt),delimiter=";");f={norm(k):k for k in reader.fieldnames}
     print("HEADER "+json.dumps({"kind":kind,"fields":reader.fieldnames}),flush=True)
     t=identify(f,["tipo titulo","tipo de titulo","titulo"]);m=identify(f,["data vencimento","vencimento do titulo","data de vencimento","vencimento","data vencimento titulo"])
-    d=identify(f,["data venda","data recompra","data resgate","data pagamento","data cupom","data base","data vencimento efetivo","data emissao","data operacao"])
+    d=identify(f,["data de liquidacao da venda"] if kind=="sales" else ["data resgate"])
     v=identify(f,["valor","valor total","valor financeiro","valor venda","valor recompra","valor resgate","valor pagamento","valor cupom","valor (r$)"])
     q=identify(f,["quantidade","quantidade titulo","quantidade titulos","quantidade de titulos","quantidade vendida","quantidade recomprada"],kind in ("sales","early"))
     u=identify(f,["pu","preco unitario","pu venda","pu recompra","pu resgate","pu (r$)"],False)
-    rows={};dates=set();types=Counter();n=selected=0;bad=Counter();key_counts=Counter();residuals=[];outside=Counter();negative=[]
+    rows={};dates=set();types=Counter();family_cash=defaultdict(Decimal);n=selected=0;bad=Counter();key_counts=Counter();residuals=[];outside=Counter();negative=[]
     for a in reader:
         n+=1;date0=dt(a[d]);dates.add(date0)
         if not START<=date0<=END:continue
@@ -61,13 +61,14 @@ def load(kind):
             delta=abs(val-pu*qty);residuals.append(float(delta));bound=abs(pu)*Decimal(".1")+abs(qty)*Decimal(".000001")+Decimal(".02")
             if delta>bound:bad["PU*Q residual over nominal truncation bound"]+=1
         if pu is not None and pu<=0:bad["nonpositive PU"]+=1
+        if date0<=STOP:family_cash[k]+=val
         key=(date0,k,mat);key_counts[key]+=1
         old=rows.setdefault(key,[Decimal(0),Decimal(0),0,0])
         old[0]+=val
         if qty is not None:old[1]+=qty;old[2]+=1
         old[3]+=1
     if not dates or not rows:raise ValueError("Empty source")
-    return rows,{"kind":kind,"metadata":meta,"csv":receipt,"encoding":enc,"fields":reader.fieldnames,"license":p["license_id"],"modified":rs[0].get("last_modified"),"source_rows":n,"source_min":str(min(dates)),"source_max":str(max(dates)),"selected_rows":selected,"unique_keys":len(rows),"duplicate_extra_rows":sum(v-1 for v in key_counts.values()),"types":dict(types),"flags":dict(bad),"negative_cash_total":sum(negative),"residual":{"n":len(residuals),"max_brl":max(residuals) if residuals else None,"median_brl":st.median(residuals) if residuals else None}}
+    return rows,{"kind":kind,"metadata":meta,"csv":receipt,"encoding":enc,"fields":reader.fieldnames,"license":p["license_id"],"modified":rs[0].get("last_modified"),"source_rows":n,"source_min":str(min(dates)),"source_max":str(max(dates)),"selected_rows":selected,"unique_keys":len(rows),"duplicate_extra_rows":sum(v-1 for v in key_counts.values()),"types":dict(types),"family_cash_through_oct2026":{k:float(v) for k,v in family_cash.items()},"flags":dict(bad),"negative_cash_total":sum(negative),"residual":{"n":len(residuals),"max_brl":max(residuals) if residuals else None,"median_brl":st.median(residuals) if residuals else None}}
 def make_daily(rows):
     daily={};issues={}
     for (d,k,m),(v,q,n,c) in rows.items():

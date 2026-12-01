@@ -1,0 +1,3 @@
+# Source-schema qualification amendment
+
+Initial run [46771583510](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46771583510), job 143086199633, failed closed at the sales header: actual sales date is **Data de Liquidacao da Venda** (settlement), not generic Data Venda from dictionary. Recompras, vencimentos and coupons actual date is Data Resgate. Early repurchases have quantity and reported value but no unit price column; effective aggregate price remains V/Q, no imputed reported PU. Exact acquired headers determine explicit parser mappings; no outcomes emitted before failure. Retain source-type cash sums through planned cutoff as specified. No change to windows, selections or primary estimands.
