@@ -1,0 +1,143 @@
+{
+  "run": 46725311044,
+  "job": 142921509272,
+  "revision": "e6acbbd14a6f85ef9fe260900ecfa2bb552a7fe2",
+  "analysis": {
+    "method": "Swiss Ephemeris 2.10.03 Moshier apparent geocentric; Lahiri; reference only",
+    "rows": [
+      {
+        "fixed_moon": false,
+        "hard_6deg": false,
+        "mercury_saturn_angle": 44.32107237305752,
+        "number": 276,
+        "reference": "2026-01-28T21:30:00Z",
+        "saturn_to_mercury": false,
+        "saturn_to_moon": true,
+        "vedic": {
+          "mercury": 289.79557866881964,
+          "moon": 50.588612267645004,
+          "saturn": 334.1166510418771
+        },
+        "western": {
+          "mercury": 314.01883870755285,
+          "moon": 74.81187230637822,
+          "saturn": 358.33991108061036
+        }
+      },
+      {
+        "fixed_moon": false,
+        "hard_6deg": false,
+        "mercury_saturn_angle": 25.23659856825907,
+        "number": 277,
+        "reference": "2026-03-18T21:30:00Z",
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "vedic": {
+          "mercury": 314.45156920674265,
+          "moon": 331.96591209349486,
+          "saturn": 339.6881677750017
+        },
+        "western": {
+          "mercury": 338.6766109611809,
+          "moon": 356.19095384793314,
+          "saturn": 3.91320952944003
+        }
+      },
+      {
+        "fixed_moon": false,
+        "hard_6deg": false,
+        "mercury_saturn_angle": 14.90837486740159,
+        "number": 278,
+        "reference": "2026-04-29T21:30:00Z",
+        "saturn_to_mercury": false,
+        "saturn_to_moon": true,
+        "vedic": {
+          "mercury": 359.70341130738524,
+          "moon": 174.7377755981987,
+          "saturn": 344.7950364399836
+        },
+        "western": {
+          "mercury": 23.92982967801747,
+          "moon": 198.96419396883093,
+          "saturn": 9.021454810615866
+        }
+      },
+      {
+        "fixed_moon": true,
+        "hard_6deg": false,
+        "mercury_saturn_angle": 97.59422919369865,
+        "number": 279,
+        "reference": "2026-06-17T21:30:00Z",
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "vedic": {
+          "mercury": 86.85837817374819,
+          "moon": 101.51356385216678,
+          "saturn": 349.2641489800495
+        },
+        "western": {
+          "mercury": 111.08727150350497,
+          "moon": 125.74245718192357,
+          "saturn": 13.49304230980629
+        }
+      },
+      {
+        "fixed_moon": true,
+        "hard_6deg": false,
+        "mercury_saturn_angle": 99.93763745842739,
+        "number": 280,
+        "reference": "2026-08-05T21:30:00Z",
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "vedic": {
+          "mercury": 90.37010635282124,
+          "moon": 16.619924023927663,
+          "saturn": 350.4324688943939
+        },
+        "western": {
+          "mercury": 114.60123983357084,
+          "moon": 40.85105750467726,
+          "saturn": 14.663602375143464
+        }
+      },
+      {
+        "fixed_moon": false,
+        "hard_6deg": true,
+        "mercury_saturn_angle": 177.50821887668513,
+        "number": 281,
+        "reference": "2026-09-16T21:30:00Z",
+        "saturn_to_mercury": true,
+        "saturn_to_moon": false,
+        "vedic": {
+          "mercury": 165.9245683760302,
+          "moon": 218.19549068785707,
+          "saturn": 348.4163494993451
+        },
+        "western": {
+          "mercury": 190.15721284185966,
+          "moon": 242.4281351536865,
+          "saturn": 12.648993965174522
+        }
+      },
+      {
+        "fixed_moon": false,
+        "hard_6deg": false,
+        "mercury_saturn_angle": 147.2545030773117,
+        "number": 282,
+        "reference": "2026-11-04T21:30:00Z",
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "vedic": {
+          "mercury": 197.56090764497424,
+          "moon": 146.38852033341092,
+          "saturn": 344.815410722286
+        },
+        "western": {
+          "mercury": 221.79525466823137,
+          "moon": 170.622867356668,
+          "saturn": 9.049757745543108
+        }
+      }
+    ]
+  }
+}

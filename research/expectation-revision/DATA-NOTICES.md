@@ -1,0 +1,3 @@
+# Data notices
+
+Selected BCB Focus records and derived database: Banco Central do Brasil, [Expectativas de Mercado](https://dadosabertos.bcb.gov.br/dataset/expectativas-mercado), ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/); SGS 1 and 432 attributed in receipt. Ipeadata index used for attributed derived event aggregates only; no raw index levels redistributed. Source docs cited by link; no document bodies reproduced. Research-only calendar/ephemeris dependencies installed separately, no third-party binary/kernels redistributed. No individual institution data, no proprietary DI quotes or inferred private beliefs. Authored code/text under repository license; no additional rights over source content.

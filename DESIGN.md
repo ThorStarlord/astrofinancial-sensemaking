@@ -71,3 +71,7 @@ Use matched case comparisons and time-qualified accounting/financial evidence be
 ## Event-conditioned comparative transmission (v0.5.12)
 
 Extend ordinary event reconstruction with decision/anticipation/disclosure/delivery/version/effective/outcome clocks, paired window eligibility, independent sector screens and explicit post-coverage sensitivity. Preserve missing support, actual announcement-minute and original-vintage gaps. Keep descriptive price change distinct from total return and rate change distinct from surprise. Reference geometry and symbolic candidates remain separate from observed financial outcomes and human-mechanism validation. Research-only runners and source receipts outside required portable runtime.
+
+## Expectation and belief revision (v0.5.13)
+
+Represent expectation population/base, fixed target and reference/availability clock, decision discrepancy, conditional communicated path, subsequent revision/persistence, eventual error and separate market response. Distinguish rate change, historical survey discrepancy, risk-neutral market repricing, policy vs informational shock and individually measured belief/action. Preserve missing bases, conditional guidance, noncausal sample comparisons and future outcome gates; independently calculate reference geometry. Research-only acquisition and replay, no required runtime addition.
