@@ -59,3 +59,7 @@ Separate externally available information, assignment/exposure, attention, prior
 ## Judgment, agency and material action (v0.5.9)
 
 Distinguish target-specific probability, intended action, perceived opportunity, actual material constraints, authorized decision, implementation and financial transmission. Use source-qualified same-subject horizon-matched observations and calibration diagnostics; treat budget and income variability strata as descriptive context, not causal estimates. Conventional field experiments and the matched public survey motivate the method without validating celestial hypotheses. Preserve evidence ceilings, privacy, attribution, prior frozen records and research-only dependencies.
+
+## Material reproduction and issuer transmission (v0.5.10)
+
+The research-specific public-data acquisition and offline replay remain under research/material-transmission, not the required runtime. The portable method qualifies resource stocks, economic flows, price/volume/mix, accounting identity and reporting vintages, sector-to-issuer exposure and security-return translation. Observed association is not a verified causal chain or celestial timing effect. Preserve the qualified shorter bank panel, Brent source fallback, vintage discrepancies, nominal-income context and all prior null results. The next evaluation needs permissioned adjusted security observations and separate publication clocks; do not re-use the spent panel for astrological validation.
