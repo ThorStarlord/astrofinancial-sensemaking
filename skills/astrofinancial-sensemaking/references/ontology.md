@@ -43,3 +43,16 @@ Relations: acts_within, constrained_by, aggregated_from, measured_by, hypothesiz
 | Survey-median discrepancy | Actual outcome minus prior same-horizon survey median; distinct from traded surprise |
 
 Relations: authorized_by, advises, votes_for, aggregated_under, decides, announces, implemented_on, represented_in_series_on, anticipates, updates_same_target. Maintain distinct clocks and measurement levels. See [agency and institutional mediation](agency-institutional-mediation.md).
+
+## Collective subjectivity extension
+
+| Entity | Required meaning |
+|---|---|
+| Experienced material constraint | Respondent's report of concrete difficulty; distinguish from externally measured resources or prices |
+| Subjective appraisal | Perception, reported affect, concern or interpretation; measure and reference window must be explicit |
+| Coping intention/action report | Item wording, time window, eligibility, intention versus reported past action |
+| Social interaction | Observed or assigned communication/support relation, direction, timing and population |
+| Collective distribution | Defined population, statistic, survey weight, missingness, reference period; not a collective mind |
+| Reflexive feedback hypothesis | Temporally ordered reciprocal links between measured experience, action, conditions and subsequent experience, with alternative causes and identification limits |
+
+Relations: experiences_constraint, appraises, reports_affect, intends, reports_action, communicates_with, receives_support, contributes_to_distribution, hypothesized_to_feed_back. Do not infer interpersonal propagation from independent cross-sections or causation from co-movement. See [collective subjectivity](collective-subjectivity.md).

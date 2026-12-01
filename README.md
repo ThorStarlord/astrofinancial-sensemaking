@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.4
+# Astrofinancial Sensemaking — Research-driven skill 0.5.5
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -90,3 +90,7 @@ The [executed cohort/FX inquiry](research/human-mediated-transmission/README.md)
 ## Subjectivity, agency and institutional mediation (v0.5.4)
 
 The [executed institutional inquiry](research/agency-institutional-mediation/README.md) reconciles all 56 Copom meetings in 2019–2025 with official daily policy targets and 9,113 meeting-specific Focus forecast records. Forty-eight decisions match the preceding survey median; eight differ. The same next-meeting forecast horizon is followed across the event, with explicit decision/effective/reference-time distinctions. Two documented 5–4 votes illustrate why institutional action does not measure individual subjectivity. Independent Western and Lahiri event-reference calculations remain symbolic, not explanations of votes or market outcomes. The [portable agency method](skills/astrofinancial-sensemaking/references/agency-institutional-mediation.md) adds authority, deliberation, material conditions, expectation updating and issuer transmission to the prior human-mediated approach. No fit, participant profiling or causal claim.
+
+## Collective subjectivity and intersubjectivity (v0.5.5)
+
+The [executed subjectivity inquiry](research/collective-subjectivity/README.md) uses 147,825 public-use records across two US Household Pulse Survey collections, including 114,367 valid joint responses and all 80 replicate weights per collection. It differentiates experienced expense difficulty, reported price stress, future concern, coping actions or intentions, and actual reported family/friend borrowing. A separate 28-quarter BCB inquiry retains realized inflation, forward expectations and policy observations, with an identical repeated calculation. These descriptive observations motivate the [portable collective-subjectivity method](skills/astrofinancial-sensemaking/references/collective-subjectivity.md), not causal feedback, emotional contagion, astrological influence or transfer of US household results to Brazilian securities. No row-level data, participant profiles, new astrology fit or required runtime.
