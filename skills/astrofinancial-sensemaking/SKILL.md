@@ -28,6 +28,8 @@ For ownership, policy, earnings or cross-sector shocks, use [institutional trans
 
 For integrated company, commodity or global prospective questions, use [integrated prospective research](references/integrated-prospective.md): trace independent economic mechanisms, keep the sky/session/financial-event clocks separate, select interpretable calculated relationships and record conditional observations for later reconciliation.
 
+For regime-conditioned, multi-horizon or contextual hypotheses, read [contextual hypothesis construction](references/contextual-hypotheses.md): define rival outcomes, distinguish same-edge fast/slow activation from unrelated overlaps, and check exposure support and independent economic episodes before fitting.
+
 Use bundled source-linked methods or an actually available and permitted upstream skill/tool. Consult the [upstream catalog](references/upstream-catalog.md) and [composition protocol](references/composition.md) when delegation is useful. Retrieve and apply specific upstream methods rather than merely citing a registry. Do not treat a link as a callable skill, or run arbitrary external code or send user data without permission. Use scoped handoffs and fallback when needed. The optional `scripts/compose.py` planner/validator is for demonstrated repeatable handoff needs, not a prerequisite for research or proof of execution.
 
 ## 3. Synthesize and investigate

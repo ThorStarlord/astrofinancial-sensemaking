@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.0
+# Astrofinancial Sensemaking — Research-driven skill 0.5.1
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -73,3 +73,8 @@ The [Corporate Natal Harmonics and Transit Resonance atlas](research/corporate-n
 The [Petrobras, gold and global-equity inquiry](research/integrated-realization/README.md) applies dated financial sources, separate Western and Lahiri methods, calculated 90-day sky observations and natal-anchor sensitivity. The [prospective observation record](research/integrated-realization/prospective-observations.md) is a descriptive forward follow-up, not a confirmatory test. The new [integrated prospective reference](skills/astrofinancial-sensemaking/references/integrated-prospective.md) distinguishes astronomical, market-session and economic-event clocks, repeated passes from independent trials, and conditional financial mechanisms. No equity panel or predictive fit was substituted. The empirical-only small-model comparison completed; its [observed review](research/beneficiary-comparison-v1/REVIEW.md) retains both outputs and limitations rather than claiming skill advantage.
 
 The [comparative resonance extension](research/comparative-resonance/README.md) qualifies a wider CVM-derived candidate inventory, retains 454 newly calculated event-date charts, and executes institutional/sector synastry and 2016–2025 multi-planet reference-time geometry. Use the [ticker index](research/comparative-resonance/ticker-index.md) and `python research/comparative-resonance/lookup.py TICKER` for candidate-chart lookup. This is not a verified all-B3 active roster, and the longitudinal results contain no price outcomes.
+
+
+## Contextual hypothesis construction (v0.5.1)
+
+The [executed contextual inquiry](research/contextual-hypotheses/RESULTS.md) reuses the 2,483-date comparative geometry and four actual official BCB policy/FX requests. Banking Moon-exclusive exposure remains distinguishable across policy contexts; oil FX extremes and same-edge fast/slow overlays expose important support limitations. The [portable contextual method](skills/astrofinancial-sensemaking/references/contextual-hypotheses.md) constructs rival outcomes, separates economic mechanisms and context, and counts regime episodes before market fitting. No equity return model, new financial validation or predictive result; original protocols unchanged.
