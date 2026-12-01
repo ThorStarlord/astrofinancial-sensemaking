@@ -1,0 +1,12 @@
+{
+  "source": "geometry-result.json",
+  "snapshots": 22,
+  "rechecks": 110,
+  "method": "independent JS reclassification and angle recomputation from retained longitudes, not independent ephemeris",
+  "copom_exposure_counts": {
+    "fixed_moon": 4,
+    "mercury_saturn_hard_6deg": 1,
+    "saturn_to_mercury": 4,
+    "saturn_to_moon": 3
+  }
+}

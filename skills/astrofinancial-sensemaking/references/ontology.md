@@ -125,3 +125,16 @@ Relations: constrains_opportunity, aggregates_to, exposes_sector_to, recorded_in
 | Prospective exposure support | Distinct traditions, calculated flags, fixed observation clock, calendar status, exclusive/joint cells, runs and regime concentration; no outcome evidence |
 
 Relations: compares_with, shares_sector_exposure, differs_in_control, screened_for_known_actions, received_as_version, sensitive_to_vintage, explains_contemporaneously, requires_prior_availability, has_exclusive_support. Do not identify ownership effects, human mediation or forecasting skill from these comparisons. See [comparative sector-conditioned research](sector-conditioned.md).
+
+## Event-conditioned extension
+
+| Entity | Required meaning |
+|---|---|
+| Decision episode | Identified authority, decision, documented anticipation, announced content, approval/release/effective clocks and ordinary alternatives |
+| Disclosure witness | Exact original or revised document/version, issuer, scheduled release, source delivery date, verified public timestamp if available, information content |
+| Surprise candidate | Same-target actual-minus-prior expectation, pre-event availability, calculation base and guidance distinction; rate change is not surprise |
+| Event-window eligibility | Fixed before/after horizon, session identity, corporate-action screen, explicit missing endpoints and matched support |
+| Disclosure collision | Related or competing document/event within declared window; date-only cannot imply sequence or causal contribution |
+| Reference geometry | Exact calculated reference instant/interval, distinct from actual release time, separate traditions, exposure counts and uncertainty |
+
+Relations: anticipates, approves, announces, delivered_as_version, becomes_effective, precedes, overlaps, eligible_for_comparison, excluded_for_contamination. A market response is not an identified human-mediated or ownership mechanism; a regulatory lower time bound is not actual release. See [event-conditioned comparative transmission](event-conditioned.md).
