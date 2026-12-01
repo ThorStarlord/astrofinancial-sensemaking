@@ -6,7 +6,7 @@ def read(z,name,columns):
         labels=reader.variable_labels()
         values=reader.value_labels()
         df=reader.read()
-    rec.update(rows=len(df),columns=columns,labels={k:labels.get(k,"") for k in columns},treatment_labels=values.get("Tr",{}))
+    rec.update(rows=len(df),columns=columns,labels={k:labels.get(k,"") for k in columns},treatment_labels={int(k):str(v) for k,v in values.get("Tr",{}).items()})
     return df,rec
 def narrative_followup(z):
     code,src=source(z,"analysis/table4.do")
