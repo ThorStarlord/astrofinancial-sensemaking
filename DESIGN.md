@@ -67,3 +67,7 @@ The research-specific public-data acquisition and offline replay remain under re
 ## Comparative sector-conditioned research (v0.5.11)
 
 Use matched case comparisons and time-qualified accounting/financial evidence before testing any shared-sky or institutional hypothesis. Distinguish sector/issuer/ownership contrasts, event-screened raw price and total returns, contemporaneous explanatory regressions and ex ante forecasts, exact filing version and information availability. Retain qualified historical price aggregate, official accounting and outcome-blind geometry separately. Preserve sparse overlap, null results and original frozen windows; do not fit astrology on the spent panel. Research-only scripts and dependencies remain outside the portable runtime.
+
+## Event-conditioned comparative transmission (v0.5.12)
+
+Extend ordinary event reconstruction with decision/anticipation/disclosure/delivery/version/effective/outcome clocks, paired window eligibility, independent sector screens and explicit post-coverage sensitivity. Preserve missing support, actual announcement-minute and original-vintage gaps. Keep descriptive price change distinct from total return and rate change distinct from surprise. Reference geometry and symbolic candidates remain separate from observed financial outcomes and human-mechanism validation. Research-only runners and source receipts outside required portable runtime.

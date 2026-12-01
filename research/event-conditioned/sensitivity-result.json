@@ -1,0 +1,1485 @@
+{
+  "run": 46722254845,
+  "job": 142910536462,
+  "revision": "ab4ecd0930bde5a8a13cf7cd438c98e6c64b1750",
+  "analysis": {
+    "archive": {
+      "bytes": 262721009,
+      "sha256": "d9472a983a5f6193e6e32687f3910a5e5f5ce38e298df88c299bfb370fc56924"
+    },
+    "calendar_version": "4.13.1",
+    "columns": {
+      "event": [
+        "id_event",
+        "description",
+        "ds_bovespa"
+      ],
+      "eventprice": [
+        "id_ticker",
+        "date",
+        "id_event",
+        "factor",
+        "applied"
+      ],
+      "price": [
+        "id_ticker",
+        "date",
+        "open",
+        "high",
+        "low",
+        "average",
+        "close",
+        "buy_offer",
+        "business",
+        "sell_offer",
+        "amount_stock",
+        "volume",
+        "factor"
+      ],
+      "ticker": [
+        "id_ticker",
+        "id_company",
+        "ticker",
+        "id_type",
+        "codisi",
+        "call",
+        "put",
+        "id_ticker_assist"
+      ],
+      "type": [
+        "id_type",
+        "ds_type"
+      ]
+    },
+    "coverage": {
+      "index_extra_in_range": [
+        "2022-02-05",
+        "2022-02-06",
+        "2022-02-12",
+        "2022-02-13",
+        "2022-02-19",
+        "2022-02-20",
+        "2022-02-26",
+        "2022-02-27",
+        "2022-02-28"
+      ],
+      "index_receipt": {
+        "metadata": {
+          "bytes": 895,
+          "sha256": "abfbe6c6d3cf1c2e8baeab86414ed47fbd85ca85f3a4d5aada6d064135a534b6",
+          "url": "https://www.ipeadata.gov.br/api/odata4/Metadados('GM366_IBVSP366')"
+        },
+        "name": "Índice de ações - Ibovespa - fechamento",
+        "observations": {
+          "bytes": 1414903,
+          "sha256": "006ad7a82eca7b9ebe474d2b127318f22b9dcf07423ee29e5629dd95467123f8",
+          "url": "https://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='GM366_IBVSP366')?%24filter=VALDATA+ge+2022-01-01T00%3A00%3A00-03%3A00+and+VALDATA+lt+2024-01-01T00%3A00%3A00-03%3A00"
+        },
+        "outside_requested_range_count": 7844,
+        "series": "GM366_IBVSP366",
+        "source": "Bolsa de Valores, Mercadorias e Futuros (BM&FBovespa)"
+      },
+      "joint_returns": 283,
+      "returns": {
+        "bank": 295,
+        "index": 497,
+        "oil": 453
+      },
+      "sessions": 498
+    },
+    "database_member": {
+      "basename": "Database_define.db",
+      "uncompressed_bytes": 1091792896
+    },
+    "events": [
+      {
+        "date": "2022-02-02",
+        "direction": "hike",
+        "id": "copom-244",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2022-02-03"
+              ],
+              "missing_before": [
+                "2022-01-28",
+                "2022-01-31",
+                "2022-02-01",
+                "2022-02-02"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2022-02-03"
+              ],
+              "missing_before": [
+                "2022-02-02"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2022-03-16",
+        "direction": "hike",
+        "id": "copom-245",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2022-03-17"
+              ],
+              "missing_before": [
+                "2022-03-11",
+                "2022-03-14",
+                "2022-03-15",
+                "2022-03-16"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2022-03-17"
+              ],
+              "missing_before": [
+                "2022-03-16"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2022-05-04",
+        "direction": "hike",
+        "id": "copom-246",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": "negative",
+              "before_sign": null,
+              "missing_after": [],
+              "missing_before": [
+                "2022-04-28",
+                "2022-04-29",
+                "2022-05-02",
+                "2022-05-03"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2022-06-15",
+        "direction": "hike",
+        "id": "copom-247",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2022-06-17"
+              ],
+              "missing_before": [
+                "2022-06-10",
+                "2022-06-13",
+                "2022-06-14",
+                "2022-06-15"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2022-06-17"
+              ],
+              "missing_before": [
+                "2022-06-15"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2022-08-03",
+        "direction": "hike",
+        "id": "copom-248",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": "negative",
+              "before_sign": null,
+              "missing_after": [],
+              "missing_before": [
+                "2022-07-28",
+                "2022-07-29",
+                "2022-08-01",
+                "2022-08-02"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": null,
+              "before_sign": "positive",
+              "missing_after": [
+                "2022-08-10"
+              ],
+              "missing_before": [],
+              "paired": false
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2022-09-21",
+        "direction": "hold",
+        "id": "copom-249",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": "negative",
+              "before_sign": null,
+              "missing_after": [],
+              "missing_before": [
+                "2022-09-15"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2022-10-26",
+        "direction": "hold",
+        "id": "copom-250",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": "negative",
+              "missing_after": [
+                "2022-10-28",
+                "2022-10-31",
+                "2022-11-01",
+                "2022-11-03"
+              ],
+              "missing_before": [],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2022-12-07",
+        "direction": "hold",
+        "id": "copom-251",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2022-12-08",
+                "2022-12-09",
+                "2022-12-12",
+                "2022-12-13",
+                "2022-12-14"
+              ],
+              "missing_before": [
+                "2022-12-01",
+                "2022-12-02",
+                "2022-12-05",
+                "2022-12-07"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2022-12-08"
+              ],
+              "missing_before": [
+                "2022-12-07"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-02-01",
+        "direction": "hold",
+        "id": "copom-252",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-02-02",
+                "2023-02-03"
+              ],
+              "missing_before": [
+                "2023-01-30",
+                "2023-01-31",
+                "2023-02-01"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-02-02"
+              ],
+              "missing_before": [
+                "2023-02-01"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-03-22",
+        "direction": "hold",
+        "id": "copom-253",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-03-23",
+                "2023-03-24",
+                "2023-03-27"
+              ],
+              "missing_before": [
+                "2023-03-16",
+                "2023-03-22"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-03-23"
+              ],
+              "missing_before": [
+                "2023-03-22"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-05-03",
+        "direction": "hold",
+        "id": "copom-254",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-05-04"
+              ],
+              "missing_before": [
+                "2023-04-27",
+                "2023-04-28",
+                "2023-05-02",
+                "2023-05-03"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": null,
+              "missing_after": [],
+              "missing_before": [
+                "2023-04-26",
+                "2023-04-27",
+                "2023-04-28",
+                "2023-05-02",
+                "2023-05-03"
+              ],
+              "paired": false
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-05-04"
+              ],
+              "missing_before": [
+                "2023-05-03"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": null,
+              "missing_after": [],
+              "missing_before": [
+                "2023-05-03"
+              ],
+              "paired": false
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-06-21",
+        "direction": "hold",
+        "id": "copom-255",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-06-22"
+              ],
+              "missing_before": [
+                "2023-06-15",
+                "2023-06-16",
+                "2023-06-19",
+                "2023-06-20",
+                "2023-06-21"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": null,
+              "missing_after": [],
+              "missing_before": [
+                "2023-06-15"
+              ],
+              "paired": false
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-06-22"
+              ],
+              "missing_before": [
+                "2023-06-21"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-08-02",
+        "direction": "cut",
+        "id": "copom-256",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-08-03"
+              ],
+              "missing_before": [
+                "2023-07-28",
+                "2023-07-31",
+                "2023-08-01",
+                "2023-08-02"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-08-03"
+              ],
+              "missing_before": [
+                "2023-08-02"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-09-20",
+        "direction": "cut",
+        "id": "copom-257",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-09-21"
+              ],
+              "missing_before": [
+                "2023-09-14",
+                "2023-09-15",
+                "2023-09-18",
+                "2023-09-19",
+                "2023-09-20"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-09-21"
+              ],
+              "missing_before": [
+                "2023-09-20"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-11-01",
+        "direction": "cut",
+        "id": "copom-258",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-11-03"
+              ],
+              "missing_before": [
+                "2023-10-30",
+                "2023-10-31",
+                "2023-11-01"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-11-03"
+              ],
+              "missing_before": [
+                "2023-11-01"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-12-13",
+        "direction": "cut",
+        "id": "copom-259",
+        "kind": "copom",
+        "windows": {
+          "five": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-12-14"
+              ],
+              "missing_before": [
+                "2023-12-07",
+                "2023-12-08",
+                "2023-12-11",
+                "2023-12-12",
+                "2023-12-13"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-12-14",
+                "2023-12-15"
+              ],
+              "missing_before": [
+                "2023-12-12",
+                "2023-12-13"
+              ],
+              "paired": false
+            }
+          },
+          "one": {
+            "bank": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-12-14"
+              ],
+              "missing_before": [
+                "2023-12-13"
+              ],
+              "paired": false
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": null,
+              "before_sign": null,
+              "missing_after": [
+                "2023-12-14"
+              ],
+              "missing_before": [
+                "2023-12-13"
+              ],
+              "paired": false
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-05-16",
+        "direction": "hold",
+        "id": "petr-policy-may",
+        "kind": "petroleum",
+        "windows": {
+          "one": {
+            "bank": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "index": {
+              "after_sign": "positive",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "negative",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      },
+      {
+        "date": "2023-08-15",
+        "direction": "hold",
+        "id": "petr-prices-aug",
+        "kind": "petroleum",
+        "windows": {
+          "one": {
+            "bank": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "index": {
+              "after_sign": "negative",
+              "before_sign": "negative",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            },
+            "oil": {
+              "after_sign": "positive",
+              "before_sign": "positive",
+              "missing_after": [],
+              "missing_before": [],
+              "paired": true
+            }
+          }
+        }
+      }
+    ],
+    "license": "CC BY-NC 4.0, noncommercial research only",
+    "limits": [
+      "Supplemental pair-specific coverage; cross-sector summaries are different samples",
+      "No causal effect, total returns, surprise estimate, predictive or astrological model",
+      "Index comparison excludes no constituent-specific event windows; index methodology and concurrent events remain rivals"
+    ],
+    "period": [
+      "2022-01-03",
+      "2023-12-28"
+    ],
+    "series": {
+      "BBAS3": {
+        "event_dates": 16,
+        "excluded_sessions": 63,
+        "factor_changes": 15,
+        "rows": 498
+      },
+      "ITUB4": {
+        "event_dates": 32,
+        "excluded_sessions": 111,
+        "factor_changes": 17,
+        "rows": 498
+      },
+      "PETR4": {
+        "event_dates": 8,
+        "excluded_sessions": 32,
+        "factor_changes": 8,
+        "rows": 498
+      },
+      "PRIO3": {
+        "event_dates": 1,
+        "excluded_sessions": 3,
+        "factor_changes": 0,
+        "rows": 498
+      }
+    },
+    "source": "https://github.com/Ginfofinance/BovDbV3repository",
+    "summary": {
+      "copom:all:five": {
+        "bank": {
+          "n": 0,
+          "status": "insufficient paired events for aggregate magnitudes"
+        },
+        "index": {
+          "after_abs_greater": 12,
+          "mean_absolute_after": 0.03422374427641611,
+          "mean_absolute_before": 0.020006131821364292,
+          "mean_signed_after": -0.0006860502470885826,
+          "mean_signed_before": -0.006778563862008503,
+          "n": 16,
+          "same_sign": 9
+        },
+        "oil": {
+          "after_abs_greater": 9,
+          "mean_absolute_after": 0.0920690324521427,
+          "mean_absolute_before": 0.02903499983711355,
+          "mean_signed_after": -0.03903952819578813,
+          "mean_signed_before": 0.0025033447763580952,
+          "n": 12,
+          "same_sign": 7
+        }
+      },
+      "copom:all:one": {
+        "bank": {
+          "after_abs_greater": 1,
+          "mean_absolute_after": 0.003941188388883505,
+          "mean_absolute_before": 0.012010231505120345,
+          "mean_signed_after": -0.003941188388883505,
+          "mean_signed_before": 0.004672982017282477,
+          "n": 4,
+          "same_sign": 2
+        },
+        "index": {
+          "after_abs_greater": 12,
+          "mean_absolute_after": 0.017280832429308442,
+          "mean_absolute_before": 0.009824443635283888,
+          "mean_signed_after": -0.003026742203852933,
+          "mean_signed_before": 0.0029525141957138104,
+          "n": 16,
+          "same_sign": 9
+        },
+        "oil": {
+          "after_abs_greater": 10,
+          "mean_absolute_after": 0.025524352849756272,
+          "mean_absolute_before": 0.012313315270920614,
+          "mean_signed_after": -0.004369838532491291,
+          "mean_signed_before": 0.003938995754179534,
+          "n": 14,
+          "same_sign": 7
+        }
+      },
+      "copom:cut:five": {
+        "bank": {
+          "n": 0,
+          "status": "insufficient paired events for aggregate magnitudes"
+        },
+        "index": {
+          "after_abs_greater": 3,
+          "mean_absolute_after": 0.025523784999684183,
+          "mean_absolute_before": 0.016998528712442847,
+          "mean_signed_after": -0.0034633440704622495,
+          "mean_signed_before": 0.010010464147856094,
+          "n": 4,
+          "same_sign": 3
+        },
+        "oil": {
+          "after_abs_greater": 2,
+          "mean_absolute_after": 0.04802842062520425,
+          "mean_absolute_before": 0.01845995209232944,
+          "mean_signed_after": 0.005501300464994893,
+          "mean_signed_before": -0.0005184852188399817,
+          "n": 3,
+          "same_sign": 2
+        }
+      },
+      "copom:cut:one": {
+        "bank": {
+          "n": 0,
+          "status": "insufficient paired events for aggregate magnitudes"
+        },
+        "index": {
+          "after_abs_greater": 2,
+          "mean_absolute_after": 0.015301453321964758,
+          "mean_absolute_before": 0.012764713780287153,
+          "mean_signed_after": 0.003311876938709717,
+          "mean_signed_before": 0.011157984793745801,
+          "n": 4,
+          "same_sign": 3
+        },
+        "oil": {
+          "after_abs_greater": 3,
+          "mean_absolute_after": 0.023327799200464128,
+          "mean_absolute_before": 0.00509303673011808,
+          "mean_signed_after": 0.004227806833263995,
+          "mean_signed_before": 0.00509303673011808,
+          "n": 3,
+          "same_sign": 2
+        }
+      },
+      "copom:hike:five": {
+        "bank": {
+          "n": 0,
+          "status": "insufficient paired events for aggregate magnitudes"
+        },
+        "index": {
+          "after_abs_greater": 3,
+          "mean_absolute_after": 0.04055671487722269,
+          "mean_absolute_before": 0.02294567848518364,
+          "mean_signed_after": 0.006884561737334713,
+          "mean_signed_before": -0.011732249116501075,
+          "n": 5,
+          "same_sign": 4
+        },
+        "oil": {
+          "after_abs_greater": 4,
+          "mean_absolute_after": 0.10976567285079543,
+          "mean_absolute_before": 0.032990184229277776,
+          "mean_signed_after": 0.006428800502524069,
+          "mean_signed_before": 0.024136722753715652,
+          "n": 4,
+          "same_sign": 2
+        }
+      },
+      "copom:hike:one": {
+        "bank": {
+          "after_abs_greater": 1,
+          "mean_absolute_after": 0.004099328483163659,
+          "mean_absolute_before": 0.015103976814995682,
+          "mean_signed_after": -0.004099328483163659,
+          "mean_signed_before": 0.014852516270168524,
+          "n": 2,
+          "same_sign": 1
+        },
+        "index": {
+          "after_abs_greater": 3,
+          "mean_absolute_after": 0.019953050094020718,
+          "mean_absolute_before": 0.011294784744335179,
+          "mean_signed_after": -0.004866621994666738,
+          "mean_signed_before": 0.007793777076608299,
+          "n": 5,
+          "same_sign": 3
+        },
+        "oil": {
+          "after_abs_greater": 4,
+          "mean_absolute_after": 0.03800831975301778,
+          "mean_absolute_before": 0.009889745097025067,
+          "mean_signed_after": -0.004658401341464211,
+          "mean_signed_before": 0.003085656920348292,
+          "n": 5,
+          "same_sign": 1
+        }
+      },
+      "copom:hold:five": {
+        "bank": {
+          "n": 0,
+          "status": "insufficient paired events for aggregate magnitudes"
+        },
+        "index": {
+          "after_abs_greater": 6,
+          "mean_absolute_after": 0.03467159914825823,
+          "mean_absolute_before": 0.019625085980877015,
+          "mean_signed_after": -0.004506605194034555,
+          "mean_signed_before": -0.012833947543007866,
+          "n": 7,
+          "same_sign": 2
+        },
+        "oil": {
+          "after_abs_greater": 3,
+          "mean_absolute_after": 0.10433608722938358,
+          "mean_absolute_before": 0.03221588097025263,
+          "mean_signed_after": -0.10213868835090771,
+          "mean_signed_before": -0.012990259608409105,
+          "n": 5,
+          "same_sign": 3
+        }
+      },
+      "copom:hold:one": {
+        "bank": {
+          "after_abs_greater": 0,
+          "mean_absolute_after": 0.003783048294603352,
+          "mean_absolute_before": 0.008916486195245007,
+          "mean_signed_after": -0.003783048294603352,
+          "mean_signed_before": -0.005506552235603571,
+          "n": 2,
+          "same_sign": 1
+        },
+        "index": {
+          "after_abs_greater": 7,
+          "mean_absolute_after": 0.016503179301567493,
+          "mean_absolute_before": 0.007094045617388244,
+          "mean_signed_after": -0.0053346104347360155,
+          "mean_signed_before": -0.00519437106094339,
+          "n": 7,
+          "same_sign": 3
+        },
+        "oil": {
+          "after_abs_greater": 3,
+          "mean_absolute_after": 0.016219323921684427,
+          "mean_absolute_before": 0.017943096352901502,
+          "mean_signed_after": -0.0084281922078915,
+          "mean_signed_before": 0.00407309096106963,
+          "n": 6,
+          "same_sign": 4
+        }
+      },
+      "petroleum:all:one": {
+        "bank": {
+          "after_abs_greater": 1,
+          "mean_absolute_after": 0.008807843557171105,
+          "mean_absolute_before": 0.013038889052817252,
+          "mean_signed_after": 0.0004486479789252533,
+          "mean_signed_before": -0.012849272300680899,
+          "n": 2,
+          "same_sign": 2
+        },
+        "index": {
+          "after_abs_greater": 1,
+          "mean_absolute_after": 0.00831488378871018,
+          "mean_absolute_before": 0.00658671474189757,
+          "mean_signed_after": 0.0033183899173123426,
+          "mean_signed_before": -0.00658671474189757,
+          "n": 2,
+          "same_sign": 1
+        },
+        "oil": {
+          "after_abs_greater": 1,
+          "mean_absolute_after": 0.06044409693748358,
+          "mean_absolute_before": 0.03401371245267985,
+          "mean_signed_after": -0.02054441960987677,
+          "mean_signed_before": 0.03401371245267985,
+          "n": 2,
+          "same_sign": 1
+        }
+      }
+    },
+    "tables": [
+      "company",
+      "event",
+      "eventprice",
+      "price",
+      "price5",
+      "sqlite_sequence",
+      "ticker",
+      "type"
+    ]
+  }
+}

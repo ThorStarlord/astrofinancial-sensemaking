@@ -1,0 +1,2354 @@
+{
+  "as_of": "2026-12-01",
+  "run": 46721922087,
+  "job": 142909357495,
+  "source_revision": "3d566ebb436343390450053761597734a5bb24ac",
+  "dictionary": {
+    "receipt": {
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/META/meta_ipe_cia_aberta.txt",
+      "bytes": 2333,
+      "sha256": "e3457feb72333581d1b7bd6888cdf8a253967ab6e7fb9d4f603b1a19393cd412"
+    },
+    "text": "-----------------------\r\nCampo: Assunto\r\n-----------------------\r\n   Descrição : Assunto\r\n   Domínio   : Alfanumérico\r\n   Tipo Dados: nvarchar\r\n   Tamanho   : -1\r\n\r\n-----------------------\r\nCampo: Categoria\r\n-----------------------\r\n   Descrição : Categoria\r\n   Domínio   : Alfanumérico\r\n   Tipo Dados: varchar\r\n   Tamanho   : 100\r\n\r\n-----------------------\r\nCampo: CNPJ_Companhia\r\n-----------------------\r\n   Descrição : CNPJ da companhia\r\n   Domínio   : Alfanumérico\r\n   Tipo Dados: varchar\r\n   Tamanho   : 18\r\n\r\n-----------------------\r\nCampo: Codigo_CVM\r\n-----------------------\r\n   Descrição : Código CVM\r\n   Domínio   : Numérico\r\n   Tipo Dados: varchar\r\n   Tamanho   : 6\r\n\r\n-----------------------\r\nCampo: Data_Entrega\r\n-----------------------\r\n   Descrição : Data de entrega/recebimento do documento\r\n   Domínio   : AAAA-MM-DD\r\n   Tipo Dados: date\r\n   Tamanho   : 10\r\n\r\n-----------------------\r\nCampo: Data_Referencia\r\n-----------------------\r\n   Descrição : Data de referência do documento\r\n   Domínio   : AAAA-MM-DD\r\n   Tipo Dados: date\r\n   Tamanho   : 10\r\n\r\n-----------------------\r\nCampo: Especie\r\n-----------------------\r\n   Descrição : Espécie\r\n   Domínio   : Alfanumérico\r\n   Tipo Dados: varchar\r\n   Tamanho   : 100\r\n\r\n-----------------------\r\nCampo: Link_Download\r\n-----------------------\r\n   Descrição : Endereço para download do documento\r\n   Domínio   : Alfanumérico\r\n   Tipo Dados: varchar\r\n   Tamanho   : 168\r\n\r\n-----------------------\r\nCampo: Nome_Companhia\r\n-----------------------\r\n   Descrição : Nome da Companhia\r\n   Domínio   : Alfanumérico\r\n   Tipo Dados: varchar\r\n   Tamanho   : 100\r\n\r\n-----------------------\r\nCampo: Protocolo_Entrega\r\n-----------------------\r\n   Descrição : Protocolo de Entrega\r\n   Domínio   : Alfanumérico\r\n   Tipo Dados: char\r\n   Tamanho   : 30\r\n\r\n-----------------------\r\nCampo: Tipo\r\n-----------------------\r\n   Descrição : Tipo\r\n   Domínio   : Alfanumérico\r\n   Tipo Dados: varchar\r\n   Tamanho   : 100\r\n\r\n-----------------------\r\nCampo: Tipo_Apresentacao\r\n-----------------------\r\n   Descrição : Tipo de Apresentação\r\n   Domínio   : Alfanumérico\r\n   Tipo Dados: varchar\r\n   Tamanho   : 33\r\n\r\n-----------------------\r\nCampo: Versao\r\n-----------------------\r\n   Descrição : Versão do documento\r\n   Domínio   : Numérico\r\n   Tipo Dados: smallint\r\n   Precisão  : 5\r\n   Scale     : 0\r\n\r\n"
+  },
+  "receipts": [
+    {
+      "year": 2022,
+      "receipt": {
+        "bytes": 2132181,
+        "fields": [
+          "CNPJ_Companhia",
+          "Nome_Companhia",
+          "Codigo_CVM",
+          "Data_Referencia",
+          "Categoria",
+          "Tipo",
+          "Especie",
+          "Assunto",
+          "Data_Entrega",
+          "Tipo_Apresentacao",
+          "Protocolo_Entrega",
+          "Versao",
+          "Link_Download"
+        ],
+        "member": "ipe_cia_aberta_2022.csv",
+        "member_sha256": "c922fb22ac180fb990fa1d458ad7dfebe4df7310f75a6f2fee93ed59015826f5",
+        "sha256": "44e4a5bf88efa6696b9150f4b7fde3693cbf7ec79d511b65a62c0135ac674c5d",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2022.zip"
+      },
+      "counts": {
+        "BBAS3": 294,
+        "ITUB4": 188,
+        "PETR4": 443,
+        "PRIO3": 158
+      }
+    },
+    {
+      "year": 2023,
+      "receipt": {
+        "bytes": 2152474,
+        "fields": [
+          "CNPJ_Companhia",
+          "Nome_Companhia",
+          "Codigo_CVM",
+          "Data_Referencia",
+          "Categoria",
+          "Tipo",
+          "Especie",
+          "Assunto",
+          "Data_Entrega",
+          "Tipo_Apresentacao",
+          "Protocolo_Entrega",
+          "Versao",
+          "Link_Download"
+        ],
+        "member": "ipe_cia_aberta_2023.csv",
+        "member_sha256": "189f1dcb87ab36f037713c1ebc0b3514c1a464942c4e9f4238719bc93024a108",
+        "sha256": "ef1093983df55399b8ec02255eaa822d941ea797f881d00b8f61f23fb63fb1b0",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2023.zip"
+      },
+      "counts": {
+        "BBAS3": 333,
+        "ITUB4": 174,
+        "PETR4": 453,
+        "PRIO3": 179
+      }
+    }
+  ],
+  "coverage": {
+    "rows": 2222,
+    "version_counts": {
+      "1": 1995,
+      "2": 158,
+      "3": 39,
+      "4": 15,
+      "5": 9,
+      "6": 4,
+      "7": 2
+    },
+    "category_counts": {
+      "Comunicado ao Mercado": 716,
+      "Reunião da Administração": 242,
+      "Fato Relevante": 238,
+      "Assembleia": 215,
+      "Valores Mobiliários negociados e detidos (art. 11 da Instr. CVM nº 358)": 209,
+      "Dados Econômico-Financeiros": 162,
+      "Contratos de Indenidade": 90,
+      "Comunicação sobre Transação entre Partes Relacionadas": 71,
+      "Informação Prestada às Bolsas Estrangeiras": 42,
+      "Relatório Proventos": 40,
+      "Calendário de Eventos Corporativos": 26,
+      "Aviso aos Acionistas": 20,
+      "Política de Gerenciamento de Riscos": 15,
+      "Regimento interno de Comitês": 13,
+      "Estatuto Social": 12,
+      "Regimento Interno da Diretoria": 12,
+      "Aviso aos Debenturistas": 12,
+      "Comunicação sobre demandas societárias": 11,
+      "Política de Remuneração": 10,
+      "Ato Homologatório emitido pelo Banco Central": 9,
+      "Código de Conduta": 7,
+      "Política de Divulgação de Ato ou Fato Relevante": 7,
+      "Política de Negociação das Ações da Companhia": 6,
+      "Política de Transações entre Partes Relacionadas": 5,
+      "Regimento interno do Conselho de Administração": 5,
+      "Regimento Interno do Comitê de Auditoria Estatutário": 5,
+      "Relatório de Sustentabilidade": 5,
+      "Carta Anual de Governança Corporativa": 4,
+      "Política de Negociação de Valores Mobiliários": 4,
+      "Política de indicação": 3,
+      "Política de Sustentabilidade": 2,
+      "Plano de Remuneração Baseado em Ações": 2,
+      "Política de Destinação de Resultados": 2
+    },
+    "reference_equals_delivery": 1053,
+    "reference_before_delivery": 994,
+    "reference_after_delivery": 175,
+    "reference_missing": 0
+  },
+  "event_windows": [
+    {
+      "id": "copom-244",
+      "announcement": "2022-02-02",
+      "window_start": "2022-02-01",
+      "window_end": "2022-02-03",
+      "all_count": 7,
+      "relevant_count": 4,
+      "relevant_by_ticker": {
+        "PETR4": 2,
+        "BBAS3": 1,
+        "ITUB4": 1
+      },
+      "documents": [
+        {
+          "Assunto": "Relatório Moodys versão inglês",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-02-01",
+          "Data_Referencia": "2022-01-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=937348&numSequencia=462082&numVersao=1",
+          "Tipo": "Relatório de Agência de Rating",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Petrobras sobre recebimento da última parcela da venda do bloco BM-S-8",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-02-01",
+          "Data_Referencia": "2022-02-01",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=937389&numSequencia=462123&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras manifesta interesse em áreas sob o regime de Partilha de Produção",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-02-03",
+          "Data_Referencia": "2022-02-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=938510&numSequencia=463244&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Reunião Interativa - Resultados 2021",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-02-01",
+          "Data_Referencia": "2022-02-11",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=937351&numSequencia=462085&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-245",
+      "announcement": "2022-03-16",
+      "window_start": "2022-03-15",
+      "window_end": "2022-03-17",
+      "all_count": 8,
+      "relevant_count": 6,
+      "relevant_by_ticker": {
+        "PETR4": 4,
+        "PRIO3": 2
+      },
+      "documents": [
+        {
+          "Assunto": "Apresentação institucional",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-03-15",
+          "Data_Referencia": "2021-03-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=954224&numSequencia=478958&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Apresentação institucional",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-03-17",
+          "Data_Referencia": "2021-03-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=955168&numSequencia=479902&numVersao=2",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "2",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "I. Tomada de contas dos administradores, exame, discussão e votação do Relatório Anual e das Demonstrações Financeiras da Companhia||II. Proposta para a Destinação do Resultado do exercício social de 2021||III. Proposta de fixação de 11 (onze) membros do Conselho de Administração||IV. Eleição de 11 (onze) membros do Conselho de Administração||IX.Proposta de Reforma de Estatuto Social para alterar os artigos 21, 22, 23, 29, 30, 33, 35 e 40 do Estatuto Social||V. Eleição do Presidente do Conselho de Administração||VI. Proposta de fixação de 5 (cinco) membros para o Conselho Fiscal||VII. Eleição de 5 (cinco) membros do Conselho Fiscal||VIII. Fixação da remuneração dos administradores, dos membros do Conselho Fiscal e dos membros dos Comitês Estatutários de Assessoramento ao Conselho de Administração",
+          "Categoria": "Assembleia",
+          "Data_Entrega": "2022-03-15",
+          "Data_Referencia": "2022-04-13",
+          "Especie": "Proposta da Administração",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=954458&numSequencia=479192&numVersao=2",
+          "Tipo": "AGO/E",
+          "Versao": "2",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias divulgadas na imprensa",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-03-15",
+          "Data_Referencia": "2022-03-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=954212&numSequencia=478946&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre candidatos indicados por acionistas minoritários para o Conselho de Administração",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-03-15",
+          "Data_Referencia": "2022-03-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=954391&numSequencia=479125&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre candidatos indicados por acionistas minoritários para o Conselho Fiscal",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-03-15",
+          "Data_Referencia": "2022-03-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=954410&numSequencia=479144&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-246",
+      "announcement": "2022-05-04",
+      "window_start": "2022-05-03",
+      "window_end": "2022-05-05",
+      "all_count": 16,
+      "relevant_count": 13,
+      "relevant_by_ticker": {
+        "PRIO3": 6,
+        "PETR4": 6,
+        "BBAS3": 1
+      },
+      "documents": [
+        {
+          "Assunto": "Relatório Anual 2021",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-05-05",
+          "Data_Referencia": "2022-05-05",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=977360&numSequencia=502094&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "CONFERENCE CALL 1T22",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-05-05",
+          "Data_Referencia": "2022-05-05",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=977076&numSequencia=501810&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Versão em português",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-05-04",
+          "Data_Referencia": "2022-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=976775&numSequencia=501509&numVersao=1",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Versão em inglês",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-05-04",
+          "Data_Referencia": "2022-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=976776&numSequencia=501510&numVersao=1",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Divulgação de Resultados 1T22",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-05-04",
+          "Data_Referencia": "2022-05-04",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=976719&numSequencia=501453&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Earnings Release 1Q22",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-05-04",
+          "Data_Referencia": "2022-05-04",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=976724&numSequencia=501458&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Certificação de Reservas",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2022-05-04",
+          "Data_Referencia": "2022-05-04",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=976729&numSequencia=501463&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Bacia de Campos: agregando valor aos campos maduros no offshore brasileiro",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-05-03",
+          "Data_Referencia": "2022-05-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=975852&numSequencia=500586&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre desinvestimento do Polo Bahia Terra",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-05-04",
+          "Data_Referencia": "2022-05-04",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=976580&numSequencia=501314&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Relatório Fiscal 1T22",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-05-05",
+          "Data_Referencia": "2022-05-05",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=977609&numSequencia=502343&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Desempenho Petrobras no 1T22",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-05-05",
+          "Data_Referencia": "2022-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=977557&numSequencia=502291&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre remuneração aos acionistas",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2022-05-05",
+          "Data_Referencia": "2022-05-05",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=977493&numSequencia=502227&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Desempenho Petrobras 1T22 em USD",
+          "Categoria": "Informação Prestada às Bolsas Estrangeiras",
+          "Data_Entrega": "2022-05-05",
+          "Data_Referencia": "2022-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=977604&numSequencia=502338&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": [
+        {
+          "ticker": "PETR4",
+          "ref": "2022-03-31",
+          "kind": "itr",
+          "earliest_received": "2022-05-05",
+          "selected_received": "2022-05-05",
+          "selected_version": 1,
+          "selected_id": "114416",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=114416",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2022-05-05",
+              "doc_id": "114416"
+            }
+          ],
+          "days_to_selected_receipt": 35
+        },
+        {
+          "ticker": "PRIO3",
+          "ref": "2022-03-31",
+          "kind": "itr",
+          "earliest_received": "2022-05-04",
+          "selected_received": "2022-05-04",
+          "selected_version": 1,
+          "selected_id": "114282",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=114282",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2022-05-04",
+              "doc_id": "114282"
+            }
+          ],
+          "days_to_selected_receipt": 34
+        }
+      ]
+    },
+    {
+      "id": "copom-247",
+      "announcement": "2022-06-15",
+      "window_start": "2022-06-14",
+      "window_end": "2022-06-17",
+      "all_count": 10,
+      "relevant_count": 7,
+      "relevant_by_ticker": {
+        "PETR4": 7
+      },
+      "documents": [
+        {
+          "Assunto": "Petrobras sobre ativo de E&ampP na Bacia do Espírito Santo",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-06-14",
+          "Data_Referencia": "2022-06-14",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=990609&numSequencia=515343&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre assinatura de acordo para viabilidade de produção de biometano",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-06-14",
+          "Data_Referencia": "2022-06-14",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=990792&numSequencia=515526&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias veiculadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-06-14",
+          "Data_Referencia": "2022-06-14",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=990825&numSequencia=515559&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre liminar para suspender venda do Polo Bahia Terra",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-06-15",
+          "Data_Referencia": "2022-06-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=990924&numSequencia=515658&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre venda da LUBNOR",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-06-15",
+          "Data_Referencia": "2022-06-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=991177&numSequencia=515911&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias veiculadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-06-17",
+          "Data_Referencia": "2022-06-17",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=991477&numSequencia=516211&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre candidatos indicados por acionistas minoritários para o Conselho de Administração",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-06-17",
+          "Data_Referencia": "2022-06-17",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=991693&numSequencia=516427&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-248",
+      "announcement": "2022-08-03",
+      "window_start": "2022-08-02",
+      "window_end": "2022-08-04",
+      "all_count": 9,
+      "relevant_count": 6,
+      "relevant_by_ticker": {
+        "PRIO3": 4,
+        "PETR4": 2
+      },
+      "documents": [
+        {
+          "Assunto": "Versão em português",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-08-03",
+          "Data_Referencia": "2022-06-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1003449&numSequencia=528183&numVersao=1",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Versão em inglês",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-08-03",
+          "Data_Referencia": "2022-06-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1003450&numSequencia=528184&numVersao=1",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Divulgação de Resultados 2T22",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-08-03",
+          "Data_Referencia": "2022-06-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1003416&numSequencia=528150&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "EARNINGS RELEASE 2Q22 - ENGLISH VERSION",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2022-08-03",
+          "Data_Referencia": "2022-06-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1003421&numSequencia=528155&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Petrobras conclui venda de ativos de E&ampP no Espírito Santo",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2022-08-03",
+          "Data_Referencia": "2022-08-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1003127&numSequencia=527861&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre indicação de candidatos para a AGE",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2022-08-04",
+          "Data_Referencia": "2022-08-04",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1004078&numSequencia=528812&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": [
+        {
+          "ticker": "PRIO3",
+          "ref": "2022-06-30",
+          "kind": "itr",
+          "earliest_received": "2022-08-03",
+          "selected_received": "2022-08-03",
+          "selected_version": 1,
+          "selected_id": "119205",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=119205",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2022-08-03",
+              "doc_id": "119205"
+            }
+          ],
+          "days_to_selected_receipt": 34
+        }
+      ]
+    },
+    {
+      "id": "copom-249",
+      "announcement": "2022-09-21",
+      "window_start": "2022-09-20",
+      "window_end": "2022-09-22",
+      "all_count": 6,
+      "relevant_count": 5,
+      "relevant_by_ticker": {
+        "PETR4": 3,
+        "BBAS3": 2
+      },
+      "documents": [
+        {
+          "Assunto": "BB Day 2022",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-09-20",
+          "Data_Referencia": "2022-09-20",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1016604&numSequencia=541338&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Apresentação BB DAY 2022",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-09-22",
+          "Data_Referencia": "2022-09-22",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1017148&numSequencia=541882&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Petrobras sobre venda de participação na Bacia Potiguar",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-09-20",
+          "Data_Referencia": "2022-09-20",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1016614&numSequencia=541348&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre pagamento de remuneração aos acionistas",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-09-20",
+          "Data_Referencia": "2022-09-20",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1016770&numSequencia=541504&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre Diretor Executivo de Transformação Digital e Inovação - Rio",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2022-09-21",
+          "Data_Referencia": "2022-09-21",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1016942&numSequencia=541676&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-250",
+      "announcement": "2022-10-26",
+      "window_start": "2022-10-25",
+      "window_end": "2022-10-27",
+      "all_count": 4,
+      "relevant_count": 3,
+      "relevant_by_ticker": {
+        "PETR4": 2,
+        "ITUB4": 1
+      },
+      "documents": [
+        {
+          "Assunto": "Petrobras sobre notícias veiculadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-10-26",
+          "Data_Referencia": "2022-10-26",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1024773&numSequencia=549506&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre venda de participação em petroquímica",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2022-10-27",
+          "Data_Referencia": "2022-10-27",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1025341&numSequencia=550074&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Não exercício de opção de resgate de notas subordinadas perpetuas.",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-10-26",
+          "Data_Referencia": "2022-10-26",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1024710&numSequencia=549443&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-251",
+      "announcement": "2022-12-07",
+      "window_start": "2022-12-06",
+      "window_end": "2022-12-08",
+      "all_count": 24,
+      "relevant_count": 7,
+      "relevant_by_ticker": {
+        "PETR4": 5,
+        "PRIO3": 2
+      },
+      "documents": [
+        {
+          "Assunto": "Dados Operacionais Novembro 2022",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-12-08",
+          "Data_Referencia": "2022-12-08",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1039499&numSequencia=564229&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Aprovação da Incorporação de Ações da Dommo",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2022-12-08",
+          "Data_Referencia": "2022-12-08",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1039258&numSequencia=563988&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Notícia Divulgada na Mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-12-06",
+          "Data_Referencia": "2022-12-06",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1038747&numSequencia=563477&numVersao=1",
+          "Tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras conclui oferta de Certificados de Recebíveis Imobiliários",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-12-06",
+          "Data_Referencia": "2022-12-06",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1038733&numSequencia=563463&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre venda de participação em petroquímica",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-12-06",
+          "Data_Referencia": "2022-12-06",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1038757&numSequencia=563487&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias veiculadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2022-12-08",
+          "Data_Referencia": "2022-12-08",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1039296&numSequencia=564026&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre Presidente da Companhia",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2022-12-06",
+          "Data_Referencia": "2022-12-06",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1038610&numSequencia=563340&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-252",
+      "announcement": "2023-02-01",
+      "window_start": "2023-01-31",
+      "window_end": "2023-02-02",
+      "all_count": 11,
+      "relevant_count": 10,
+      "relevant_by_ticker": {
+        "PETR4": 5,
+        "ITUB4": 4,
+        "BBAS3": 1
+      },
+      "documents": [
+        {
+          "Assunto": "BB é o banco mais sustentável da América do Sul",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-02-01",
+          "Data_Referencia": "2023-02-01",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1054295&numSequencia=579025&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Petrobras sobre confirmação na nota de crédito pela Fitch",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-01-31",
+          "Data_Referencia": "2023-01-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1053668&numSequencia=578398&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre acordo de colaboração premiada",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-01-31",
+          "Data_Referencia": "2023-01-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1053721&numSequencia=578451&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre recebimento do earnout de Atapu",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-01-31",
+          "Data_Referencia": "2023-01-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1053751&numSequencia=578481&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre resultado de julgamento do CARF",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-02-01",
+          "Data_Referencia": "2023-02-01",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1054268&numSequencia=578998&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre indicações para a Diretoria Executiva",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-02-02",
+          "Data_Referencia": "2023-02-02",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1054748&numSequencia=579478&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Apresentação Itaú Day 2022",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-01-31",
+          "Data_Referencia": "2022-09-01",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1053686&numSequencia=578416&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        },
+        {
+          "Assunto": "Informações sobre o Resultado do 3º Trimestre de 2022.",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-01-31",
+          "Data_Referencia": "2022-11-11",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1053690&numSequencia=578420&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        },
+        {
+          "Assunto": "Não exercício de opção de resgate de notas subordinadas perpetuas.",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-01-31",
+          "Data_Referencia": "2023-01-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1053682&numSequencia=578412&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        },
+        {
+          "Assunto": "Itaú Unibanco emite Social Bonds de R$ 2 bilhões.",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-02-02",
+          "Data_Referencia": "2023-02-02",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1054432&numSequencia=579162&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-253",
+      "announcement": "2023-03-22",
+      "window_start": "2023-03-21",
+      "window_end": "2023-03-23",
+      "all_count": 10,
+      "relevant_count": 7,
+      "relevant_by_ticker": {
+        "PETR4": 4,
+        "PRIO3": 2,
+        "BBAS3": 1
+      },
+      "documents": [
+        {
+          "Assunto": "Renúncia de Administrador",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-03-21",
+          "Data_Referencia": "2023-03-21",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1075448&numSequencia=600178&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-03-22",
+          "Data_Referencia": "2023-03-22",
+          "Especie": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1075969&numSequencia=600699&numVersao=1",
+          "Tipo": "Aquisição/Alienação de Participação Acionária (art. 12 da Instr. CVM nº 358)",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Aquisição de participação em Itaipu",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-03-23",
+          "Data_Referencia": "2023-03-23",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1076373&numSequencia=601103&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Notícia divulgada na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-03-22",
+          "Data_Referencia": "2023-03-22",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1076052&numSequencia=600782&numVersao=1",
+          "Tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias veiculadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-03-23",
+          "Data_Referencia": "2023-03-23",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1076354&numSequencia=601084&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre remuneração dos administradores",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-03-23",
+          "Data_Referencia": "2023-03-23",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1076450&numSequencia=601180&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre eleição da nova Diretoria Executiva",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-03-22",
+          "Data_Referencia": "2023-03-22",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1076049&numSequencia=600779&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-254",
+      "announcement": "2023-05-03",
+      "window_start": "2023-05-02",
+      "window_end": "2023-05-04",
+      "all_count": 20,
+      "relevant_count": 10,
+      "relevant_by_ticker": {
+        "PRIO3": 5,
+        "PETR4": 3,
+        "BBAS3": 1,
+        "ITUB4": 1
+      },
+      "documents": [
+        {
+          "Assunto": "Notícia Divulgada na Mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-04",
+          "Data_Referencia": "2023-05-04",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1097045&numSequencia=621774&numVersao=1",
+          "Tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Dados Operacionais Abril/2023",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-02",
+          "Data_Referencia": "2023-05-02",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1095219&numSequencia=619948&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Versão em português",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-03",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1096307&numSequencia=621036&numVersao=1",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Versão em Inglês",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-03",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1096308&numSequencia=621037&numVersao=1",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Release de Resultados - 1T23 (português)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-03",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1096254&numSequencia=620983&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Release de Resultados - 1T23 (inglês)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-03",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1096255&numSequencia=620984&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias veiculadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-02",
+          "Data_Referencia": "2023-05-02",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1095417&numSequencia=620146&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre produção de Bahia Terra",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-02",
+          "Data_Referencia": "2023-05-02",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1095478&numSequencia=620207&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Relatório de Produção e Vendas 1T23",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-05-03",
+          "Data_Referencia": "2023-05-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1096180&numSequencia=620909&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-02",
+          "Data_Referencia": "2023-05-02",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1094669&numSequencia=619398&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        }
+      ],
+      "structured_filing_receipts": [
+        {
+          "ticker": "PRIO3",
+          "ref": "2023-03-31",
+          "kind": "itr",
+          "earliest_received": "2023-05-03",
+          "selected_received": "2023-05-03",
+          "selected_version": 1,
+          "selected_id": "125710",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=125710",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2023-05-03",
+              "doc_id": "125710"
+            }
+          ],
+          "days_to_selected_receipt": 33
+        }
+      ]
+    },
+    {
+      "id": "copom-255",
+      "announcement": "2023-06-21",
+      "window_start": "2023-06-20",
+      "window_end": "2023-06-22",
+      "all_count": 8,
+      "relevant_count": 5,
+      "relevant_by_ticker": {
+        "PETR4": 4,
+        "PRIO3": 1
+      },
+      "documents": [
+        {
+          "Assunto": "Negociações atípicas de valores mobiliários",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-06-22",
+          "Data_Referencia": "2023-06-22",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1115810&numSequencia=640539&numVersao=1",
+          "Tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Notícia divulgada na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-06-20",
+          "Data_Referencia": "2023-06-20",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1115155&numSequencia=639884&numVersao=1",
+          "Tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Notícia divulgada na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-06-20",
+          "Data_Referencia": "2023-06-20",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1115166&numSequencia=639895&numVersao=1",
+          "Tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias veiculadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-06-20",
+          "Data_Referencia": "2023-06-20",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1115201&numSequencia=639930&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre a refinaria LUBNOR",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-06-22",
+          "Data_Referencia": "2023-06-22",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1115656&numSequencia=640385&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-256",
+      "announcement": "2023-08-02",
+      "window_start": "2023-08-01",
+      "window_end": "2023-08-03",
+      "all_count": 10,
+      "relevant_count": 7,
+      "relevant_by_ticker": {
+        "PETR4": 5,
+        "PRIO3": 2
+      },
+      "documents": [
+        {
+          "Assunto": "Dados Operacionais 07/2023",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-08-02",
+          "Data_Referencia": "2023-08-02",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1128449&numSequencia=653178&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Release de Resultados - 2T23 (português)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-08-02",
+          "Data_Referencia": "2023-06-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1128419&numSequencia=653148&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias veiculadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-08-03",
+          "Data_Referencia": "2023-08-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1128713&numSequencia=653442&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Relatório Fiscal 2T23",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-08-03",
+          "Data_Referencia": "2023-08-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1128978&numSequencia=653707&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Desempenho Financeiro Petrobras 2T23",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-08-03",
+          "Data_Referencia": "2023-06-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1128951&numSequencia=653680&numVersao=2",
+          "Tipo": "Press-release",
+          "Versao": "2",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre remuneração aos acionistas",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-08-03",
+          "Data_Referencia": "2023-08-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1128948&numSequencia=653677&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Desempenho Financeiro Petrobras 2T23 - USD",
+          "Categoria": "Informação Prestada às Bolsas Estrangeiras",
+          "Data_Entrega": "2023-08-03",
+          "Data_Referencia": "2023-06-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1128937&numSequencia=653666&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": [
+        {
+          "ticker": "PRIO3",
+          "ref": "2023-06-30",
+          "kind": "itr",
+          "earliest_received": "2023-08-02",
+          "selected_received": "2023-08-02",
+          "selected_version": 1,
+          "selected_id": "129676",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=129676",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2023-08-02",
+              "doc_id": "129676"
+            }
+          ],
+          "days_to_selected_receipt": 33
+        }
+      ]
+    },
+    {
+      "id": "copom-257",
+      "announcement": "2023-09-20",
+      "window_start": "2023-09-19",
+      "window_end": "2023-09-21",
+      "all_count": 4,
+      "relevant_count": 4,
+      "relevant_by_ticker": {
+        "PETR4": 3,
+        "PRIO3": 1
+      },
+      "documents": [
+        {
+          "Assunto": "Início de produção do poço POL-Q",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-09-20",
+          "Data_Referencia": "2023-09-20",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1144892&numSequencia=669620&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Petrobras sobre pagamento de remuneração aos acionistas",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-09-20",
+          "Data_Referencia": "2023-09-20",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1144670&numSequencia=669398&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras informa sobre declaração de comercialidade no pré-sal da Bacia de Campos",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-09-21",
+          "Data_Referencia": "2023-09-21",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1144999&numSequencia=669727&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras aprova Política de Diversidade, Equidade e Inclusão",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-09-21",
+          "Data_Referencia": "2023-09-21",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1145154&numSequencia=669882&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "copom-258",
+      "announcement": "2023-11-01",
+      "window_start": "2023-10-31",
+      "window_end": "2023-11-03",
+      "all_count": 27,
+      "relevant_count": 14,
+      "relevant_by_ticker": {
+        "PRIO3": 9,
+        "ITUB4": 3,
+        "BBAS3": 1,
+        "PETR4": 1
+      },
+      "documents": [
+        {
+          "Assunto": "Comunicado ao Mercado - Tender Offer BANBRA 9",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-11-03",
+          "Data_Referencia": "2023-11-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1157510&numSequencia=682236&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Apresentação de Resultados 3T23",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-11-01",
+          "Data_Referencia": "2023-09-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156508&numSequencia=681234&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "VERSÃO PORTUGUÊS",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-10-31",
+          "Data_Referencia": "2023-09-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156219&numSequencia=680945&numVersao=1",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "VERSÃO INGLÊS",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-10-31",
+          "Data_Referencia": "2023-09-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156220&numSequencia=680946&numVersao=1",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Release de Resultados - 3T23 (português)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-10-31",
+          "Data_Referencia": "2023-10-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156210&numSequencia=680936&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Release de Resultados - 3T23 (inglês)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-10-31",
+          "Data_Referencia": "2023-10-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156216&numSequencia=680942&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Release de Resultados - 3T23 (português)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-11-01",
+          "Data_Referencia": "2023-10-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156391&numSequencia=681117&numVersao=2",
+          "Tipo": "Press-release",
+          "Versao": "2",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Release de Resultados - 3T23 (inglês)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-11-01",
+          "Data_Referencia": "2023-10-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156392&numSequencia=681118&numVersao=2",
+          "Tipo": "Press-release",
+          "Versao": "2",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Release de Resultados - 3T23 (português)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-11-01",
+          "Data_Referencia": "2023-09-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156475&numSequencia=681201&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Release de Resultados - 3T23 (inglês)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-11-01",
+          "Data_Referencia": "2023-09-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156477&numSequencia=681203&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PRIO3"
+        },
+        {
+          "Assunto": "Notícia veiculada na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-11-03",
+          "Data_Referencia": "2023-11-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1157948&numSequencia=682674&numVersao=1",
+          "Tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Proposta de reorganização societária com a cisão total do Banco Itaú BBA S.A. e a incorporação da parcela cindida pela Companhia.",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-10-31",
+          "Data_Referencia": "2023-10-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156242&numSequencia=680968&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        },
+        {
+          "Assunto": "Conclusão da venda do Banco Itaú Argentina S.A.",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-11-03",
+          "Data_Referencia": "2023-11-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1157769&numSequencia=682495&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        },
+        {
+          "Assunto": "Proposta de reorganização societária com a cisão total do Banco Itaú BBA S.A. e a incorporação da parcela cindida pela Companhia.",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-10-31",
+          "Data_Referencia": "2023-06-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1156243&numSequencia=680969&numVersao=1",
+          "Tipo": "Laudo de Avaliação",
+          "Versao": "1",
+          "ticker": "ITUB4"
+        }
+      ],
+      "structured_filing_receipts": [
+        {
+          "ticker": "PRIO3",
+          "ref": "2023-09-30",
+          "kind": "itr",
+          "earliest_received": "2023-10-31",
+          "selected_received": "2023-10-31",
+          "selected_version": 1,
+          "selected_id": "131719",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=131719",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2023-10-31",
+              "doc_id": "131719"
+            }
+          ],
+          "days_to_selected_receipt": 31
+        }
+      ]
+    },
+    {
+      "id": "copom-259",
+      "announcement": "2023-12-13",
+      "window_start": "2023-12-12",
+      "window_end": "2023-12-14",
+      "all_count": 8,
+      "relevant_count": 3,
+      "relevant_by_ticker": {
+        "PETR4": 2,
+        "BBAS3": 1
+      },
+      "documents": [
+        {
+          "Assunto": "Indicação de Administrador",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-12-14",
+          "Data_Referencia": "2023-12-14",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1173615&numSequencia=698341&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Petrobras informa sobre resultado de leilão da ANP",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-12-13",
+          "Data_Referencia": "2023-12-13",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1172989&numSequencia=697715&numVersao=2",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "2",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras aprova acordo com a Eletrobras",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-12-12",
+          "Data_Referencia": "2023-12-12",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1172377&numSequencia=697103&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": []
+    },
+    {
+      "id": "petr-policy-may",
+      "announcement": "2023-05-16",
+      "window_start": "2023-05-15",
+      "window_end": "2023-05-17",
+      "all_count": 19,
+      "relevant_count": 15,
+      "relevant_by_ticker": {
+        "BBAS3": 8,
+        "PETR4": 7
+      },
+      "documents": [
+        {
+          "Assunto": "Apresentação dos Resultados 1T23",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-16",
+          "Data_Referencia": "2023-05-16",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102922&numSequencia=627651&numVersao=1",
+          "Tipo": "Apresentações a analistas/agentes do mercado",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Versão em Português",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-15",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "Demonstrações Financeiras em IFRS",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102465&numSequencia=627194&numVersao=1",
+          "Tipo": "Demonstrações Financeiras em Padrões Internacionais",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Versão em Inglês",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-15",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "Demonstrações Financeiras em IFRS",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102467&numSequencia=627196&numVersao=1",
+          "Tipo": "Demonstrações Financeiras em Padrões Internacionais",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Demonstrações Financeiras em BR GAAP (versão em inglês)",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-15",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "Outros",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102463&numSequencia=627192&numVersao=1",
+          "Tipo": "Demonstrações Financeiras em Padrões Internacionais",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Demonstrações Contábeis 1T23",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-15",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102460&numSequencia=627189&numVersao=1",
+          "Tipo": "Demonstrações Financeiras Intermediárias",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "BB Notícias 1T23",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-15",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102459&numSequencia=627188&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Análise do Desempenho 1T23",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-15",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102458&numSequencia=627187&numVersao=1",
+          "Tipo": "Relatório de Análise Gerencial",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Remuneração Complementar aos Acionistas 1T23",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-05-15",
+          "Data_Referencia": "2023-05-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102468&numSequencia=627197&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Destinação do Resultado do exercício de 2022, na forma do voto da União Federal, com o pagamento do dividendo complementar em três parcelas||Eleição de 5 (cinco) membros do Conselho Fiscal e respectivos suplentes||Eleição de 8 (oito) membros do Conselho de Administração da Petrobras, pelo processo de voto múltiplo||Eleição do Sr. Pietro Adamo Sampaio Mendes como Presidente do Conselho de Administração||Fixação da remuneração dos Administradores, dos membros do Conselho Fiscal e dos membros dos Comitês Estatutários de Assessoramento ao Conselho de Administração||Fixação de 5 (cinco) membros para o Conselho Fiscal||Tomada de contas dos administradores, exame, discussão e votação do Relatório da Administração e das Demonstrações Financeiras da Companhia",
+          "Categoria": "Assembleia",
+          "Data_Entrega": "2023-05-17",
+          "Data_Referencia": "2023-04-27",
+          "Especie": "Ata",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1103667&numSequencia=628396&numVersao=2",
+          "Tipo": "AGO",
+          "Versao": "2",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Notícia divulgada na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-16",
+          "Data_Referencia": "2023-05-16",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1103364&numSequencia=628093&numVersao=1",
+          "Tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre Braskem",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-15",
+          "Data_Referencia": "2023-05-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102278&numSequencia=627007&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre pagamento de dividendos",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-15",
+          "Data_Referencia": "2023-05-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102522&numSequencia=627251&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre resultado de poço exploratório na Bacia de Santos",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-17",
+          "Data_Referencia": "2023-05-17",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1103436&numSequencia=628165&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias divulgadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-05-17",
+          "Data_Referencia": "2023-05-17",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1103803&numSequencia=628532&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre estratégia comercial de diesel e gasolina",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-05-16",
+          "Data_Referencia": "2023-05-16",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1102903&numSequencia=627632&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": [
+        {
+          "ticker": "BBAS3",
+          "ref": "2023-03-31",
+          "kind": "itr",
+          "earliest_received": "2023-05-15",
+          "selected_received": "2023-05-15",
+          "selected_version": 1,
+          "selected_id": "126756",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=126756",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2023-05-15",
+              "doc_id": "126756"
+            }
+          ],
+          "days_to_selected_receipt": 45
+        }
+      ]
+    },
+    {
+      "id": "petr-prices-aug",
+      "announcement": "2023-08-15",
+      "window_start": "2023-08-14",
+      "window_end": "2023-08-16",
+      "all_count": 10,
+      "relevant_count": 6,
+      "relevant_by_ticker": {
+        "PETR4": 5,
+        "BBAS3": 1
+      },
+      "documents": [
+        {
+          "Assunto": "IDIVERSA B3",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-08-16",
+          "Data_Referencia": "2023-08-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1134910&numSequencia=659639&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "BBAS3"
+        },
+        {
+          "Assunto": "Notícia divulgada na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-08-16",
+          "Data_Referencia": "2023-08-16",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1134897&numSequencia=659626&numVersao=1",
+          "Tipo": "Esclarecimentos sobre questionamentos da CVM/B3",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre notícias veiculadas na mídia",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-08-14",
+          "Data_Referencia": "2023-08-14",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1133438&numSequencia=658167&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre fábrica de fertilizantes no Paraná",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-08-14",
+          "Data_Referencia": "2023-08-14",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1133915&numSequencia=658644&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-08-15",
+          "Data_Referencia": "2023-08-15",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1134357&numSequencia=659086&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        },
+        {
+          "Assunto": "Petrobras sobre FPSO Anita Garibaldi",
+          "Categoria": "Comunicado ao Mercado",
+          "Data_Entrega": "2023-08-16",
+          "Data_Referencia": "2023-08-16",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1134623&numSequencia=659352&numVersao=1",
+          "Tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing_receipts": []
+    }
+  ],
+  "scheduled_results": [
+    {
+      "label": "4T22",
+      "planned_production": "2023-02-08",
+      "planned_financial": "2023-03-01",
+      "planned_after_close": true,
+      "source": "https://agencia.petrobras.com.br/pt/w/petrobras-informa-datas-de-divulgacao-do-resultado-do-4-trimestre-de-2022",
+      "production_delivery": [
+        {
+          "Assunto": "Relatório de Produção e Vendas 4T22",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-02-08",
+          "Data_Referencia": "2023-02-08",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1056900&numSequencia=581630&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "financial_delivery": [
+        {
+          "Assunto": "Desempenho Financeiro Petrobras 4T22",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-03-01",
+          "Data_Referencia": "2022-12-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1067333&numSequencia=592063&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing": [
+        {
+          "ticker": "PETR4",
+          "ref": "2022-12-31",
+          "kind": "dfp",
+          "earliest_received": "2023-03-02",
+          "selected_received": "2023-03-02",
+          "selected_version": 1,
+          "selected_id": "123817",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=123817",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2023-03-02",
+              "doc_id": "123817"
+            }
+          ],
+          "days_to_selected_receipt": 61
+        }
+      ],
+      "gap_days": 21
+    },
+    {
+      "label": "1T23",
+      "planned_production": "2023-05-03",
+      "planned_financial": "2023-05-11",
+      "planned_after_close": true,
+      "source": "https://agencia.petrobras.com.br/w/institucional/petrobras-informa-sobre-resultado-do-1-trimestre-de-2023",
+      "production_delivery": [
+        {
+          "Assunto": "Relatório de Produção e Vendas 1T23",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-05-03",
+          "Data_Referencia": "2023-05-03",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1096180&numSequencia=620909&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "financial_delivery": [
+        {
+          "Assunto": "Desempenho Financeiro Petrobras 1T23",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-05-11",
+          "Data_Referencia": "2023-03-31",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1100796&numSequencia=625525&numVersao=1",
+          "Tipo": "Press-release",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing": [
+        {
+          "ticker": "PETR4",
+          "ref": "2023-03-31",
+          "kind": "itr",
+          "earliest_received": "2023-05-11",
+          "selected_received": "2023-05-11",
+          "selected_version": 1,
+          "selected_id": "126375",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=126375",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2023-05-11",
+              "doc_id": "126375"
+            }
+          ],
+          "days_to_selected_receipt": 41
+        }
+      ],
+      "gap_days": 8
+    },
+    {
+      "label": "2T23",
+      "planned_production": "2023-07-26",
+      "planned_financial": "2023-08-03",
+      "planned_after_close": true,
+      "source": "https://agencia.petrobras.com.br/pt/w/institucional/petrobras-informa-sobre-resultado-do-2-trimestre-de-2023",
+      "production_delivery": [
+        {
+          "Assunto": "Relatório de Produção e Vendas 2T23",
+          "Categoria": "Fato Relevante",
+          "Data_Entrega": "2023-07-26",
+          "Data_Referencia": "2023-07-26",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1125604&numSequencia=650333&numVersao=1",
+          "Tipo": "",
+          "Versao": "1",
+          "ticker": "PETR4"
+        }
+      ],
+      "financial_delivery": [
+        {
+          "Assunto": "Desempenho Financeiro Petrobras 2T23",
+          "Categoria": "Dados Econômico-Financeiros",
+          "Data_Entrega": "2023-08-03",
+          "Data_Referencia": "2023-06-30",
+          "Especie": "",
+          "Link_Download": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1128951&numSequencia=653680&numVersao=2",
+          "Tipo": "Press-release",
+          "Versao": "2",
+          "ticker": "PETR4"
+        }
+      ],
+      "structured_filing": [
+        {
+          "ticker": "PETR4",
+          "ref": "2023-06-30",
+          "kind": "itr",
+          "earliest_received": "2023-08-04",
+          "selected_received": "2023-08-04",
+          "selected_version": 1,
+          "selected_id": "129730",
+          "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=129730",
+          "versions": [
+            {
+              "version": 1,
+              "received": "2023-08-04",
+              "doc_id": "129730"
+            }
+          ],
+          "days_to_selected_receipt": 35
+        }
+      ],
+      "gap_days": 8
+    }
+  ],
+  "prior_focus_context": {
+    "source": "research/information-interpretation/event-rows.csv",
+    "method": "strictly prior to strictly subsequent reference-date change; not announcement response, Selic surprise or individual observation",
+    "rows": [
+      {
+        "meeting": 244,
+        "date": "2022-02-02",
+        "direction": "hike",
+        "short_base0_median_pp": -0.0034,
+        "short_base0_sd_pp": 0.0056,
+        "short_base0_count": 1,
+        "short_base1_median_pp": 0.0336,
+        "short_base1_sd_pp": 0.02,
+        "short_base1_count": -12,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 245,
+        "date": "2022-03-16",
+        "direction": "hike",
+        "short_base0_median_pp": -0.0229,
+        "short_base0_sd_pp": -0.0115,
+        "short_base0_count": 1,
+        "short_base1_median_pp": -0.0253,
+        "short_base1_sd_pp": -0.0273,
+        "short_base1_count": -6,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 246,
+        "date": "2022-05-04",
+        "direction": "hike",
+        "short_base0_median_pp": 0.0385,
+        "short_base0_sd_pp": -0.0081,
+        "short_base0_count": -2,
+        "short_base1_median_pp": -0.0008,
+        "short_base1_sd_pp": -0.006,
+        "short_base1_count": -8,
+        "paired_equity_window": true
+      },
+      {
+        "meeting": 247,
+        "date": "2022-06-15",
+        "direction": "hike",
+        "short_base0_median_pp": -0.0903,
+        "short_base0_sd_pp": 0.0195,
+        "short_base0_count": 1,
+        "short_base1_median_pp": -0.1285,
+        "short_base1_sd_pp": 0.0274,
+        "short_base1_count": 2,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 248,
+        "date": "2022-08-03",
+        "direction": "hike",
+        "short_base0_median_pp": 0.0934,
+        "short_base0_sd_pp": 0.0004,
+        "short_base0_count": 1,
+        "short_base1_median_pp": 0.1381,
+        "short_base1_sd_pp": -0.0165,
+        "short_base1_count": -1,
+        "paired_equity_window": true
+      },
+      {
+        "meeting": 249,
+        "date": "2022-09-21",
+        "direction": "hold",
+        "short_base0_median_pp": 0.0143,
+        "short_base0_sd_pp": -0.0279,
+        "short_base0_count": 0,
+        "short_base1_median_pp": -0.0218,
+        "short_base1_sd_pp": -0.0195,
+        "short_base1_count": -1,
+        "paired_equity_window": true
+      },
+      {
+        "meeting": 250,
+        "date": "2022-10-26",
+        "direction": "hold",
+        "short_base0_median_pp": 0.0148,
+        "short_base0_sd_pp": 0.0005,
+        "short_base0_count": 0,
+        "short_base1_median_pp": -0.0066,
+        "short_base1_sd_pp": 0.0129,
+        "short_base1_count": -1,
+        "paired_equity_window": true
+      },
+      {
+        "meeting": 251,
+        "date": "2022-12-07",
+        "direction": "hold",
+        "short_base0_median_pp": -0.0427,
+        "short_base0_sd_pp": 0.0032,
+        "short_base0_count": 0,
+        "short_base1_median_pp": -0.0285,
+        "short_base1_sd_pp": 0.029,
+        "short_base1_count": 0,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 252,
+        "date": "2023-02-01",
+        "direction": "hold",
+        "short_base0_median_pp": -0.0033,
+        "short_base0_sd_pp": -0.0052,
+        "short_base0_count": 0,
+        "short_base1_median_pp": 0.0003,
+        "short_base1_sd_pp": 0.0325,
+        "short_base1_count": -9,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 253,
+        "date": "2023-03-22",
+        "direction": "hold",
+        "short_base0_median_pp": -0.0229,
+        "short_base0_sd_pp": 0.0089,
+        "short_base0_count": 0,
+        "short_base1_median_pp": -0.0527,
+        "short_base1_sd_pp": 0.0111,
+        "short_base1_count": -5,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 254,
+        "date": "2023-05-03",
+        "direction": "hold",
+        "short_base0_median_pp": -0.0668,
+        "short_base0_sd_pp": -0.001,
+        "short_base0_count": 2,
+        "short_base1_median_pp": -0.0489,
+        "short_base1_sd_pp": 0.0417,
+        "short_base1_count": 4,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 255,
+        "date": "2023-06-21",
+        "direction": "hold",
+        "short_base0_median_pp": 0.0072,
+        "short_base0_sd_pp": -0.0032,
+        "short_base0_count": 1,
+        "short_base1_median_pp": -0.029,
+        "short_base1_sd_pp": 0.0089,
+        "short_base1_count": -7,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 256,
+        "date": "2023-08-02",
+        "direction": "cut",
+        "short_base0_median_pp": 0.0057,
+        "short_base0_sd_pp": -0.0194,
+        "short_base0_count": -1,
+        "short_base1_median_pp": 0.0085,
+        "short_base1_sd_pp": 0.0224,
+        "short_base1_count": -3,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 257,
+        "date": "2023-09-20",
+        "direction": "cut",
+        "short_base0_median_pp": -0.0103,
+        "short_base0_sd_pp": -0.0021,
+        "short_base0_count": -1,
+        "short_base1_median_pp": 0.0161,
+        "short_base1_sd_pp": -0.0334,
+        "short_base1_count": -15,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 258,
+        "date": "2023-11-01",
+        "direction": "cut",
+        "short_base0_median_pp": 0.0078,
+        "short_base0_sd_pp": 0.0188,
+        "short_base0_count": 2,
+        "short_base1_median_pp": 0.0588,
+        "short_base1_sd_pp": 0.015,
+        "short_base1_count": -2,
+        "paired_equity_window": false
+      },
+      {
+        "meeting": 259,
+        "date": "2023-12-13",
+        "direction": "cut",
+        "short_base0_median_pp": -0.0091,
+        "short_base0_sd_pp": -0.0055,
+        "short_base0_count": 0,
+        "short_base1_median_pp": -0.0131,
+        "short_base1_sd_pp": 0.001,
+        "short_base1_count": 0,
+        "paired_equity_window": false
+      }
+    ]
+  }
+}
