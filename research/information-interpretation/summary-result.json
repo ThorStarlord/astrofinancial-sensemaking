@@ -1,0 +1,1462 @@
+{
+  "source_run": 46594813103,
+  "source_job": 142461203105,
+  "source_revision": "d8e0e9732ac0bc34d722032796966a86e58a4dd9",
+  "artifact": {
+    "id": 15460497944,
+    "name": "interpretation-result",
+    "result_file": "aggregate-result.json",
+    "result_sha256": "ea940b485a16afc1b9865de697898c9f205dd88c28be603606ddffae32a74dbd",
+    "result_bytes": 131815,
+    "description": "Full result inspected in downloaded artifact; includes all 56 event rows, temporary original retention. Committed record preserves complete logged aggregate summaries, acquisition receipts and lossless compact event rows; rerun study.py to reproduce full JSON."
+  },
+  "protocol_sha256": "780aeedc96378b7697f4fc0d7c095682842c3cc337ac82dcc000da4e4155ed87",
+  "runner_sha256": "16f6cfbd4f3b7616335c9896189b976b6f91279d9a4573a35375a5f0770e1095",
+  "ledger_sha256": "a60ef3f0b1c05d676aa92048c93f8b415a52216d0f2c10c31c22e16b74d62b86",
+  "schema": {
+    "bytes": 9494,
+    "fields": {
+      "Data": "Edm.String",
+      "DesvioPadrao": "Edm.Decimal",
+      "Indicador": "Edm.String",
+      "Mediana": "Edm.Decimal",
+      "Suavizada": "Edm.String",
+      "baseCalculo": "Edm.Int32",
+      "numeroRespondentes": "Edm.Int32"
+    },
+    "sha256": "11d878877403dc8a99666686fc666b005fd04201e224dc65ff77faad28cccfc1",
+    "status": 200,
+    "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/$metadata"
+  },
+  "receipts": [
+    {
+      "base": 0,
+      "bytes": 34681,
+      "rows": 253,
+      "sha256": "45fc5dfc70579239e0212fb845c333cd01f814e1b227e30b4c20a83d9b0fa49a",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272019-01-01%27%29%20and%20%28Data%20le%20%272019-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2019
+    },
+    {
+      "base": 1,
+      "bytes": 34635,
+      "rows": 253,
+      "sha256": "b9d792782fd756857712413986b2e1baa8a7b198604c53b6b4150167221923c1",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272019-01-01%27%29%20and%20%28Data%20le%20%272019-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2019
+    },
+    {
+      "base": 0,
+      "bytes": 34444,
+      "rows": 251,
+      "sha256": "b464fdf0aabe0b3577b4b170c12455ef1656911da5b018596113e05ba7d989d7",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272020-01-01%27%29%20and%20%28Data%20le%20%272020-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2020
+    },
+    {
+      "base": 1,
+      "bytes": 34363,
+      "rows": 251,
+      "sha256": "b7ed03a4bfe2029699b71f9ecc2036555f8292abf15af45e5969d9c41b27af2a",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272020-01-01%27%29%20and%20%28Data%20le%20%272020-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2020
+    },
+    {
+      "base": 0,
+      "bytes": 34577,
+      "rows": 251,
+      "sha256": "0ae35f7fb8bee47e1e2c67f902a021edce97f03ad53f8e83f8525625d32ad2e2",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272021-01-01%27%29%20and%20%28Data%20le%20%272021-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2021
+    },
+    {
+      "base": 1,
+      "bytes": 34363,
+      "rows": 251,
+      "sha256": "81cb593d7b61f0c64d6e56bb2d260fc19eb46eb45bd0787865f42942150928ab",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272021-01-01%27%29%20and%20%28Data%20le%20%272021-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2021
+    },
+    {
+      "base": 0,
+      "bytes": 34606,
+      "rows": 251,
+      "sha256": "2097619d807cc08836eafaaf0fb404e9eb3477f7a33d5b2ddd8dd29337c60291",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272022-01-01%27%29%20and%20%28Data%20le%20%272022-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2022
+    },
+    {
+      "base": 1,
+      "bytes": 34377,
+      "rows": 251,
+      "sha256": "a53d5b741f801f10912f2fdb9722b7fcb393635b7f51d8c6bed351e3a0a3f99c",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272022-01-01%27%29%20and%20%28Data%20le%20%272022-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2022
+    },
+    {
+      "base": 0,
+      "bytes": 34340,
+      "rows": 249,
+      "sha256": "fd930b9a9625f16e7b7699b8a45a1cdf71f8081308eb83b3db736c4142f67b23",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272023-01-01%27%29%20and%20%28Data%20le%20%272023-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2023
+    },
+    {
+      "base": 1,
+      "bytes": 34123,
+      "rows": 249,
+      "sha256": "f5279101ef6e70e975ebdfe24ca052bc6102078c7425c63ebaee042bee56a332",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272023-01-01%27%29%20and%20%28Data%20le%20%272023-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2023
+    },
+    {
+      "base": 0,
+      "bytes": 34888,
+      "rows": 253,
+      "sha256": "47dcc51f52369615e3f8bd197f09bef02ad0bcf5aadc42dec3a89cacd2b1bc3b",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272024-01-01%27%29%20and%20%28Data%20le%20%272024-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2024
+    },
+    {
+      "base": 1,
+      "bytes": 34654,
+      "rows": 253,
+      "sha256": "06256cb1d8b536924a0405029773ab90c02b0df948d22ec8144f19dfb5306ce9",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272024-01-01%27%29%20and%20%28Data%20le%20%272024-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2024
+    },
+    {
+      "base": 0,
+      "bytes": 34747,
+      "rows": 252,
+      "sha256": "fc41fd1718e4f9a7558459cb8a8f9cb3dc39f63a3790447f3c46728e84a5978e",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272025-01-01%27%29%20and%20%28Data%20le%20%272025-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2025
+    },
+    {
+      "base": 1,
+      "bytes": 34535,
+      "rows": 252,
+      "sha256": "fa32a9448ea597668e1f22b5bc25a885f1d85b0cd4bf0a50ea1c45e62b945fc5",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272025-01-01%27%29%20and%20%28Data%20le%20%272025-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json",
+      "year": 2025
+    }
+  ],
+  "coverage": {
+    "base0": 1760,
+    "base0_only": 0,
+    "base1": 1760,
+    "base1_count_greater": 0,
+    "base1_only": 0,
+    "shared": 1760
+  },
+  "daily_base1_minus_base0": {
+    "median_pp": {
+      "directions": {
+        "down": 798,
+        "tie": 96,
+        "up": 866
+      },
+      "mean_absolute": 0.06102147727272728,
+      "mean_signed": 0.004462045454545441,
+      "median_absolute": 0.040000000000000036,
+      "n": 1760
+    },
+    "respondents": {
+      "directions": {
+        "down": 1760
+      },
+      "mean_absolute": 53.40965909090909,
+      "mean_signed": -53.40965909090909,
+      "median_absolute": 52,
+      "n": 1760
+    },
+    "sd_pp": {
+      "directions": {
+        "down": 897,
+        "tie": 62,
+        "up": 801
+      },
+      "mean_absolute": 0.03518784090909091,
+      "mean_signed": -0.0021109090909090917,
+      "median_absolute": 0.02664999999999998,
+      "n": 1760
+    }
+  },
+  "summary": {
+    "all": {
+      "a1": {
+        "0": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 31,
+                "tie": 4,
+                "up": 21
+              },
+              "mean_absolute": 0.019860714285714287,
+              "mean_signed": -0.004975,
+              "median_absolute": 0.01455,
+              "n": 56
+            },
+            "respondents": {
+              "directions": {
+                "down": 8,
+                "tie": 22,
+                "up": 26
+              },
+              "mean_absolute": 0.7678571428571429,
+              "mean_signed": 0.4107142857142857,
+              "median_absolute": 1,
+              "n": 56
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 27,
+                "tie": 14,
+                "up": 15
+              },
+              "mean_absolute": 0.0054910714285714285,
+              "mean_signed": -0.0019839285714285714,
+              "median_absolute": 0.003,
+              "n": 56
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 35,
+                "tie": 1,
+                "up": 20
+              },
+              "mean_absolute": 0.02796785714285714,
+              "mean_signed": -0.004625,
+              "median_absolute": 0.02,
+              "n": 56
+            },
+            "respondents": {
+              "directions": {
+                "down": 24,
+                "tie": 19,
+                "up": 13
+              },
+              "mean_absolute": 1.0357142857142858,
+              "mean_signed": -0.39285714285714285,
+              "median_absolute": 1,
+              "n": 56
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 25,
+                "tie": 10,
+                "up": 21
+              },
+              "mean_absolute": 0.007823214285714286,
+              "mean_signed": -0.0022482142857142857,
+              "median_absolute": 0.00445,
+              "n": 56
+            }
+          }
+        },
+        "1": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 35,
+                "tie": 4,
+                "up": 17
+              },
+              "mean_absolute": 0.026258928571428572,
+              "mean_signed": -0.007773214285714286,
+              "median_absolute": 0.018549999999999997,
+              "n": 56
+            },
+            "respondents": {
+              "directions": {
+                "down": 43,
+                "tie": 7,
+                "up": 6
+              },
+              "mean_absolute": 4.892857142857143,
+              "mean_signed": -4.285714285714286,
+              "median_absolute": 5,
+              "n": 56
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 25,
+                "tie": 5,
+                "up": 26
+              },
+              "mean_absolute": 0.015810714285714286,
+              "mean_signed": -0.000757142857142857,
+              "median_absolute": 0.01285,
+              "n": 56
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 30,
+                "tie": 1,
+                "up": 25
+              },
+              "mean_absolute": 0.029094642857142857,
+              "mean_signed": -0.008858928571428571,
+              "median_absolute": 0.02,
+              "n": 56
+            },
+            "respondents": {
+              "directions": {
+                "down": 39,
+                "tie": 7,
+                "up": 10
+              },
+              "mean_absolute": 3.232142857142857,
+              "mean_signed": -2.375,
+              "median_absolute": 2.5,
+              "n": 56
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 24,
+                "tie": 7,
+                "up": 25
+              },
+              "mean_absolute": 0.011058928571428572,
+              "mean_signed": 0.0016482142857142858,
+              "median_absolute": 0.0095,
+              "n": 56
+            }
+          }
+        },
+        "paired": {
+          "base1_larger_abs_median": 33,
+          "base1_larger_abs_sd": 40,
+          "median_sign_agreement": 34,
+          "n": 56,
+          "sd_sign_agreement": 23
+        }
+      },
+      "a5": {
+        "0": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 32,
+                "tie": 1,
+                "up": 23
+              },
+              "mean_absolute": 0.053785714285714284,
+              "mean_signed": -0.015346428571428572,
+              "median_absolute": 0.0419,
+              "n": 56
+            },
+            "respondents": {
+              "directions": {
+                "down": 14,
+                "tie": 12,
+                "up": 30
+              },
+              "mean_absolute": 1.8214285714285714,
+              "mean_signed": 1,
+              "median_absolute": 1.5,
+              "n": 56
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 28,
+                "tie": 7,
+                "up": 21
+              },
+              "mean_absolute": 0.014792857142857142,
+              "mean_signed": -0.00021071428571428584,
+              "median_absolute": 0.01,
+              "n": 56
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 30,
+                "up": 26
+              },
+              "mean_absolute": 0.11171964285714286,
+              "mean_signed": 0.03287678571428571,
+              "median_absolute": 0.058499999999999996,
+              "n": 56
+            },
+            "respondents": {
+              "directions": {
+                "down": 12,
+                "tie": 3,
+                "up": 41
+              },
+              "mean_absolute": 4.607142857142857,
+              "mean_signed": 3.6785714285714284,
+              "median_absolute": 3,
+              "n": 56
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 32,
+                "tie": 3,
+                "up": 21
+              },
+              "mean_absolute": 0.029194642857142857,
+              "mean_signed": -0.001894642857142857,
+              "median_absolute": 0.0206,
+              "n": 56
+            }
+          }
+        },
+        "1": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 33,
+                "up": 23
+              },
+              "mean_absolute": 0.08675892857142857,
+              "mean_signed": -0.027830357142857143,
+              "median_absolute": 0.07350000000000001,
+              "n": 56
+            },
+            "respondents": {
+              "directions": {
+                "down": 55,
+                "up": 1
+              },
+              "mean_absolute": 33.107142857142854,
+              "mean_signed": -33,
+              "median_absolute": 35.5,
+              "n": 56
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 24,
+                "tie": 1,
+                "up": 31
+              },
+              "mean_absolute": 0.05205,
+              "mean_signed": 0.02155,
+              "median_absolute": 0.04,
+              "n": 56
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 28,
+                "up": 28
+              },
+              "mean_absolute": 0.11299821428571429,
+              "mean_signed": 0.03507678571428571,
+              "median_absolute": 0.06675,
+              "n": 56
+            },
+            "respondents": {
+              "directions": {
+                "down": 12,
+                "tie": 2,
+                "up": 42
+              },
+              "mean_absolute": 30.339285714285715,
+              "mean_signed": 25.767857142857142,
+              "median_absolute": 31.5,
+              "n": 56
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 28,
+                "tie": 2,
+                "up": 26
+              },
+              "mean_absolute": 0.04569464285714286,
+              "mean_signed": -0.009980357142857143,
+              "median_absolute": 0.037599999999999995,
+              "n": 56
+            }
+          }
+        },
+        "paired": {
+          "base1_larger_abs_median": 35,
+          "base1_larger_abs_sd": 47,
+          "median_sign_agreement": 42,
+          "n": 56,
+          "sd_sign_agreement": 35
+        }
+      },
+      "meetings": 56
+    },
+    "cut": {
+      "a1": {
+        "0": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 6,
+                "tie": 3,
+                "up": 7
+              },
+              "mean_absolute": 0.00881875,
+              "mean_signed": -0.0025062500000000002,
+              "median_absolute": 0.00845,
+              "n": 16
+            },
+            "respondents": {
+              "directions": {
+                "down": 2,
+                "tie": 7,
+                "up": 7
+              },
+              "mean_absolute": 0.625,
+              "mean_signed": 0.375,
+              "median_absolute": 1,
+              "n": 16
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 7,
+                "tie": 8,
+                "up": 1
+              },
+              "mean_absolute": 0.003925,
+              "mean_signed": -0.001575,
+              "median_absolute": 0.0004,
+              "n": 16
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 9,
+                "tie": 1,
+                "up": 6
+              },
+              "mean_absolute": 0.0216,
+              "mean_signed": 0.0025999999999999994,
+              "median_absolute": 0.0213,
+              "n": 16
+            },
+            "respondents": {
+              "directions": {
+                "down": 9,
+                "tie": 3,
+                "up": 4
+              },
+              "mean_absolute": 1.125,
+              "mean_signed": -0.625,
+              "median_absolute": 1,
+              "n": 16
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 7,
+                "tie": 5,
+                "up": 4
+              },
+              "mean_absolute": 0.005975,
+              "mean_signed": -0.0005125000000000002,
+              "median_absolute": 0.00345,
+              "n": 16
+            }
+          }
+        },
+        "1": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 7,
+                "tie": 3,
+                "up": 6
+              },
+              "mean_absolute": 0.01816875,
+              "mean_signed": -0.00156875,
+              "median_absolute": 0.011550000000000001,
+              "n": 16
+            },
+            "respondents": {
+              "directions": {
+                "down": 11,
+                "tie": 5
+              },
+              "mean_absolute": 3.3125,
+              "mean_signed": -3.3125,
+              "median_absolute": 2,
+              "n": 16
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 7,
+                "tie": 2,
+                "up": 7
+              },
+              "mean_absolute": 0.013825,
+              "mean_signed": -0.0024249999999999996,
+              "median_absolute": 0.01,
+              "n": 16
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 7,
+                "tie": 1,
+                "up": 8
+              },
+              "mean_absolute": 0.02204375,
+              "mean_signed": 0.00009375,
+              "median_absolute": 0.02,
+              "n": 16
+            },
+            "respondents": {
+              "directions": {
+                "down": 11,
+                "tie": 2,
+                "up": 3
+              },
+              "mean_absolute": 3,
+              "mean_signed": -2.125,
+              "median_absolute": 2.5,
+              "n": 16
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 5,
+                "tie": 5,
+                "up": 6
+              },
+              "mean_absolute": 0.00803125,
+              "mean_signed": 0.00445625,
+              "median_absolute": 0.004399999999999999,
+              "n": 16
+            }
+          }
+        },
+        "paired": {
+          "base1_larger_abs_median": 13,
+          "base1_larger_abs_sd": 12,
+          "median_sign_agreement": 7,
+          "n": 16,
+          "sd_sign_agreement": 3
+        }
+      },
+      "a5": {
+        "0": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 8,
+                "up": 8
+              },
+              "mean_absolute": 0.0287375,
+              "mean_signed": -0.00155,
+              "median_absolute": 0.027049999999999998,
+              "n": 16
+            },
+            "respondents": {
+              "directions": {
+                "down": 5,
+                "tie": 3,
+                "up": 8
+              },
+              "mean_absolute": 1.6875,
+              "mean_signed": 0.5625,
+              "median_absolute": 1,
+              "n": 16
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 8,
+                "tie": 1,
+                "up": 7
+              },
+              "mean_absolute": 0.01751875,
+              "mean_signed": 0.00215625,
+              "median_absolute": 0.01,
+              "n": 16
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 12,
+                "up": 4
+              },
+              "mean_absolute": 0.0673625,
+              "mean_signed": -0.0234375,
+              "median_absolute": 0.0508,
+              "n": 16
+            },
+            "respondents": {
+              "directions": {
+                "down": 3,
+                "tie": 1,
+                "up": 12
+              },
+              "mean_absolute": 3.75,
+              "mean_signed": 2.875,
+              "median_absolute": 3,
+              "n": 16
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 10,
+                "tie": 2,
+                "up": 4
+              },
+              "mean_absolute": 0.02115,
+              "mean_signed": -0.004075,
+              "median_absolute": 0.02,
+              "n": 16
+            }
+          }
+        },
+        "1": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 8,
+                "up": 8
+              },
+              "mean_absolute": 0.06946875,
+              "mean_signed": -0.0012187500000000006,
+              "median_absolute": 0.03,
+              "n": 16
+            },
+            "respondents": {
+              "directions": {
+                "down": 16
+              },
+              "mean_absolute": 32.125,
+              "mean_signed": -32.125,
+              "median_absolute": 30.5,
+              "n": 16
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 5,
+                "tie": 1,
+                "up": 10
+              },
+              "mean_absolute": 0.053125,
+              "mean_signed": 0.033225,
+              "median_absolute": 0.04185,
+              "n": 16
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 9,
+                "up": 7
+              },
+              "mean_absolute": 0.080925,
+              "mean_signed": -0.0133375,
+              "median_absolute": 0.0668,
+              "n": 16
+            },
+            "respondents": {
+              "directions": {
+                "down": 4,
+                "tie": 1,
+                "up": 11
+              },
+              "mean_absolute": 24.625,
+              "mean_signed": 20.375,
+              "median_absolute": 21.5,
+              "n": 16
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 12,
+                "tie": 1,
+                "up": 3
+              },
+              "mean_absolute": 0.035443749999999996,
+              "mean_signed": -0.02255625,
+              "median_absolute": 0.034699999999999995,
+              "n": 16
+            }
+          }
+        },
+        "paired": {
+          "base1_larger_abs_median": 9,
+          "base1_larger_abs_sd": 14,
+          "median_sign_agreement": 10,
+          "n": 16,
+          "sd_sign_agreement": 9
+        }
+      },
+      "meetings": 16
+    },
+    "hike": {
+      "a1": {
+        "0": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 11,
+                "up": 8
+              },
+              "mean_absolute": 0.029163157894736842,
+              "mean_signed": -0.0014789473684210528,
+              "median_absolute": 0.0229,
+              "n": 19
+            },
+            "respondents": {
+              "directions": {
+                "down": 2,
+                "tie": 6,
+                "up": 11
+              },
+              "mean_absolute": 0.8947368421052632,
+              "mean_signed": 0.5789473684210527,
+              "median_absolute": 1,
+              "n": 19
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 13,
+                "up": 6
+              },
+              "mean_absolute": 0.0074368421052631575,
+              "mean_signed": -0.0034473684210526317,
+              "median_absolute": 0.008,
+              "n": 19
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 14,
+                "up": 5
+              },
+              "mean_absolute": 0.0404421052631579,
+              "mean_signed": -0.010378947368421052,
+              "median_absolute": 0.0325,
+              "n": 19
+            },
+            "respondents": {
+              "directions": {
+                "down": 8,
+                "tie": 7,
+                "up": 4
+              },
+              "mean_absolute": 1.1578947368421053,
+              "mean_signed": -0.5263157894736842,
+              "median_absolute": 1,
+              "n": 19
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 12,
+                "up": 7
+              },
+              "mean_absolute": 0.012210526315789474,
+              "mean_signed": -0.0068,
+              "median_absolute": 0.009,
+              "n": 19
+            }
+          }
+        },
+        "1": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 12,
+                "up": 7
+              },
+              "mean_absolute": 0.03963157894736842,
+              "mean_signed": -0.0021263157894736845,
+              "median_absolute": 0.0281,
+              "n": 19
+            },
+            "respondents": {
+              "directions": {
+                "down": 16,
+                "tie": 1,
+                "up": 2
+              },
+              "mean_absolute": 5.631578947368421,
+              "mean_signed": -5.2105263157894735,
+              "median_absolute": 6,
+              "n": 19
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 10,
+                "up": 9
+              },
+              "mean_absolute": 0.0159,
+              "mean_signed": -0.0008789473684210526,
+              "median_absolute": 0.0155,
+              "n": 19
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 9,
+                "up": 10
+              },
+              "mean_absolute": 0.03865263157894737,
+              "mean_signed": -0.00771578947368421,
+              "median_absolute": 0.0256,
+              "n": 19
+            },
+            "respondents": {
+              "directions": {
+                "down": 15,
+                "tie": 2,
+                "up": 2
+              },
+              "mean_absolute": 3.9473684210526314,
+              "mean_signed": -3.210526315789474,
+              "median_absolute": 3,
+              "n": 19
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 10,
+                "up": 9
+              },
+              "mean_absolute": 0.012705263157894737,
+              "mean_signed": -0.003568421052631579,
+              "median_absolute": 0.009,
+              "n": 19
+            }
+          }
+        },
+        "paired": {
+          "base1_larger_abs_median": 13,
+          "base1_larger_abs_sd": 13,
+          "median_sign_agreement": 12,
+          "n": 19,
+          "sd_sign_agreement": 10
+        }
+      },
+      "a5": {
+        "0": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 12,
+                "up": 7
+              },
+              "mean_absolute": 0.07242105263157894,
+              "mean_signed": -0.01663157894736842,
+              "median_absolute": 0.0538,
+              "n": 19
+            },
+            "respondents": {
+              "directions": {
+                "down": 3,
+                "tie": 3,
+                "up": 13
+              },
+              "mean_absolute": 2.210526315789474,
+              "mean_signed": 1.6842105263157894,
+              "median_absolute": 2,
+              "n": 19
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 12,
+                "tie": 2,
+                "up": 5
+              },
+              "mean_absolute": 0.01836842105263158,
+              "mean_signed": -0.005557894736842105,
+              "median_absolute": 0.0113,
+              "n": 19
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 4,
+                "up": 15
+              },
+              "mean_absolute": 0.17227368421052633,
+              "mean_signed": 0.12202105263157895,
+              "median_absolute": 0.1229,
+              "n": 19
+            },
+            "respondents": {
+              "directions": {
+                "down": 4,
+                "tie": 1,
+                "up": 14
+              },
+              "mean_absolute": 6.052631578947368,
+              "mean_signed": 5.315789473684211,
+              "median_absolute": 4,
+              "n": 19
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 9,
+                "up": 10
+              },
+              "mean_absolute": 0.03817368421052632,
+              "mean_signed": 0.01493157894736842,
+              "median_absolute": 0.0257,
+              "n": 19
+            }
+          }
+        },
+        "1": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 13,
+                "up": 6
+              },
+              "mean_absolute": 0.1011421052631579,
+              "mean_signed": -0.06452105263157895,
+              "median_absolute": 0.0755,
+              "n": 19
+            },
+            "respondents": {
+              "directions": {
+                "down": 19
+              },
+              "mean_absolute": 32.526315789473685,
+              "mean_signed": -32.526315789473685,
+              "median_absolute": 37,
+              "n": 19
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 11,
+                "up": 8
+              },
+              "mean_absolute": 0.035910526315789476,
+              "mean_signed": -0.00012105263157894712,
+              "median_absolute": 0.0307,
+              "n": 19
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 6,
+                "up": 13
+              },
+              "mean_absolute": 0.19039473684210526,
+              "mean_signed": 0.10675263157894736,
+              "median_absolute": 0.1117,
+              "n": 19
+            },
+            "respondents": {
+              "directions": {
+                "down": 5,
+                "up": 14
+              },
+              "mean_absolute": 34.21052631578947,
+              "mean_signed": 27.894736842105264,
+              "median_absolute": 39,
+              "n": 19
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 5,
+                "up": 14
+              },
+              "mean_absolute": 0.04348421052631579,
+              "mean_signed": 0.020431578947368422,
+              "median_absolute": 0.04,
+              "n": 19
+            }
+          }
+        },
+        "paired": {
+          "base1_larger_abs_median": 12,
+          "base1_larger_abs_sd": 14,
+          "median_sign_agreement": 16,
+          "n": 19,
+          "sd_sign_agreement": 14
+        }
+      },
+      "meetings": 19
+    },
+    "hold": {
+      "a1": {
+        "0": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 14,
+                "tie": 1,
+                "up": 6
+              },
+              "mean_absolute": 0.019857142857142858,
+              "mean_signed": -0.010019047619047618,
+              "median_absolute": 0.0165,
+              "n": 21
+            },
+            "respondents": {
+              "directions": {
+                "down": 4,
+                "tie": 9,
+                "up": 8
+              },
+              "mean_absolute": 0.7619047619047619,
+              "mean_signed": 0.2857142857142857,
+              "median_absolute": 1,
+              "n": 21
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 7,
+                "tie": 6,
+                "up": 8
+              },
+              "mean_absolute": 0.004923809523809524,
+              "mean_signed": -0.0009714285714285715,
+              "median_absolute": 0.0028,
+              "n": 21
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 12,
+                "up": 9
+              },
+              "mean_absolute": 0.021533333333333335,
+              "mean_signed": -0.004923809523809524,
+              "median_absolute": 0.0146,
+              "n": 21
+            },
+            "respondents": {
+              "directions": {
+                "down": 7,
+                "tie": 9,
+                "up": 5
+              },
+              "mean_absolute": 0.8571428571428571,
+              "mean_signed": -0.09523809523809523,
+              "median_absolute": 1,
+              "n": 21
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 6,
+                "tie": 5,
+                "up": 10
+              },
+              "mean_absolute": 0.005261904761904762,
+              "mean_signed": 0.0005476190476190475,
+              "median_absolute": 0.0025,
+              "n": 21
+            }
+          }
+        },
+        "1": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 16,
+                "tie": 1,
+                "up": 4
+              },
+              "mean_absolute": 0.020323809523809525,
+              "mean_signed": -0.01760952380952381,
+              "median_absolute": 0.0166,
+              "n": 21
+            },
+            "respondents": {
+              "directions": {
+                "down": 16,
+                "tie": 1,
+                "up": 4
+              },
+              "mean_absolute": 5.428571428571429,
+              "mean_signed": -4.190476190476191,
+              "median_absolute": 5,
+              "n": 21
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 8,
+                "tie": 3,
+                "up": 10
+              },
+              "mean_absolute": 0.017242857142857143,
+              "mean_signed": 0.000623809523809524,
+              "median_absolute": 0.01,
+              "n": 21
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 14,
+                "up": 7
+              },
+              "mean_absolute": 0.02581904761904762,
+              "mean_signed": -0.016714285714285716,
+              "median_absolute": 0.02,
+              "n": 21
+            },
+            "respondents": {
+              "directions": {
+                "down": 13,
+                "tie": 3,
+                "up": 5
+              },
+              "mean_absolute": 2.761904761904762,
+              "mean_signed": -1.8095238095238095,
+              "median_absolute": 2,
+              "n": 21
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 9,
+                "tie": 2,
+                "up": 10
+              },
+              "mean_absolute": 0.011876190476190476,
+              "mean_signed": 0.004228571428571429,
+              "median_absolute": 0.01,
+              "n": 21
+            }
+          }
+        },
+        "paired": {
+          "base1_larger_abs_median": 7,
+          "base1_larger_abs_sd": 15,
+          "median_sign_agreement": 15,
+          "n": 21,
+          "sd_sign_agreement": 10
+        }
+      },
+      "a5": {
+        "0": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 12,
+                "tie": 1,
+                "up": 8
+              },
+              "mean_absolute": 0.05600952380952381,
+              "mean_signed": -0.024695238095238093,
+              "median_absolute": 0.0419,
+              "n": 21
+            },
+            "respondents": {
+              "directions": {
+                "down": 6,
+                "tie": 6,
+                "up": 9
+              },
+              "mean_absolute": 1.5714285714285714,
+              "mean_signed": 0.7142857142857143,
+              "median_absolute": 1,
+              "n": 21
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 8,
+                "tie": 4,
+                "up": 9
+              },
+              "mean_absolute": 0.009480952380952382,
+              "mean_signed": 0.0028238095238095236,
+              "median_absolute": 0.0054,
+              "n": 21
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 14,
+                "up": 7
+              },
+              "mean_absolute": 0.09072857142857144,
+              "mean_signed": -0.00487142857142857,
+              "median_absolute": 0.0434,
+              "n": 21
+            },
+            "respondents": {
+              "directions": {
+                "down": 5,
+                "tie": 1,
+                "up": 15
+              },
+              "mean_absolute": 3.9523809523809526,
+              "mean_signed": 2.8095238095238093,
+              "median_absolute": 4,
+              "n": 21
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 13,
+                "tie": 1,
+                "up": 7
+              },
+              "mean_absolute": 0.0272,
+              "mean_signed": -0.015457142857142857,
+              "median_absolute": 0.019,
+              "n": 21
+            }
+          }
+        },
+        "1": {
+          "event": {
+            "median_pp": {
+              "directions": {
+                "down": 12,
+                "up": 9
+              },
+              "mean_absolute": 0.08691904761904762,
+              "mean_signed": -0.01490952380952381,
+              "median_absolute": 0.09,
+              "n": 21
+            },
+            "respondents": {
+              "directions": {
+                "down": 20,
+                "up": 1
+              },
+              "mean_absolute": 34.38095238095238,
+              "mean_signed": -34.095238095238095,
+              "median_absolute": 40,
+              "n": 21
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 8,
+                "up": 13
+              },
+              "mean_absolute": 0.06583333333333333,
+              "mean_signed": 0.03226190476190476,
+              "median_absolute": 0.0419,
+              "n": 21
+            }
+          },
+          "pre": {
+            "median_pp": {
+              "directions": {
+                "down": 13,
+                "up": 8
+              },
+              "mean_absolute": 0.06740952380952381,
+              "mean_signed": 0.0071142857142857145,
+              "median_absolute": 0.0506,
+              "n": 21
+            },
+            "respondents": {
+              "directions": {
+                "down": 3,
+                "tie": 1,
+                "up": 17
+              },
+              "mean_absolute": 31.19047619047619,
+              "mean_signed": 27.952380952380953,
+              "median_absolute": 31,
+              "n": 21
+            },
+            "sd_pp": {
+              "directions": {
+                "down": 11,
+                "tie": 1,
+                "up": 9
+              },
+              "mean_absolute": 0.055504761904761904,
+              "mean_signed": -0.027914285714285714,
+              "median_absolute": 0.0343,
+              "n": 21
+            }
+          }
+        },
+        "paired": {
+          "base1_larger_abs_median": 14,
+          "base1_larger_abs_sd": 19,
+          "median_sign_agreement": 16,
+          "n": 21,
+          "sd_sign_agreement": 12
+        }
+      },
+      "meetings": 21
+    }
+  },
+  "next_meeting_secondary": {
+    "source_path": "research/agency-institutional-mediation/aggregate-result.json",
+    "source_blob_sha": "4911f83fadf12f1fc04f4ff1b58e1ed3f4580088",
+    "method": "Post hoc descriptive cross-tab of next-meeting median and dispersion change from p1 to a1; sign tolerance 1e-8; finite median, SD and count change required; all 56 retained meetings included. Different horizon from the main inquiry.",
+    "results": {
+      "all": {
+        "total": 56,
+        "valid": 56,
+        "counts": {
+          "tie|tie": 17,
+          "tie|down": 28,
+          "tie|up": 9,
+          "up|down": 2
+        },
+        "unchanged_median_changed_sd": 37,
+        "unchanged_median_changed_sd_and_count": 29
+      },
+      "hike": {
+        "total": 19,
+        "valid": 19,
+        "counts": {
+          "tie|up": 3,
+          "tie|down": 14,
+          "up|down": 2
+        },
+        "unchanged_median_changed_sd": 17,
+        "unchanged_median_changed_sd_and_count": 13
+      },
+      "cut": {
+        "total": 16,
+        "valid": 16,
+        "counts": {
+          "tie|tie": 7,
+          "tie|down": 6,
+          "tie|up": 3
+        },
+        "unchanged_median_changed_sd": 9,
+        "unchanged_median_changed_sd_and_count": 9
+      },
+      "hold": {
+        "total": 21,
+        "valid": 21,
+        "counts": {
+          "tie|tie": 10,
+          "tie|down": 8,
+          "tie|up": 3
+        },
+        "unchanged_median_changed_sd": 11,
+        "unchanged_median_changed_sd_and_count": 7
+      }
+    }
+  },
+  "event_rows": {
+    "path": "event-rows.csv",
+    "source": "Lossless compact representation of all 56 downloaded original event rows, with integer changes in 1e-4 percentage points or respondent counts and day offsets relative to decision date.",
+    "rows": 56,
+    "bytes": 7469,
+    "sha256": "bb5c8dc9277b6154ba3f24563091b0f91eb26913e7e85da52aab77b0c2b6fe03",
+    "git_blob_sha": "7585eab2ecf1ed6b14abc618cf61575a5ddecada"
+  }
+}

@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.5
+# Astrofinancial Sensemaking — Research-driven skill 0.5.6
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -94,3 +94,7 @@ The [executed institutional inquiry](research/agency-institutional-mediation/REA
 ## Collective subjectivity and intersubjectivity (v0.5.5)
 
 The [executed subjectivity inquiry](research/collective-subjectivity/README.md) uses 147,825 public-use records across two US Household Pulse Survey collections, including 114,367 valid joint responses and all 80 replicate weights per collection. It differentiates experienced expense difficulty, reported price stress, future concern, coping actions or intentions, and actual reported family/friend borrowing. A separate 28-quarter BCB inquiry retains realized inflation, forward expectations and policy observations, with an identical repeated calculation. These descriptive observations motivate the [portable collective-subjectivity method](skills/astrofinancial-sensemaking/references/collective-subjectivity.md), not causal feedback, emotional contagion, astrological influence or transfer of US household results to Brazilian securities. No row-level data, participant profiles, new astrology fit or required runtime.
+
+## Information, interpretation and social transmission (v0.5.6)
+
+The [information-interpretation inquiry](research/information-interpretation/README.md) executes a matched two-base Focus comparison across 1,760 reference dates and 56 Copom meetings; a separate existing next-meeting forecast re-tabulation shows how a stable median can conceal distribution changes. The [portable method](skills/astrofinancial-sensemaking/references/information-interpretation.md) distinguishes actual exposure, interpretation, causal narrative, interaction and collective response, with source-based experimental research bridges. Aggregate forecasts do not measure individual belief updates or transmission; no new astrology fit or causal claim.

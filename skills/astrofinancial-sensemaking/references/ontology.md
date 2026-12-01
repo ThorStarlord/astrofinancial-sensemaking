@@ -56,3 +56,16 @@ Relations: authorized_by, advises, votes_for, aggregated_under, decides, announc
 | Reflexive feedback hypothesis | Temporally ordered reciprocal links between measured experience, action, conditions and subsequent experience, with alternative causes and identification limits |
 
 Relations: experiences_constraint, appraises, reports_affect, intends, reports_action, communicates_with, receives_support, contributes_to_distribution, hypothesized_to_feed_back. Do not infer interpersonal propagation from independent cross-sections or causation from co-movement. See [collective subjectivity](collective-subjectivity.md).
+
+## Information and interpretation extension
+
+| Entity | Required meaning |
+|---|---|
+| Information event | Sourced content, origin, announcement and availability clocks, target horizon |
+| Actual information exposure | Observed or assigned reception, actor population, timing, content and channel; not inferred from public availability |
+| Elicited interpretation | Attributed reported appraisal or judgment, prior information and measurement context |
+| Causal narrative | Actor-attributed explanatory nodes and asserted links, horizon, source and uncertainty; not a verified causal model |
+| Directional transmission | Independently observed or assigned sender-receiver exchange, timing, message, common shocks and selection |
+| Forecast distribution comparison | Matched target, calculation base, reference date, distribution statistic, respondent counts and composition uncertainty |
+
+Relations: makes_available, receives, interprets_as, attributes_cause_to, communicates_to, updates_judgment, changes_composition, contributes_to_distribution. Distinguish external information from reception; differences in aggregate statistics cannot identify individual updates or interpersonal propagation. See [information and interpretation](information-interpretation.md).
