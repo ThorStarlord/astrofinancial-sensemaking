@@ -14,4 +14,4 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install pandas==2.2.3
-      - run: python research/belief-formation/study.py
+      - run: python research/belief-formation/followup.py

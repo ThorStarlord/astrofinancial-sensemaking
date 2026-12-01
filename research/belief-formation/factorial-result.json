@@ -1,0 +1,189 @@
+{
+  "archive": {
+    "bytes": 44242264,
+    "md5": "e132c04abad62809984d6065b735f696",
+    "sha256": "88064ca96747255697e518f9ea6b4267b3c0a0a3271dd9c0deb679ea0c46e8e0",
+    "url": "https://zenodo.org/records/15311300/files/narratives_replication.zip?download=1"
+  },
+  "factorial": {
+    "analysis_source": {
+      "bytes": 4785,
+      "member": "ReplicationDirectory/analysis/table6.do",
+      "sha256": "63d8b3e8f56ec3ea4de40a2c8faef0a0d3b6156f24dccb2127e21f6760661bcb"
+    },
+    "assignment_labels": {
+      "high": "rate_high",
+      "low": "rate_low"
+    },
+    "cleaning_source": {
+      "bytes": 4413,
+      "member": "ReplicationDirectory/cleaning/clean_dag_updating_govspend.do",
+      "sha256": "ad46b6617f7ed26a34d24afde0c4a47f29325e84a567b3f720c39f16176bda10"
+    },
+    "contrasts": {
+      "govspend_12": {
+        "energy": {
+          "difference": 6.800413222844936,
+          "normal_95": [
+            4.384778868655726,
+            9.216047577034146
+          ],
+          "se": 1.2324665072393932
+        },
+        "govspend": {
+          "difference": 4.824089874225489,
+          "normal_95": [
+            3.559463705353045,
+            6.088716043097934
+          ],
+          "se": 0.6452174330981859
+        },
+        "interaction": {
+          "difference": -1.9763233486194465,
+          "normal_95": [
+            -4.702963897011574,
+            0.750317199772681
+          ],
+          "se": 1.3911431369347589
+        }
+      },
+      "inflation_12": {
+        "energy": {
+          "difference": 0.2830962160747106,
+          "normal_95": [
+            -0.2500106804397265,
+            0.8162031125891477
+          ],
+          "se": 0.2719933145481822
+        },
+        "govspend": {
+          "difference": 1.8214220031414508,
+          "normal_95": [
+            1.262770747561909,
+            2.3800732587209925
+          ],
+          "se": 0.2850261508058886
+        },
+        "interaction": {
+          "difference": 1.5383257870667402,
+          "normal_95": [
+            0.7661249139308357,
+            2.310526660202645
+          ],
+          "se": 0.393980037314237
+        }
+      }
+    },
+    "data": {
+      "bytes": 3373126,
+      "columns": [
+        "Tr_narrative",
+        "Tr_information",
+        "govspend_12",
+        "inflation_12"
+      ],
+      "labels": {
+        "Tr_information": "treatment_info",
+        "Tr_narrative": "treatment_narrative",
+        "govspend_12": "12-month government spending change forecast",
+        "inflation_12": "12-month inflation expectations"
+      },
+      "member": "ReplicationDirectory/processed/dag_updating.dta",
+      "rows": 977,
+      "sha256": "1ef19e191fb694d3d8622284ceb7540626635227a065d6f59c0b4a29b202f79c"
+    },
+    "groups": {
+      "energy": {
+        "high": {
+          "govspend_12": {
+            "assigned": 237,
+            "mean": 8,
+            "missing": 0,
+            "n": 237,
+            "sd": 16.31171462165474,
+            "twenty_count": 4,
+            "zero_count": 1
+          },
+          "inflation_12": {
+            "assigned": 237,
+            "mean": 8.981856543303541,
+            "missing": 0,
+            "n": 237,
+            "sd": 3.089588850403369,
+            "twenty_count": 3,
+            "zero_count": 1
+          }
+        },
+        "low": {
+          "govspend_12": {
+            "assigned": 242,
+            "mean": 1.1995867771550643,
+            "missing": 0,
+            "n": 242,
+            "sd": 9.793174428559409,
+            "twenty_count": 3,
+            "zero_count": 0
+          },
+          "inflation_12": {
+            "assigned": 242,
+            "mean": 8.69876032722883,
+            "missing": 0,
+            "n": 242,
+            "sd": 2.8559246336470028,
+            "twenty_count": 2,
+            "zero_count": 0
+          }
+        }
+      },
+      "govspend": {
+        "high": {
+          "govspend_12": {
+            "assigned": 247,
+            "mean": 4.886639675449746,
+            "missing": 0,
+            "n": 247,
+            "sd": 4.939045491533075,
+            "twenty_count": 6,
+            "zero_count": 0
+          },
+          "inflation_12": {
+            "assigned": 247,
+            "mean": 8.969230768651615,
+            "missing": 0,
+            "n": 247,
+            "sd": 3.0329398617439915,
+            "twenty_count": 1,
+            "zero_count": 0
+          }
+        },
+        "low": {
+          "govspend_12": {
+            "assigned": 251,
+            "mean": 0.06254980122425642,
+            "missing": 0,
+            "n": 251,
+            "sd": 8.927680094436287,
+            "twenty_count": 4,
+            "zero_count": 0
+          },
+          "inflation_12": {
+            "assigned": 251,
+            "mean": 7.147808765510164,
+            "missing": 0,
+            "n": 251,
+            "sd": 3.3231799784077793,
+            "twenty_count": 6,
+            "zero_count": 1
+          }
+        }
+      }
+    },
+    "unassigned": 0
+  },
+  "method": "Unadjusted aggregate reanalysis of author-processed experimental records; independent cell variances; approximate normal intervals; same sample, not replication",
+  "narrative": {
+    "reason": "The following columns were not found in the Stata data set: z_con_understanding_w2",
+    "status": "not_evaluable"
+  },
+  "pandas": "2.2.3"
+}
