@@ -138,3 +138,16 @@ Relations: compares_with, shares_sector_exposure, differs_in_control, screened_f
 | Reference geometry | Exact calculated reference instant/interval, distinct from actual release time, separate traditions, exposure counts and uncertainty |
 
 Relations: anticipates, approves, announces, delivered_as_version, becomes_effective, precedes, overlaps, eligible_for_comparison, excluded_for_contamination. A market response is not an identified human-mediated or ownership mechanism; a regulatory lower time bound is not actual release. See [event-conditioned comparative transmission](event-conditioned.md).
+
+## Expectation-revision extension
+
+| Entity | Required meaning |
+|---|---|
+| Aggregate expectation snapshot | Population/calculation base, exact target/horizon, reference date, actual availability if known, median/SD/count and missingness |
+| Decision discrepancy | Actual same-target level minus prior qualified forecast; separate from actual rate change and market surprise |
+| Conditional communicated path | Source decision/publication, target horizon(s), conditional levels or direction, scenario dependence, eventual outcomes when known |
+| Revision persistence | Fixed target, pre-reference and later snapshots, sign retention/reversion/reversal, distribution/composition limits |
+| Eventual forecast error | Same fixed later observed target, paired known-outcome snapshots, retrospective qualification |
+| Market-implied surprise | Exact permitted rate instrument/maturity, actual trading/announcement clocks, pre-event implied forward and post-event rate, risk and information effects; not causal shock automatically |
+
+Relations: anticipates_target, differs_from_forecast, conditionally_guides, revises_same_target, retains_revision_sign, compares_with_eventual_target, reprices_path. Distinguish reference-date aggregate from individual receipt or belief. See [expectation and revision](expectation-revision.md).

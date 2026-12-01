@@ -1,0 +1,746 @@
+{
+  "run": 46725311044,
+  "job": 142921509758,
+  "revision": "e6acbbd14a6f85ef9fe260900ecfa2bb552a7fe2",
+  "arithmetic_checks": 7691,
+  "coverage": {
+    "by_base": {
+      "0": 10385,
+      "1": 7288
+    },
+    "forecast_rows": 17673,
+    "meetings": 63,
+    "missing_current": {
+      "0": 0,
+      "1": 18
+    }
+  },
+  "focus_receipts": [
+    {
+      "base": 0,
+      "bytes": 186608,
+      "extra": false,
+      "label_counts": {
+        "R1/2019": 26,
+        "R1/2020": 253,
+        "R2/2019": 54,
+        "R3/2019": 87,
+        "R4/2019": 117,
+        "R5/2019": 146,
+        "R6/2019": 181,
+        "R7/2019": 211,
+        "R8/2019": 240
+      },
+      "prior_sha_match": true,
+      "rows": 1315,
+      "sha256": "874d3b411d020da88680a9e3b2536e7a8007188ffaa9fba924f06b8d7da2189f",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272019-01-01%27%29%20and%20%28Data%20le%20%272019-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2020%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2019
+    },
+    {
+      "base": 1,
+      "bytes": 216,
+      "extra": false,
+      "label_counts": {},
+      "rows": 0,
+      "sha256": "23e411ca2e162b3211dd854f5069220451aafabc63bf0b6f71a3b14a540bfff5",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272019-01-01%27%29%20and%20%28Data%20le%20%272019-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2019%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2020%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2019
+    },
+    {
+      "base": 0,
+      "bytes": 184325,
+      "extra": false,
+      "label_counts": {
+        "R1/2020": 25,
+        "R1/2021": 251,
+        "R2/2020": 53,
+        "R3/2020": 85,
+        "R4/2020": 114,
+        "R5/2020": 149,
+        "R6/2020": 178,
+        "R7/2020": 207,
+        "R8/2020": 236
+      },
+      "prior_sha_match": true,
+      "rows": 1298,
+      "sha256": "73b86cacdb715421a5cff9577ee22277c560d042d3483dc78a1581c22329615b",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272020-01-01%27%29%20and%20%28Data%20le%20%272020-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2021%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2020
+    },
+    {
+      "base": 1,
+      "bytes": 216,
+      "extra": false,
+      "label_counts": {},
+      "rows": 0,
+      "sha256": "23e411ca2e162b3211dd854f5069220451aafabc63bf0b6f71a3b14a540bfff5",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272020-01-01%27%29%20and%20%28Data%20le%20%272020-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2020%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2021%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2020
+    },
+    {
+      "base": 0,
+      "bytes": 182164,
+      "extra": false,
+      "label_counts": {
+        "R1/2021": 13,
+        "R1/2022": 251,
+        "R2/2021": 51,
+        "R3/2021": 84,
+        "R4/2021": 113,
+        "R5/2021": 148,
+        "R6/2021": 182,
+        "R7/2021": 206,
+        "R8/2021": 234
+      },
+      "prior_sha_match": true,
+      "rows": 1282,
+      "sha256": "f9f88b59d6a71fb40441fb9c8b3d2db0ad0a1c8e15cff2652cb3638127371732",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272021-01-01%27%29%20and%20%28Data%20le%20%272021-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2022%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2021
+    },
+    {
+      "base": 1,
+      "bytes": 112782,
+      "extra": false,
+      "label_counts": {
+        "R1/2022": 191,
+        "R3/2021": 24,
+        "R4/2021": 53,
+        "R5/2021": 88,
+        "R6/2021": 122,
+        "R7/2021": 146,
+        "R8/2021": 174
+      },
+      "rows": 798,
+      "sha256": "96a1ddc0cd09946cc0d94b8f16b528cbbfcea6666d53187ffcb27751dbefd1f3",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272021-01-01%27%29%20and%20%28Data%20le%20%272021-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2021%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2022%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2021
+    },
+    {
+      "base": 0,
+      "bytes": 185100,
+      "extra": false,
+      "label_counts": {
+        "R1/2022": 23,
+        "R1/2023": 251,
+        "R2/2022": 51,
+        "R3/2022": 84,
+        "R4/2022": 114,
+        "R5/2022": 148,
+        "R6/2022": 182,
+        "R7/2022": 206,
+        "R8/2022": 234
+      },
+      "prior_sha_match": true,
+      "rows": 1293,
+      "sha256": "6aac89fd5748bb556ed6178fc4a27dce5e2586e7afe57e7753d5a5a518889428",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272022-01-01%27%29%20and%20%28Data%20le%20%272022-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2023%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2022
+    },
+    {
+      "base": 1,
+      "bytes": 183843,
+      "extra": false,
+      "label_counts": {
+        "R1/2022": 23,
+        "R1/2023": 251,
+        "R2/2022": 51,
+        "R3/2022": 84,
+        "R4/2022": 114,
+        "R5/2022": 148,
+        "R6/2022": 182,
+        "R7/2022": 206,
+        "R8/2022": 234
+      },
+      "rows": 1293,
+      "sha256": "7b6dd541bfd17a7dd164a471cd00eebd2b251a4f101a532bed00be3d05e40f3a",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272022-01-01%27%29%20and%20%28Data%20le%20%272022-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2022%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2023%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2022
+    },
+    {
+      "base": 0,
+      "bytes": 186687,
+      "extra": false,
+      "label_counts": {
+        "R1/2023": 23,
+        "R1/2024": 249,
+        "R2/2023": 56,
+        "R3/2023": 83,
+        "R4/2023": 117,
+        "R5/2023": 147,
+        "R6/2023": 181,
+        "R7/2023": 210,
+        "R8/2023": 238
+      },
+      "prior_sha_match": true,
+      "rows": 1304,
+      "sha256": "3d1fb548bcfe9065370fa156a1aa3960180f2530beaa7225205722ff90db7c55",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272023-01-01%27%29%20and%20%28Data%20le%20%272023-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2024%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2023
+    },
+    {
+      "base": 1,
+      "bytes": 185399,
+      "extra": false,
+      "label_counts": {
+        "R1/2023": 23,
+        "R1/2024": 249,
+        "R2/2023": 56,
+        "R3/2023": 83,
+        "R4/2023": 117,
+        "R5/2023": 147,
+        "R6/2023": 181,
+        "R7/2023": 210,
+        "R8/2023": 238
+      },
+      "rows": 1304,
+      "sha256": "40fa92e11d75d7f4fe40b8eecfe2e7042e2ff06a0c343dd6ccabe506d0b458ff",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272023-01-01%27%29%20and%20%28Data%20le%20%272023-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2023%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2024%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2023
+    },
+    {
+      "base": 0,
+      "bytes": 188584,
+      "extra": false,
+      "label_counts": {
+        "R1/2024": 22,
+        "R1/2025": 253,
+        "R2/2024": 55,
+        "R3/2024": 88,
+        "R4/2024": 117,
+        "R5/2024": 147,
+        "R6/2024": 182,
+        "R7/2024": 217,
+        "R8/2024": 240
+      },
+      "prior_sha_match": true,
+      "rows": 1321,
+      "sha256": "29472e12f85475cd1fa6c40af108c428f286bbdf1d7981fadfbb32fb531190fd",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272024-01-01%27%29%20and%20%28Data%20le%20%272024-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2025%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2024
+    },
+    {
+      "base": 1,
+      "bytes": 187340,
+      "extra": false,
+      "label_counts": {
+        "R1/2024": 22,
+        "R1/2025": 253,
+        "R2/2024": 55,
+        "R3/2024": 88,
+        "R4/2024": 117,
+        "R5/2024": 147,
+        "R6/2024": 182,
+        "R7/2024": 217,
+        "R8/2024": 240
+      },
+      "rows": 1321,
+      "sha256": "115df75154461dd145cfc510c9d7b0d9be0fe08b1c4c0686b97e63a402f5f665",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272024-01-01%27%29%20and%20%28Data%20le%20%272024-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2024%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2025%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2024
+    },
+    {
+      "base": 0,
+      "bytes": 186107,
+      "extra": false,
+      "label_counts": {
+        "R1/2025": 20,
+        "R1/2026": 252,
+        "R2/2025": 53,
+        "R3/2025": 85,
+        "R4/2025": 115,
+        "R5/2025": 144,
+        "R6/2025": 179,
+        "R7/2025": 214,
+        "R8/2025": 238
+      },
+      "prior_sha_match": true,
+      "rows": 1300,
+      "sha256": "3586bbb62682723c04a4ff44648bc564f3b2c00f7c4d56be830ef26413a162f2",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272025-01-01%27%29%20and%20%28Data%20le%20%272025-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2026%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2025
+    },
+    {
+      "base": 1,
+      "bytes": 184836,
+      "extra": false,
+      "label_counts": {
+        "R1/2025": 20,
+        "R1/2026": 252,
+        "R2/2025": 53,
+        "R3/2025": 85,
+        "R4/2025": 115,
+        "R5/2025": 144,
+        "R6/2025": 179,
+        "R7/2025": 214,
+        "R8/2025": 238
+      },
+      "rows": 1300,
+      "sha256": "47b2e19b5e64b6fe87b2c1c478cd148eeb23ad62bd66c956477f716e1a3e8f71",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272025-01-01%27%29%20and%20%28Data%20le%20%272025-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2025%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2026%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2025
+    },
+    {
+      "base": 0,
+      "bytes": 179108,
+      "extra": false,
+      "label_counts": {
+        "R1/2026": 19,
+        "R1/2027": 226,
+        "R2/2026": 52,
+        "R3/2026": 80,
+        "R4/2026": 113,
+        "R5/2026": 148,
+        "R6/2026": 177,
+        "R7/2026": 210,
+        "R8/2026": 226
+      },
+      "rows": 1251,
+      "sha256": "84a876998b46ee9314f8f9379be579e8f52f098d26e4303a7cb639d1b50ac74f",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272026-01-01%27%29%20and%20%28Data%20le%20%272026-11-30%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2027%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2026
+    },
+    {
+      "base": 1,
+      "bytes": 177949,
+      "extra": false,
+      "label_counts": {
+        "R1/2026": 19,
+        "R1/2027": 226,
+        "R2/2026": 52,
+        "R3/2026": 80,
+        "R4/2026": 113,
+        "R5/2026": 148,
+        "R6/2026": 177,
+        "R7/2026": 210,
+        "R8/2026": 226
+      },
+      "rows": 1251,
+      "sha256": "37fd0d8d34a6f8df46631fc9c5a866ab6fd912e0a23a7a81dd0c206cf5bb6e37",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272026-01-01%27%29%20and%20%28Data%20le%20%272026-11-30%27%29%20and%20%28%28Reuniao%20eq%20%27R1%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R2%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R3%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R4%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R5%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R6%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R7%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R8%2F2026%27%29%20or%20%28Reuniao%20eq%20%27R1%2F2027%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2026
+    },
+    {
+      "base": 0,
+      "bytes": 3218,
+      "extra": true,
+      "label_counts": {
+        "R2/2025": 21
+      },
+      "rows": 21,
+      "sha256": "74737aac70595b8515b894b0faf2a2c17b0727b919bc88901c155e667dd8812a",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272024-12-01%27%29%20and%20%28Data%20le%20%272024-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R2%2F2025%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2024
+    },
+    {
+      "base": 1,
+      "bytes": 3198,
+      "extra": true,
+      "label_counts": {
+        "R2/2025": 21
+      },
+      "rows": 21,
+      "sha256": "47defff2723c1572bcf24a9fdbab8abe130fe7519da95ac0e1f46ac0118d55a7",
+      "status": 200,
+      "unavailable": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoSelic?%24filter=%28Indicador%20eq%20%27Selic%27%29%20and%20%28baseCalculo%20eq%201%29%20and%20%28Data%20ge%20%272024-12-01%27%29%20and%20%28Data%20le%20%272024-12-31%27%29%20and%20%28%28Reuniao%20eq%20%27R2%2F2025%27%29%29&%24select=Indicador%2CData%2CReuniao%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CReuniao%20asc&%24top=5000&%24format=json",
+      "year": 2024
+    }
+  ],
+  "guidance": [
+    {
+      "actual_pct": 10.5,
+      "bases": {
+        "0": {
+          "source_snapshots": {
+            "a1": [
+              10.25,
+              0.0214,
+              136
+            ],
+            "a10": [
+              10.25,
+              0,
+              136
+            ],
+            "a5": [
+              10.25,
+              0.0213,
+              137
+            ],
+            "p1": [
+              10.25,
+              0.0214,
+              136
+            ],
+            "p5": [
+              10.25,
+              0.031,
+              128
+            ]
+          },
+          "target_discrepancy_bp": 0,
+          "target_prior": [
+            10.5,
+            0.1235,
+            144
+          ]
+        },
+        "1": {
+          "source_snapshots": {
+            "a1": [
+              10.25,
+              0,
+              92
+            ],
+            "a10": [
+              10.25,
+              0,
+              69
+            ],
+            "a5": [
+              10.25,
+              0,
+              79
+            ],
+            "p1": [
+              10.25,
+              0,
+              95
+            ],
+            "p5": [
+              10.25,
+              0,
+              41
+            ]
+          },
+          "target_discrepancy_bp": 0,
+          "target_prior": [
+            10.5,
+            0.1176,
+            96
+          ]
+        }
+      },
+      "conditional_minus_actual_pp": -0.25,
+      "label": "R3/2024",
+      "meeting": 262,
+      "pct": 10.25,
+      "source_meeting": 261
+    },
+    {
+      "actual_pct": 13.25,
+      "bases": {
+        "0": {
+          "source_snapshots": {
+            "a1": [
+              12.75,
+              0.3322,
+              138
+            ],
+            "a10": [
+              13.25,
+              0.205,
+              140
+            ],
+            "a5": [
+              13.25,
+              0.3302,
+              142
+            ],
+            "p1": [
+              12.75,
+              0.3234,
+              138
+            ],
+            "p5": [
+              12.5,
+              0.2935,
+              135
+            ]
+          },
+          "target_discrepancy_bp": 0,
+          "target_prior": [
+            13.25,
+            0.0653,
+            129
+          ]
+        },
+        "1": {
+          "source_snapshots": {
+            "a1": [
+              12.75,
+              0.2649,
+              98
+            ],
+            "a10": [
+              13.25,
+              0.063,
+              77
+            ],
+            "a5": [
+              13.25,
+              0.152,
+              72
+            ],
+            "p1": [
+              12.75,
+              0.2667,
+              99
+            ],
+            "p5": [
+              12.75,
+              0.2667,
+              66
+            ]
+          },
+          "target_discrepancy_bp": 0,
+          "target_prior": [
+            13.25,
+            0.0571,
+            94
+          ]
+        }
+      },
+      "conditional_minus_actual_pp": 0,
+      "label": "R1/2025",
+      "meeting": 268,
+      "pct": 13.25,
+      "source_meeting": 267
+    },
+    {
+      "actual_pct": 14.25,
+      "bases": {
+        "0": {
+          "source_snapshots": {
+            "a1": [
+              13.5,
+              0.5137,
+              136
+            ],
+            "a10": [
+              14.25,
+              0.3437,
+              139
+            ],
+            "a5": [
+              14,
+              0.5632,
+              140
+            ],
+            "p1": [
+              13.25,
+              0.4556,
+              136
+            ],
+            "p5": [
+              13,
+              0.4072,
+              133
+            ]
+          },
+          "target_discrepancy_bp": 0,
+          "target_prior": [
+            14.25,
+            0.0421,
+            140
+          ]
+        },
+        "1": {
+          "source_snapshots": {
+            "a1": [
+              13.5,
+              0.4319,
+              98
+            ],
+            "a10": [
+              14.25,
+              0.1247,
+              77
+            ],
+            "a5": [
+              14.25,
+              0.2627,
+              72
+            ],
+            "p1": [
+              13.5,
+              0.356,
+              99
+            ],
+            "p5": [
+              13.25,
+              0.3549,
+              65
+            ]
+          },
+          "target_discrepancy_bp": 0,
+          "target_prior": [
+            14.25,
+            0.0502,
+            98
+          ]
+        }
+      },
+      "conditional_minus_actual_pp": 0,
+      "label": "R2/2025",
+      "meeting": 269,
+      "pct": 14.25,
+      "source_meeting": 267
+    }
+  ],
+  "index_receipt": {
+    "calendar": "4.13.1",
+    "extra": [
+      "2022-02-05",
+      "2022-02-06",
+      "2022-02-12",
+      "2022-02-13",
+      "2022-02-19",
+      "2022-02-20",
+      "2022-02-26",
+      "2022-02-27",
+      "2022-02-28",
+      "2024-04-13",
+      "2024-05-01",
+      "2024-06-15",
+      "2024-11-03",
+      "2025-03-08",
+      "2026-08-22"
+    ],
+    "metadata": {
+      "bytes": 895,
+      "sha256": "abfbe6c6d3cf1c2e8baeab86414ed47fbd85ca85f3a4d5aada6d064135a534b6",
+      "status": 200,
+      "url": "https://www.ipeadata.gov.br/api/odata4/Metadados('GM366_IBVSP366')"
+    },
+    "missing": [],
+    "name": "Índice de ações - Ibovespa - fechamento",
+    "observations": {
+      "bytes": 1414903,
+      "sha256": "006ad7a82eca7b9ebe474d2b127318f22b9dcf07423ee29e5629dd95467123f8",
+      "status": 200,
+      "url": "https://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='GM366_IBVSP366')?%24filter=VALDATA+ge+2019-01-01T00%3A00%3A00-03%3A00+and+VALDATA+lt+2026-12-01T00%3A00%3A00-03%3A00"
+    },
+    "outside": 6366,
+    "series": "GM366_IBVSP366",
+    "sessions": 1970,
+    "source": "Bolsa de Valores, Mercadorias e Futuros (BM&FBovespa)"
+  },
+  "limits": [
+    "Current-vintage aggregate survey reference dates, not originally published before announcement, market-implied surprise, individual trajectories or confidence",
+    "Conditional guidance not promise; rate change not surprise; overlapping macro information and revisions",
+    "Next actual outcome comparison retrospective, no forecast model; future R8/2026 excluded",
+    "Market clocks distinct, no causal or astrological fit"
+  ],
+  "macro_receipts": [
+    {
+      "bytes": 82043,
+      "code": 432,
+      "prior_sha_match": true,
+      "rows": 2192,
+      "sha256": "bace5eedb6cee8779d4867d42eba1a8c86a13bf65aa45947198c90f7b2d06f07",
+      "status": 200,
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F01%2F2015&dataFinal=31%2F12%2F2020"
+    },
+    {
+      "bytes": 68991,
+      "code": 432,
+      "prior_sha_match": true,
+      "rows": 1826,
+      "sha256": "ac5e714e83cd0a5dd37386147c62af441a2e9ec11c1a110396192ffebf2fbf5a",
+      "status": 200,
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F01%2F2021&dataFinal=31%2F12%2F2025"
+    },
+    {
+      "bytes": 58657,
+      "code": 1,
+      "prior_sha_match": true,
+      "rows": 1504,
+      "sha256": "7714404c9826689060e5316171ced3f5dcb3a8fb4e30f2fe10865c412c9564e7",
+      "status": 200,
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F2015&dataFinal=31%2F12%2F2020"
+    },
+    {
+      "bytes": 48985,
+      "code": 1,
+      "prior_sha_match": true,
+      "rows": 1256,
+      "sha256": "45095b46a1ed6bb4511b4c0ec253c16df5d0b4bab8313690b8b2a5bbeeac81ba",
+      "status": 200,
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F2021&dataFinal=31%2F12%2F2025"
+    },
+    {
+      "bytes": 8854,
+      "code": 1,
+      "prior_sha_match": null,
+      "rows": 227,
+      "sha256": "8c7eaeeb55ffa4cffdbfbe823ec7079784e7e03c551c4d7e8feeab98b3e98a6e",
+      "status": 200,
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F2026&dataFinal=30%2F11%2F2026"
+    },
+    {
+      "bytes": 12693,
+      "code": 432,
+      "prior_sha_match": null,
+      "rows": 334,
+      "sha256": "d8f1fee317eae8ea2e2293e8fec387ecda82dcbab1a4ad93b3ae459f57d6abcc",
+      "status": 200,
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F01%2F2026&dataFinal=30%2F11%2F2026"
+    }
+  ],
+  "prior_checks": {
+    "differences": [],
+    "matches": 336
+  },
+  "schema": {
+    "bytes": 9494,
+    "fields": {
+      "Data": "Edm.String",
+      "DesvioPadrao": "Edm.Decimal",
+      "Indicador": "Edm.String",
+      "Mediana": "Edm.Decimal",
+      "Reuniao": "Edm.String",
+      "baseCalculo": "Edm.Int32",
+      "numeroRespondentes": "Edm.Int32"
+    },
+    "sha256": "11d878877403dc8a99666686fc666b005fd04201e224dc65ff77faad28cccfc1",
+    "status": 200,
+    "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/$metadata"
+  }
+}

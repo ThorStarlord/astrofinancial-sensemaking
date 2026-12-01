@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.12
+# Astrofinancial Sensemaking — Research-driven skill 0.5.13
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -123,3 +123,7 @@ The [executed comparative inquiry](research/sector-conditioned/README.md) uses a
 ## Event-conditioned financial transmission (v0.5.12)
 
 The [executed event inquiry](research/event-conditioned/README.md) reconstructs 16 Copom and two Petrobras pricing episodes, 2,222 official IPE records, staggered production/financial reports, original dated issuer statements, 283 jointly screened historical price comparisons and a separate sector-pair/index sensitivity. It documents anticipation, disclosure collisions, original-vintage and timestamp limits, severe banking coverage loss and independent reference geometry. The [portable event-conditioned method](skills/astrofinancial-sensemaking/references/event-conditioned.md) distinguishes decision/announcement/implementation, surprise and release availability, support and sample sensitivity. No qualified total-return, causal or astrological outcome validation; no new runtime dependency.
+
+## Expectation, surprise and belief revision (v0.5.13)
+
+The [executed inquiry](research/expectation-revision/README.md) extends 56 previously studied meetings to all 63 completed 2019–November 2026 decisions, comparing two meeting-specific Focus calculation bases (17,673 source records, 45 matched meetings), fixed next-target a1/a5/a10 updates, eventual known target error, conditional forward guidance, independent Ibovespa/FX context and seven reference-geometry snapshots. The [portable method](skills/astrofinancial-sensemaking/references/expectation-revision.md) distinguishes rate change, survey discrepancy, conditional guidance, market repricing and identified shock. No market-implied surprise data acquired, no predictive/causal fit, no new required runtime.

@@ -1,0 +1,38 @@
+{
+  "selection": "Two explicit conditional numeric forward-guidance episodes: March 2024 one-meeting and December 2024 two-meeting paths; selected from actual statements before new forecast acquisition, retrospective, non-exhaustive. Next-horizon discrepancies refer to conditional communicated path, not promises or market-implied surprises.",
+  "cases": [
+    {
+      "source_meeting": 261,
+      "source_date": "2024-03-20",
+      "source_url": "https://www.bcb.gov.br/detalhenoticia/18114/nota",
+      "conditional_targets": [
+        {
+          "meeting": 262,
+          "label": "R3/2024",
+          "pct": 10.25
+        }
+      ],
+      "context": "Unanimous 0.50pp cut, conditional same-size next cut; subsequent May minutes document majority's 0.25pp cut and four dissenting votes for 0.50pp, change in scenario and reputational tradeoff.",
+      "followup": "https://www.bcb.gov.br/publicacoes/atascopom/08052024"
+    },
+    {
+      "source_meeting": 267,
+      "source_date": "2024-12-11",
+      "source_url": "https://www.bcb.gov.br/controleinflacao/comunicadoscopom/20457",
+      "minutes_url": "https://www.bcb.gov.br/publicacoes/atascopom/11122024",
+      "conditional_targets": [
+        {
+          "meeting": 268,
+          "label": "R1/2025",
+          "pct": 13.25
+        },
+        {
+          "meeting": 269,
+          "label": "R2/2025",
+          "pct": 14.25
+        }
+      ],
+      "context": "1pp increase to 12.25%, conditional same-size increases next two meetings. Both later actual levels matched implied path."
+    }
+  ]
+}
