@@ -1,0 +1,1839 @@
+{
+  "source_run": 46698669143,
+  "source_job": 142825725007,
+  "source_revision": "baca6c9aa9b5347191d484fa66c6a0babfadd70f",
+  "independent_group_reconciliation_checks": 66,
+  "by_origin_wave": {
+    "appliances": {
+      "2017-04": {
+        "brier": 0.12333224222585924,
+        "in_sample_category_constant_brier": 0.10269982133338335,
+        "mean_probability": 0.11309328968903443,
+        "n": 611,
+        "prediction_minus_observation": -0.0031096563011456108,
+        "reported_purchase_rate": 0.11620294599018004
+      },
+      "2017-08": {
+        "brier": 0.11191338842975204,
+        "in_sample_category_constant_brier": 0.10983949183798922,
+        "mean_probability": 0.10786776859504135,
+        "n": 605,
+        "prediction_minus_observation": -0.01775206611570246,
+        "reported_purchase_rate": 0.1256198347107438
+      },
+      "2017-12": {
+        "brier": 0.12306950596252131,
+        "in_sample_category_constant_brier": 0.09847084328537971,
+        "mean_probability": 0.10449744463373091,
+        "n": 587,
+        "prediction_minus_observation": -0.00623509369676313,
+        "reported_purchase_rate": 0.11073253833049404
+      },
+      "2018-04": {
+        "brier": 0.11660891089108898,
+        "in_sample_category_constant_brier": 0.10216863270485464,
+        "mean_probability": 0.1085478547854785,
+        "n": 606,
+        "prediction_minus_observation": -0.006963696369637007,
+        "reported_purchase_rate": 0.11551155115511551
+      },
+      "2018-08": {
+        "brier": 0.10933441226575802,
+        "in_sample_category_constant_brier": 0.09176681593526986,
+        "mean_probability": 0.09688245315161848,
+        "n": 587,
+        "prediction_minus_observation": -0.005332197614991402,
+        "reported_purchase_rate": 0.10221465076660988
+      },
+      "2018-12": {
+        "brier": 0.10488449999999995,
+        "in_sample_category_constant_brier": 0.08597500000000001,
+        "mean_probability": 0.11661666666666662,
+        "n": 600,
+        "prediction_minus_observation": 0.021616666666666617,
+        "reported_purchase_rate": 0.095
+      },
+      "2019-04": {
+        "brier": 0.10576367999999989,
+        "in_sample_category_constant_brier": 0.086784,
+        "mean_probability": 0.10500800000000003,
+        "n": 625,
+        "prediction_minus_observation": 0.00900800000000003,
+        "reported_purchase_rate": 0.096
+      },
+      "2019-08": {
+        "brier": 0.11099966386554612,
+        "in_sample_category_constant_brier": 0.10508862368476803,
+        "mean_probability": 0.12171428571428572,
+        "n": 595,
+        "prediction_minus_observation": 0.0023865546218487382,
+        "reported_purchase_rate": 0.11932773109243698
+      },
+      "2019-12": {
+        "brier": 0.11446743044189855,
+        "in_sample_category_constant_brier": 0.08723859627505551,
+        "mean_probability": 0.10278232405891988,
+        "n": 611,
+        "prediction_minus_observation": 0.006219312602291402,
+        "reported_purchase_rate": 0.09656301145662848
+      },
+      "2020-04": {
+        "brier": 0.10992403361344534,
+        "in_sample_category_constant_brier": 0.11390720994280065,
+        "mean_probability": 0.07684033613445385,
+        "n": 595,
+        "prediction_minus_observation": -0.054252100840336076,
+        "reported_purchase_rate": 0.13109243697478992
+      },
+      "2020-08": {
+        "brier": 0.11452776957163961,
+        "in_sample_category_constant_brier": 0.11956913047177901,
+        "mean_probability": 0.11508124076809446,
+        "n": 677,
+        "prediction_minus_observation": -0.023766617429837586,
+        "reported_purchase_rate": 0.13884785819793205
+      },
+      "2020-12": {
+        "brier": 0.1148181467181467,
+        "in_sample_category_constant_brier": 0.10536515555820575,
+        "mean_probability": 0.10297297297297298,
+        "n": 518,
+        "prediction_minus_observation": -0.016718146718146712,
+        "reported_purchase_rate": 0.11969111969111969
+      },
+      "2021-04": {
+        "brier": 0.14999137323943668,
+        "in_sample_category_constant_brier": 0.1222692670105138,
+        "mean_probability": 0.14005281690140836,
+        "n": 568,
+        "prediction_minus_observation": -0.0025528169014085444,
+        "reported_purchase_rate": 0.1426056338028169
+      },
+      "2021-08": {
+        "brier": 0.14554150943396227,
+        "in_sample_category_constant_brier": 0.1398397712194275,
+        "mean_probability": 0.12358490566037737,
+        "n": 583,
+        "prediction_minus_observation": -0.044511149228130334,
+        "reported_purchase_rate": 0.1680960548885077
+      },
+      "2021-12": {
+        "brier": 0.12003888888888897,
+        "in_sample_category_constant_brier": 0.10876158742364048,
+        "mean_probability": 0.11767973856209141,
+        "n": 612,
+        "prediction_minus_observation": -0.006503267973856308,
+        "reported_purchase_rate": 0.12418300653594772
+      },
+      "2022-04": {
+        "brier": 0.12393955696202537,
+        "in_sample_category_constant_brier": 0.10458810687389841,
+        "mean_probability": 0.13262658227848087,
+        "n": 632,
+        "prediction_minus_observation": 0.013955696202531509,
+        "reported_purchase_rate": 0.11867088607594936
+      },
+      "2022-08": {
+        "brier": 0.1320706349206348,
+        "in_sample_category_constant_brier": 0.11380385487528345,
+        "mean_probability": 0.1361904761904762,
+        "n": 504,
+        "prediction_minus_observation": 0.005238095238095236,
+        "reported_purchase_rate": 0.13095238095238096
+      },
+      "2022-12": {
+        "brier": 0.13264530973451344,
+        "in_sample_category_constant_brier": 0.10316861148093037,
+        "mean_probability": 0.1300176991150441,
+        "n": 565,
+        "prediction_minus_observation": 0.013203539823008703,
+        "reported_purchase_rate": 0.1168141592920354
+      },
+      "2023-04": {
+        "brier": 0.11664249011857704,
+        "in_sample_category_constant_brier": 0.11195691230920651,
+        "mean_probability": 0.14195652173913034,
+        "n": 506,
+        "prediction_minus_observation": 0.01349802371541492,
+        "reported_purchase_rate": 0.12845849802371542
+      },
+      "2023-08": {
+        "brier": 0.12320311203319499,
+        "in_sample_category_constant_brier": 0.10108727466813587,
+        "mean_probability": 0.12396265560165974,
+        "n": 482,
+        "prediction_minus_observation": 0.009854771784232358,
+        "reported_purchase_rate": 0.11410788381742738
+      },
+      "2023-12": {
+        "brier": 0.10552159340659344,
+        "in_sample_category_constant_brier": 0.09952421205168457,
+        "mean_probability": 0.12328571428571442,
+        "n": 455,
+        "prediction_minus_observation": 0.011197802197802323,
+        "reported_purchase_rate": 0.11208791208791209
+      },
+      "2024-04": {
+        "brier": 0.11360559284116327,
+        "in_sample_category_constant_brier": 0.10958465334394348,
+        "mean_probability": 0.10906040268456371,
+        "n": 447,
+        "prediction_minus_observation": -0.01621923937360184,
+        "reported_purchase_rate": 0.12527964205816555
+      },
+      "2024-08": {
+        "brier": 0.12585319148936172,
+        "in_sample_category_constant_brier": 0.1160751471253961,
+        "mean_probability": 0.11948936170212782,
+        "n": 470,
+        "prediction_minus_observation": -0.014553191489361544,
+        "reported_purchase_rate": 0.13404255319148936
+      }
+    },
+    "electronics": {
+      "2017-04": {
+        "brier": 0.2042893790849677,
+        "in_sample_category_constant_brier": 0.1672967662010338,
+        "mean_probability": 0.16400326797385595,
+        "n": 612,
+        "prediction_minus_observation": -0.04841503267973882,
+        "reported_purchase_rate": 0.21241830065359477
+      },
+      "2017-08": {
+        "brier": 0.21770132450331145,
+        "in_sample_category_constant_brier": 0.20078066751458268,
+        "mean_probability": 0.19003311258278135,
+        "n": 604,
+        "prediction_minus_observation": -0.08811258278145703,
+        "reported_purchase_rate": 0.2781456953642384
+      },
+      "2017-12": {
+        "brier": 0.1949778911564628,
+        "in_sample_category_constant_brier": 0.16142290249433108,
+        "mean_probability": 0.18901360544217657,
+        "n": 588,
+        "prediction_minus_observation": -0.01336734693877581,
+        "reported_purchase_rate": 0.20238095238095238
+      },
+      "2018-04": {
+        "brier": 0.18029038142620255,
+        "in_sample_category_constant_brier": 0.16911022554447222,
+        "mean_probability": 0.15995024875621866,
+        "n": 603,
+        "prediction_minus_observation": -0.05563847429519095,
+        "reported_purchase_rate": 0.2155887230514096
+      },
+      "2018-08": {
+        "brier": 0.20703571428571463,
+        "in_sample_category_constant_brier": 0.19249791753436069,
+        "mean_probability": 0.17918367346938754,
+        "n": 588,
+        "prediction_minus_observation": -0.08102040816326553,
+        "reported_purchase_rate": 0.2602040816326531
+      },
+      "2018-12": {
+        "brier": 0.17101616666666677,
+        "in_sample_category_constant_brier": 0.14653055555555555,
+        "mean_probability": 0.16354999999999983,
+        "n": 600,
+        "prediction_minus_observation": -0.01478333333333351,
+        "reported_purchase_rate": 0.17833333333333334
+      },
+      "2019-04": {
+        "brier": 0.16136394230769252,
+        "in_sample_category_constant_brier": 0.1513395792241946,
+        "mean_probability": 0.1528044871794871,
+        "n": 624,
+        "prediction_minus_observation": -0.033092948717948795,
+        "reported_purchase_rate": 0.1858974358974359
+      },
+      "2019-08": {
+        "brier": 0.2095468227424752,
+        "in_sample_category_constant_brier": 0.18368083131061175,
+        "mean_probability": 0.1835451505016721,
+        "n": 598,
+        "prediction_minus_observation": -0.05892976588628776,
+        "reported_purchase_rate": 0.24247491638795987
+      },
+      "2019-12": {
+        "brier": 0.1719527868852461,
+        "in_sample_category_constant_brier": 0.14885514646600378,
+        "mean_probability": 0.17639344262295065,
+        "n": 610,
+        "prediction_minus_observation": -0.005573770491803465,
+        "reported_purchase_rate": 0.1819672131147541
+      },
+      "2020-04": {
+        "brier": 0.1768661073825506,
+        "in_sample_category_constant_brier": 0.1618029593261565,
+        "mean_probability": 0.13510067114093952,
+        "n": 596,
+        "prediction_minus_observation": -0.06791946308724842,
+        "reported_purchase_rate": 0.20302013422818793
+      },
+      "2020-08": {
+        "brier": 0.19714150664697203,
+        "in_sample_category_constant_brier": 0.18507665890659328,
+        "mean_probability": 0.1670310192023631,
+        "n": 677,
+        "prediction_minus_observation": -0.07816838995568712,
+        "reported_purchase_rate": 0.24519940915805022
+      },
+      "2020-12": {
+        "brier": 0.19743733583489703,
+        "in_sample_category_constant_brier": 0.165976155359764,
+        "mean_probability": 0.17776735459662277,
+        "n": 533,
+        "prediction_minus_observation": -0.03236397748592884,
+        "reported_purchase_rate": 0.2101313320825516
+      },
+      "2021-04": {
+        "brier": 0.1878947552447555,
+        "in_sample_category_constant_brier": 0.16062827033106752,
+        "mean_probability": 0.19115384615384592,
+        "n": 572,
+        "prediction_minus_observation": -0.009895104895105117,
+        "reported_purchase_rate": 0.20104895104895104
+      },
+      "2021-08": {
+        "brier": 0.21862366148531992,
+        "in_sample_category_constant_brier": 0.20226642922554225,
+        "mean_probability": 0.19656303972366132,
+        "n": 579,
+        "prediction_minus_observation": -0.08495682210708136,
+        "reported_purchase_rate": 0.2815198618307427
+      },
+      "2021-12": {
+        "brier": 0.21993442622950843,
+        "in_sample_category_constant_brier": 0.173243751679656,
+        "mean_probability": 0.20298360655737666,
+        "n": 610,
+        "prediction_minus_observation": -0.019967213114754495,
+        "reported_purchase_rate": 0.22295081967213115
+      },
+      "2022-04": {
+        "brier": 0.1705925867507889,
+        "in_sample_category_constant_brier": 0.16113206420603252,
+        "mean_probability": 0.2021293375394319,
+        "n": 634,
+        "prediction_minus_observation": 0.00023659305993664614,
+        "reported_purchase_rate": 0.20189274447949526
+      },
+      "2022-08": {
+        "brier": 0.1869447731755426,
+        "in_sample_category_constant_brier": 0.17962334029698618,
+        "mean_probability": 0.19715976331360938,
+        "n": 507,
+        "prediction_minus_observation": -0.037554240631163804,
+        "reported_purchase_rate": 0.23471400394477318
+      },
+      "2022-12": {
+        "brier": 0.19676865148861675,
+        "in_sample_category_constant_brier": 0.1680095448118488,
+        "mean_probability": 0.19539404553415032,
+        "n": 571,
+        "prediction_minus_observation": -0.01826619964973758,
+        "reported_purchase_rate": 0.2136602451838879
+      },
+      "2023-04": {
+        "brier": 0.20373001988071585,
+        "in_sample_category_constant_brier": 0.17635736278156114,
+        "mean_probability": 0.18151093439363808,
+        "n": 503,
+        "prediction_minus_observation": -0.04711729622266411,
+        "reported_purchase_rate": 0.2286282306163022
+      },
+      "2023-08": {
+        "brier": 0.18613104838709693,
+        "in_sample_category_constant_brier": 0.1714644575962539,
+        "mean_probability": 0.19552419354838688,
+        "n": 496,
+        "prediction_minus_observation": -0.024233870967742155,
+        "reported_purchase_rate": 0.21975806451612903
+      },
+      "2023-12": {
+        "brier": 0.15814650537634406,
+        "in_sample_category_constant_brier": 0.13817088680772344,
+        "mean_probability": 0.17108602150537613,
+        "n": 465,
+        "prediction_minus_observation": 0.005494623655913772,
+        "reported_purchase_rate": 0.16559139784946236
+      },
+      "2024-04": {
+        "brier": 0.17464026845637584,
+        "in_sample_category_constant_brier": 0.15120440020219308,
+        "mean_probability": 0.15968680089485449,
+        "n": 447,
+        "prediction_minus_observation": -0.025995525727069452,
+        "reported_purchase_rate": 0.18568232662192394
+      },
+      "2024-08": {
+        "brier": 0.16111666666666669,
+        "in_sample_category_constant_brier": 0.15400595368544087,
+        "mean_probability": 0.1908974358974358,
+        "n": 468,
+        "prediction_minus_observation": 0.0007264957264956351,
+        "reported_purchase_rate": 0.19017094017094016
+      }
+    },
+    "furniture": {
+      "2017-04": {
+        "brier": 0.1173203612479474,
+        "in_sample_category_constant_brier": 0.10798611953699436,
+        "mean_probability": 0.12993431855500817,
+        "n": 609,
+        "prediction_minus_observation": 0.006781609195402258,
+        "reported_purchase_rate": 0.12315270935960591
+      },
+      "2017-08": {
+        "brier": 0.09944527363184079,
+        "in_sample_category_constant_brier": 0.09224744161998191,
+        "mean_probability": 0.1162023217247097,
+        "n": 603,
+        "prediction_minus_observation": 0.013383084577114346,
+        "reported_purchase_rate": 0.10281923714759536
+      },
+      "2017-12": {
+        "brier": 0.11974767350430122,
+        "in_sample_category_constant_brier": 0.10792899408284023,
+        "mean_probability": 0.11587521367602878,
+        "n": 585,
+        "prediction_minus_observation": -0.0072017094008943044,
+        "reported_purchase_rate": 0.12307692307692308
+      },
+      "2018-04": {
+        "brier": 0.11340099502487552,
+        "in_sample_category_constant_brier": 0.09747283483082103,
+        "mean_probability": 0.12703150912106131,
+        "n": 603,
+        "prediction_minus_observation": 0.017578772802653353,
+        "reported_purchase_rate": 0.10945273631840796
+      },
+      "2018-08": {
+        "brier": 0.10687649063032365,
+        "in_sample_category_constant_brier": 0.08904457452643737,
+        "mean_probability": 0.11483816013628631,
+        "n": 587,
+        "prediction_minus_observation": 0.0160306643952301,
+        "reported_purchase_rate": 0.09880749574105621
+      },
+      "2018-12": {
+        "brier": 0.09491956521739126,
+        "in_sample_category_constant_brier": 0.08892797619713426,
+        "mean_probability": 0.11526755852842813,
+        "n": 598,
+        "prediction_minus_observation": 0.01660535117056859,
+        "reported_purchase_rate": 0.09866220735785954
+      },
+      "2019-04": {
+        "brier": 0.09310977564102564,
+        "in_sample_category_constant_brier": 0.09331597222222222,
+        "mean_probability": 0.12155448717948712,
+        "n": 624,
+        "prediction_minus_observation": 0.01738782051282045,
+        "reported_purchase_rate": 0.10416666666666667
+      },
+      "2019-08": {
+        "brier": 0.1002867892976588,
+        "in_sample_category_constant_brier": 0.09688090737240075,
+        "mean_probability": 0.11413043478260872,
+        "n": 598,
+        "prediction_minus_observation": 0.005434782608695676,
+        "reported_purchase_rate": 0.10869565217391304
+      },
+      "2019-12": {
+        "brier": 0.08812838499184329,
+        "in_sample_category_constant_brier": 0.08167251689202676,
+        "mean_probability": 0.11636215334420881,
+        "n": 613,
+        "prediction_minus_observation": 0.0266394779771615,
+        "reported_purchase_rate": 0.08972267536704731
+      },
+      "2020-04": {
+        "brier": 0.10396107382550333,
+        "in_sample_category_constant_brier": 0.09320526102427819,
+        "mean_probability": 0.09302013422818795,
+        "n": 596,
+        "prediction_minus_observation": -0.01100671140939595,
+        "reported_purchase_rate": 0.1040268456375839
+      },
+      "2020-08": {
+        "brier": 0.08275985185185186,
+        "in_sample_category_constant_brier": 0.08341508916323731,
+        "mean_probability": 0.11189629629629626,
+        "n": 675,
+        "prediction_minus_observation": 0.020044444444444406,
+        "reported_purchase_rate": 0.09185185185185185
+      },
+      "2020-12": {
+        "brier": 0.10665393474088283,
+        "in_sample_category_constant_brier": 0.12048290420386014,
+        "mean_probability": 0.12800383877159305,
+        "n": 521,
+        "prediction_minus_observation": -0.012111324376199661,
+        "reported_purchase_rate": 0.1401151631477927
+      },
+      "2021-04": {
+        "brier": 0.134511052631579,
+        "in_sample_category_constant_brier": 0.11036011080332411,
+        "mean_probability": 0.1585789473684208,
+        "n": 570,
+        "prediction_minus_observation": 0.03226315789473658,
+        "reported_purchase_rate": 0.12631578947368421
+      },
+      "2021-08": {
+        "brier": 0.11544822695035452,
+        "in_sample_category_constant_brier": 0.10870932045671747,
+        "mean_probability": 0.12503546099290777,
+        "n": 564,
+        "prediction_minus_observation": 0.0009219858156028077,
+        "reported_purchase_rate": 0.12411347517730496
+      },
+      "2021-12": {
+        "brier": 0.1108703642384105,
+        "in_sample_category_constant_brier": 0.10999517565019079,
+        "mean_probability": 0.1350165562913906,
+        "n": 604,
+        "prediction_minus_observation": 0.00918874172185416,
+        "reported_purchase_rate": 0.12582781456953643
+      },
+      "2022-04": {
+        "brier": 0.1365795200000001,
+        "in_sample_category_constant_brier": 0.09696255999999999,
+        "mean_probability": 0.17692799999999984,
+        "n": 625,
+        "prediction_minus_observation": 0.06812799999999984,
+        "reported_purchase_rate": 0.1088
+      },
+      "2022-08": {
+        "brier": 0.11072908366533854,
+        "in_sample_category_constant_brier": 0.08968111617275916,
+        "mean_probability": 0.14342629482071712,
+        "n": 502,
+        "prediction_minus_observation": 0.04382470119521911,
+        "reported_purchase_rate": 0.099601593625498
+      },
+      "2022-12": {
+        "brier": 0.11725981981981977,
+        "in_sample_category_constant_brier": 0.10614722830939048,
+        "mean_probability": 0.1196396396396397,
+        "n": 555,
+        "prediction_minus_observation": -0.0010810810810810284,
+        "reported_purchase_rate": 0.12072072072072072
+      },
+      "2023-04": {
+        "brier": 0.1098145999999999,
+        "in_sample_category_constant_brier": 0.10254400000000001,
+        "mean_probability": 0.1468999999999999,
+        "n": 500,
+        "prediction_minus_observation": 0.030899999999999886,
+        "reported_purchase_rate": 0.116
+      },
+      "2023-08": {
+        "brier": 0.10640334728033465,
+        "in_sample_category_constant_brier": 0.10342956180739134,
+        "mean_probability": 0.13711297071129702,
+        "n": 478,
+        "prediction_minus_observation": 0.01995815899581585,
+        "reported_purchase_rate": 0.11715481171548117
+      },
+      "2023-12": {
+        "brier": 0.11669273835920173,
+        "in_sample_category_constant_brier": 0.1037064714529427,
+        "mean_probability": 0.13890243902439037,
+        "n": 451,
+        "prediction_minus_observation": 0.0213858093126387,
+        "reported_purchase_rate": 0.11751662971175167
+      },
+      "2024-04": {
+        "brier": 0.09447963800904975,
+        "in_sample_category_constant_brier": 0.10895047193955898,
+        "mean_probability": 0.12647058823529414,
+        "n": 442,
+        "prediction_minus_observation": 0.002036199095022645,
+        "reported_purchase_rate": 0.1244343891402715
+      },
+      "2024-08": {
+        "brier": 0.10521940298507462,
+        "in_sample_category_constant_brier": 0.09017053023035902,
+        "mean_probability": 0.141684434968017,
+        "n": 469,
+        "prediction_minus_observation": 0.04147121535181231,
+        "reported_purchase_rate": 0.10021321961620469
+      }
+    },
+    "home_repairs": {
+      "2017-04": {
+        "brier": 0.1851346972176761,
+        "in_sample_category_constant_brier": 0.17926663648709823,
+        "mean_probability": 0.2541898527004909,
+        "n": 611,
+        "prediction_minus_observation": 0.020147299509001515,
+        "reported_purchase_rate": 0.23404255319148937
+      },
+      "2017-08": {
+        "brier": 0.1763766062602969,
+        "in_sample_category_constant_brier": 0.18352607823606523,
+        "mean_probability": 0.24477759472817104,
+        "n": 607,
+        "prediction_minus_observation": 0.0026029654036240912,
+        "reported_purchase_rate": 0.24217462932454695
+      },
+      "2017-12": {
+        "brier": 0.17007550675675695,
+        "in_sample_category_constant_brier": 0.17137280861943024,
+        "mean_probability": 0.23048986486486464,
+        "n": 592,
+        "prediction_minus_observation": 0.010895270270270041,
+        "reported_purchase_rate": 0.2195945945945946
+      },
+      "2018-04": {
+        "brier": 0.17922274959083492,
+        "in_sample_category_constant_brier": 0.18605971804425683,
+        "mean_probability": 0.2786415711947626,
+        "n": 611,
+        "prediction_minus_observation": 0.031505728314238896,
+        "reported_purchase_rate": 0.24713584288052373
+      },
+      "2018-08": {
+        "brier": 0.18376932203389856,
+        "in_sample_category_constant_brier": 0.15692329790290147,
+        "mean_probability": 0.21567796610169454,
+        "n": 590,
+        "prediction_minus_observation": 0.020762711864406397,
+        "reported_purchase_rate": 0.19491525423728814
+      },
+      "2018-12": {
+        "brier": 0.19843355704698018,
+        "in_sample_category_constant_brier": 0.17428268996892032,
+        "mean_probability": 0.22446308724832195,
+        "n": 596,
+        "prediction_minus_observation": -0.0003691275167787278,
+        "reported_purchase_rate": 0.22483221476510068
+      },
+      "2019-04": {
+        "brier": 0.19253773885350348,
+        "in_sample_category_constant_brier": 0.17672116515883,
+        "mean_probability": 0.2747292993630573,
+        "n": 628,
+        "prediction_minus_observation": 0.04542993630573244,
+        "reported_purchase_rate": 0.22929936305732485
+      },
+      "2019-08": {
+        "brier": 0.17156103678929788,
+        "in_sample_category_constant_brier": 0.16337904497712555,
+        "mean_probability": 0.2200167224080266,
+        "n": 598,
+        "prediction_minus_observation": 0.014331103678929619,
+        "reported_purchase_rate": 0.205685618729097
+      },
+      "2019-12": {
+        "brier": 0.18489772357723608,
+        "in_sample_category_constant_brier": 0.14894837728865096,
+        "mean_probability": 0.21910569105691038,
+        "n": 615,
+        "prediction_minus_observation": 0.03699186991869899,
+        "reported_purchase_rate": 0.1821138211382114
+      },
+      "2020-04": {
+        "brier": 0.18872629815745412,
+        "in_sample_category_constant_brier": 0.1889570689853511,
+        "mean_probability": 0.2010385259631489,
+        "n": 597,
+        "prediction_minus_observation": -0.05189279731993321,
+        "reported_purchase_rate": 0.2529313232830821
+      },
+      "2020-08": {
+        "brier": 0.15599779411764736,
+        "in_sample_category_constant_brier": 0.16860726643598614,
+        "mean_probability": 0.23583823529411743,
+        "n": 680,
+        "prediction_minus_observation": 0.02113235294117627,
+        "reported_purchase_rate": 0.21470588235294116
+      },
+      "2020-12": {
+        "brier": 0.17987640653357548,
+        "in_sample_category_constant_brier": 0.17736436968257682,
+        "mean_probability": 0.23243194192377484,
+        "n": 551,
+        "prediction_minus_observation": 0.0019419237749545015,
+        "reported_purchase_rate": 0.23049001814882034
+      },
+      "2021-04": {
+        "brier": 0.2072809443507591,
+        "in_sample_category_constant_brier": 0.1962354506908878,
+        "mean_probability": 0.3090387858347385,
+        "n": 593,
+        "prediction_minus_observation": 0.04091062394603695,
+        "reported_purchase_rate": 0.26812816188870153
+      },
+      "2021-08": {
+        "brier": 0.17894144295302025,
+        "in_sample_category_constant_brier": 0.1814895725417774,
+        "mean_probability": 0.2688087248322147,
+        "n": 596,
+        "prediction_minus_observation": 0.030553691275167716,
+        "reported_purchase_rate": 0.23825503355704697
+      },
+      "2021-12": {
+        "brier": 0.22110758064516145,
+        "in_sample_category_constant_brier": 0.2039828303850156,
+        "mean_probability": 0.24266129032258044,
+        "n": 620,
+        "prediction_minus_observation": -0.04282258064516148,
+        "reported_purchase_rate": 0.2854838709677419
+      },
+      "2022-04": {
+        "brier": 0.207545852187029,
+        "in_sample_category_constant_brier": 0.20823124469650953,
+        "mean_probability": 0.32915535444947186,
+        "n": 663,
+        "prediction_minus_observation": 0.03352941176470564,
+        "reported_purchase_rate": 0.2956259426847662
+      },
+      "2022-08": {
+        "brier": 0.17564499054820443,
+        "in_sample_category_constant_brier": 0.16689477238860637,
+        "mean_probability": 0.29137996219281637,
+        "n": 529,
+        "prediction_minus_observation": 0.07965973534971618,
+        "reported_purchase_rate": 0.21172022684310018
+      },
+      "2022-12": {
+        "brier": 0.16301015228426424,
+        "in_sample_category_constant_brier": 0.17624777757736607,
+        "mean_probability": 0.25245346869712343,
+        "n": 591,
+        "prediction_minus_observation": 0.024027072758037143,
+        "reported_purchase_rate": 0.22842639593908629
+      },
+      "2023-04": {
+        "brier": 0.21281033210332134,
+        "in_sample_category_constant_brier": 0.2072990563853978,
+        "mean_probability": 0.3199261992619922,
+        "n": 542,
+        "prediction_minus_observation": 0.026568265682656356,
+        "reported_purchase_rate": 0.2933579335793358
+      },
+      "2023-08": {
+        "brier": 0.19126424361493144,
+        "in_sample_category_constant_brier": 0.17596041392460274,
+        "mean_probability": 0.26273084479371284,
+        "n": 509,
+        "prediction_minus_observation": 0.03483300589390931,
+        "reported_purchase_rate": 0.22789783889980353
+      },
+      "2023-12": {
+        "brier": 0.18161675475687128,
+        "in_sample_category_constant_brier": 0.17847485127095727,
+        "mean_probability": 0.22155391120507376,
+        "n": 473,
+        "prediction_minus_observation": -0.011004228329809962,
+        "reported_purchase_rate": 0.23255813953488372
+      },
+      "2024-04": {
+        "brier": 0.17525815899581584,
+        "in_sample_category_constant_brier": 0.1859211148264211,
+        "mean_probability": 0.25849372384937225,
+        "n": 478,
+        "prediction_minus_observation": 0.011631799163179773,
+        "reported_purchase_rate": 0.24686192468619247
+      },
+      "2024-08": {
+        "brier": 0.16159443298969087,
+        "in_sample_category_constant_brier": 0.15875863534913381,
+        "mean_probability": 0.23296907216494822,
+        "n": 485,
+        "prediction_minus_observation": 0.03503092783505132,
+        "reported_purchase_rate": 0.1979381443298969
+      }
+    },
+    "vacations": {
+      "2017-04": {
+        "brier": 0.21879918433931497,
+        "in_sample_category_constant_brier": 0.23318049120603349,
+        "mean_probability": 0.36044045676998365,
+        "n": 613,
+        "prediction_minus_observation": -0.009869494290375258,
+        "reported_purchase_rate": 0.3703099510603589
+      },
+      "2017-08": {
+        "brier": 0.1789535420098849,
+        "in_sample_category_constant_brier": 0.1852142358915345,
+        "mean_probability": 0.299637561779242,
+        "n": 607,
+        "prediction_minus_observation": 0.054168039538714824,
+        "reported_purchase_rate": 0.24546952224052718
+      },
+      "2017-12": {
+        "brier": 0.20870543293718194,
+        "in_sample_category_constant_brier": 0.1993940983682164,
+        "mean_probability": 0.2673514431239389,
+        "n": 589,
+        "prediction_minus_observation": -0.007691001697792854,
+        "reported_purchase_rate": 0.27504244482173174
+      },
+      "2018-04": {
+        "brier": 0.20486880131362925,
+        "in_sample_category_constant_brier": 0.2279167711476188,
+        "mean_probability": 0.34645320197044344,
+        "n": 609,
+        "prediction_minus_observation": -0.004942528735632112,
+        "reported_purchase_rate": 0.35139573070607555
+      },
+      "2018-08": {
+        "brier": 0.1714379251700682,
+        "in_sample_category_constant_brier": 0.19491878384006664,
+        "mean_probability": 0.29549319727891143,
+        "n": 588,
+        "prediction_minus_observation": 0.030187074829931826,
+        "reported_purchase_rate": 0.2653061224489796
+      },
+      "2018-12": {
+        "brier": 0.19234617940199356,
+        "in_sample_category_constant_brier": 0.20045308550678248,
+        "mean_probability": 0.2793687707641195,
+        "n": 602,
+        "prediction_minus_observation": 0.0019601328903653403,
+        "reported_purchase_rate": 0.27740863787375414
+      },
+      "2019-04": {
+        "brier": 0.23138901273885334,
+        "in_sample_category_constant_brier": 0.22663191204511338,
+        "mean_probability": 0.3544108280254778,
+        "n": 628,
+        "prediction_minus_observation": 0.00727707006369438,
+        "reported_purchase_rate": 0.3471337579617834
+      },
+      "2019-08": {
+        "brier": 0.18098189368770778,
+        "in_sample_category_constant_brier": 0.20408163265306123,
+        "mean_probability": 0.32287375415282393,
+        "n": 602,
+        "prediction_minus_observation": 0.037159468438538235,
+        "reported_purchase_rate": 0.2857142857142857
+      },
+      "2019-12": {
+        "brier": 0.1848003262642742,
+        "in_sample_category_constant_brier": 0.11825350148628545,
+        "mean_probability": 0.2714192495921697,
+        "n": 613,
+        "prediction_minus_observation": 0.13438825448613378,
+        "reported_purchase_rate": 0.1370309951060359
+      },
+      "2020-04": {
+        "brier": 0.1289424496644295,
+        "in_sample_category_constant_brier": 0.09977872618350525,
+        "mean_probability": 0.16384228187919456,
+        "n": 596,
+        "prediction_minus_observation": 0.05142617449664422,
+        "reported_purchase_rate": 0.11241610738255034
+      },
+      "2020-08": {
+        "brier": 0.12086177777777773,
+        "in_sample_category_constant_brier": 0.07731358024691358,
+        "mean_probability": 0.15358518518518494,
+        "n": 675,
+        "prediction_minus_observation": 0.06914074074074049,
+        "reported_purchase_rate": 0.08444444444444445
+      },
+      "2020-12": {
+        "brier": 0.15150883458646608,
+        "in_sample_category_constant_brier": 0.1606754197523885,
+        "mean_probability": 0.15178571428571427,
+        "n": 532,
+        "prediction_minus_observation": -0.04934210526315791,
+        "reported_purchase_rate": 0.20112781954887218
+      },
+      "2021-04": {
+        "brier": 0.20393542009884702,
+        "in_sample_category_constant_brier": 0.220926098320256,
+        "mean_probability": 0.35232289950576606,
+        "n": 607,
+        "prediction_minus_observation": 0.022833607907743025,
+        "reported_purchase_rate": 0.32948929159802304
+      },
+      "2021-08": {
+        "brier": 0.19443938879456718,
+        "in_sample_category_constant_brier": 0.1794010740197336,
+        "mean_probability": 0.32526315789473664,
+        "n": 589,
+        "prediction_minus_observation": 0.09096774193548368,
+        "reported_purchase_rate": 0.23429541595925296
+      },
+      "2021-12": {
+        "brier": 0.1938527331189714,
+        "in_sample_category_constant_brier": 0.2021923884161661,
+        "mean_probability": 0.26855305466237933,
+        "n": 622,
+        "prediction_minus_observation": -0.012797427652733229,
+        "reported_purchase_rate": 0.28135048231511256
+      },
+      "2022-04": {
+        "brier": 0.19990000000000022,
+        "in_sample_category_constant_brier": 0.23460630694877121,
+        "mean_probability": 0.397548291233284,
+        "n": 673,
+        "prediction_minus_observation": 0.02161961367013393,
+        "reported_purchase_rate": 0.37592867756315007
+      },
+      "2022-08": {
+        "brier": 0.21081904761904796,
+        "in_sample_category_constant_brier": 0.20649795918367347,
+        "mean_probability": 0.3684571428571428,
+        "n": 525,
+        "prediction_minus_observation": 0.07702857142857139,
+        "reported_purchase_rate": 0.2914285714285714
+      },
+      "2022-12": {
+        "brier": 0.19729020270270298,
+        "in_sample_category_constant_brier": 0.19952691289262234,
+        "mean_probability": 0.3096959459459458,
+        "n": 592,
+        "prediction_minus_observation": 0.034358108108107965,
+        "reported_purchase_rate": 0.27533783783783783
+      },
+      "2023-04": {
+        "brier": 0.2037087198515772,
+        "in_sample_category_constant_brier": 0.23612062467084996,
+        "mean_probability": 0.36393320964749515,
+        "n": 539,
+        "prediction_minus_observation": -0.018256029684601327,
+        "reported_purchase_rate": 0.3821892393320965
+      },
+      "2023-08": {
+        "brier": 0.21399808061420364,
+        "in_sample_category_constant_brier": 0.2306357550996349,
+        "mean_probability": 0.36011516314779285,
+        "n": 521,
+        "prediction_minus_observation": -0.0007293666026870205,
+        "reported_purchase_rate": 0.36084452975047987
+      },
+      "2023-12": {
+        "brier": 0.20822987551867245,
+        "in_sample_category_constant_brier": 0.2025447220261359,
+        "mean_probability": 0.3084232365145227,
+        "n": 482,
+        "prediction_minus_observation": 0.026265560165974977,
+        "reported_purchase_rate": 0.2821576763485477
+      },
+      "2024-04": {
+        "brier": 0.22820726141078865,
+        "in_sample_category_constant_brier": 0.22950706771577623,
+        "mean_probability": 0.3579875518672198,
+        "n": 482,
+        "prediction_minus_observation": 0.0011410788381741588,
+        "reported_purchase_rate": 0.35684647302904565
+      },
+      "2024-08": {
+        "brier": 0.21559737903225834,
+        "in_sample_category_constant_brier": 0.19809687174817894,
+        "mean_probability": 0.3123588709677419,
+        "n": 496,
+        "prediction_minus_observation": 0.04018145161290321,
+        "reported_purchase_rate": 0.2721774193548387
+      }
+    },
+    "vehicles": {
+      "2017-04": {
+        "brier": 0.12028407224958947,
+        "in_sample_category_constant_brier": 0.10550014694740363,
+        "mean_probability": 0.0914942528735633,
+        "n": 609,
+        "prediction_minus_observation": -0.028374384236453123,
+        "reported_purchase_rate": 0.11986863711001643
+      },
+      "2017-08": {
+        "brier": 0.10294278606965174,
+        "in_sample_category_constant_brier": 0.09747283483082103,
+        "mean_probability": 0.10094527363184082,
+        "n": 603,
+        "prediction_minus_observation": -0.008507462686567144,
+        "reported_purchase_rate": 0.10945273631840796
+      },
+      "2017-12": {
+        "brier": 0.12217384615384617,
+        "in_sample_category_constant_brier": 0.11049455767404485,
+        "mean_probability": 0.09663247863247863,
+        "n": 585,
+        "prediction_minus_observation": -0.029863247863247858,
+        "reported_purchase_rate": 0.1264957264957265
+      },
+      "2018-04": {
+        "brier": 0.12082802653399664,
+        "in_sample_category_constant_brier": 0.10640550701440284,
+        "mean_probability": 0.07925373134328356,
+        "n": 603,
+        "prediction_minus_observation": -0.04180762852404646,
+        "reported_purchase_rate": 0.12106135986733002
+      },
+      "2018-08": {
+        "brier": 0.09231350427350415,
+        "in_sample_category_constant_brier": 0.08378698224852071,
+        "mean_probability": 0.0835555555555556,
+        "n": 585,
+        "prediction_minus_observation": -0.008752136752136708,
+        "reported_purchase_rate": 0.09230769230769231
+      },
+      "2018-12": {
+        "brier": 0.08863389261744961,
+        "in_sample_category_constant_brier": 0.09320526102427819,
+        "mean_probability": 0.09711409395973153,
+        "n": 596,
+        "prediction_minus_observation": -0.006912751677852366,
+        "reported_purchase_rate": 0.1040268456375839
+      },
+      "2019-04": {
+        "brier": 0.10678667736757626,
+        "in_sample_category_constant_brier": 0.09597839893437492,
+        "mean_probability": 0.09321027287319422,
+        "n": 623,
+        "prediction_minus_observation": -0.014333868378812203,
+        "reported_purchase_rate": 0.10754414125200643
+      },
+      "2019-08": {
+        "brier": 0.11149180602006684,
+        "in_sample_category_constant_brier": 0.09948714220198879,
+        "mean_probability": 0.0857023411371238,
+        "n": 598,
+        "prediction_minus_observation": -0.02633779264214041,
+        "reported_purchase_rate": 0.11204013377926421
+      },
+      "2019-12": {
+        "brier": 0.08528186274509797,
+        "in_sample_category_constant_brier": 0.08044982698961937,
+        "mean_probability": 0.0914542483660131,
+        "n": 612,
+        "prediction_minus_observation": 0.003218954248366032,
+        "reported_purchase_rate": 0.08823529411764706
+      },
+      "2020-04": {
+        "brier": 0.07805529411764703,
+        "in_sample_category_constant_brier": 0.07557093425605536,
+        "mean_probability": 0.05124369747899166,
+        "n": 595,
+        "prediction_minus_observation": -0.03110924369747893,
+        "reported_purchase_rate": 0.08235294117647059
+      },
+      "2020-08": {
+        "brier": 0.09142865583456417,
+        "in_sample_category_constant_brier": 0.07464070569394475,
+        "mean_probability": 0.06821270310192026,
+        "n": 677,
+        "prediction_minus_observation": -0.013028064992614455,
+        "reported_purchase_rate": 0.08124076809453472
+      },
+      "2020-12": {
+        "brier": 0.0922040229885057,
+        "in_sample_category_constant_brier": 0.09876543209876543,
+        "mean_probability": 0.09296934865900383,
+        "n": 522,
+        "prediction_minus_observation": -0.018141762452107274,
+        "reported_purchase_rate": 0.1111111111111111
+      },
+      "2021-04": {
+        "brier": 0.11451609403254961,
+        "in_sample_category_constant_brier": 0.09813968849837644,
+        "mean_probability": 0.1188788426763111,
+        "n": 553,
+        "prediction_minus_observation": 0.008571428571428646,
+        "reported_purchase_rate": 0.11030741410488246
+      },
+      "2021-08": {
+        "brier": 0.1138427807486631,
+        "in_sample_category_constant_brier": 0.1024399388664881,
+        "mean_probability": 0.08659536541889484,
+        "n": 561,
+        "prediction_minus_observation": -0.029269162210338664,
+        "reported_purchase_rate": 0.11586452762923351
+      },
+      "2021-12": {
+        "brier": 0.0967116472545756,
+        "in_sample_category_constant_brier": 0.09514923823577454,
+        "mean_probability": 0.09549084858569051,
+        "n": 601,
+        "prediction_minus_observation": -0.01099833610648919,
+        "reported_purchase_rate": 0.1064891846921797
+      },
+      "2022-04": {
+        "brier": 0.10732479608482863,
+        "in_sample_category_constant_brier": 0.10614499865608926,
+        "mean_probability": 0.11900489396411096,
+        "n": 613,
+        "prediction_minus_observation": -0.0017128874388254167,
+        "reported_purchase_rate": 0.12071778140293637
+      },
+      "2022-08": {
+        "brier": 0.09531167002012071,
+        "in_sample_category_constant_brier": 0.09048253302511246,
+        "mean_probability": 0.11406438631790744,
+        "n": 497,
+        "prediction_minus_observation": 0.01346076458752514,
+        "reported_purchase_rate": 0.1006036217303823
+      },
+      "2022-12": {
+        "brier": 0.09602262773722625,
+        "in_sample_category_constant_brier": 0.08736147370664395,
+        "mean_probability": 0.10368613138686136,
+        "n": 548,
+        "prediction_minus_observation": 0.006970802919708072,
+        "reported_purchase_rate": 0.09671532846715329
+      },
+      "2023-04": {
+        "brier": 0.11376104417670675,
+        "in_sample_category_constant_brier": 0.11050224996371025,
+        "mean_probability": 0.11317269076305222,
+        "n": 498,
+        "prediction_minus_observation": -0.013333333333333308,
+        "reported_purchase_rate": 0.12650602409638553
+      },
+      "2023-08": {
+        "brier": 0.12372827004219414,
+        "in_sample_category_constant_brier": 0.10418558279478003,
+        "mean_probability": 0.12869198312236285,
+        "n": 474,
+        "prediction_minus_observation": 0.010548523206751037,
+        "reported_purchase_rate": 0.11814345991561181
+      },
+      "2023-12": {
+        "brier": 0.10590947136563876,
+        "in_sample_category_constant_brier": 0.09628073512002949,
+        "mean_probability": 0.1021806167400882,
+        "n": 454,
+        "prediction_minus_observation": -0.005748898678414008,
+        "reported_purchase_rate": 0.10792951541850221
+      },
+      "2024-04": {
+        "brier": 0.09391095890410961,
+        "in_sample_category_constant_brier": 0.0939930360084235,
+        "mean_probability": 0.10337899543379002,
+        "n": 438,
+        "prediction_minus_observation": -0.0016438356164382856,
+        "reported_purchase_rate": 0.1050228310502283
+      },
+      "2024-08": {
+        "brier": 0.11289010752688171,
+        "in_sample_category_constant_brier": 0.10428951323852469,
+        "mean_probability": 0.1079354838709678,
+        "n": 465,
+        "prediction_minus_observation": -0.010344086021505328,
+        "reported_purchase_rate": 0.11827956989247312
+      }
+    }
+  },
+  "calibration": {
+    "appliances": {
+      "gt0_le25": {
+        "brier": 0.1079725149296845,
+        "in_sample_category_constant_brier": 0.10663470306196939,
+        "mean_probability": 0.10486129840108162,
+        "n": 5191,
+        "prediction_minus_observation": -0.01650260065497694,
+        "reported_purchase_rate": 0.12136389905605856
+      },
+      "gt25_le50": {
+        "brier": 0.22682745098039273,
+        "in_sample_category_constant_brier": 0.1831705470195248,
+        "mean_probability": 0.4390918472652224,
+        "n": 969,
+        "prediction_minus_observation": 0.19760577915376726,
+        "reported_purchase_rate": 0.24148606811145512
+      },
+      "gt50_le75": {
+        "brier": 0.3561672811059906,
+        "in_sample_category_constant_brier": 0.2079466542079891,
+        "mean_probability": 0.6841013824884783,
+        "n": 217,
+        "prediction_minus_observation": 0.3891705069124414,
+        "reported_purchase_rate": 0.29493087557603687
+      },
+      "gt75_le100": {
+        "brier": 0.5370102189781015,
+        "in_sample_category_constant_brier": 0.24167510256273644,
+        "mean_probability": 0.9489051094890519,
+        "n": 411,
+        "prediction_minus_observation": 0.5401459854014607,
+        "reported_purchase_rate": 0.40875912408759124
+      },
+      "zero": {
+        "brier": 0.0766032304493843,
+        "in_sample_category_constant_brier": 0.07073517553410281,
+        "mean_probability": 0,
+        "n": 6253,
+        "prediction_minus_observation": -0.0766032304493843,
+        "reported_purchase_rate": 0.0766032304493843
+      }
+    },
+    "electronics": {
+      "gt0_le25": {
+        "brier": 0.17764249214562836,
+        "in_sample_category_constant_brier": 0.16926252166191505,
+        "mean_probability": 0.12051654038070854,
+        "n": 5411,
+        "prediction_minus_observation": -0.0953400480502654,
+        "reported_purchase_rate": 0.21585658843097394
+      },
+      "gt25_le50": {
+        "brier": 0.24091756594724295,
+        "in_sample_category_constant_brier": 0.22551563066093885,
+        "mean_probability": 0.44741606714628024,
+        "n": 1668,
+        "prediction_minus_observation": 0.10389088729016516,
+        "reported_purchase_rate": 0.3435251798561151
+      },
+      "gt50_le75": {
+        "brier": 0.31996118251927996,
+        "in_sample_category_constant_brier": 0.24167167808830237,
+        "mean_probability": 0.6924164524421579,
+        "n": 389,
+        "prediction_minus_observation": 0.28367609254498566,
+        "reported_purchase_rate": 0.4087403598971722
+      },
+      "gt75_le100": {
+        "brier": 0.5117914008321768,
+        "in_sample_category_constant_brier": 0.24428623367529684,
+        "mean_probability": 0.9358391123439643,
+        "n": 721,
+        "prediction_minus_observation": 0.5114285714285691,
+        "reported_purchase_rate": 0.42441054091539526
+      },
+      "zero": {
+        "brier": 0.12826797385620914,
+        "in_sample_category_constant_brier": 0.11181530073903198,
+        "mean_probability": 0,
+        "n": 4896,
+        "prediction_minus_observation": -0.12826797385620914,
+        "reported_purchase_rate": 0.12826797385620914
+      }
+    },
+    "furniture": {
+      "gt0_le25": {
+        "brier": 0.10035080865151358,
+        "in_sample_category_constant_brier": 0.10074251967648648,
+        "mean_probability": 0.10877113220050484,
+        "n": 4531,
+        "prediction_minus_observation": -0.004890311189475291,
+        "reported_purchase_rate": 0.11366144338998013
+      },
+      "gt25_le50": {
+        "brier": 0.22413991525423776,
+        "in_sample_category_constant_brier": 0.17320525711002588,
+        "mean_probability": 0.4406864406779659,
+        "n": 1180,
+        "prediction_minus_observation": 0.21780508474576252,
+        "reported_purchase_rate": 0.2228813559322034
+      },
+      "gt50_le75": {
+        "brier": 0.348273134328358,
+        "in_sample_category_constant_brier": 0.21519269325016707,
+        "mean_probability": 0.6857462686567154,
+        "n": 268,
+        "prediction_minus_observation": 0.37231343283581986,
+        "reported_purchase_rate": 0.31343283582089554
+      },
+      "gt75_le100": {
+        "brier": 0.4736198364008171,
+        "in_sample_category_constant_brier": 0.24899527854098968,
+        "mean_probability": 0.9443967280163603,
+        "n": 489,
+        "prediction_minus_observation": 0.4760940695296528,
+        "reported_purchase_rate": 0.46830265848670755
+      },
+      "zero": {
+        "brier": 0.05458179581795818,
+        "in_sample_category_constant_brier": 0.05160262338324491,
+        "mean_probability": 0,
+        "n": 6504,
+        "prediction_minus_observation": -0.05458179581795818,
+        "reported_purchase_rate": 0.05458179581795818
+      }
+    },
+    "home_repairs": {
+      "gt0_le25": {
+        "brier": 0.17212510252204036,
+        "in_sample_category_constant_brier": 0.16847610958931522,
+        "mean_probability": 0.13234672954685528,
+        "n": 4877,
+        "prediction_minus_observation": -0.082129382817303,
+        "reported_purchase_rate": 0.21447611236415828
+      },
+      "gt25_le50": {
+        "brier": 0.23575051740357486,
+        "in_sample_category_constant_brier": 0.22305213682853245,
+        "mean_probability": 0.44754468485418164,
+        "n": 2126,
+        "prediction_minus_observation": 0.11170272812793519,
+        "reported_purchase_rate": 0.33584195672624645
+      },
+      "gt50_le75": {
+        "brier": 0.30688487261146585,
+        "in_sample_category_constant_brier": 0.24801208973994887,
+        "mean_probability": 0.692213375796179,
+        "n": 628,
+        "prediction_minus_observation": 0.23679936305732552,
+        "reported_purchase_rate": 0.4554140127388535
+      },
+      "gt75_le100": {
+        "brier": 0.42384590973201597,
+        "in_sample_category_constant_brier": 0.2484403627748015,
+        "mean_probability": 0.952926657263749,
+        "n": 1418,
+        "prediction_minus_observation": 0.41343441466854447,
+        "reported_purchase_rate": 0.5394922425952046
+      },
+      "zero": {
+        "brier": 0.07710171853228054,
+        "in_sample_category_constant_brier": 0.07115704353164953,
+        "mean_probability": 0,
+        "n": 4306,
+        "prediction_minus_observation": -0.07710171853228054,
+        "reported_purchase_rate": 0.07710171853228054
+      }
+    },
+    "vacations": {
+      "gt0_le25": {
+        "brier": 0.17595458909912248,
+        "in_sample_category_constant_brier": 0.1722281633929438,
+        "mean_probability": 0.1258345100254179,
+        "n": 3541,
+        "prediction_minus_observation": -0.0952894662524697,
+        "reported_purchase_rate": 0.2211239762778876
+      },
+      "gt25_le50": {
+        "brier": 0.24099708846584586,
+        "in_sample_category_constant_brier": 0.23550847765813235,
+        "mean_probability": 0.4508398656214972,
+        "n": 1786,
+        "prediction_minus_observation": 0.0712206047032441,
+        "reported_purchase_rate": 0.3796192609182531
+      },
+      "gt50_le75": {
+        "brier": 0.2828566188197772,
+        "in_sample_category_constant_brier": 0.24930747922437674,
+        "mean_probability": 0.6970175438596499,
+        "n": 627,
+        "prediction_minus_observation": 0.1707017543859657,
+        "reported_purchase_rate": 0.5263157894736842
+      },
+      "gt75_le100": {
+        "brier": 0.37177396761133324,
+        "in_sample_category_constant_brier": 0.23983740103919093,
+        "mean_probability": 0.9585141700404914,
+        "n": 2470,
+        "prediction_minus_observation": 0.3577044534413012,
+        "reported_purchase_rate": 0.6008097165991902
+      },
+      "zero": {
+        "brier": 0.08551835417507059,
+        "in_sample_category_constant_brier": 0.07820496527425777,
+        "mean_probability": 0,
+        "n": 4958,
+        "prediction_minus_observation": -0.08551835417507059,
+        "reported_purchase_rate": 0.08551835417507059
+      }
+    },
+    "vehicles": {
+      "gt0_le25": {
+        "brier": 0.09236516469038036,
+        "in_sample_category_constant_brier": 0.09283319533190645,
+        "mean_probability": 0.09946772068511323,
+        "n": 3795,
+        "prediction_minus_observation": -0.0040895915678512,
+        "reported_purchase_rate": 0.10355731225296443
+      },
+      "gt25_le50": {
+        "brier": 0.2255664473684217,
+        "in_sample_category_constant_brier": 0.17664930555555555,
+        "mean_probability": 0.4400877192982464,
+        "n": 912,
+        "prediction_minus_observation": 0.21092105263157976,
+        "reported_purchase_rate": 0.22916666666666666
+      },
+      "gt50_le75": {
+        "brier": 0.3342294117647059,
+        "in_sample_category_constant_brier": 0.23140495867768596,
+        "mean_probability": 0.6912834224598925,
+        "n": 187,
+        "prediction_minus_observation": 0.32764705882352885,
+        "reported_purchase_rate": 0.36363636363636365
+      },
+      "gt75_le100": {
+        "brier": 0.47331896551724123,
+        "in_sample_category_constant_brier": 0.24933115338882283,
+        "mean_probability": 0.9409195402298863,
+        "n": 348,
+        "prediction_minus_observation": 0.46678160919540357,
+        "reported_purchase_rate": 0.47413793103448276
+      },
+      "zero": {
+        "brier": 0.07211789254042775,
+        "in_sample_category_constant_brier": 0.06691690211595507,
+        "mean_probability": 0,
+        "n": 7668,
+        "prediction_minus_observation": -0.07211789254042775,
+        "reported_purchase_rate": 0.07211789254042775
+      }
+    }
+  },
+  "category": {
+    "appliances": {
+      "brier": 0.11941420328195666,
+      "in_sample_category_constant_brier": 0.10618684216667833,
+      "mean_probability": 0.11565562456866359,
+      "n": 13041,
+      "prediction_minus_observation": -0.00511732229123979,
+      "reported_purchase_rate": 0.12077294685990338
+    },
+    "electronics": {
+      "brier": 0.18987699847153747,
+      "in_sample_category_constant_brier": 0.1696752999004627,
+      "mean_probability": 0.1790213985479514,
+      "n": 13085,
+      "prediction_minus_observation": -0.03756247611769628,
+      "reported_purchase_rate": 0.21658387466564769
+    },
+    "furniture": {
+      "brier": 0.10785629925994583,
+      "in_sample_category_constant_brier": 0.09904510761526357,
+      "mean_probability": 0.12784782608698875,
+      "n": 12972,
+      "prediction_minus_observation": 0.016376965772465155,
+      "reported_purchase_rate": 0.11147086031452359
+    },
+    "home_repairs": {
+      "brier": 0.18467966491950866,
+      "in_sample_category_constant_brier": 0.17995644385997053,
+      "mean_probability": 0.25330550355671716,
+      "n": 13355,
+      "prediction_minus_observation": 0.017962935230247667,
+      "reported_purchase_rate": 0.2353425683264695
+    },
+    "vacations": {
+      "brier": 0.19228133313406282,
+      "in_sample_category_constant_brier": 0.200010231300202,
+      "mean_probability": 0.30304438798385913,
+      "n": 13382,
+      "prediction_minus_observation": 0.026628306680615943,
+      "reported_purchase_rate": 0.2764160813032432
+    },
+    "vehicles": {
+      "brier": 0.1035211696359413,
+      "in_sample_category_constant_brier": 0.09595439079223919,
+      "mean_probability": 0.09570487993803066,
+      "n": 12910,
+      "prediction_minus_observation": -0.011808675445393046,
+      "reported_purchase_rate": 0.1075135553834237
+    }
+  },
+  "coverage": {
+    "invalid_checkbox_blocks": {
+      "all_zero": 12
+    },
+    "matched_pairs": 14114,
+    "missing_by_category": {
+      "appliances:missing_followup_block": 9,
+      "appliances:missing_probability": 1066,
+      "electronics:missing_followup_block": 9,
+      "electronics:missing_probability": 1022,
+      "furniture:missing_followup_block": 9,
+      "furniture:missing_probability": 1135,
+      "home_repairs:missing_followup_block": 9,
+      "home_repairs:missing_probability": 752,
+      "vacations:missing_followup_block": 9,
+      "vacations:missing_probability": 725,
+      "vehicles:missing_followup_block": 9,
+      "vehicles:missing_probability": 1197
+    },
+    "origin_wave_rows": 25168,
+    "pair_counts_by_origin_wave": {
+      "2017-04": 617,
+      "2017-08": 610,
+      "2017-12": 599,
+      "2018-04": 615,
+      "2018-08": 592,
+      "2018-12": 608,
+      "2019-04": 635,
+      "2019-08": 610,
+      "2019-12": 621,
+      "2020-04": 606,
+      "2020-08": 689,
+      "2020-12": 616,
+      "2021-04": 659,
+      "2021-08": 647,
+      "2021-12": 668,
+      "2022-04": 731,
+      "2022-08": 588,
+      "2022-12": 657,
+      "2023-04": 588,
+      "2023-08": 566,
+      "2023-12": 519,
+      "2024-04": 535,
+      "2024-08": 538
+    },
+    "selected_wave_rows": 26053,
+    "source_rows": 33782,
+    "unique_matched_panel_ids_count": 8702,
+    "wave_counts": {
+      "2017-04": 1108,
+      "2017-08": 1161,
+      "2017-12": 1110,
+      "2018-04": 1122,
+      "2018-08": 1139,
+      "2018-12": 1094,
+      "2019-04": 1165,
+      "2019-08": 1120,
+      "2019-12": 1103,
+      "2020-04": 1147,
+      "2020-08": 1022,
+      "2020-12": 1181,
+      "2021-04": 1097,
+      "2021-08": 1120,
+      "2021-12": 1132,
+      "2022-04": 1120,
+      "2022-08": 1164,
+      "2022-12": 1036,
+      "2023-04": 1118,
+      "2023-08": 1006,
+      "2023-12": 978,
+      "2024-04": 956,
+      "2024-08": 969,
+      "2024-12": 885
+    }
+  },
+  "method": "unweighted observed panel pairs; probability in next 4 months vs self-reported purchase in past 4 months at next wave; month-level timing; descriptive repeated observations; no causal or population claim; n<30 summaries suppressed",
+  "protocol_sha256": "6cf55fdbcbd08e6dc625f2772ec9a1c6d10a89fc52bdf77110a1a156271e8ced",
+  "runner_sha256": "4e0a77cab5b11e42ee3c58e6bdb5dca065525092736bb9065e4d7ce39e248a3d",
+  "source": {
+    "attribution": "Source: Survey of Consumer Expectations, ©2013-2020 Federal Reserve Bank of New York. The SCE data are available without charge at https://www.newyorkfed.org/microeconomics/sce and may be used subject to license terms posted there. The New York Fed disclaims any responsibility for this analysis and interpretation of Survey of Consumer Expectations data.",
+    "bytes": 9948596,
+    "sha256": "28a7db5ab148914c03e5a54883f583ce628ed1ee178f188f29c2c70a0f615ad2",
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/microeconomics/interactive/downloads/sce-household-spending-microdata.xlsx",
+    "workbook_notice": "Source:  Survey of Consumer Expectations, © 2013-26 Federal Reserve Bank of New York (FRBNY).   The SCE data are available without charge at www.newyorkfed.org and may be used subject to license terms posted there.  FRBNY disclaims any responsibility or legal liability for this analysis and interpretation of Survey of Consumer Expectations data."
+  },
+  "strata": {
+    "appliances": {
+      "budget": {
+        "1": {
+          "brier": 0.1219493262666191,
+          "in_sample_category_constant_brier": 0.10976773654749337,
+          "mean_probability": 0.11669361600191659,
+          "n": 8349,
+          "prediction_minus_observation": -0.0088303988501615,
+          "reported_purchase_rate": 0.1255240148520781
+        },
+        "2": {
+          "brier": 0.11495217484008455,
+          "in_sample_category_constant_brier": 0.09974045398957089,
+          "mean_probability": 0.11385714285714411,
+          "n": 4690,
+          "prediction_minus_observation": 0.0014904051172720395,
+          "reported_purchase_rate": 0.11236673773987207
+        },
+        "missing": {
+          "n": 2,
+          "suppressed": true
+        }
+      },
+      "income_variability": {
+        "1": {
+          "brier": 0.1187592489799794,
+          "in_sample_category_constant_brier": 0.10410485064709474,
+          "mean_probability": 0.11342205142802722,
+          "n": 10539,
+          "prediction_minus_observation": -0.004615713065757768,
+          "reported_purchase_rate": 0.11803776449378499
+        },
+        "2": {
+          "brier": 0.12126054109239379,
+          "in_sample_category_constant_brier": 0.1154806770025961,
+          "mean_probability": 0.12463501786625793,
+          "n": 1959,
+          "prediction_minus_observation": -0.008596222562532271,
+          "reported_purchase_rate": 0.1332312404287902
+        },
+        "3": {
+          "brier": 0.12576207547169801,
+          "in_sample_category_constant_brier": 0.11323958704165184,
+          "mean_probability": 0.1281320754716981,
+          "n": 530,
+          "prediction_minus_observation": -0.0020566037735849085,
+          "reported_purchase_rate": 0.13018867924528302
+        },
+        "missing": {
+          "n": 13,
+          "suppressed": true
+        }
+      }
+    },
+    "electronics": {
+      "budget": {
+        "1": {
+          "brier": 0.18989989547246355,
+          "in_sample_category_constant_brier": 0.16714872857826812,
+          "mean_probability": 0.1759198423127433,
+          "n": 8371,
+          "prediction_minus_observation": -0.036241189822007636,
+          "reported_purchase_rate": 0.21216103213475093
+        },
+        "2": {
+          "brier": 0.18979276315789417,
+          "in_sample_category_constant_brier": 0.1740010243686603,
+          "mean_probability": 0.1845224957555185,
+          "n": 4712,
+          "prediction_minus_observation": -0.039798387096773524,
+          "reported_purchase_rate": 0.22432088285229201
+        },
+        "missing": {
+          "n": 2,
+          "suppressed": true
+        }
+      },
+      "income_variability": {
+        "1": {
+          "brier": 0.18811719445233296,
+          "in_sample_category_constant_brier": 0.1675810533982152,
+          "mean_probability": 0.17655921613177633,
+          "n": 10563,
+          "prediction_minus_observation": -0.036353782069492246,
+          "reported_purchase_rate": 0.21291299820126858
+        },
+        "2": {
+          "brier": 0.19620085988871958,
+          "in_sample_category_constant_brier": 0.17663218054669672,
+          "mean_probability": 0.18728882144663697,
+          "n": 1977,
+          "prediction_minus_observation": -0.041846231664136924,
+          "reported_purchase_rate": 0.2291350531107739
+        },
+        "3": {
+          "brier": 0.2018418386491561,
+          "in_sample_category_constant_brier": 0.18537148569638387,
+          "mean_probability": 0.198105065666041,
+          "n": 533,
+          "prediction_minus_observation": -0.047673545966229164,
+          "reported_purchase_rate": 0.24577861163227016
+        },
+        "missing": {
+          "n": 12,
+          "suppressed": true
+        }
+      }
+    },
+    "furniture": {
+      "budget": {
+        "1": {
+          "brier": 0.11149428086234135,
+          "in_sample_category_constant_brier": 0.10428259236981641,
+          "mean_probability": 0.12933301216433504,
+          "n": 8303,
+          "prediction_minus_observation": 0.0110625075274568,
+          "reported_purchase_rate": 0.11827050463687824
+        },
+        "2": {
+          "brier": 0.10128452967645106,
+          "in_sample_category_constant_brier": 0.08936513105594542,
+          "mean_probability": 0.12517463038354487,
+          "n": 4667,
+          "prediction_minus_observation": 0.025967430897793853,
+          "reported_purchase_rate": 0.09920719948575102
+        },
+        "missing": {
+          "n": 2,
+          "suppressed": true
+        }
+      },
+      "income_variability": {
+        "1": {
+          "brier": 0.10624184429197815,
+          "in_sample_category_constant_brier": 0.09608547220336168,
+          "mean_probability": 0.12762359443495797,
+          "n": 10494,
+          "prediction_minus_observation": 0.019943015056265376,
+          "reported_purchase_rate": 0.10768057937869259
+        },
+        "2": {
+          "brier": 0.11403704850361154,
+          "in_sample_category_constant_brier": 0.11464586921075527,
+          "mean_probability": 0.12715170278637764,
+          "n": 1938,
+          "prediction_minus_observation": -0.004943240454076431,
+          "reported_purchase_rate": 0.13209494324045407
+        },
+        "3": {
+          "brier": 0.11676837121212112,
+          "in_sample_category_constant_brier": 0.10072314049586777,
+          "mean_probability": 0.13376893939393936,
+          "n": 528,
+          "prediction_minus_observation": 0.020132575757575724,
+          "reported_purchase_rate": 0.11363636363636363
+        },
+        "missing": {
+          "n": 12,
+          "suppressed": true
+        }
+      }
+    },
+    "home_repairs": {
+      "budget": {
+        "1": {
+          "brier": 0.18946327539793895,
+          "in_sample_category_constant_brier": 0.18579138206367743,
+          "mean_probability": 0.2567515215355773,
+          "n": 8544,
+          "prediction_minus_observation": 0.010145716292131596,
+          "reported_purchase_rate": 0.2466058052434457
+        },
+        "2": {
+          "brier": 0.1762555001039708,
+          "in_sample_category_constant_brier": 0.16901957543821736,
+          "mean_probability": 0.24726762320648754,
+          "n": 4809,
+          "prediction_minus_observation": 0.03183822000415856,
+          "reported_purchase_rate": 0.21542940320232898
+        },
+        "missing": {
+          "n": 2,
+          "suppressed": true
+        }
+      },
+      "income_variability": {
+        "1": {
+          "brier": 0.18569643782982936,
+          "in_sample_category_constant_brier": 0.18010656308411196,
+          "mean_probability": 0.25327145634663173,
+          "n": 10801,
+          "prediction_minus_observation": 0.01764512545134425,
+          "reported_purchase_rate": 0.23562633089528748
+        },
+        "2": {
+          "brier": 0.17859105447276313,
+          "in_sample_category_constant_brier": 0.17568177430525117,
+          "mean_probability": 0.24932033983008575,
+          "n": 2001,
+          "prediction_minus_observation": 0.021934032983509044,
+          "reported_purchase_rate": 0.2273863068465767
+        },
+        "3": {
+          "brier": 0.19086987060998178,
+          "in_sample_category_constant_brier": 0.1944574468448584,
+          "mean_probability": 0.2736414048059149,
+          "n": 541,
+          "prediction_minus_observation": 0.009316081330868697,
+          "reported_purchase_rate": 0.2643253234750462
+        },
+        "missing": {
+          "n": 12,
+          "suppressed": true
+        }
+      }
+    },
+    "vacations": {
+      "budget": {
+        "1": {
+          "brier": 0.1928286383327476,
+          "in_sample_category_constant_brier": 0.1977940903414004,
+          "mean_probability": 0.29637981500995036,
+          "n": 8541,
+          "prediction_minus_observation": 0.02486594075635007,
+          "reported_purchase_rate": 0.2715138742536003
+        },
+        "2": {
+          "brier": 0.19118607150237568,
+          "in_sample_category_constant_brier": 0.20385360883306705,
+          "mean_probability": 0.31470551766893806,
+          "n": 4839,
+          "prediction_minus_observation": 0.02952262864227967,
+          "reported_purchase_rate": 0.2851828890266584
+        },
+        "missing": {
+          "n": 2,
+          "suppressed": true
+        }
+      },
+      "income_variability": {
+        "1": {
+          "brier": 0.19436195311057755,
+          "in_sample_category_constant_brier": 0.20084492720102642,
+          "mean_probability": 0.30769798781613394,
+          "n": 10834,
+          "prediction_minus_observation": 0.029407421081779128,
+          "reported_purchase_rate": 0.2782905667343548
+        },
+        "2": {
+          "brier": 0.1789371314342823,
+          "in_sample_category_constant_brier": 0.19471273858323213,
+          "mean_probability": 0.2790104947526242,
+          "n": 2001,
+          "prediction_minus_observation": 0.014142928535732624,
+          "reported_purchase_rate": 0.26486756621689156
+        },
+        "3": {
+          "brier": 0.2040267289719628,
+          "in_sample_category_constant_brier": 0.20339243602061316,
+          "mean_probability": 0.30207476635514013,
+          "n": 535,
+          "prediction_minus_observation": 0.017962616822429833,
+          "reported_purchase_rate": 0.2841121495327103
+        },
+        "missing": {
+          "n": 12,
+          "suppressed": true
+        }
+      }
+    },
+    "vehicles": {
+      "budget": {
+        "1": {
+          "brier": 0.10567580351728342,
+          "in_sample_category_constant_brier": 0.09894356467212244,
+          "mean_probability": 0.09502243784111607,
+          "n": 8245,
+          "prediction_minus_observation": -0.01631776834445095,
+          "reported_purchase_rate": 0.11134020618556702
+        },
+        "2": {
+          "brier": 0.0997488312245328,
+          "in_sample_category_constant_brier": 0.09063415486206519,
+          "mean_probability": 0.09689899206519482,
+          "n": 4663,
+          "prediction_minus_observation": -0.003894488526698811,
+          "reported_purchase_rate": 0.10079348059189364
+        },
+        "missing": {
+          "n": 2,
+          "suppressed": true
+        }
+      },
+      "income_variability": {
+        "1": {
+          "brier": 0.10012323551975497,
+          "in_sample_category_constant_brier": 0.09360053316077263,
+          "mean_probability": 0.09096758726505545,
+          "n": 10428,
+          "prediction_minus_observation": -0.013558688147295911,
+          "reported_purchase_rate": 0.10452627541235136
+        },
+        "2": {
+          "brier": 0.11884504643962818,
+          "in_sample_category_constant_brier": 0.10733592769028745,
+          "mean_probability": 0.11631062951496356,
+          "n": 1938,
+          "prediction_minus_observation": -0.005980392156863065,
+          "reported_purchase_rate": 0.12229102167182662
+        },
+        "3": {
+          "brier": 0.11440921052631571,
+          "in_sample_category_constant_brier": 0.10006218553903556,
+          "mean_probability": 0.1144548872180451,
+          "n": 532,
+          "prediction_minus_observation": 0.0016729323308270622,
+          "reported_purchase_rate": 0.11278195488721804
+        },
+        "missing": {
+          "n": 12,
+          "suppressed": true
+        }
+      }
+    }
+  }
+}
