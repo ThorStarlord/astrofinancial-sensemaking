@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.8
+# Astrofinancial Sensemaking — Research-driven skill 0.5.9
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -107,3 +107,7 @@ The complementary [2026 IPCA release inquiry](research/information-transmission/
 ## Belief formation and cognitive mediation (v0.5.8)
 
 The [experimental belief-formation inquiry](research/belief-formation/README.md) independently reanalyzes public, licensed processed experimental data from Andre et al., *Narratives about the Macroeconomy*. All 977 factorial records have assigned treatment and both outcomes. The high-minus-low spending-information contrast for inflation expectations is 1.82 pp under the spending narrative versus 0.28 pp under the energy narrative; their difference is 1.54 pp (approximate 95% interval 0.77–2.31). These unadjusted estimates are not independent replication. The [portable cognitive-mediation method](skills/astrofinancial-sensemaking/references/cognitive-mediation.md) distinguishes information acceptance, causal interpretation, attention, confidence, revision, and action. No astrological effect, causal mediation path, individual profiling, new runtime or transfer to Brazilian markets is established.
+
+## Judgment, agency and material action (v0.5.9)
+
+The [matched judgment-to-action inquiry](research/judgment-action/README.md) compares four-month purchase probabilities and subsequent reported purchases in 14,114 matched New York Fed SCE panel pairs, yielding 78,745 valid category observations. Higher probability bins rank later reported behavior, but strong calibration differences persist and five of six category Brier scores exceed the same-sample constant reference. The [portable method](skills/astrofinancial-sensemaking/references/judgment-action.md) separates intention, opportunity, resource constraints, actual action and downstream financial consequences. This is observational survey evidence, not transaction verification or an astrology/causal mediation test; no new required runtime.

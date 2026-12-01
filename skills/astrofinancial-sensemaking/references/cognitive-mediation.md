@@ -39,3 +39,5 @@ Freeze estimands, comparator, source/rights and evaluation boundaries before tes
 ## 5. Deliver the strongest warranted result
 
 For qualitative work, present independent conventional and symbolic interpretations, the proposed cognitive bridge, observable implications, unavailable links and rivals. For empirical work, execute only with qualified data and methods; otherwise retain a bounded design or unavailable result. Explicitly mark same-data reanalysis, descriptive contrasts, experimental assignment effects, and independent validation as distinct. Prefer a real behavior outcome over another aggregate proxy once the question concerns judgment-to-action.
+
+For the separate transition from expectation or intention to actual reported/observed behavior, use [judgment and material action](judgment-action.md). Calibrate action probabilities against same-target outcomes without treating them as intention or psychological confidence; distinguish available alternatives, material constraints and downstream transmission.

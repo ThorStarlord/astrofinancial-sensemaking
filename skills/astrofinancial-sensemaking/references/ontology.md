@@ -85,3 +85,17 @@ Relations: makes_available, receives, interprets_as, attributes_cause_to, commun
 | Choice opportunity | Alternatives, incentives, eligibility, constraints, timing and observed versus hypothetical action |
 
 Relations: assigned_information, assigned_cue, attends_to, endorses_model, expects_target, reports_confidence, revises_same_target, chooses_among, contrasts_with. Never infer uptake or latent mediation from assignment alone; do not infer persistence from selected follow-up respondents or actual action from an expectation. See [cognitive mediation](cognitive-mediation.md).
+
+## Judgment-to-action extension
+
+| Entity | Required meaning |
+|---|---|
+| Action probability | Elicited probability, specified action, eligible actor, horizon and units; distinct from intent and confidence |
+| Action intention | Reported plan, alternatives and timing; not a realized event |
+| Material constraint | Independently qualified resources, prices, liquidity, access, mandate, capacity or other actual restriction; distinguish perceived constraint and proxy |
+| Realized action | Reported or independently observed purchase, transaction, decision implementation or behavior; source, actor/population, time, measurement and amount if available |
+| Matched action observation | Same authorized panel identity, aligned prospective and retrospective action definitions, time windows, selection and missingness |
+| Calibration comparison | Fixed probability bins, observed frequencies, sample coverage, scoring rule, comparison reference and evaluation status |
+| Financial transmission mechanism | Independently sourced links from observed action or aggregation to issuer, institutional or financial outcomes, with rivals and identification limits |
+
+Relations: intends_action, assigns_probability_to, has_opportunity, constrained_by, reports_realization, implements_decision, matched_with, evaluated_for_calibration, hypothesized_to_transmit_to. Do not identify an action from its expected probability, a constraint from a forecast miss, or a financial consequence from a subjective judgment alone. See [judgment and material action](judgment-action.md).
