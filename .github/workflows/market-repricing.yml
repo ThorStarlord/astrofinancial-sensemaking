@@ -1,0 +1,17 @@
+name: Treasury repricing inquiry
+on:
+  push:
+    branches: [research/market-repricing]
+permissions:
+  contents: read
+jobs:
+  treasury:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install exchange-calendars==4.13.1
+      - run: python research/market-repricing/study.py
