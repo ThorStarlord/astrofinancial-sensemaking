@@ -47,3 +47,7 @@ Separate observed material conditions from reports of experienced constraint, af
 ## Information, interpretation and social transmission (v0.5.6)
 
 Separate externally available information, actual exposure, attention, perceived meaning, elicited causal narrative, judgment, communication, constrained action and aggregate response. Use distribution and respondent-count observations together; neither stable consensus nor changing dispersion identifies within-person change or interpersonal influence. Source-reported narrative experiments and actual two-base professional expectation comparisons warrant portable methods, not a mandatory runtime or new causal/astrological claim. Preserve attribution, alternative mechanisms, sampling, reference versus publication clocks and prior frozen records.
+
+## Fixed-horizon information updating (v0.5.7)
+
+Extend the existing information-interpretation method with fixed-target release comparisons, source vintage and correction handling. Distinguish different forecast horizons and distribution changes from individual interpretation, communication and action. Reconcile concurrent research rather than duplicate references. The 2026 IPCA inquiry is descriptive; no identified social, financial or astrological effect and no new runtime.

@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.6
+# Astrofinancial Sensemaking — Research-driven skill 0.5.7
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -98,3 +98,8 @@ The [executed subjectivity inquiry](research/collective-subjectivity/README.md) 
 ## Information, interpretation and social transmission (v0.5.6)
 
 The [information-interpretation inquiry](research/information-interpretation/README.md) executes a matched two-base Focus comparison across 1,760 reference dates and 56 Copom meetings; a separate existing next-meeting forecast re-tabulation shows how a stable median can conceal distribution changes. The [portable method](skills/astrofinancial-sensemaking/references/information-interpretation.md) distinguishes actual exposure, interpretation, causal narrative, interaction and collective response, with source-based experimental research bridges. Aggregate forecasts do not measure individual belief updates or transmission; no new astrology fit or causal claim.
+
+
+## Fixed-horizon information updating (v0.5.7)
+
+The complementary [2026 IPCA release inquiry](research/information-transmission/README.md) uses 1,876 BCB monthly forecast records across all ten January–October reference months and separate FX observations. It distinguishes same-target discrepancies, different fixed forecast horizons, dispersion, respondent counts and correction-related releases. The existing information-interpretation method now incorporates these results alongside the earlier Copom calculation-base inquiry. No social or astrological effect identified; no new required runtime.
