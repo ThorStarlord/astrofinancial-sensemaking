@@ -8,7 +8,7 @@
     "result_file": "aggregate-result.json",
     "result_sha256": "ea940b485a16afc1b9865de697898c9f205dd88c28be603606ddffae32a74dbd",
     "result_bytes": 131815,
-    "description": "Full result inspected in downloaded artifact; includes all 56 event rows, temporary retention. This committed record preserves complete logged aggregate summaries and acquisition receipts; rerun study.py to reproduce full event records."
+    "description": "Full result inspected in downloaded artifact; includes all 56 event rows, temporary original retention. Committed record preserves complete logged aggregate summaries, acquisition receipts and lossless compact event rows; rerun study.py to reproduce full JSON."
   },
   "protocol_sha256": "780aeedc96378b7697f4fc0d7c095682842c3cc337ac82dcc000da4e4155ed87",
   "runner_sha256": "16f6cfbd4f3b7616335c9896189b976b6f91279d9a4573a35375a5f0770e1095",
@@ -1450,5 +1450,13 @@
         "unchanged_median_changed_sd_and_count": 7
       }
     }
+  },
+  "event_rows": {
+    "path": "event-rows.csv",
+    "source": "Lossless compact representation of all 56 downloaded original event rows, with integer changes in 1e-4 percentage points or respondent counts and day offsets relative to decision date.",
+    "rows": 56,
+    "bytes": 7469,
+    "sha256": "bb5c8dc9277b6154ba3f24563091b0f91eb26913e7e85da52aab77b0c2b6fe03",
+    "git_blob_sha": "7585eab2ecf1ed6b14abc618cf61575a5ddecada"
   }
 }
