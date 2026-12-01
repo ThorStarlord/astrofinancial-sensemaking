@@ -1,0 +1,3 @@
+# Supplemental income context
+
+Before acquiring these observations, select SGS 29029 (broad) and 29030 (restricted) nominal household gross disposable income, accumulated over 12 months. Retain quarterly endpoints from 2019–2025, requiring all 84 source months. Do not sum overlapping rolling annual amounts. Compare year-end 2024 and 2025 and describe nominal context only; neither series is a real purchasing-power measure. Do not assume these are the exact denominators of the other BCB debt and service indicators. Do not add fitted correlations, causal claims, or astrological fits from this supplement.

@@ -1,0 +1,17 @@
+name: Material transmission replay and income supplement
+on:
+  push:
+    branches: [research/material-transmission]
+    paths:
+      - '.github/workflows/material-replay.yml'
+      - 'research/material-transmission/**'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node research/material-transmission/replay.mjs
+      - run: python research/material-transmission/income-context.py
+        timeout-minutes: 5
