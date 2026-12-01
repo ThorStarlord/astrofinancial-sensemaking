@@ -1,0 +1,59 @@
+{
+  "run": 46765892996,
+  "job": 143066342993,
+  "revision": "bc00e1870775460f9de393a364f91634a8509d9e",
+  "arithmetic_checks": 3301,
+  "source": {
+    "accepted_rows": 9786,
+    "calendar": {
+      "extra_dates": [
+        "2019-01-25",
+        "2019-07-09"
+      ],
+      "missing_any_prefixado_dates": [],
+      "sessions": 1970,
+      "version": "4.13.1"
+    },
+    "csv": {
+      "bytes": 14737119,
+      "sha256": "196b4c5ee04ceb96c37d8a6fc09cb8935796452101b506e9f0377205f98d6d09",
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv"
+    },
+    "encoding": "utf-8-sig",
+    "exclusions": {},
+    "fields": [
+      "Tipo Titulo",
+      "Data Vencimento",
+      "Data Base",
+      "Taxa Compra Manha",
+      "Taxa Venda Manha",
+      "PU Compra Manha",
+      "PU Venda Manha",
+      "PU Base Manha"
+    ],
+    "license": "odc-odbl",
+    "metadata": {
+      "bytes": 5355,
+      "sha256": "d3c80fd4f44b99a47c51f2c46a1ad8f29ba63976585743b3205b631001508b72",
+      "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=taxas-dos-titulos-ofertados-pelo-tesouro-direto"
+    },
+    "package_id": "df56aa42-484a-4a59-8184-7676580c81e3",
+    "resource_id": "796d2059-14e9-44e3-80c9-2d9e30b405c1",
+    "resource_modified": "2026-12-01T10:22:13.865217",
+    "selected_dates": 1972,
+    "selected_rows": 9786,
+    "source_date_max": "2026-11-30",
+    "source_date_min": "2004-12-31",
+    "source_rows": 179174,
+    "source_types": {
+      "Tesouro Educa+": 14661,
+      "Tesouro IGPM+ com Juros Semestrais": 15843,
+      "Tesouro IPCA+": 19122,
+      "Tesouro IPCA+ com Juros Semestrais": 44397,
+      "Tesouro Prefixado": 28365,
+      "Tesouro Prefixado com Juros Semestrais": 27553,
+      "Tesouro Renda+ Aposentadoria Extra": 7648,
+      "Tesouro Selic": 21585
+    }
+  }
+}
