@@ -151,3 +151,15 @@ Relations: anticipates, approves, announces, delivered_as_version, becomes_effec
 | Market-implied surprise | Exact permitted rate instrument/maturity, actual trading/announcement clocks, pre-event implied forward and post-event rate, risk and information effects; not causal shock automatically |
 
 Relations: anticipates_target, differs_from_forecast, conditionally_guides, revises_same_target, retains_revision_sign, compares_with_eventual_target, reprices_path. Distinguish reference-date aggregate from individual receipt or belief. See [expectation and revision](expectation-revision.md).
+
+## Market repricing extension
+
+| Entity | Required meaning |
+|---|---|
+| Offered yield snapshot | Security family, maturity, annual yield unit, side, reference/availability/settlement clock and source vintage; not executed transaction |
+| Same-issue repricing | Fixed security identity, matched quote dates and side, eligible comparison window |
+| Constant-tenor quote estimate | Calendar tenor, same bounding issues across comparison, interpolation/gap and no extrapolation |
+| Nominal / real / compensation decomposition | Same tenor and dates, annual log-gross units, arithmetic identity, risk/liquidity/indexation limits |
+| Policy/information rival | Defined policy, authority outlook, shared public news, policy-rule misperception, risk premium or constraints; requires independent evidence |
+
+Relations: quotes_security, reprices_same_issue, brackets_tenor, decomposes_compensation, competes_with_explanation. No link to identified shock or internal state merely from observed direction. See [market repricing](market-repricing.md).

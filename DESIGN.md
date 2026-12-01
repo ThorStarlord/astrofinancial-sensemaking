@@ -75,3 +75,7 @@ Extend ordinary event reconstruction with decision/anticipation/disclosure/deliv
 ## Expectation and belief revision (v0.5.13)
 
 Represent expectation population/base, fixed target and reference/availability clock, decision discrepancy, conditional communicated path, subsequent revision/persistence, eventual error and separate market response. Distinguish rate change, historical survey discrepancy, risk-neutral market repricing, policy vs informational shock and individually measured belief/action. Preserve missing bases, conditional guidance, noncausal sample comparisons and future outcome gates; independently calculate reference geometry. Research-only acquisition and replay, no required runtime addition.
+
+## Market repricing and information effects (v0.5.14)
+
+Represent offered yield, actual security/tenor and family, side/settlement/reference/availability clocks, constant-tenor bracket, nominal and real log-gross annual yield, compensation and distinct eligibility. Retain conventional policy, public-news, information, reaction-function, premium and liquidity rivals. Preserve no-extrapolation and same-maturity support, separate sensitivity and original outcome records. No automatic mapping to psychology, shock attribution or astrology; research-only runners outside portable runtime.
