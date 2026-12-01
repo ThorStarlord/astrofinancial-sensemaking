@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.13
+# Astrofinancial Sensemaking — Research-driven skill 0.5.14
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -127,3 +127,7 @@ The [executed event inquiry](research/event-conditioned/README.md) reconstructs 
 ## Expectation, surprise and belief revision (v0.5.13)
 
 The [executed inquiry](research/expectation-revision/README.md) extends 56 previously studied meetings to all 63 completed 2019–November 2026 decisions, comparing two meeting-specific Focus calculation bases (17,673 source records, 45 matched meetings), fixed next-target a1/a5/a10 updates, eventual known target error, conditional forward guidance, independent Ibovespa/FX context and seven reference-geometry snapshots. The [portable method](skills/astrofinancial-sensemaking/references/expectation-revision.md) distinguishes rate change, survey discrepancy, conditional guidance, market repricing and identified shock. No market-implied surprise data acquired, no predictive/causal fit, no new required runtime.
+
+## Market repricing and information effects (v0.5.14)
+
+The [executed inquiry](research/market-repricing/README.md) matches actual Treasury nominal offered yields across all 63 decisions, distinguishes arithmetic quote changes from market surprises, and executes a separately frozen real-yield/inflation-compensation extension on qualified same-tenor subsets. Source-qualified data, 63 prior nominal event records reproduced, explicit coverage and regime sensitivities, independent arithmetic replays. The [portable method](skills/astrofinancial-sensemaking/references/market-repricing.md) distinguishes repricing, real yield, inflation compensation, risk premia and rival policy/information effects. No DI/IRS shock series, psychology or celestial fit, no new required runtime.

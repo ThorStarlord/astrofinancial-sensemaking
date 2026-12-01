@@ -1,0 +1,3226 @@
+[
+  {
+    "group": "all",
+    "n": 63,
+    "stats": {
+      "1095_1096": {
+        "after_larger": {
+          "compensation": 19,
+          "nominal": 26,
+          "real": 27
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -1.8850641452373809,
+              "mean_abs": 6.134471714082109,
+              "median_abs": 5.7343831217939965,
+              "n": 38,
+              "sign": {
+                "1": 14,
+                "-1": 24
+              }
+            },
+            "before": {
+              "mean": -1.9130587724132107,
+              "mean_abs": 5.2630484348720294,
+              "median_abs": 4.446475110740096,
+              "n": 38,
+              "sign": {
+                "1": 15,
+                "-1": 23
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -5.059675879036326,
+              "mean_abs": 10.837706714398113,
+              "median_abs": 8.71456689146919,
+              "n": 38,
+              "sign": {
+                "1": 13,
+                "-1": 25
+              }
+            },
+            "before": {
+              "mean": -1.881131034510618,
+              "mean_abs": 7.542041673988356,
+              "median_abs": 7.989544843680164,
+              "n": 38,
+              "sign": {
+                "1": 16,
+                "-1": 22
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -3.1746117337989435,
+              "mean_abs": 6.021591897283099,
+              "median_abs": 4.9242061058662046,
+              "n": 38,
+              "sign": {
+                "1": 15,
+                "-1": 23
+              }
+            },
+            "before": {
+              "mean": 0.03192773790259121,
+              "mean_abs": 3.2260810810070994,
+              "median_abs": 3.2239187402336142,
+              "n": 38,
+              "sign": {
+                "1": 17,
+                "-1": 21
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 7,
+          "real unbracketed": 18
+        },
+        "n": 38,
+        "real_larger_than_compensation_after": 18
+      },
+      "1095_1827": {
+        "after_larger": {
+          "compensation": 23,
+          "nominal": 30,
+          "real": 30
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -1.7521473183821705,
+              "mean_abs": 6.2618838607213645,
+              "median_abs": 5.7343831217939965,
+              "n": 42,
+              "sign": {
+                "1": 16,
+                "-1": 26
+              }
+            },
+            "before": {
+              "mean": -1.4286594902286633,
+              "mean_abs": 5.064008935410364,
+              "median_abs": 4.092598374878207,
+              "n": 42,
+              "sign": {
+                "1": 19,
+                "-1": 23
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -4.249559568382192,
+              "mean_abs": 11.343161888717507,
+              "median_abs": 9.422318446551003,
+              "n": 42,
+              "sign": {
+                "1": 15,
+                "-1": 27
+              }
+            },
+            "before": {
+              "mean": -1.2516373290072995,
+              "mean_abs": 7.571489971633959,
+              "median_abs": 7.455747532171699,
+              "n": 42,
+              "sign": {
+                "1": 19,
+                "-1": 23
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -2.4974122500000195,
+              "mean_abs": 6.274077125252087,
+              "median_abs": 5.279383985732892,
+              "n": 42,
+              "sign": {
+                "1": 17,
+                "-1": 25
+              }
+            },
+            "before": {
+              "mean": 0.17702216122136233,
+              "mean_abs": 3.583183659995354,
+              "median_abs": 3.2239187402336142,
+              "n": 42,
+              "sign": {
+                "1": 20,
+                "-1": 22
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 3,
+          "real unbracketed": 18
+        },
+        "n": 42,
+        "real_larger_than_compensation_after": 20
+      },
+      "1460_1096": {
+        "after_larger": {
+          "compensation": 16,
+          "nominal": 20,
+          "real": 22
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -2.3295322655415553,
+              "mean_abs": 5.101013963793508,
+              "median_abs": 4.224534606799239,
+              "n": 34,
+              "sign": {
+                "1": 9,
+                "-1": 25
+              }
+            },
+            "before": {
+              "mean": -1.8236167522134445,
+              "mean_abs": 5.190569497944743,
+              "median_abs": 3.1364670719573837,
+              "n": 34,
+              "sign": {
+                "1": 16,
+                "-1": 18
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -5.657715214598986,
+              "mean_abs": 9.6743228518326,
+              "median_abs": 6.751113349337686,
+              "n": 34,
+              "sign": {
+                "1": 10,
+                "-1": 24
+              }
+            },
+            "before": {
+              "mean": -0.7759346732565492,
+              "mean_abs": 8.215522787217818,
+              "median_abs": 7.086796325226885,
+              "n": 34,
+              "sign": {
+                "1": 18,
+                "-1": 16
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -3.3281829490574335,
+              "mean_abs": 5.928451893298713,
+              "median_abs": 5.196460851596925,
+              "n": 34,
+              "sign": {
+                "1": 10,
+                "-1": 24
+              }
+            },
+            "before": {
+              "mean": 1.0476820789568995,
+              "mean_abs": 4.288511047382867,
+              "median_abs": 3.134866829530665,
+              "n": 34,
+              "sign": {
+                "1": 19,
+                "-1": 15
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 1,
+          "real bracket too wide": 18,
+          "real unbracketed": 10
+        },
+        "n": 34,
+        "real_larger_than_compensation_after": 21
+      },
+      "1460_1827": {
+        "after_larger": {
+          "compensation": 22,
+          "nominal": 26,
+          "real": 26
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -1.5494409273083676,
+              "mean_abs": 5.763196514421563,
+              "median_abs": 5.81914525947559,
+              "n": 40,
+              "sign": {
+                "1": 13,
+                "-1": 27
+              }
+            },
+            "before": {
+              "mean": -1.3903314606757078,
+              "mean_abs": 4.715616536091963,
+              "median_abs": 2.819074446808145,
+              "n": 40,
+              "sign": {
+                "1": 20,
+                "-1": 20
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -3.653302003715578,
+              "mean_abs": 10.77793492705835,
+              "median_abs": 7.335193342764967,
+              "n": 40,
+              "sign": {
+                "1": 14,
+                "-1": 26
+              }
+            },
+            "before": {
+              "mean": -0.22400802792178637,
+              "mean_abs": 7.95603603655332,
+              "median_abs": 6.3510851134469135,
+              "n": 40,
+              "sign": {
+                "1": 22,
+                "-1": 18
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -2.103861076407213,
+              "mean_abs": 6.166609967107467,
+              "median_abs": 5.196460851596925,
+              "n": 40,
+              "sign": {
+                "1": 14,
+                "-1": 26
+              }
+            },
+            "before": {
+              "mean": 1.166323432753925,
+              "mean_abs": 4.473771400401274,
+              "median_abs": 3.134866829530665,
+              "n": 40,
+              "sign": {
+                "1": 23,
+                "-1": 17
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 1,
+          "real bracket too wide": 12,
+          "real unbracketed": 10
+        },
+        "n": 40,
+        "real_larger_than_compensation_after": 23
+      },
+      "1825_1096": {
+        "after_larger": {
+          "compensation": 11,
+          "nominal": 12,
+          "real": 13
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 0.10090268131937605,
+              "mean_abs": 7.785999978443279,
+              "median_abs": 5.366083460203981,
+              "n": 17,
+              "sign": {
+                "1": 7,
+                "-1": 10
+              }
+            },
+            "before": {
+              "mean": 1.5159022961755648,
+              "mean_abs": 4.5422932730326195,
+              "median_abs": 3.5984107358376605,
+              "n": 17,
+              "sign": {
+                "1": 9,
+                "-1": 8
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 2.5006749248927918,
+              "mean_abs": 17.821103873605715,
+              "median_abs": 11.40393542868378,
+              "n": 17,
+              "sign": {
+                "1": 7,
+                "-1": 10
+              }
+            },
+            "before": {
+              "mean": 4.989540349059265,
+              "mean_abs": 9.565439013095697,
+              "median_abs": 7.642796535518869,
+              "n": 17,
+              "sign": {
+                "1": 10,
+                "-1": 7
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 2.3997722435734157,
+              "mean_abs": 10.79834640736469,
+              "median_abs": 5.933057573418523,
+              "n": 17,
+              "sign": {
+                "1": 5,
+                "-1": 12
+              }
+            },
+            "before": {
+              "mean": 3.4736380528836985,
+              "mean_abs": 6.0208521485699045,
+              "median_abs": 3.322130543689923,
+              "n": 17,
+              "sign": {
+                "1": 11,
+                "-1": 6
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 11,
+          "real bracket too wide": 33,
+          "real unbracketed": 2
+        },
+        "n": 17,
+        "real_larger_than_compensation_after": 8
+      },
+      "1825_1827": {
+        "after_larger": {
+          "compensation": 17,
+          "nominal": 18,
+          "real": 18
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 0.5904001002700887,
+              "mean_abs": 8.283935930372662,
+              "median_abs": 6.224259238704008,
+              "n": 23,
+              "sign": {
+                "1": 11,
+                "-1": 12
+              }
+            },
+            "before": {
+              "mean": 1.128136290035763,
+              "mean_abs": 3.8355476573793967,
+              "median_abs": 2.662967429693026,
+              "n": 23,
+              "sign": {
+                "1": 12,
+                "-1": 11
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 3.9347398163488774,
+              "mean_abs": 17.84750472827933,
+              "median_abs": 12.195788306288591,
+              "n": 23,
+              "sign": {
+                "1": 11,
+                "-1": 12
+              }
+            },
+            "before": {
+              "mean": 4.2131013482258455,
+              "mean_abs": 8.575453060434173,
+              "median_abs": 6.846769515260121,
+              "n": 23,
+              "sign": {
+                "1": 14,
+                "-1": 9
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 3.344339716078789,
+              "mean_abs": 10.12770456779529,
+              "median_abs": 5.933057573418523,
+              "n": 23,
+              "sign": {
+                "1": 9,
+                "-1": 14
+              }
+            },
+            "before": {
+              "mean": 3.0849650581900816,
+              "mean_abs": 5.810923120944772,
+              "median_abs": 3.322130543689923,
+              "n": 23,
+              "sign": {
+                "1": 16,
+                "-1": 7
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 11,
+          "real bracket too wide": 27,
+          "real unbracketed": 2
+        },
+        "n": 23,
+        "real_larger_than_compensation_after": 10
+      },
+      "730_1096": {
+        "after_larger": {
+          "compensation": 23,
+          "nominal": 20,
+          "real": 21
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.9702668876469644,
+              "mean_abs": 5.764846346033494,
+              "median_abs": 4.904953279723259,
+              "n": 32,
+              "sign": {
+                "1": 15,
+                "-1": 17
+              }
+            },
+            "before": {
+              "mean": -0.30920724239690855,
+              "mean_abs": 5.20836454292909,
+              "median_abs": 3.7809498340408823,
+              "n": 32,
+              "sign": {
+                "1": 13,
+                "-1": 19
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -1.0219709799453938,
+              "mean_abs": 9.368313907226558,
+              "median_abs": 8.852730966920035,
+              "n": 32,
+              "sign": {
+                "1": 16,
+                "-1": 16
+              }
+            },
+            "before": {
+              "mean": -0.9843679096362372,
+              "mean_abs": 6.119864137104319,
+              "median_abs": 5.319685620566872,
+              "n": 32,
+              "sign": {
+                "1": 13,
+                "-1": 19
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -0.051704092298429316,
+              "mean_abs": 5.217629964589335,
+              "median_abs": 4.546045729900754,
+              "n": 32,
+              "sign": {
+                "1": 16,
+                "-1": 16
+              }
+            },
+            "before": {
+              "mean": -0.6751606672393287,
+              "mean_abs": 3.634019161140632,
+              "median_abs": 2.839250595459987,
+              "n": 32,
+              "sign": {
+                "1": 14,
+                "-1": 18
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 3,
+          "real unbracketed": 28
+        },
+        "n": 32,
+        "real_larger_than_compensation_after": 12
+      },
+      "730_1827": {
+        "after_larger": {
+          "compensation": 23,
+          "nominal": 20,
+          "real": 21
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.9702668876469644,
+              "mean_abs": 5.764846346033494,
+              "median_abs": 4.904953279723259,
+              "n": 32,
+              "sign": {
+                "1": 15,
+                "-1": 17
+              }
+            },
+            "before": {
+              "mean": -0.30920724239690855,
+              "mean_abs": 5.20836454292909,
+              "median_abs": 3.7809498340408823,
+              "n": 32,
+              "sign": {
+                "1": 13,
+                "-1": 19
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -1.0219709799453938,
+              "mean_abs": 9.368313907226558,
+              "median_abs": 8.852730966920035,
+              "n": 32,
+              "sign": {
+                "1": 16,
+                "-1": 16
+              }
+            },
+            "before": {
+              "mean": -0.9843679096362372,
+              "mean_abs": 6.119864137104319,
+              "median_abs": 5.319685620566872,
+              "n": 32,
+              "sign": {
+                "1": 13,
+                "-1": 19
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -0.051704092298429316,
+              "mean_abs": 5.217629964589335,
+              "median_abs": 4.546045729900754,
+              "n": 32,
+              "sign": {
+                "1": 16,
+                "-1": 16
+              }
+            },
+            "before": {
+              "mean": -0.6751606672393287,
+              "mean_abs": 3.634019161140632,
+              "median_abs": 2.839250595459987,
+              "n": 32,
+              "sign": {
+                "1": 14,
+                "-1": 18
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 3,
+          "real unbracketed": 28
+        },
+        "n": 32,
+        "real_larger_than_compensation_after": 12
+      }
+    }
+  },
+  {
+    "group": "exact",
+    "n": 54,
+    "stats": {
+      "1095_1096": {
+        "after_larger": {
+          "compensation": 16,
+          "nominal": 24,
+          "real": 25
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -1.123185468163501,
+              "mean_abs": 5.872523339225256,
+              "median_abs": 5.712266565195478,
+              "n": 34,
+              "sign": {
+                "1": 14,
+                "-1": 20
+              }
+            },
+            "before": {
+              "mean": -1.95338120996623,
+              "mean_abs": 5.115946345476051,
+              "median_abs": 4.446475110740096,
+              "n": 34,
+              "sign": {
+                "1": 13,
+                "-1": 21
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -4.343931525474903,
+              "mean_abs": 10.801730694408665,
+              "median_abs": 8.601461972148059,
+              "n": 34,
+              "sign": {
+                "1": 13,
+                "-1": 21
+              }
+            },
+            "before": {
+              "mean": -2.070789788299889,
+              "mean_abs": 7.30887575968106,
+              "median_abs": 7.455747532171699,
+              "n": 34,
+              "sign": {
+                "1": 14,
+                "-1": 20
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -3.2207460573114,
+              "mean_abs": 6.373243563791311,
+              "median_abs": 5.279383985732892,
+              "n": 34,
+              "sign": {
+                "1": 14,
+                "-1": 20
+              }
+            },
+            "before": {
+              "mean": -0.11740857833366061,
+              "mean_abs": 3.198995163908891,
+              "median_abs": 3.1104977184254494,
+              "n": 34,
+              "sign": {
+                "1": 14,
+                "-1": 20
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 6,
+          "real unbracketed": 14
+        },
+        "n": 34,
+        "real_larger_than_compensation_after": 17
+      },
+      "1095_1827": {
+        "after_larger": {
+          "compensation": 19,
+          "nominal": 27,
+          "real": 28
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.7740924032677821,
+              "mean_abs": 5.893252802679839,
+              "median_abs": 5.707862020974403,
+              "n": 37,
+              "sign": {
+                "1": 16,
+                "-1": 21
+              }
+            },
+            "before": {
+              "mean": -1.576148985946917,
+              "mean_abs": 4.919989848783828,
+              "median_abs": 3.9035971898080106,
+              "n": 37,
+              "sign": {
+                "1": 16,
+                "-1": 21
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -3.1549070157750796,
+              "mean_abs": 11.207104244263817,
+              "median_abs": 8.935928672960245,
+              "n": 37,
+              "sign": {
+                "1": 15,
+                "-1": 22
+              }
+            },
+            "before": {
+              "mean": -1.2228986339760382,
+              "mean_abs": 7.396253491195645,
+              "median_abs": 7.214381632556979,
+              "n": 37,
+              "sign": {
+                "1": 17,
+                "-1": 20
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -2.380814612507296,
+              "mean_abs": 6.6408036332777245,
+              "median_abs": 5.39965298169966,
+              "n": 37,
+              "sign": {
+                "1": 16,
+                "-1": 21
+              }
+            },
+            "before": {
+              "mean": 0.35325035197087734,
+              "mean_abs": 3.40075649349106,
+              "median_abs": 2.9834552123262483,
+              "n": 37,
+              "sign": {
+                "1": 17,
+                "-1": 20
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 3,
+          "real unbracketed": 14
+        },
+        "n": 37,
+        "real_larger_than_compensation_after": 19
+      },
+      "1460_1096": {
+        "after_larger": {
+          "compensation": 13,
+          "nominal": 18,
+          "real": 20
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -2.0945228349686205,
+              "mean_abs": 5.055142238482506,
+              "median_abs": 4.224534606799239,
+              "n": 30,
+              "sign": {
+                "1": 8,
+                "-1": 22
+              }
+            },
+            "before": {
+              "mean": -1.2202773858933975,
+              "mean_abs": 5.03615716438887,
+              "median_abs": 3.6955106874378316,
+              "n": 30,
+              "sign": {
+                "1": 16,
+                "-1": 14
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -5.219799901928722,
+              "mean_abs": 9.771955224126817,
+              "median_abs": 6.751113349337686,
+              "n": 30,
+              "sign": {
+                "1": 10,
+                "-1": 20
+              }
+            },
+            "before": {
+              "mean": -0.3397799609864592,
+              "mean_abs": 8.113469120369052,
+              "median_abs": 8.247103029149343,
+              "n": 30,
+              "sign": {
+                "1": 16,
+                "-1": 14
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -3.125277066960105,
+              "mean_abs": 5.971069548527543,
+              "median_abs": 5.335714158254007,
+              "n": 30,
+              "sign": {
+                "1": 9,
+                "-1": 21
+              }
+            },
+            "before": {
+              "mean": 0.8804974249069432,
+              "mean_abs": 4.3746962258814515,
+              "median_abs": 3.134866829530665,
+              "n": 30,
+              "sign": {
+                "1": 17,
+                "-1": 13
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 1,
+          "real bracket too wide": 16,
+          "real unbracketed": 7
+        },
+        "n": 30,
+        "real_larger_than_compensation_after": 19
+      },
+      "1460_1827": {
+        "after_larger": {
+          "compensation": 18,
+          "nominal": 23,
+          "real": 24
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.9015157049500301,
+              "mean_abs": 5.562613643503687,
+              "median_abs": 5.761512745277173,
+              "n": 35,
+              "sign": {
+                "1": 12,
+                "-1": 23
+              }
+            },
+            "before": {
+              "mean": -0.9415340870512084,
+              "mean_abs": 4.585569452200119,
+              "median_abs": 2.914764434135691,
+              "n": 35,
+              "sign": {
+                "1": 19,
+                "-1": 16
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -2.638475324004974,
+              "mean_abs": 10.78091295068243,
+              "median_abs": 7.161708927520294,
+              "n": 35,
+              "sign": {
+                "1": 14,
+                "-1": 21
+              }
+            },
+            "before": {
+              "mean": 0.4217619393808718,
+              "mean_abs": 7.850975182106442,
+              "median_abs": 6.330380676695995,
+              "n": 35,
+              "sign": {
+                "1": 20,
+                "-1": 15
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -1.736959619054947,
+              "mean_abs": 6.293376361078656,
+              "median_abs": 5.3441353918692585,
+              "n": 35,
+              "sign": {
+                "1": 13,
+                "-1": 22
+              }
+            },
+            "before": {
+              "mean": 1.3632960264320844,
+              "mean_abs": 4.403247875119565,
+              "median_abs": 2.9722109669169186,
+              "n": 35,
+              "sign": {
+                "1": 21,
+                "-1": 14
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 1,
+          "real bracket too wide": 11,
+          "real unbracketed": 7
+        },
+        "n": 35,
+        "real_larger_than_compensation_after": 21
+      },
+      "1825_1096": {
+        "after_larger": {
+          "compensation": 8,
+          "nominal": 9,
+          "real": 11
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 0.15996338573006597,
+              "mean_abs": 5.755074676996904,
+              "median_abs": 4.8017367361048855,
+              "n": 14,
+              "sign": {
+                "1": 6,
+                "-1": 8
+              }
+            },
+            "before": {
+              "mean": 0.13279801938757682,
+              "mean_abs": 3.5261316114173877,
+              "median_abs": 3.2241173831209267,
+              "n": 14,
+              "sign": {
+                "1": 7,
+                "-1": 7
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -2.0838356366045736,
+              "mean_abs": 11.509074494084953,
+              "median_abs": 10.062474811732045,
+              "n": 14,
+              "sign": {
+                "1": 6,
+                "-1": 8
+              }
+            },
+            "before": {
+              "mean": 1.3046463992316066,
+              "mean_abs": 6.423049755513562,
+              "median_abs": 7.244783025389495,
+              "n": 14,
+              "sign": {
+                "1": 8,
+                "-1": 6
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -2.2437990223346396,
+              "mean_abs": 6.680794296190787,
+              "median_abs": 5.952953166944283,
+              "n": 14,
+              "sign": {
+                "1": 4,
+                "-1": 10
+              }
+            },
+            "before": {
+              "mean": 1.1718483798440278,
+              "mean_abs": 4.108418782997321,
+              "median_abs": 3.2991897199403297,
+              "n": 14,
+              "sign": {
+                "1": 9,
+                "-1": 5
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 9,
+          "real bracket too wide": 30,
+          "real unbracketed": 1
+        },
+        "n": 14,
+        "real_larger_than_compensation_after": 7
+      },
+      "1825_1827": {
+        "after_larger": {
+          "compensation": 13,
+          "nominal": 14,
+          "real": 16
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 1.541706153303853,
+              "mean_abs": 6.502657866011711,
+              "median_abs": 5.366083460203981,
+              "n": 19,
+              "sign": {
+                "1": 10,
+                "-1": 9
+              }
+            },
+            "before": {
+              "mean": 0.005665820366728943,
+              "mean_abs": 3.0755860904062557,
+              "median_abs": 2.662967429693026,
+              "n": 19,
+              "sign": {
+                "1": 9,
+                "-1": 10
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 1.9081465233826915,
+              "mean_abs": 13.222102369075174,
+              "median_abs": 11.40393542868378,
+              "n": 19,
+              "sign": {
+                "1": 10,
+                "-1": 9
+              }
+            },
+            "before": {
+              "mean": 2.0059513290778663,
+              "mean_abs": 6.146145955605209,
+              "median_abs": 5.88965225289644,
+              "n": 19,
+              "sign": {
+                "1": 12,
+                "-1": 7
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 0.3664403700788386,
+              "mean_abs": 7.402345698191796,
+              "median_abs": 5.972848760470043,
+              "n": 19,
+              "sign": {
+                "1": 8,
+                "-1": 11
+              }
+            },
+            "before": {
+              "mean": 2.0002855087111358,
+              "mean_abs": 4.164074226824089,
+              "median_abs": 3.2762488961907366,
+              "n": 19,
+              "sign": {
+                "1": 14,
+                "-1": 5
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 9,
+          "real bracket too wide": 25,
+          "real unbracketed": 1
+        },
+        "n": 19,
+        "real_larger_than_compensation_after": 9
+      },
+      "730_1096": {
+        "after_larger": {
+          "compensation": 22,
+          "nominal": 19,
+          "real": 19
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.27831930877543354,
+              "mean_abs": 5.568889745615742,
+              "median_abs": 4.8160663838185656,
+              "n": 29,
+              "sign": {
+                "1": 15,
+                "-1": 14
+              }
+            },
+            "before": {
+              "mean": -0.15149254211101396,
+              "mean_abs": 5.1241579772404995,
+              "median_abs": 3.388981659791966,
+              "n": 29,
+              "sign": {
+                "1": 12,
+                "-1": 17
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -0.35366403084795145,
+              "mean_abs": 9.563421743709926,
+              "median_abs": 8.955230325337425,
+              "n": 29,
+              "sign": {
+                "1": 16,
+                "-1": 13
+              }
+            },
+            "before": {
+              "mean": -0.8960434536858515,
+              "mean_abs": 6.02587803032886,
+              "median_abs": 5.195668544081514,
+              "n": 29,
+              "sign": {
+                "1": 11,
+                "-1": 18
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -0.07534472207251791,
+              "mean_abs": 5.299490374198654,
+              "median_abs": 4.5908338019606845,
+              "n": 29,
+              "sign": {
+                "1": 14,
+                "-1": 15
+              }
+            },
+            "before": {
+              "mean": -0.7445509115748375,
+              "mean_abs": 3.5971388034751985,
+              "median_abs": 2.7270510536881147,
+              "n": 29,
+              "sign": {
+                "1": 12,
+                "-1": 17
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 3,
+          "real unbracketed": 22
+        },
+        "n": 29,
+        "real_larger_than_compensation_after": 12
+      },
+      "730_1827": {
+        "after_larger": {
+          "compensation": 22,
+          "nominal": 19,
+          "real": 19
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.27831930877543354,
+              "mean_abs": 5.568889745615742,
+              "median_abs": 4.8160663838185656,
+              "n": 29,
+              "sign": {
+                "1": 15,
+                "-1": 14
+              }
+            },
+            "before": {
+              "mean": -0.15149254211101396,
+              "mean_abs": 5.1241579772404995,
+              "median_abs": 3.388981659791966,
+              "n": 29,
+              "sign": {
+                "1": 12,
+                "-1": 17
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -0.35366403084795145,
+              "mean_abs": 9.563421743709926,
+              "median_abs": 8.955230325337425,
+              "n": 29,
+              "sign": {
+                "1": 16,
+                "-1": 13
+              }
+            },
+            "before": {
+              "mean": -0.8960434536858515,
+              "mean_abs": 6.02587803032886,
+              "median_abs": 5.195668544081514,
+              "n": 29,
+              "sign": {
+                "1": 11,
+                "-1": 18
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -0.07534472207251791,
+              "mean_abs": 5.299490374198654,
+              "median_abs": 4.5908338019606845,
+              "n": 29,
+              "sign": {
+                "1": 14,
+                "-1": 15
+              }
+            },
+            "before": {
+              "mean": -0.7445509115748375,
+              "mean_abs": 3.5971388034751985,
+              "median_abs": 2.7270510536881147,
+              "n": 29,
+              "sign": {
+                "1": 12,
+                "-1": 17
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 3,
+          "real unbracketed": 22
+        },
+        "n": 29,
+        "real_larger_than_compensation_after": 12
+      }
+    }
+  },
+  {
+    "group": "nonzero",
+    "n": 9,
+    "stats": {
+      "1095_1096": {
+        "after_larger": {
+          "compensation": 3,
+          "nominal": 2,
+          "real": 2
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -8.361032900365359,
+              "mean_abs": 8.361032900365359,
+              "median_abs": 9.001363343522769,
+              "n": 4,
+              "sign": {
+                "-1": 4
+              }
+            },
+            "before": {
+              "mean": -1.5703180532125458,
+              "mean_abs": 6.513416194737843,
+              "median_abs": 4.943098141525297,
+              "n": 4,
+              "sign": {
+                "1": 2,
+                "-1": 2
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -11.143502884308418,
+              "mean_abs": 11.143502884308418,
+              "median_abs": 9.965813932326682,
+              "n": 4,
+              "sign": {
+                "-1": 4
+              }
+            },
+            "before": {
+              "mean": -0.26903162730181407,
+              "mean_abs": 9.523951945600373,
+              "median_abs": 9.25492031829856,
+              "n": 4,
+              "sign": {
+                "1": 2,
+                "-1": 2
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -2.7824699839430593,
+              "mean_abs": 3.0325527319633068,
+              "median_abs": 2.838310437519624,
+              "n": 4,
+              "sign": {
+                "1": 1,
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": 1.3012864259107317,
+              "mean_abs": 3.4563113763418727,
+              "median_abs": 3.76017357840243,
+              "n": 4,
+              "sign": {
+                "1": 3,
+                "-1": 1
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 1,
+          "real unbracketed": 4
+        },
+        "n": 4,
+        "real_larger_than_compensation_after": 1
+      },
+      "1095_1827": {
+        "after_larger": {
+          "compensation": 4,
+          "nominal": 3,
+          "real": 2
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -8.989753690228644,
+              "mean_abs": 8.989753690228644,
+              "median_abs": 10.112631496553831,
+              "n": 5,
+              "sign": {
+                "-1": 5
+              }
+            },
+            "before": {
+              "mean": -0.33723722191358546,
+              "mean_abs": 6.129750176446725,
+              "median_abs": 4.595086103282256,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -12.349988457674817,
+              "mean_abs": 12.349988457674817,
+              "median_abs": 11.43842275467523,
+              "n": 5,
+              "sign": {
+                "-1": 5
+              }
+            },
+            "before": {
+              "mean": -1.4643036722386342,
+              "mean_abs": 8.868239926877482,
+              "median_abs": 8.430871838907706,
+              "n": 5,
+              "sign": {
+                "1": 2,
+                "-1": 3
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -3.3602347674461726,
+              "mean_abs": 3.5603009658623703,
+              "median_abs": 4.350829616917849,
+              "n": 5,
+              "sign": {
+                "1": 1,
+                "-1": 4
+              }
+            },
+            "before": {
+              "mean": -1.1270664503250487,
+              "mean_abs": 4.933144692127132,
+              "median_abs": 4.310049900862282,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real unbracketed": 4
+        },
+        "n": 5,
+        "real_larger_than_compensation_after": 1
+      },
+      "1460_1096": {
+        "after_larger": {
+          "compensation": 3,
+          "nominal": 2,
+          "real": 2
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -4.092102994838569,
+              "mean_abs": 5.445051903626023,
+              "median_abs": 4.832968307822483,
+              "n": 4,
+              "sign": {
+                "1": 1,
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": -6.348661999613796,
+              "mean_abs": 6.348661999613796,
+              "median_abs": 1.6660159935445336,
+              "n": 4,
+              "sign": {
+                "-1": 4
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -8.942080059625965,
+              "mean_abs": 8.942080059625965,
+              "median_abs": 9.599848011368067,
+              "n": 4,
+              "sign": {
+                "-1": 4
+              }
+            },
+            "before": {
+              "mean": -4.047095015282224,
+              "mean_abs": 8.980925288583563,
+              "median_abs": 4.933830273301339,
+              "n": 4,
+              "sign": {
+                "1": 2,
+                "-1": 2
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -4.849977064787396,
+              "mean_abs": 5.608819479082484,
+              "median_abs": 4.893009354984372,
+              "n": 4,
+              "sign": {
+                "1": 1,
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": 2.301566984331572,
+              "mean_abs": 3.6421222086434852,
+              "median_abs": 3.3070203002127982,
+              "n": 4,
+              "sign": {
+                "1": 2,
+                "-1": 2
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 2,
+          "real unbracketed": 3
+        },
+        "n": 4,
+        "real_larger_than_compensation_after": 2
+      },
+      "1460_1827": {
+        "after_larger": {
+          "compensation": 4,
+          "nominal": 3,
+          "real": 2
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -6.08491748381673,
+              "mean_abs": 7.167276610846693,
+              "median_abs": 6.960038798070059,
+              "n": 5,
+              "sign": {
+                "1": 1,
+                "-1": 4
+              }
+            },
+            "before": {
+              "mean": -4.5319130760472035,
+              "mean_abs": 5.62594612333487,
+              "median_abs": 1.8071447269015835,
+              "n": 5,
+              "sign": {
+                "1": 1,
+                "-1": 4
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -10.757088761689806,
+              "mean_abs": 10.757088761689806,
+              "median_abs": 13.757342053256252,
+              "n": 5,
+              "sign": {
+                "-1": 5
+              }
+            },
+            "before": {
+              "mean": -4.744397799040394,
+              "mean_abs": 8.691462017681465,
+              "median_abs": 6.371789550197832,
+              "n": 5,
+              "sign": {
+                "1": 2,
+                "-1": 3
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -4.672171277873076,
+              "mean_abs": 5.279245209309147,
+              "median_abs": 4.720389931413649,
+              "n": 5,
+              "sign": {
+                "1": 1,
+                "-1": 4
+              }
+            },
+            "before": {
+              "mean": -0.21248472299319018,
+              "mean_abs": 4.967436077373236,
+              "median_abs": 3.990701575564799,
+              "n": 5,
+              "sign": {
+                "1": 2,
+                "-1": 3
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 1,
+          "real unbracketed": 3
+        },
+        "n": 5,
+        "real_larger_than_compensation_after": 2
+      },
+      "1825_1096": {
+        "after_larger": {
+          "compensation": 3,
+          "nominal": 3,
+          "real": 2
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.17471393926384357,
+              "mean_abs": 17.263651385193025,
+              "median_abs": 18.667680799045,
+              "n": 3,
+              "sign": {
+                "1": 1,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": 7.970388921186175,
+              "mean_abs": 9.284381027237032,
+              "median_abs": 6.41580059331028,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 23.89505754521383,
+              "mean_abs": 47.277240978035934,
+              "median_abs": 23.898590240659928,
+              "n": 3,
+              "sign": {
+                "1": 1,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": 22.18571211492167,
+              "mean_abs": 24.22992221514566,
+              "median_abs": 22.005049124284824,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 24.069771484477673,
+              "mean_abs": 30.01358959284291,
+              "median_abs": 5.230909441614926,
+              "n": 3,
+              "sign": {
+                "1": 1,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": 14.215323193735495,
+              "mean_abs": 14.945541187908626,
+              "median_abs": 15.589248530974544,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 2,
+          "real bracket too wide": 3,
+          "real unbracketed": 1
+        },
+        "n": 3,
+        "real_larger_than_compensation_after": 1
+      },
+      "1825_1827": {
+        "after_larger": {
+          "compensation": 4,
+          "nominal": 4,
+          "real": 2
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -3.9283036516402916,
+              "mean_abs": 16.745006736087177,
+              "median_abs": 16.92837679390732,
+              "n": 4,
+              "sign": {
+                "1": 1,
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": 6.459871020963675,
+              "mean_abs": 7.445365100501817,
+              "median_abs": 4.193394376193282,
+              "n": 4,
+              "sign": {
+                "1": 3,
+                "-1": 1
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 13.56105795793826,
+              "mean_abs": 39.81816593449906,
+              "median_abs": 20.66976552227419,
+              "n": 4,
+              "sign": {
+                "1": 1,
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": 14.697063939178747,
+              "mean_abs": 20.11466180837175,
+              "median_abs": 14.886964856167424,
+              "n": 4,
+              "sign": {
+                "1": 2,
+                "-1": 2
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 17.489361609578552,
+              "mean_abs": 23.073159198411886,
+              "median_abs": 4.4578635812739265,
+              "n": 4,
+              "sign": {
+                "1": 1,
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": 8.237192918215072,
+              "mean_abs": 13.63345536801802,
+              "median_abs": 12.64322321966037,
+              "n": 4,
+              "sign": {
+                "1": 2,
+                "-1": 2
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 2,
+          "real bracket too wide": 2,
+          "real unbracketed": 1
+        },
+        "n": 4,
+        "real_larger_than_compensation_after": 1
+      },
+      "730_1096": {
+        "after_larger": {
+          "compensation": 1,
+          "nominal": 1,
+          "real": 2
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -7.659093483405097,
+              "mean_abs": 7.659093483405097,
+              "median_abs": 5.750411282352957,
+              "n": 3,
+              "sign": {
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": -1.8337826784938898,
+              "mean_abs": 6.022361344585458,
+              "median_abs": 6.282867999137352,
+              "n": 3,
+              "sign": {
+                "1": 1,
+                "-1": 2
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -7.482271487887336,
+              "mean_abs": 7.482271487887336,
+              "median_abs": 2.41636215345693,
+              "n": 3,
+              "sign": {
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": -1.838170983823299,
+              "mean_abs": 7.02839650260042,
+              "median_abs": 7.137710141548723,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 0.17682199551776043,
+              "mean_abs": 4.426312671699255,
+              "median_abs": 4.495851183072887,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            },
+            "before": {
+              "mean": -0.004388305329409074,
+              "mean_abs": 3.990529285239821,
+              "median_abs": 5.124369327454247,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real unbracketed": 6
+        },
+        "n": 3,
+        "real_larger_than_compensation_after": 0
+      },
+      "730_1827": {
+        "after_larger": {
+          "compensation": 1,
+          "nominal": 1,
+          "real": 2
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -7.659093483405097,
+              "mean_abs": 7.659093483405097,
+              "median_abs": 5.750411282352957,
+              "n": 3,
+              "sign": {
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": -1.8337826784938898,
+              "mean_abs": 6.022361344585458,
+              "median_abs": 6.282867999137352,
+              "n": 3,
+              "sign": {
+                "1": 1,
+                "-1": 2
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -7.482271487887336,
+              "mean_abs": 7.482271487887336,
+              "median_abs": 2.41636215345693,
+              "n": 3,
+              "sign": {
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": -1.838170983823299,
+              "mean_abs": 7.02839650260042,
+              "median_abs": 7.137710141548723,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 0.17682199551776043,
+              "mean_abs": 4.426312671699255,
+              "median_abs": 4.495851183072887,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            },
+            "before": {
+              "mean": -0.004388305329409074,
+              "mean_abs": 3.990529285239821,
+              "median_abs": 5.124369327454247,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real unbracketed": 6
+        },
+        "n": 3,
+        "real_larger_than_compensation_after": 0
+      }
+    }
+  },
+  {
+    "group": "excluding_2020",
+    "n": 55,
+    "stats": {
+      "1095_1096": {
+        "after_larger": {
+          "compensation": 19,
+          "nominal": 26,
+          "real": 27
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -1.8850641452373809,
+              "mean_abs": 6.134471714082109,
+              "median_abs": 5.7343831217939965,
+              "n": 38,
+              "sign": {
+                "1": 14,
+                "-1": 24
+              }
+            },
+            "before": {
+              "mean": -1.9130587724132107,
+              "mean_abs": 5.2630484348720294,
+              "median_abs": 4.446475110740096,
+              "n": 38,
+              "sign": {
+                "1": 15,
+                "-1": 23
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -5.059675879036326,
+              "mean_abs": 10.837706714398113,
+              "median_abs": 8.71456689146919,
+              "n": 38,
+              "sign": {
+                "1": 13,
+                "-1": 25
+              }
+            },
+            "before": {
+              "mean": -1.881131034510618,
+              "mean_abs": 7.542041673988356,
+              "median_abs": 7.989544843680164,
+              "n": 38,
+              "sign": {
+                "1": 16,
+                "-1": 22
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -3.1746117337989435,
+              "mean_abs": 6.021591897283099,
+              "median_abs": 4.9242061058662046,
+              "n": 38,
+              "sign": {
+                "1": 15,
+                "-1": 23
+              }
+            },
+            "before": {
+              "mean": 0.03192773790259121,
+              "mean_abs": 3.2260810810070994,
+              "median_abs": 3.2239187402336142,
+              "n": 38,
+              "sign": {
+                "1": 17,
+                "-1": 21
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 7,
+          "real unbracketed": 10
+        },
+        "n": 38,
+        "real_larger_than_compensation_after": 18
+      },
+      "1095_1827": {
+        "after_larger": {
+          "compensation": 23,
+          "nominal": 30,
+          "real": 30
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -1.7521473183821705,
+              "mean_abs": 6.2618838607213645,
+              "median_abs": 5.7343831217939965,
+              "n": 42,
+              "sign": {
+                "1": 16,
+                "-1": 26
+              }
+            },
+            "before": {
+              "mean": -1.4286594902286633,
+              "mean_abs": 5.064008935410364,
+              "median_abs": 4.092598374878207,
+              "n": 42,
+              "sign": {
+                "1": 19,
+                "-1": 23
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -4.249559568382192,
+              "mean_abs": 11.343161888717507,
+              "median_abs": 9.422318446551003,
+              "n": 42,
+              "sign": {
+                "1": 15,
+                "-1": 27
+              }
+            },
+            "before": {
+              "mean": -1.2516373290072995,
+              "mean_abs": 7.571489971633959,
+              "median_abs": 7.455747532171699,
+              "n": 42,
+              "sign": {
+                "1": 19,
+                "-1": 23
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -2.4974122500000195,
+              "mean_abs": 6.274077125252087,
+              "median_abs": 5.279383985732892,
+              "n": 42,
+              "sign": {
+                "1": 17,
+                "-1": 25
+              }
+            },
+            "before": {
+              "mean": 0.17702216122136233,
+              "mean_abs": 3.583183659995354,
+              "median_abs": 3.2239187402336142,
+              "n": 42,
+              "sign": {
+                "1": 20,
+                "-1": 22
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 3,
+          "real unbracketed": 10
+        },
+        "n": 42,
+        "real_larger_than_compensation_after": 20
+      },
+      "1460_1096": {
+        "after_larger": {
+          "compensation": 15,
+          "nominal": 19,
+          "real": 21
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -2.6311973582972263,
+              "mean_abs": 5.264350685786781,
+              "median_abs": 4.23946945457169,
+              "n": 31,
+              "sign": {
+                "1": 7,
+                "-1": 24
+              }
+            },
+            "before": {
+              "mean": -2.1274019487632434,
+              "mean_abs": 5.40737366089588,
+              "median_abs": 3.3581697097790766,
+              "n": 31,
+              "sign": {
+                "1": 14,
+                "-1": 17
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -6.666537737394701,
+              "mean_abs": 9.884018402171899,
+              "median_abs": 6.816822460261392,
+              "n": 31,
+              "sign": {
+                "1": 8,
+                "-1": 23
+              }
+            },
+            "before": {
+              "mean": -1.3603946225387906,
+              "mean_abs": 7.853811616653161,
+              "median_abs": 6.330380676695995,
+              "n": 31,
+              "sign": {
+                "1": 16,
+                "-1": 15
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -4.0353403790974784,
+              "mean_abs": 6.063167667582866,
+              "median_abs": 5.327292924638755,
+              "n": 31,
+              "sign": {
+                "1": 9,
+                "-1": 22
+              }
+            },
+            "before": {
+              "mean": 0.7670073262244572,
+              "mean_abs": 3.8322754969099564,
+              "median_abs": 2.9482724964697127,
+              "n": 31,
+              "sign": {
+                "1": 17,
+                "-1": 14
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 1,
+          "real bracket too wide": 18,
+          "real unbracketed": 5
+        },
+        "n": 31,
+        "real_larger_than_compensation_after": 20
+      },
+      "1460_1827": {
+        "after_larger": {
+          "compensation": 21,
+          "nominal": 25,
+          "real": 25
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -1.7389367073279953,
+              "mean_abs": 5.953736677493876,
+              "median_abs": 5.877287496173153,
+              "n": 37,
+              "sign": {
+                "1": 11,
+                "-1": 26
+              }
+            },
+            "before": {
+              "mean": -1.6097229530657227,
+              "mean_abs": 4.8587535676035,
+              "median_abs": 2.903066275397123,
+              "n": 37,
+              "sign": {
+                "1": 18,
+                "-1": 19
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -4.336011694905225,
+              "mean_abs": 11.043107853712286,
+              "median_abs": 7.5086777580096395,
+              "n": 37,
+              "sign": {
+                "1": 12,
+                "-1": 25
+              }
+            },
+            "before": {
+              "mean": -0.6689398790500349,
+              "mean_abs": 7.63194126521554,
+              "median_abs": 5.673998483919149,
+              "n": 37,
+              "sign": {
+                "1": 20,
+                "-1": 17
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -2.597074987577233,
+              "mean_abs": 6.298790054248954,
+              "median_abs": 5.327292924638755,
+              "n": 37,
+              "sign": {
+                "1": 13,
+                "-1": 24
+              }
+            },
+            "before": {
+              "mean": 0.9407830740156916,
+              "mean_abs": 4.106541102952489,
+              "median_abs": 2.9482724964697127,
+              "n": 37,
+              "sign": {
+                "1": 21,
+                "-1": 16
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 1,
+          "real bracket too wide": 12,
+          "real unbracketed": 5
+        },
+        "n": 37,
+        "real_larger_than_compensation_after": 22
+      },
+      "1825_1096": {
+        "after_larger": {
+          "compensation": 7,
+          "nominal": 8,
+          "real": 10
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -1.2357452550847086,
+              "mean_abs": 6.758280488044425,
+              "median_abs": 6.427975323922141,
+              "n": 10,
+              "sign": {
+                "1": 3,
+                "-1": 7
+              }
+            },
+            "before": {
+              "mean": -1.781458760027391,
+              "mean_abs": 3.088713176951484,
+              "median_abs": 2.3169777943846555,
+              "n": 10,
+              "sign": {
+                "1": 3,
+                "-1": 7
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -5.831176133517022,
+              "mean_abs": 13.544900135243017,
+              "median_abs": 11.289310168628504,
+              "n": 10,
+              "sign": {
+                "1": 3,
+                "-1": 7
+              }
+            },
+            "before": {
+              "mean": -1.2451220298859424,
+              "mean_abs": 4.8468805557586165,
+              "median_abs": 4.063083077179044,
+              "n": 10,
+              "sign": {
+                "1": 4,
+                "-1": 6
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -4.595430878432313,
+              "mean_abs": 7.463075557178177,
+              "median_abs": 5.985454770949161,
+              "n": 10,
+              "sign": {
+                "1": 2,
+                "-1": 8
+              }
+            },
+            "before": {
+              "mean": 0.5363367301414484,
+              "mean_abs": 2.789842164530768,
+              "median_abs": 2.087689568502185,
+              "n": 10,
+              "sign": {
+                "1": 6,
+                "-1": 4
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 10,
+          "real bracket too wide": 33,
+          "real unbracketed": 2
+        },
+        "n": 10,
+        "real_larger_than_compensation_after": 6
+      },
+      "1825_1827": {
+        "after_larger": {
+          "compensation": 13,
+          "nominal": 14,
+          "real": 15
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.030849739191527448,
+              "mean_abs": 7.8594582278424845,
+              "median_abs": 7.181334111485995,
+              "n": 16,
+              "sign": {
+                "1": 7,
+                "-1": 9
+              }
+            },
+            "before": {
+              "mean": -1.1023619977772476,
+              "mean_abs": 2.6178588904804023,
+              "median_abs": 1.9507540825477747,
+              "n": 16,
+              "sign": {
+                "1": 6,
+                "-1": 10
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -0.6452637051452186,
+              "mean_abs": 15.18642776572235,
+              "median_abs": 11.86807252396784,
+              "n": 16,
+              "sign": {
+                "1": 7,
+                "-1": 9
+              }
+            },
+            "before": {
+              "mean": -0.023254701479530127,
+              "mean_abs": 5.19323517030908,
+              "median_abs": 4.063083077179044,
+              "n": 16,
+              "sign": {
+                "1": 8,
+                "-1": 8
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -0.6144139659536911,
+              "mean_abs": 7.7497544816171064,
+              "median_abs": 5.985454770949161,
+              "n": 16,
+              "sign": {
+                "1": 6,
+                "-1": 10
+              }
+            },
+            "before": {
+              "mean": 1.0791072962977175,
+              "mean_abs": 3.699697931334317,
+              "median_abs": 2.521040538868249,
+              "n": 16,
+              "sign": {
+                "1": 11,
+                "-1": 5
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "nominal unbracketed": 10,
+          "real bracket too wide": 27,
+          "real unbracketed": 2
+        },
+        "n": 16,
+        "real_larger_than_compensation_after": 8
+      },
+      "730_1096": {
+        "after_larger": {
+          "compensation": 23,
+          "nominal": 20,
+          "real": 21
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.9702668876469644,
+              "mean_abs": 5.764846346033494,
+              "median_abs": 4.904953279723259,
+              "n": 32,
+              "sign": {
+                "1": 15,
+                "-1": 17
+              }
+            },
+            "before": {
+              "mean": -0.30920724239690855,
+              "mean_abs": 5.20836454292909,
+              "median_abs": 3.7809498340408823,
+              "n": 32,
+              "sign": {
+                "1": 13,
+                "-1": 19
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -1.0219709799453938,
+              "mean_abs": 9.368313907226558,
+              "median_abs": 8.852730966920035,
+              "n": 32,
+              "sign": {
+                "1": 16,
+                "-1": 16
+              }
+            },
+            "before": {
+              "mean": -0.9843679096362372,
+              "mean_abs": 6.119864137104319,
+              "median_abs": 5.319685620566872,
+              "n": 32,
+              "sign": {
+                "1": 13,
+                "-1": 19
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -0.051704092298429316,
+              "mean_abs": 5.217629964589335,
+              "median_abs": 4.546045729900754,
+              "n": 32,
+              "sign": {
+                "1": 16,
+                "-1": 16
+              }
+            },
+            "before": {
+              "mean": -0.6751606672393287,
+              "mean_abs": 3.634019161140632,
+              "median_abs": 2.839250595459987,
+              "n": 32,
+              "sign": {
+                "1": 14,
+                "-1": 18
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 3,
+          "real unbracketed": 20
+        },
+        "n": 32,
+        "real_larger_than_compensation_after": 12
+      },
+      "730_1827": {
+        "after_larger": {
+          "compensation": 23,
+          "nominal": 20,
+          "real": 21
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": -0.9702668876469644,
+              "mean_abs": 5.764846346033494,
+              "median_abs": 4.904953279723259,
+              "n": 32,
+              "sign": {
+                "1": 15,
+                "-1": 17
+              }
+            },
+            "before": {
+              "mean": -0.30920724239690855,
+              "mean_abs": 5.20836454292909,
+              "median_abs": 3.7809498340408823,
+              "n": 32,
+              "sign": {
+                "1": 13,
+                "-1": 19
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": -1.0219709799453938,
+              "mean_abs": 9.368313907226558,
+              "median_abs": 8.852730966920035,
+              "n": 32,
+              "sign": {
+                "1": 16,
+                "-1": 16
+              }
+            },
+            "before": {
+              "mean": -0.9843679096362372,
+              "mean_abs": 6.119864137104319,
+              "median_abs": 5.319685620566872,
+              "n": 32,
+              "sign": {
+                "1": 13,
+                "-1": 19
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -0.051704092298429316,
+              "mean_abs": 5.217629964589335,
+              "median_abs": 4.546045729900754,
+              "n": 32,
+              "sign": {
+                "1": 16,
+                "-1": 16
+              }
+            },
+            "before": {
+              "mean": -0.6751606672393287,
+              "mean_abs": 3.634019161140632,
+              "median_abs": 2.839250595459987,
+              "n": 32,
+              "sign": {
+                "1": 14,
+                "-1": 18
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 3,
+          "real unbracketed": 20
+        },
+        "n": 32,
+        "real_larger_than_compensation_after": 12
+      }
+    }
+  },
+  {
+    "group": "2026",
+    "n": 7,
+    "stats": {
+      "1095_1096": {
+        "after_larger": {
+          "compensation": 2,
+          "nominal": 3,
+          "real": 2
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 6.432569683063472,
+              "mean_abs": 9.287286594190846,
+              "median_abs": 6.636296891574034,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            },
+            "before": {
+              "mean": 0.12684442847133445,
+              "mean_abs": 3.882051724880663,
+              "median_abs": 4.611350661531787,
+              "n": 3,
+              "sign": {
+                "1": 1,
+                "-1": 2
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 5.538289399501991,
+              "mean_abs": 14.327017313952183,
+              "median_abs": 13.183091871675288,
+              "n": 3,
+              "sign": {
+                "1": 2,
+                "-1": 1
+              }
+            },
+            "before": {
+              "mean": -1.1203401412734213,
+              "mean_abs": 6.641657644989361,
+              "median_abs": 8.281976255573909,
+              "n": 3,
+              "sign": {
+                "1": 1,
+                "-1": 2
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": -0.8942802835614808,
+              "mean_abs": 5.264981331859644,
+              "median_abs": 6.556051572447245,
+              "n": 3,
+              "sign": {
+                "1": 1,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": -1.2471845697447559,
+              "mean_abs": 2.7596059201086973,
+              "median_abs": 2.2686320255459123,
+              "n": 3,
+              "sign": {
+                "1": 1,
+                "-1": 2
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 4
+        },
+        "n": 3,
+        "real_larger_than_compensation_after": 1
+      },
+      "1095_1827": {
+        "after_larger": {
+          "compensation": 6,
+          "nominal": 7,
+          "real": 5
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 2.4771370280228178,
+              "mean_abs": 8.2501509711071,
+              "median_abs": 6.636296891574034,
+              "n": 7,
+              "sign": {
+                "1": 4,
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": 1.867581149644593,
+              "mean_abs": 3.4769557052485913,
+              "median_abs": 3.6665870602000723,
+              "n": 7,
+              "sign": {
+                "1": 5,
+                "-1": 2
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 4.343007104262044,
+              "mean_abs": 15.365856588694799,
+              "median_abs": 13.183091871675288,
+              "n": 7,
+              "sign": {
+                "1": 4,
+                "-1": 3
+              }
+            },
+            "before": {
+              "mean": 2.221884438468091,
+              "mean_abs": 7.332852590290973,
+              "median_abs": 6.245391851985914,
+              "n": 7,
+              "sign": {
+                "1": 4,
+                "-1": 3
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 1.8658700762392268,
+              "mean_abs": 7.212241594201259,
+              "median_abs": 6.530157951115029,
+              "n": 7,
+              "sign": {
+                "1": 3,
+                "-1": 4
+              }
+            },
+            "before": {
+              "mean": 0.35430328882349776,
+              "mean_abs": 5.168778628837312,
+              "median_abs": 2.7712578944878032,
+              "n": 7,
+              "sign": {
+                "1": 4,
+                "-1": 3
+              }
+            }
+          }
+        },
+        "ineligible": {},
+        "n": 7,
+        "real_larger_than_compensation_after": 3
+      },
+      "1460_1096": {
+        "after_larger": {
+          "compensation": 0,
+          "nominal": 0,
+          "real": 0
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            },
+            "before": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            },
+            "before": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            }
+          },
+          "real": {
+            "after": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            },
+            "before": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 7
+        },
+        "n": 0,
+        "real_larger_than_compensation_after": 0
+      },
+      "1460_1827": {
+        "after_larger": {
+          "compensation": 6,
+          "nominal": 6,
+          "real": 4
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 2.871076656013031,
+              "mean_abs": 9.515564301313873,
+              "median_abs": 7.306156718571458,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": 1.064951858038133,
+              "mean_abs": 2.024216418926206,
+              "median_abs": 2.095888058377909,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 7.705039524623733,
+              "mean_abs": 17.03173668667095,
+              "median_abs": 14.361274886687283,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": 2.9035762956418694,
+              "mean_abs": 6.485611116121163,
+              "median_abs": 5.333617907857729,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 4.833962868610702,
+              "mean_abs": 7.516172385357076,
+              "median_abs": 5.450121000509796,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": 1.8386244376037364,
+              "mean_abs": 5.523580067505577,
+              "median_abs": 3.3219139186115285,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 1
+        },
+        "n": 6,
+        "real_larger_than_compensation_after": 2
+      },
+      "1825_1096": {
+        "after_larger": {
+          "compensation": 0,
+          "nominal": 0,
+          "real": 0
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            },
+            "before": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            },
+            "before": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            }
+          },
+          "real": {
+            "after": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            },
+            "before": {
+              "mean": null,
+              "mean_abs": null,
+              "median_abs": null,
+              "n": 0,
+              "sign": {}
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 7
+        },
+        "n": 0,
+        "real_larger_than_compensation_after": 0
+      },
+      "1825_1827": {
+        "after_larger": {
+          "compensation": 6,
+          "nominal": 6,
+          "real": 5
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 1.9773094539637743,
+              "mean_abs": 9.694754460839249,
+              "median_abs": 7.418031633594239,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": 0.029465939306324646,
+              "mean_abs": 1.8331017463619332,
+              "median_abs": 1.718466525969177,
+              "n": 6,
+              "sign": {
+                "1": 3,
+                "-1": 3
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 7.997923675474453,
+              "mean_abs": 17.92230714985457,
+              "median_abs": 14.886575211570175,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": 2.0131908458644907,
+              "mean_abs": 5.770492861226519,
+              "median_abs": 4.6963388554662515,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 6.020614221510679,
+              "mean_abs": 8.22755268901532,
+              "median_abs": 5.733976490343423,
+              "n": 6,
+              "sign": {
+                "1": 4,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": 1.983724906558166,
+              "mean_abs": 5.216124209340232,
+              "median_abs": 3.0588354045539177,
+              "n": 6,
+              "sign": {
+                "1": 5,
+                "-1": 1
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real bracket too wide": 1
+        },
+        "n": 6,
+        "real_larger_than_compensation_after": 2
+      },
+      "730_1096": {
+        "after_larger": {
+          "compensation": 3,
+          "nominal": 5,
+          "real": 4
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 5.176113885283416,
+              "mean_abs": 7.759988526602887,
+              "median_abs": 8.049859124118484,
+              "n": 5,
+              "sign": {
+                "1": 4,
+                "-1": 1
+              }
+            },
+            "before": {
+              "mean": 7.0447329594280514,
+              "mean_abs": 11.601228842977639,
+              "median_abs": 5.795578271505178,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 7.616996532365102,
+              "mean_abs": 12.929822862354104,
+              "median_abs": 13.282065824972506,
+              "n": 5,
+              "sign": {
+                "1": 4,
+                "-1": 1
+              }
+            },
+            "before": {
+              "mean": 4.581878950293822,
+              "mean_abs": 8.846322518005717,
+              "median_abs": 8.01689761914281,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 2.440882647081685,
+              "mean_abs": 7.18276366269472,
+              "median_abs": 6.8223792216738275,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": -2.4628540091342304,
+              "mean_abs": 5.148054879856659,
+              "median_abs": 2.221319347637632,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real unbracketed": 2
+        },
+        "n": 5,
+        "real_larger_than_compensation_after": 2
+      },
+      "730_1827": {
+        "after_larger": {
+          "compensation": 3,
+          "nominal": 5,
+          "real": 4
+        },
+        "components": {
+          "compensation": {
+            "after": {
+              "mean": 5.176113885283416,
+              "mean_abs": 7.759988526602887,
+              "median_abs": 8.049859124118484,
+              "n": 5,
+              "sign": {
+                "1": 4,
+                "-1": 1
+              }
+            },
+            "before": {
+              "mean": 7.0447329594280514,
+              "mean_abs": 11.601228842977639,
+              "median_abs": 5.795578271505178,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            }
+          },
+          "nominal": {
+            "after": {
+              "mean": 7.616996532365102,
+              "mean_abs": 12.929822862354104,
+              "median_abs": 13.282065824972506,
+              "n": 5,
+              "sign": {
+                "1": 4,
+                "-1": 1
+              }
+            },
+            "before": {
+              "mean": 4.581878950293822,
+              "mean_abs": 8.846322518005717,
+              "median_abs": 8.01689761914281,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            }
+          },
+          "real": {
+            "after": {
+              "mean": 2.440882647081685,
+              "mean_abs": 7.18276366269472,
+              "median_abs": 6.8223792216738275,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            },
+            "before": {
+              "mean": -2.4628540091342304,
+              "mean_abs": 5.148054879856659,
+              "median_abs": 2.221319347637632,
+              "n": 5,
+              "sign": {
+                "1": 3,
+                "-1": 2
+              }
+            }
+          }
+        },
+        "ineligible": {
+          "real unbracketed": 2
+        },
+        "n": 5,
+        "real_larger_than_compensation_after": 2
+      }
+    }
+  }
+]
