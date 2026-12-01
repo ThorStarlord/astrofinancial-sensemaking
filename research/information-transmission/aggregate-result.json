@@ -1,0 +1,1501 @@
+{
+  "executed_revision": "37b3fba5a2dd852f9f028226f727a3cb8b1756c6",
+  "run_id": 46595084837,
+  "job_id": 142462072228,
+  "attribution": "BCB Focus (ODbL), SGS 433 and 1; IBGE release calendar and correction notice; derived observations only",
+  "correction_excluded": {
+    "events": 8,
+    "far": {
+      "a1": {
+        "absolute_median_change_pp": {
+          "mean": 0.014,
+          "n": 8
+        },
+        "discrepancy:revision": {
+          "+:+": 2,
+          "+:-": 2,
+          "-:+": 2,
+          "-:0": 1,
+          "0:0": 1
+        },
+        "median_direction": {
+          "0": 2,
+          "+": 4,
+          "-": 2
+        },
+        "respondent_count_changes": {
+          "0": 2,
+          "+": 2,
+          "-": 4
+        },
+        "signed_sd_change_pp": {
+          "mean": 0.0013874999999999998,
+          "n": 8
+        }
+      },
+      "a5": {
+        "absolute_median_change_pp": {
+          "mean": 0.020125,
+          "n": 8
+        },
+        "discrepancy:revision": {
+          "+:+": 2,
+          "+:-": 2,
+          "-:+": 2,
+          "-:0": 1,
+          "0:0": 1
+        },
+        "median_direction": {
+          "0": 2,
+          "+": 4,
+          "-": 2
+        },
+        "respondent_count_changes": {
+          "0": 1,
+          "+": 3,
+          "-": 4
+        },
+        "signed_sd_change_pp": {
+          "mean": -0.005175,
+          "n": 8
+        }
+      },
+      "prior": {
+        "absolute_median_change_pp": {
+          "mean": 0.004625,
+          "n": 8
+        },
+        "discrepancy:revision": {
+          "+:+": 2,
+          "+:-": 1,
+          "+:0": 1,
+          "-:+": 2,
+          "-:0": 1,
+          "0:0": 1
+        },
+        "median_direction": {
+          "0": 3,
+          "+": 4,
+          "-": 1
+        },
+        "respondent_count_changes": {
+          "0": 2,
+          "+": 4,
+          "-": 2
+        },
+        "signed_sd_change_pp": {
+          "mean": 0.00017499999999999997,
+          "n": 8
+        }
+      }
+    },
+    "fx_b1_a1_log_pct": {
+      "mean": 0.0002227376477441671,
+      "n": 8
+    },
+    "fx_b1_a5_log_pct": {
+      "mean": 1.1681236342765515,
+      "n": 8
+    },
+    "near": {
+      "a1": {
+        "absolute_median_change_pp": {
+          "mean": 0.0124375,
+          "n": 8
+        },
+        "discrepancy:revision": {
+          "+:+": 3,
+          "+:0": 1,
+          "-:-": 1,
+          "-:0": 2,
+          "0:-": 1
+        },
+        "median_direction": {
+          "0": 3,
+          "+": 3,
+          "-": 2
+        },
+        "respondent_count_changes": {
+          "0": 3,
+          "+": 1,
+          "-": 4
+        },
+        "signed_sd_change_pp": {
+          "mean": -0.00026250000000000004,
+          "n": 8
+        }
+      },
+      "a5": {
+        "absolute_median_change_pp": {
+          "mean": 0.03625,
+          "n": 8
+        },
+        "discrepancy:revision": {
+          "+:+": 3,
+          "+:0": 1,
+          "-:+": 2,
+          "-:-": 1,
+          "0:-": 1
+        },
+        "median_direction": {
+          "0": 1,
+          "+": 5,
+          "-": 2
+        },
+        "respondent_count_changes": {
+          "0": 2,
+          "+": 2,
+          "-": 4
+        },
+        "signed_sd_change_pp": {
+          "mean": -0.004125,
+          "n": 8
+        }
+      },
+      "prior": {
+        "absolute_median_change_pp": {
+          "mean": 0.005,
+          "n": 8
+        },
+        "discrepancy:revision": {
+          "+:+": 1,
+          "+:-": 1,
+          "+:0": 2,
+          "-:0": 3,
+          "0:-": 1
+        },
+        "median_direction": {
+          "0": 5,
+          "+": 1,
+          "-": 2
+        },
+        "respondent_count_changes": {
+          "0": 2,
+          "+": 4,
+          "-": 2
+        },
+        "signed_sd_change_pp": {
+          "mean": -0.0007875,
+          "n": 8
+        }
+      }
+    }
+  },
+  "events": [
+    {
+      "actual_ipca_final_vintage_pct": 0.33,
+      "correction_related": false,
+      "far": {
+        "a1": {
+          "median": 0,
+          "n": 2,
+          "sd": -0.0006
+        },
+        "a5": {
+          "median": 0,
+          "n": -2,
+          "sd": 0.0012
+        },
+        "prior": {
+          "median": 0,
+          "n": 2,
+          "sd": -0.0007
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.4,
+            "n": 148,
+            "sd": 0.0679
+          },
+          "a5": {
+            "median": 0.4,
+            "n": 144,
+            "sd": 0.0697
+          },
+          "b1": {
+            "median": 0.4,
+            "n": 146,
+            "sd": 0.0685
+          },
+          "b5": {
+            "median": 0.4,
+            "n": 144,
+            "sd": 0.0692
+          }
+        },
+        "target": "04/2026"
+      },
+      "fx_log_pct": {
+        "a1": -0.2062074946087899,
+        "a5": 0.6026889644178197
+      },
+      "near": {
+        "a1": {
+          "median": -0.01,
+          "n": 2,
+          "sd": -0.0011
+        },
+        "a5": {
+          "median": -0.01,
+          "n": -2,
+          "sd": -0.0045
+        },
+        "prior": {
+          "median": -0.01,
+          "n": 3,
+          "sd": -0.0042
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.5,
+            "n": 151,
+            "sd": 0.0837
+          },
+          "a5": {
+            "median": 0.5,
+            "n": 147,
+            "sd": 0.0803
+          },
+          "b1": {
+            "median": 0.51,
+            "n": 149,
+            "sd": 0.0848
+          },
+          "b5": {
+            "median": 0.52,
+            "n": 146,
+            "sd": 0.089
+          }
+        },
+        "target": "02/2026"
+      },
+      "prior_same_month": {
+        "median": 0.33,
+        "n": 149,
+        "sd": 0.0451
+      },
+      "reference_dates": {
+        "a1": "2026-02-11",
+        "a5": "2026-02-19",
+        "b1": "2026-02-09",
+        "b5": "2026-02-03"
+      },
+      "reference_month": "2026-01",
+      "release_date": "2026-02-10",
+      "survey_discrepancy_pp": 0
+    },
+    {
+      "actual_ipca_final_vintage_pct": 0.7,
+      "correction_related": false,
+      "far": {
+        "a1": {
+          "median": 0.0239,
+          "n": 2,
+          "sd": 0.0144
+        },
+        "a5": {
+          "median": 0.03,
+          "n": 4,
+          "sd": 0.0155
+        },
+        "prior": {
+          "median": 0.002,
+          "n": 1,
+          "sd": 0.0008
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.2939,
+            "n": 147,
+            "sd": 0.0741
+          },
+          "a5": {
+            "median": 0.3,
+            "n": 149,
+            "sd": 0.0752
+          },
+          "b1": {
+            "median": 0.27,
+            "n": 145,
+            "sd": 0.0597
+          },
+          "b5": {
+            "median": 0.268,
+            "n": 144,
+            "sd": 0.0589
+          }
+        },
+        "target": "05/2026"
+      },
+      "fx_log_pct": {
+        "a1": 1.8149667091001305,
+        "a5": 1.9024790805629639
+      },
+      "near": {
+        "a1": {
+          "median": 0.01,
+          "n": 0,
+          "sd": -0.0082
+        },
+        "a5": {
+          "median": 0.01,
+          "n": 1,
+          "sd": -0.0018
+        },
+        "prior": {
+          "median": -0.01,
+          "n": 1,
+          "sd": -0.0014
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.32,
+            "n": 149,
+            "sd": 0.0597
+          },
+          "a5": {
+            "median": 0.32,
+            "n": 150,
+            "sd": 0.0661
+          },
+          "b1": {
+            "median": 0.31,
+            "n": 149,
+            "sd": 0.0679
+          },
+          "b5": {
+            "median": 0.32,
+            "n": 148,
+            "sd": 0.0693
+          }
+        },
+        "target": "03/2026"
+      },
+      "prior_same_month": {
+        "median": 0.5,
+        "n": 149,
+        "sd": 0.1073
+      },
+      "reference_dates": {
+        "a1": "2026-03-13",
+        "a5": "2026-03-19",
+        "b1": "2026-03-11",
+        "b5": "2026-03-05"
+      },
+      "reference_month": "2026-02",
+      "release_date": "2026-03-12",
+      "survey_discrepancy_pp": 0.2
+    },
+    {
+      "actual_ipca_final_vintage_pct": 0.88,
+      "correction_related": false,
+      "far": {
+        "a1": {
+          "median": 0.006,
+          "n": -3,
+          "sd": -0.005
+        },
+        "a5": {
+          "median": 0.026,
+          "n": 4,
+          "sd": -0.0028
+        },
+        "prior": {
+          "median": -0.006,
+          "n": 1,
+          "sd": 0.0013
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.28,
+            "n": 143,
+            "sd": 0.0867
+          },
+          "a5": {
+            "median": 0.3,
+            "n": 150,
+            "sd": 0.0889
+          },
+          "b1": {
+            "median": 0.274,
+            "n": 146,
+            "sd": 0.0917
+          },
+          "b5": {
+            "median": 0.28,
+            "n": 145,
+            "sd": 0.0904
+          }
+        },
+        "target": "06/2026"
+      },
+      "fx_log_pct": {
+        "a1": -1.1418518165820604,
+        "a5": -2.2405330570858206
+      },
+      "near": {
+        "a1": {
+          "median": 0.03,
+          "n": -4,
+          "sd": 0.0245
+        },
+        "a5": {
+          "median": 0.1604,
+          "n": 2,
+          "sd": 0.0299
+        },
+        "prior": {
+          "median": 0.02,
+          "n": 1,
+          "sd": -0.0015
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.53,
+            "n": 146,
+            "sd": 0.1396
+          },
+          "a5": {
+            "median": 0.6604,
+            "n": 152,
+            "sd": 0.145
+          },
+          "b1": {
+            "median": 0.5,
+            "n": 150,
+            "sd": 0.1151
+          },
+          "b5": {
+            "median": 0.48,
+            "n": 149,
+            "sd": 0.1166
+          }
+        },
+        "target": "04/2026"
+      },
+      "prior_same_month": {
+        "median": 0.6,
+        "n": 151,
+        "sd": 0.1776
+      },
+      "reference_dates": {
+        "a1": "2026-04-13",
+        "a5": "2026-04-17",
+        "b1": "2026-04-09",
+        "b5": "2026-04-02"
+      },
+      "reference_month": "2026-03",
+      "release_date": "2026-04-10",
+      "survey_discrepancy_pp": 0.28
+    },
+    {
+      "actual_ipca_final_vintage_pct": 0.67,
+      "correction_related": false,
+      "far": {
+        "a1": {
+          "median": 0,
+          "n": 0,
+          "sd": 0.0004
+        },
+        "a5": {
+          "median": 0,
+          "n": -6,
+          "sd": -0.0027
+        },
+        "prior": {
+          "median": 0,
+          "n": -3,
+          "sd": -0.002
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.25,
+            "n": 147,
+            "sd": 0.1301
+          },
+          "a5": {
+            "median": 0.25,
+            "n": 141,
+            "sd": 0.127
+          },
+          "b1": {
+            "median": 0.25,
+            "n": 147,
+            "sd": 0.1297
+          },
+          "b5": {
+            "median": 0.25,
+            "n": 150,
+            "sd": 0.1317
+          }
+        },
+        "target": "07/2026"
+      },
+      "fx_log_pct": {
+        "a1": 0.29564405626378387,
+        "a5": 2.8285446008564965
+      },
+      "near": {
+        "a1": {
+          "median": 0,
+          "n": 0,
+          "sd": 0
+        },
+        "a5": {
+          "median": 0.0196,
+          "n": -5,
+          "sd": -0.0107
+        },
+        "prior": {
+          "median": 0,
+          "n": -3,
+          "sd": 0.0098
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.4,
+            "n": 149,
+            "sd": 0.1134
+          },
+          "a5": {
+            "median": 0.4196,
+            "n": 144,
+            "sd": 0.1027
+          },
+          "b1": {
+            "median": 0.4,
+            "n": 149,
+            "sd": 0.1134
+          },
+          "b5": {
+            "median": 0.4,
+            "n": 152,
+            "sd": 0.1036
+          }
+        },
+        "target": "05/2026"
+      },
+      "prior_same_month": {
+        "median": 0.68,
+        "n": 150,
+        "sd": 0.096
+      },
+      "reference_dates": {
+        "a1": "2026-05-13",
+        "a5": "2026-05-19",
+        "b1": "2026-05-11",
+        "b5": "2026-05-05"
+      },
+      "reference_month": "2026-04",
+      "release_date": "2026-05-12",
+      "survey_discrepancy_pp": -0.01
+    },
+    {
+      "actual_ipca_final_vintage_pct": 0.58,
+      "correction_related": false,
+      "far": {
+        "a1": {
+          "median": -0.02,
+          "n": 0,
+          "sd": -0.0205
+        },
+        "a5": {
+          "median": -0.03,
+          "n": -2,
+          "sd": -0.0371
+        },
+        "prior": {
+          "median": 0,
+          "n": 0,
+          "sd": -0.0033
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.03,
+            "n": 145,
+            "sd": 0.1916
+          },
+          "a5": {
+            "median": 0.02,
+            "n": 143,
+            "sd": 0.175
+          },
+          "b1": {
+            "median": 0.05,
+            "n": 145,
+            "sd": 0.2121
+          },
+          "b5": {
+            "median": 0.05,
+            "n": 145,
+            "sd": 0.2154
+          }
+        },
+        "target": "08/2026"
+      },
+      "fx_log_pct": {
+        "a1": -2.05682958457596,
+        "a5": -0.06995725120134581
+      },
+      "near": {
+        "a1": {
+          "median": 0.02,
+          "n": 0,
+          "sd": -0.0114
+        },
+        "a5": {
+          "median": 0.02,
+          "n": -2,
+          "sd": -0.0248
+        },
+        "prior": {
+          "median": 0,
+          "n": 0,
+          "sd": -0.002
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.32,
+            "n": 148,
+            "sd": 0.0664
+          },
+          "a5": {
+            "median": 0.32,
+            "n": 146,
+            "sd": 0.053
+          },
+          "b1": {
+            "median": 0.3,
+            "n": 148,
+            "sd": 0.0778
+          },
+          "b5": {
+            "median": 0.3,
+            "n": 148,
+            "sd": 0.0798
+          }
+        },
+        "target": "06/2026"
+      },
+      "prior_same_month": {
+        "median": 0.49,
+        "n": 149,
+        "sd": 0.0717
+      },
+      "reference_dates": {
+        "a1": "2026-06-15",
+        "a5": "2026-06-19",
+        "b1": "2026-06-11",
+        "b5": "2026-06-05"
+      },
+      "reference_month": "2026-05",
+      "release_date": "2026-06-12",
+      "survey_discrepancy_pp": 0.09
+    },
+    {
+      "actual_ipca_final_vintage_pct": 0.16,
+      "correction_related": false,
+      "far": {
+        "a1": {
+          "median": 0.02,
+          "n": -5,
+          "sd": 0.0017
+        },
+        "a5": {
+          "median": 0.03,
+          "n": 0,
+          "sd": 0.001
+        },
+        "prior": {
+          "median": 0.005,
+          "n": 0,
+          "sd": 0
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.48,
+            "n": 134,
+            "sd": 0.1365
+          },
+          "a5": {
+            "median": 0.49,
+            "n": 139,
+            "sd": 0.1358
+          },
+          "b1": {
+            "median": 0.46,
+            "n": 139,
+            "sd": 0.1348
+          },
+          "b5": {
+            "median": 0.455,
+            "n": 139,
+            "sd": 0.1348
+          }
+        },
+        "target": "09/2026"
+      },
+      "fx_log_pct": {
+        "a1": -0.2848448937026065,
+        "a5": -0.2985222450071428
+      },
+      "near": {
+        "a1": {
+          "median": -0.0295,
+          "n": -5,
+          "sd": -0.002
+        },
+        "a5": {
+          "median": -0.04,
+          "n": 0,
+          "sd": -0.0017
+        },
+        "prior": {
+          "median": 0,
+          "n": 0,
+          "sd": -0.0008
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.2705,
+            "n": 135,
+            "sd": 0.0867
+          },
+          "a5": {
+            "median": 0.26,
+            "n": 140,
+            "sd": 0.087
+          },
+          "b1": {
+            "median": 0.3,
+            "n": 140,
+            "sd": 0.0887
+          },
+          "b5": {
+            "median": 0.3,
+            "n": 140,
+            "sd": 0.0895
+          }
+        },
+        "target": "07/2026"
+      },
+      "prior_same_month": {
+        "median": 0.32,
+        "n": 141,
+        "sd": 0.0443
+      },
+      "reference_dates": {
+        "a1": "2026-07-13",
+        "a5": "2026-07-17",
+        "b1": "2026-07-09",
+        "b5": "2026-07-03"
+      },
+      "reference_month": "2026-06",
+      "release_date": "2026-07-10",
+      "survey_discrepancy_pp": -0.16
+    },
+    {
+      "actual_ipca_final_vintage_pct": 0.07,
+      "correction_related": true,
+      "far": {
+        "a1": {
+          "median": -0.0063,
+          "n": 1,
+          "sd": -0.0012
+        },
+        "a5": {
+          "median": -0.0098,
+          "n": -1,
+          "sd": -0.0055
+        },
+        "prior": {
+          "median": 0.0073,
+          "n": -1,
+          "sd": -0.0052
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.3335,
+            "n": 144,
+            "sd": 0.0786
+          },
+          "a5": {
+            "median": 0.33,
+            "n": 142,
+            "sd": 0.0743
+          },
+          "b1": {
+            "median": 0.3398,
+            "n": 143,
+            "sd": 0.0798
+          },
+          "b5": {
+            "median": 0.3325,
+            "n": 144,
+            "sd": 0.085
+          }
+        },
+        "target": "10/2026"
+      },
+      "fx_log_pct": {
+        "a1": 1.317732172459649,
+        "a5": 2.097042071294793
+      },
+      "near": {
+        "a1": {
+          "median": 0,
+          "n": 0,
+          "sd": -0.0026
+        },
+        "a5": {
+          "median": 0,
+          "n": -2,
+          "sd": -0.0205
+        },
+        "prior": {
+          "median": 0,
+          "n": -1,
+          "sd": -0.0064
+        },
+        "snapshots": {
+          "a1": {
+            "median": -0.17,
+            "n": 144,
+            "sd": 0.1491
+          },
+          "a5": {
+            "median": -0.17,
+            "n": 142,
+            "sd": 0.1312
+          },
+          "b1": {
+            "median": -0.17,
+            "n": 144,
+            "sd": 0.1517
+          },
+          "b5": {
+            "median": -0.17,
+            "n": 145,
+            "sd": 0.1581
+          }
+        },
+        "target": "08/2026"
+      },
+      "prior_same_month": {
+        "median": 0.06,
+        "n": 144,
+        "sd": 0.0995
+      },
+      "reference_dates": {
+        "a1": "2026-08-12",
+        "a5": "2026-08-18",
+        "b1": "2026-08-10",
+        "b5": "2026-08-04"
+      },
+      "reference_month": "2026-07",
+      "release_date": "2026-08-11",
+      "survey_discrepancy_pp": 0.01
+    },
+    {
+      "actual_ipca_final_vintage_pct": -0.32,
+      "correction_related": true,
+      "far": {
+        "a1": {
+          "median": 0.03,
+          "n": 1,
+          "sd": 0.0094
+        },
+        "a5": {
+          "median": 0.03,
+          "n": 1,
+          "sd": 0.0167
+        },
+        "prior": {
+          "median": 0,
+          "n": 1,
+          "sd": -0.0018
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.35,
+            "n": 140,
+            "sd": 0.0795
+          },
+          "a5": {
+            "median": 0.35,
+            "n": 140,
+            "sd": 0.0868
+          },
+          "b1": {
+            "median": 0.32,
+            "n": 139,
+            "sd": 0.0701
+          },
+          "b5": {
+            "median": 0.32,
+            "n": 138,
+            "sd": 0.0719
+          }
+        },
+        "target": "11/2026"
+      },
+      "fx_log_pct": {
+        "a1": 1.063746721774854,
+        "a5": 0.8294117092921408
+      },
+      "near": {
+        "a1": {
+          "median": -0.04,
+          "n": 0,
+          "sd": -0.0055
+        },
+        "a5": {
+          "median": -0.02,
+          "n": 0,
+          "sd": -0.0013
+        },
+        "prior": {
+          "median": 0.02,
+          "n": 1,
+          "sd": 0.0008
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.5,
+            "n": 140,
+            "sd": 0.1005
+          },
+          "a5": {
+            "median": 0.52,
+            "n": 140,
+            "sd": 0.1047
+          },
+          "b1": {
+            "median": 0.54,
+            "n": 140,
+            "sd": 0.106
+          },
+          "b5": {
+            "median": 0.52,
+            "n": 139,
+            "sd": 0.1052
+          }
+        },
+        "target": "09/2026"
+      },
+      "prior_same_month": {
+        "median": -0.23,
+        "n": 140,
+        "sd": 0.0964
+      },
+      "reference_dates": {
+        "a1": "2026-09-14",
+        "a5": "2026-09-18",
+        "b1": "2026-09-10",
+        "b5": "2026-09-03"
+      },
+      "reference_month": "2026-08",
+      "release_date": "2026-09-11",
+      "survey_discrepancy_pp": -0.09
+    },
+    {
+      "actual_ipca_final_vintage_pct": 0.82,
+      "correction_related": false,
+      "far": {
+        "a1": {
+          "median": -0.0171,
+          "n": -5,
+          "sd": 0.0222
+        },
+        "a5": {
+          "median": -0.01,
+          "n": -30,
+          "sd": 0.0011
+        },
+        "prior": {
+          "median": 0.009,
+          "n": -2,
+          "sd": 0.0007
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.5529,
+            "n": 131,
+            "sd": 0.1124
+          },
+          "a5": {
+            "median": 0.56,
+            "n": 106,
+            "sd": 0.0913
+          },
+          "b1": {
+            "median": 0.57,
+            "n": 136,
+            "sd": 0.0902
+          },
+          "b5": {
+            "median": 0.561,
+            "n": 138,
+            "sd": 0.0895
+          }
+        },
+        "target": "12/2026"
+      },
+      "fx_log_pct": {
+        "a1": -0.045901312984741406,
+        "a5": 0.8839682919413854
+      },
+      "near": {
+        "a1": {
+          "median": 0,
+          "n": -5,
+          "sd": -0.0018
+        },
+        "a5": {
+          "median": 0,
+          "n": -30,
+          "sd": -0.0133
+        },
+        "prior": {
+          "median": 0,
+          "n": -2,
+          "sd": -0.0019
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.32,
+            "n": 131,
+            "sd": 0.0766
+          },
+          "a5": {
+            "median": 0.32,
+            "n": 106,
+            "sd": 0.0651
+          },
+          "b1": {
+            "median": 0.32,
+            "n": 136,
+            "sd": 0.0784
+          },
+          "b5": {
+            "median": 0.32,
+            "n": 138,
+            "sd": 0.0803
+          }
+        },
+        "target": "10/2026"
+      },
+      "prior_same_month": {
+        "median": 0.6,
+        "n": 136,
+        "sd": 0.1233
+      },
+      "reference_dates": {
+        "a1": "2026-10-13",
+        "a5": "2026-10-19",
+        "b1": "2026-10-08",
+        "b5": "2026-10-02"
+      },
+      "reference_month": "2026-09",
+      "release_date": "2026-10-09",
+      "survey_discrepancy_pp": 0.22
+    },
+    {
+      "actual_ipca_final_vintage_pct": 0.14,
+      "correction_related": false,
+      "far": {
+        "a1": {
+          "median": 0.025,
+          "n": -1,
+          "sd": -0.0015
+        },
+        "a5": {
+          "median": 0.035,
+          "n": 1,
+          "sd": -0.0176
+        },
+        "prior": {
+          "median": 0.015,
+          "n": 2,
+          "sd": 0.0046
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.6,
+            "n": 137,
+            "sd": 0.1827
+          },
+          "a5": {
+            "median": 0.61,
+            "n": 139,
+            "sd": 0.1666
+          },
+          "b1": {
+            "median": 0.575,
+            "n": 138,
+            "sd": 0.1842
+          },
+          "b5": {
+            "median": 0.56,
+            "n": 136,
+            "sd": 0.1796
+          }
+        },
+        "target": "01/2027"
+      },
+      "fx_log_pct": {
+        "a1": 1.6268062382721973,
+        "a5": 5.736320689728055
+      },
+      "near": {
+        "a1": {
+          "median": 0,
+          "n": -1,
+          "sd": -0.0021
+        },
+        "a5": {
+          "median": 0.03,
+          "n": 0,
+          "sd": -0.0061
+        },
+        "prior": {
+          "median": 0,
+          "n": 1,
+          "sd": -0.0043
+        },
+        "snapshots": {
+          "a1": {
+            "median": 0.35,
+            "n": 139,
+            "sd": 0.0754
+          },
+          "a5": {
+            "median": 0.38,
+            "n": 140,
+            "sd": 0.0714
+          },
+          "b1": {
+            "median": 0.35,
+            "n": 140,
+            "sd": 0.0775
+          },
+          "b5": {
+            "median": 0.35,
+            "n": 139,
+            "sd": 0.0818
+          }
+        },
+        "target": "11/2026"
+      },
+      "prior_same_month": {
+        "median": 0.264,
+        "n": 140,
+        "sd": 0.061
+      },
+      "reference_dates": {
+        "a1": "2026-11-13",
+        "a5": "2026-11-19",
+        "b1": "2026-11-11",
+        "b5": "2026-11-05"
+      },
+      "reference_month": "2026-10",
+      "release_date": "2026-11-12",
+      "survey_discrepancy_pp": -0.124
+    }
+  ],
+  "focus": [
+    {
+      "bytes": 110479,
+      "label_counts": {
+        "01/2026": 27,
+        "01/2027": 61,
+        "02/2026": 47,
+        "03/2026": 61,
+        "04/2026": 61,
+        "05/2026": 61,
+        "06/2026": 61,
+        "07/2026": 61,
+        "08/2026": 61,
+        "09/2026": 61,
+        "10/2026": 61,
+        "11/2026": 61,
+        "12/2026": 61
+      },
+      "rows": 745,
+      "sha256": "a3f1e84d7d8ccfb9ea3bc6fcc3a44e1102c6da8bcd595d73d1d4988686cdace0",
+      "status": 200,
+      "unavailable_rows": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272026-01-01%27%29%20and%20%28Data%20le%20%272026-03-31%27%29%20and%20%28%28DataReferencia%20eq%20%2701%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2702%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2703%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2704%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2705%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2706%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2707%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2708%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2709%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2710%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2711%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2712%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2701%2F2027%27%29%29&%24select=Indicador%2CData%2CDataReferencia%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CDataReferencia%20asc&%24top=5000&%24format=json"
+    },
+    {
+      "bytes": 84290,
+      "label_counts": {
+        "01/2027": 61,
+        "03/2026": 6,
+        "04/2026": 26,
+        "05/2026": 48,
+        "06/2026": 61,
+        "07/2026": 61,
+        "08/2026": 61,
+        "09/2026": 61,
+        "10/2026": 61,
+        "11/2026": 61,
+        "12/2026": 61
+      },
+      "rows": 568,
+      "sha256": "dd6cf8d3f708c45c5e7af25d7adf5db8faefe7efc4d1a617c48fa1b9694f21c2",
+      "status": 200,
+      "unavailable_rows": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272026-04-01%27%29%20and%20%28Data%20le%20%272026-06-30%27%29%20and%20%28%28DataReferencia%20eq%20%2701%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2702%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2703%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2704%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2705%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2706%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2707%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2708%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2709%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2710%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2711%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2712%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2701%2F2027%27%29%29&%24select=Indicador%2CData%2CDataReferencia%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CDataReferencia%20asc&%24top=5000&%24format=json"
+    },
+    {
+      "bytes": 61250,
+      "label_counts": {
+        "01/2027": 65,
+        "06/2026": 7,
+        "07/2026": 29,
+        "08/2026": 51,
+        "09/2026": 65,
+        "10/2026": 65,
+        "11/2026": 65,
+        "12/2026": 65
+      },
+      "rows": 412,
+      "sha256": "a1b7616c5ad4d083134608b53b96be35e8eb5f6ab3261216f5b3a4d79a51fd4c",
+      "status": 200,
+      "unavailable_rows": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272026-07-01%27%29%20and%20%28Data%20le%20%272026-09-30%27%29%20and%20%28%28DataReferencia%20eq%20%2701%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2702%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2703%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2704%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2705%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2706%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2707%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2708%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2709%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2710%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2711%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2712%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2701%2F2027%27%29%29&%24select=Indicador%2CData%2CDataReferencia%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CDataReferencia%20asc&%24top=5000&%24format=json"
+    },
+    {
+      "bytes": 22571,
+      "label_counts": {
+        "01/2027": 39,
+        "09/2026": 6,
+        "10/2026": 28,
+        "11/2026": 39,
+        "12/2026": 39
+      },
+      "rows": 151,
+      "sha256": "7d36dc3cb6d8a58c051f499107228ba3dcacd12b56414cd8b688d2a2d9bc3d49",
+      "status": 200,
+      "unavailable_rows": 0,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativaMercadoMensais?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272026-10-01%27%29%20and%20%28Data%20le%20%272026-11-30%27%29%20and%20%28%28DataReferencia%20eq%20%2701%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2702%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2703%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2704%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2705%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2706%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2707%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2708%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2709%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2710%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2711%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2712%2F2026%27%29%20or%20%28DataReferencia%20eq%20%2701%2F2027%27%29%29&%24select=Indicador%2CData%2CDataReferencia%2CMediana%2CDesvioPadrao%2CnumeroRespondentes%2CbaseCalculo&%24orderby=Data%20asc%2CDataReferencia%20asc&%24top=5000&%24format=json"
+    }
+  ],
+  "fx": {
+    "bytes": 8854,
+    "rows": 227,
+    "sha256": "8c7eaeeb55ffa4cffdbfbe823ec7079784e7e03c551c4d7e8feeab98b3e98a6e",
+    "status": 200,
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F2026&dataFinal=30%2F11%2F2026"
+  },
+  "ipca": {
+    "bytes": 372,
+    "rows": 10,
+    "sha256": "35024cb7cc8907e01208a51559c3832e9313aa23b6f0012c7841fe7066d4e5af",
+    "status": 200,
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F01%2F2026&dataFinal=31%2F10%2F2026"
+  },
+  "limits": [
+    "Final historical actual values, not authenticated as-released vintages",
+    "Reference dates not respondent or release timestamps",
+    "No participant linkage, interaction measures, actual action or causal identification"
+  ],
+  "protocol_sha256": "3414e8d9537a67528d7697d7d95d2ae0cfbb347539db00e3ac2e216cc7cde9c9",
+  "schema": {
+    "bytes": 9494,
+    "fields": {
+      "Data": "Edm.String",
+      "DataReferencia": "Edm.String",
+      "DesvioPadrao": "Edm.Decimal",
+      "Indicador": "Edm.String",
+      "Mediana": "Edm.Decimal",
+      "baseCalculo": "Edm.Int32",
+      "numeroRespondentes": "Edm.Int32"
+    },
+    "sha256": "11d878877403dc8a99666686fc666b005fd04201e224dc65ff77faad28cccfc1",
+    "status": 200,
+    "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/$metadata"
+  },
+  "script_sha256": "4e6147b60bcd6c630a0d8630aa88c560fe1a15002fe8c72d9a0ada39f87cc6b5",
+  "status": "descriptive public information-event observations; not causal or astrology test",
+  "summary": {
+    "events": 10,
+    "far": {
+      "a1": {
+        "absolute_median_change_pp": {
+          "mean": 0.01483,
+          "n": 10
+        },
+        "discrepancy:revision": {
+          "+:+": 2,
+          "+:-": 3,
+          "-:+": 3,
+          "-:0": 1,
+          "0:0": 1
+        },
+        "median_direction": {
+          "0": 2,
+          "+": 5,
+          "-": 3
+        },
+        "respondent_count_changes": {
+          "0": 2,
+          "+": 4,
+          "-": 4
+        },
+        "signed_sd_change_pp": {
+          "mean": 0.00193,
+          "n": 10
+        }
+      },
+      "a5": {
+        "absolute_median_change_pp": {
+          "mean": 0.02008,
+          "n": 10
+        },
+        "discrepancy:revision": {
+          "+:+": 2,
+          "+:-": 3,
+          "-:+": 3,
+          "-:0": 1,
+          "0:0": 1
+        },
+        "median_direction": {
+          "0": 2,
+          "+": 5,
+          "-": 3
+        },
+        "respondent_count_changes": {
+          "0": 1,
+          "+": 4,
+          "-": 5
+        },
+        "signed_sd_change_pp": {
+          "mean": -0.00302,
+          "n": 10
+        }
+      },
+      "prior": {
+        "absolute_median_change_pp": {
+          "mean": 0.00443,
+          "n": 10
+        },
+        "discrepancy:revision": {
+          "+:+": 3,
+          "+:-": 1,
+          "+:0": 1,
+          "-:+": 2,
+          "-:0": 2,
+          "0:0": 1
+        },
+        "median_direction": {
+          "0": 4,
+          "+": 5,
+          "-": 1
+        },
+        "respondent_count_changes": {
+          "0": 2,
+          "+": 5,
+          "-": 3
+        },
+        "signed_sd_change_pp": {
+          "mean": -0.00056,
+          "n": 10
+        }
+      }
+    },
+    "fx_b1_a1_log_pct": {
+      "mean": 0.2383260795416456,
+      "n": 10
+    },
+    "fx_b1_a5_log_pct": {
+      "mean": 1.2271442854799346,
+      "n": 10
+    },
+    "near": {
+      "a1": {
+        "absolute_median_change_pp": {
+          "mean": 0.01395,
+          "n": 10
+        },
+        "discrepancy:revision": {
+          "+:+": 3,
+          "+:0": 2,
+          "-:-": 2,
+          "-:0": 2,
+          "0:-": 1
+        },
+        "median_direction": {
+          "0": 4,
+          "+": 3,
+          "-": 3
+        },
+        "respondent_count_changes": {
+          "0": 5,
+          "+": 1,
+          "-": 4
+        },
+        "signed_sd_change_pp": {
+          "mean": -0.00102,
+          "n": 10
+        }
+      },
+      "a5": {
+        "absolute_median_change_pp": {
+          "mean": 0.031,
+          "n": 10
+        },
+        "discrepancy:revision": {
+          "+:+": 3,
+          "+:0": 2,
+          "-:+": 2,
+          "-:-": 2,
+          "0:-": 1
+        },
+        "median_direction": {
+          "0": 2,
+          "+": 5,
+          "-": 3
+        },
+        "respondent_count_changes": {
+          "0": 3,
+          "+": 2,
+          "-": 5
+        },
+        "signed_sd_change_pp": {
+          "mean": -0.00548,
+          "n": 10
+        }
+      },
+      "prior": {
+        "absolute_median_change_pp": {
+          "mean": 0.006,
+          "n": 10
+        },
+        "discrepancy:revision": {
+          "+:+": 1,
+          "+:-": 1,
+          "+:0": 3,
+          "-:+": 1,
+          "-:0": 3,
+          "0:-": 1
+        },
+        "median_direction": {
+          "0": 6,
+          "+": 2,
+          "-": 2
+        },
+        "respondent_count_changes": {
+          "0": 2,
+          "+": 5,
+          "-": 3
+        },
+        "signed_sd_change_pp": {
+          "mean": -0.00119,
+          "n": 10
+        }
+      }
+    }
+  }
+}
