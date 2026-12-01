@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.10
+# Astrofinancial Sensemaking — Research-driven skill 0.5.11
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -115,3 +115,7 @@ The [matched judgment-to-action inquiry](research/judgment-action/README.md) com
 ## Material reproduction and issuer transmission (v0.5.10)
 
 The [executed material-transmission inquiry](research/material-transmission/README.md) reconciles 28 quarters of Brazilian macro/sector and Petrobras observations, 16 selected Banco do Brasil DRE quarters, 14 actual CVM archives, public fuel volumes, income/debt and price context. It retains all eight descriptive comparisons, sensitivity to shocks/accounting regimes, actual issuer evidence, exact offline replay and gaps. The [portable material-transmission method](skills/astrofinancial-sensemaking/references/material-transmission.md) distinguishes actor, stock/flow, material opportunity, industry exposure, account/vintage and security-return translation. Separate Western and Vedic future symbolic questions remain untested; no causal chain, prediction, trade or new required runtime.
+
+## Comparative sector-conditioned research (v0.5.11)
+
+The [executed comparative inquiry](research/sector-conditioned/README.md) uses all four issuer identities, 64 actual consolidated issuer-quarters, 67 CVM filing versions and 283 jointly screened historical price comparisons (2022–23), with actual IBOV and chronological contemporaneous explanatory baselines. The [portable method](skills/astrofinancial-sensemaking/references/sector-conditioned.md) distinguishes issuer/sector/ownership and share rights, adjusted vs event-screened price, vintage vs publication clocks, and prior-available vs contemporaneous controls. A distinct 2027 outcome-blind geometry study measures 77 Western, 58 Vedic and only 11 joint exposures over 249 candidate dates. Preserve earlier frozen studies; no qualified total-return, causal ownership or astrofinancial validation, no new required runtime.

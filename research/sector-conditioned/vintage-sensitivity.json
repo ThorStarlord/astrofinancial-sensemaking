@@ -1,0 +1,128 @@
+{
+  "source": "issuer-result.json",
+  "method": "supplemental exclude affected current or previous-year quarter for metric with direct sum versus September YTD discrepancy; no independence claim",
+  "comparisons": {
+    "BBAS3-ITUB4": {
+      "revenue_yoy": {
+        "n": 11,
+        "excluded": [
+          "2023Q4"
+        ],
+        "pearson": 0.08496496648223886,
+        "periods": [
+          "2023Q1",
+          "2023Q2",
+          "2023Q3",
+          "2024Q1",
+          "2024Q2",
+          "2024Q3",
+          "2024Q4",
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ]
+      },
+      "gross_yoy": {
+        "n": 11,
+        "excluded": [
+          "2023Q4"
+        ],
+        "pearson": -0.14529792589827936,
+        "periods": [
+          "2023Q1",
+          "2023Q2",
+          "2023Q3",
+          "2024Q1",
+          "2024Q2",
+          "2024Q3",
+          "2024Q4",
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ]
+      },
+      "attributable_yoy_difference": {
+        "n": 12,
+        "excluded": [],
+        "pearson": 0.030125461627295604,
+        "periods": [
+          "2023Q1",
+          "2023Q2",
+          "2023Q3",
+          "2023Q4",
+          "2024Q1",
+          "2024Q2",
+          "2024Q3",
+          "2024Q4",
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ]
+      }
+    },
+    "PETR4-PRIO3": {
+      "revenue_yoy": {
+        "n": 10,
+        "excluded": [
+          "2023Q4",
+          "2024Q4"
+        ],
+        "pearson": -0.09372914220297415,
+        "periods": [
+          "2023Q1",
+          "2023Q2",
+          "2023Q3",
+          "2024Q1",
+          "2024Q2",
+          "2024Q3",
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ]
+      },
+      "gross_yoy": {
+        "n": 10,
+        "excluded": [
+          "2023Q4",
+          "2024Q4"
+        ],
+        "pearson": -0.24099206074484592,
+        "periods": [
+          "2023Q1",
+          "2023Q2",
+          "2023Q3",
+          "2024Q1",
+          "2024Q2",
+          "2024Q3",
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ]
+      },
+      "attributable_yoy_difference": {
+        "n": 12,
+        "excluded": [],
+        "pearson": -0.756777954006976,
+        "periods": [
+          "2023Q1",
+          "2023Q2",
+          "2023Q3",
+          "2023Q4",
+          "2024Q1",
+          "2024Q2",
+          "2024Q3",
+          "2024Q4",
+          "2025Q1",
+          "2025Q2",
+          "2025Q3",
+          "2025Q4"
+        ]
+      }
+    }
+  }
+}

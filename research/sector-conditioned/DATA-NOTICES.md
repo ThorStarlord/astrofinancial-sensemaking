@@ -1,0 +1,5 @@
+# Data notices
+
+CVM selected DFP/ITR observations and derived accounting database in this directory are provided under Open Data Commons Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/ ; individual content subject to applicable source rights. Attribution: Comissão de Valores Mobiliários (CVM), Dados Abertos DFP and ITR, 2022–2025. Source URLs/digests in retained inputs.
+
+BovDB research aggregates are separately attributed to Cardoso et al. (2021) and GINFO/FURG BovDB authors, https://github.com/Ginfofinance/BovDbV3repository ; underlying dataset authors' license CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Use the historical price research only for noncommercial purposes consistent with applicable source rights. No raw quote rows or proprietary event records retained. Ipeadata actual Ibovespa source attribution and digests in price-result.json. No original index rows retained. Swiss Ephemeris and exchange-calendars research tools separately installed; no engine binaries or kernels redistributed. Authored code/prose remain under repository license; no additional license granted over third-party source content.
