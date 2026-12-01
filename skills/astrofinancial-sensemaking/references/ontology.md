@@ -69,3 +69,19 @@ Relations: experiences_constraint, appraises, reports_affect, intends, reports_a
 | Forecast distribution comparison | Matched target, calculation base, reference date, distribution statistic, respondent counts and composition uncertainty |
 
 Relations: makes_available, receives, interprets_as, attributes_cause_to, communicates_to, updates_judgment, changes_composition, contributes_to_distribution. Distinguish external information from reception; differences in aggregate statistics cannot identify individual updates or interpersonal propagation. See [information and interpretation](information-interpretation.md).
+
+## Cognitive mediation extension
+
+| Entity | Required meaning |
+|---|---|
+| Prior belief | Elicited pre-exposure belief about a specified target; time, instrument, population |
+| Information assignment | Assigned content, comparison, allocation procedure; distinct from actual reception and comprehension |
+| Attention cue | Assigned salience intervention or independently measured attention, with distinction between the two |
+| Adopted explanatory model | Independently elicited causal links; distinct from assigned narrative and verified economic mechanism |
+| Target-specific expectation | Elicited expected quantity, horizon and units; distinct from confidence and distributional uncertainty |
+| Confidence / uncertainty measure | Exact question, construct, scale and source transformation; confidence in understanding is not forecast precision |
+| Matched belief revision | Same subject and compatible target measurements, chronology, missingness and selection |
+| Narrative-dependent response | Explicit factorial contrasts and interaction estimand; distinct from identified mediated effect |
+| Choice opportunity | Alternatives, incentives, eligibility, constraints, timing and observed versus hypothetical action |
+
+Relations: assigned_information, assigned_cue, attends_to, endorses_model, expects_target, reports_confidence, revises_same_target, chooses_among, contrasts_with. Never infer uptake or latent mediation from assignment alone; do not infer persistence from selected follow-up respondents or actual action from an expectation. See [cognitive mediation](cognitive-mediation.md).

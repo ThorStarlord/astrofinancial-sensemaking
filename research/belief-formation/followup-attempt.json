@@ -1,0 +1,104 @@
+{
+  "archive": {
+    "bytes": 44242264,
+    "md5": "e132c04abad62809984d6065b735f696",
+    "sha256": "88064ca96747255697e518f9ea6b4267b3c0a0a3271dd9c0deb679ea0c46e8e0",
+    "url": "https://zenodo.org/records/15311300/files/narratives_replication.zip?download=1"
+  },
+  "attention": {
+    "analysis_source": {
+      "bytes": 1108,
+      "member": "ReplicationDirectory/analysis/table8.do",
+      "sha256": "4dbddd381c77993f6ba4de7cf683cf1fa50b6fbefa0273a3ffbabca201510f32"
+    },
+    "contrasts": {
+      "dagcode_govspend": {
+        "difference": 0.09141679787210544,
+        "normal_95": [
+          0.044418736699367495,
+          0.13841485904484338
+        ],
+        "se": 0.02397860263915201
+      },
+      "inflation_12": {
+        "difference": 0.45922003211130935,
+        "normal_95": [
+          0.10994399897486684,
+          0.8084960652477519
+        ],
+        "se": 0.17820205772267475
+      }
+    },
+    "data": {
+      "bytes": 7652578,
+      "columns": [
+        "Tr",
+        "dagcode_govspend",
+        "inflation_12"
+      ],
+      "labels": {
+        "Tr": "treatment",
+        "dagcode_govspend": "Dummy. Was the auxiliary code 'govspend' assigned?",
+        "inflation_12": "12-month inflation expectations"
+      },
+      "member": "ReplicationDirectory/processed/attention_experiment.dta",
+      "rows": 1126,
+      "sha256": "757e29577b0bcaf4f417e67d77acd8e7ab3387b2e982cdfa7557751d63061c1e",
+      "treatment_labels": {
+        "1": "baseline",
+        "2": "prime_govspending"
+      }
+    },
+    "groups": {
+      "attention": {
+        "dagcode_govspend": {
+          "assigned": 557,
+          "mean": 0.2513464991023339,
+          "missing": 0,
+          "n": 557,
+          "sd": 0.4341772383793863,
+          "twenty_count": 0,
+          "zero_count": 417
+        },
+        "inflation_12": {
+          "assigned": 557,
+          "mean": 7.113016160215039,
+          "missing": 0,
+          "n": 557,
+          "sd": 3.178267065614686,
+          "twenty_count": 14,
+          "zero_count": 0
+        }
+      },
+      "control": {
+        "dagcode_govspend": {
+          "assigned": 569,
+          "mean": 0.15992970123022848,
+          "missing": 0,
+          "n": 569,
+          "sd": 0.36686336345259196,
+          "twenty_count": 0,
+          "zero_count": 478
+        },
+        "inflation_12": {
+          "assigned": 569,
+          "mean": 6.653796128103729,
+          "missing": 0,
+          "n": 569,
+          "sd": 2.7839079173149353,
+          "twenty_count": 8,
+          "zero_count": 0
+        }
+      }
+    },
+    "outcomes": [
+      "dagcode_govspend",
+      "inflation_12"
+    ]
+  },
+  "method": "unadjusted contrasts; available cases; approximate independent-cell normal intervals",
+  "narrative": {
+    "reason": "Unexpected narrative labels: {1: 'baseline', 2: 'energy', 3: 'pudem'}",
+    "status": "not_evaluable"
+  }
+}
