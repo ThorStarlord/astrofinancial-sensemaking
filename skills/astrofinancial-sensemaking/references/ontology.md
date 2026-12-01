@@ -30,3 +30,16 @@ Claim stages: E0 symbolic interpretation, E1 registered hypothesis, E2 explorato
 | Mediation hypothesis | Specified exposure, intermediate, downstream outcome, temporal ordering, confounders, causal assumptions and identification limits |
 
 Relations: acts_within, constrained_by, aggregated_from, measured_by, hypothesized_to_mediate, exposed_to_narrative, alternative_explanation_for. Do not infer an individual's state from an aggregate (ecological fallacy), a corporate psyche from organizational agency, or a causal mediation path from a correlation. Symbolic event interpretation remains legitimate E0 without asserting physical influence. See [human-mediated research](human-mediated.md).
+
+## Institutional agency extension
+
+| Entity | Required meaning |
+|---|---|
+| Authorized role | Acting capacity, mandate, applicable authority, decision rights and material constraints |
+| Deliberative event | Participants in authorized roles, available information, alternatives, rule, timing and source |
+| Recorded vote | Documented choice between alternatives by an authorized participant; not a psychological measurement |
+| Institutional decision | Rule-mediated collective act, valid authority, decision date, announcement and implementation |
+| Forecast target identity | Precisely defined economic quantity, horizon or meeting label, population, reference date and historical availability |
+| Survey-median discrepancy | Actual outcome minus prior same-horizon survey median; distinct from traded surprise |
+
+Relations: authorized_by, advises, votes_for, aggregated_under, decides, announces, implemented_on, represented_in_series_on, anticipates, updates_same_target. Maintain distinct clocks and measurement levels. See [agency and institutional mediation](agency-institutional-mediation.md).

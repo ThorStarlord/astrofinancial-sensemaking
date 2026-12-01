@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.3
+# Astrofinancial Sensemaking — Research-driven skill 0.5.4
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -86,3 +86,7 @@ The [human-mediated method](skills/astrofinancial-sensemaking/references/human-m
 ## Behavioral and financial transmission (v0.5.3)
 
 The [executed cohort/FX inquiry](research/human-mediated-transmission/README.md) uses 365 weekly CFTC Brazilian-real futures observations and exactly reproduced BCB sources to study role-based exposure changes and two conventional financial links. All four prespecified comparisons failed the incremental improvement screen. [Behavioral-transmission guidance](skills/astrofinancial-sensemaking/references/behavioral-transmission.md) separates aggregation, clearing constraints, role heterogeneity, institutional mechanisms and actual psychological measures. [Competing mechanism designs](research/human-mediated-transmission/MECHANISM-DESIGNS.md) retain distinct research routes without participant recruitment, causal claims or additional astrological fitting on spent samples.
+
+## Subjectivity, agency and institutional mediation (v0.5.4)
+
+The [executed institutional inquiry](research/agency-institutional-mediation/README.md) reconciles all 56 Copom meetings in 2019–2025 with official daily policy targets and 9,113 meeting-specific Focus forecast records. Forty-eight decisions match the preceding survey median; eight differ. The same next-meeting forecast horizon is followed across the event, with explicit decision/effective/reference-time distinctions. Two documented 5–4 votes illustrate why institutional action does not measure individual subjectivity. Independent Western and Lahiri event-reference calculations remain symbolic, not explanations of votes or market outcomes. The [portable agency method](skills/astrofinancial-sensemaking/references/agency-institutional-mediation.md) adds authority, deliberation, material conditions, expectation updating and issuer transmission to the prior human-mediated approach. No fit, participant profiling or causal claim.
