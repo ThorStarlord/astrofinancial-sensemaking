@@ -1,0 +1,35 @@
+# Applied human-mediated interpretation: BBAS3 and PETR4
+
+This is an independent reinterpretation of the three previously retained [institutional transmission cases](../institutional-transmission/README.md), not an additional event sample, new market-price experiment or proof of a psychological mechanism. The earlier cases were selected with known outcomes; do not reuse them as confirmatory evidence. The source-linked decision and price observations remain intact.
+
+## What is actually observable?
+
+| Case | Actor and observed action | Ordinary transmission | Recorded response | Missing human intermediate |
+|---|---|---|---|---|
+| 19–22 February 2021 | Ministry announced nomination for Petrobras leadership; see [official MME statement](https://www.gov.br/mme/pt-br/assuntos/noticias/indicacao-para-a-presidencia-da-petrobras) | Governance uncertainty, prospective fuel-price policy, perceived state-control risk and spillover; Reuters also notes options expiry | PETR4 -21.51%, BBAS3 -11.65%, ITUB4 -7.28%, IBOV -4.87% in [contemporaneous Reuters final-close reporting](https://economia.uol.com.br/noticias/reuters/2021/02/22/ibovespa-derrete-quase-5-com-risco-politico-petrobras-perde-r74-bi.htm) | No direct measures of decision-makers' affect, investors' beliefs before and after the announcement, order flow by cohort or belief in astrology |
+| 7–8 March 2024 | Petrobras board proposed BRL 14.2bn dividends, [SEC 6-K](https://www.sec.gov/Archives/edgar/data/1119639/000129281424000700/pbr20240307_6k.htm) | Disappointment relative to expectations of extraordinary dividends and reported policy concerns; firm-specific distribution, capex and governance | PETR4 -10.57%, PRIO3 +3.11%, BBAS3 -0.98%, ITUB4 +0.92%, IBOV -0.99% ([Reuters](https://economia.uol.com.br/noticias/reuters/2024/03/08/petrobras-perde-r50-bi-em-valor-de-mercado-e-derruba-ibovespa.htm)) | No individual investor survey, independently measured distribution expectations at comparable times, or validated flow-based sentiment measure |
+| 8–9 May 2024 | Copom cut Selic to 10.50%, [official statement](https://bcb.gov.br/controleinflacao/comunicadoscopom/18160); BB earnings accompanied credit concerns | Rates, margins/funding, provisions and credit exposure; oil-price effects for Petrobras | BBAS3 -4.37%, ITUB4 -3.00%, PETR4 +0.97%, IBOV -1.00% ([Reuters](https://economia.uol.com.br/noticias/reuters/2024/05/09/ibovespa-fecha-em-queda-apos-corte-menor-da-selic-e-repercussao-de-balancos.htm)) | No identified psychological mediator; no direct measure of individual or collective risk aversion, order composition or natal-specific response |
+
+Reported contemporaneous percentage moves are isolated observations, not a qualified historical adjusted-price panel. Do not infer motive from price direction. The institutional and sector mechanisms explain why a shared sky or macro expectation need not produce identical asset responses.
+
+## Separate astronomical and interpretive branches
+
+Reused the actual [earlier calculated snapshots](../institutional-transmission/astronomy.json), 20:30 UTC reference (20:00–21:00 sensitivity, not verified closes). No fresh ephemeris claim. The sampled tropical and Lahiri Moon signs on the three response dates were respectively Cancer/Gemini, Aquarius/Aquarius, Gemini/Taurus.
+
+- Western: the 2021 response did not require a fixed-sign Moon; a shared Aquarius Moon on the 2024 distribution response is compatible symbolically with persistence, collective conviction or a release of prior expectations, but the configuration supplies no unique prediction of a Petrobras decline relative to PRIO. The May banking response also does not require a fixed tropical Moon. Preserve counterexamples.
+- Vedic: the 2021 Gemini Moon, March Aquarius Moon and May Taurus Moon have different rashi lords (Mercury, Saturn, Venus under traditional rulership); the May Taurus placement is an exaltation-sign classification, not a claim that an actor's mind was exalted or that BB should rise. The prior directed-contact and sign-lord results remain separate traditional analyses. No individual natal chart or house analysis is warranted.
+
+## Human-mediated mechanism, operationalized
+
+For BBAS3 vs ITUB4, consider two interacting channels: shared credit/rate expectations and differential public-policy/governance responsibilities. For PETR4 vs PRIO3, consider shared oil/FX expectations and firm-specific dividend, production and investment choices. A governance announcement may update investors' distributions of anticipated cash flows or discount rates without implying a private emotional state. For an empirical study, measure actual expectation revisions from qualified timestamped forecasts, then independently measure actor behavior (e.g. qualified trade/flow or documented board decision); use a separate market response target and contemporaneously available finance/news controls. Aggregate forecast statistics do not identify individual belief, sentiment or psychological causes. Announcement cases alone do not establish whether expectation changes preceded or mediated the response.
+
+A possible hypothesis is that an astronomical timing feature is associated with persistence or abrupt change in independently measured expectations, which in turn has different economic transmission by issuer. A conventional rival is that new information and institutional constraints account for both expectation and market revisions. A belief-mediated rival requires actual observation or experimental assignment of astrological narrative exposure. Corporate event charts remain optional symbolic comparisons; none gives the natal identity of the actors. The earlier observed market responses do not distinguish these three rivals.
+
+## Research commitments
+
+1. First test the aggregate-expectation intermediate in a separately frozen public-data inquiry; preserve negative results.
+2. Seek a permissioned, timestamped decision or trading-behavior dataset and independent market targets, not a proxy labeled as a person's psyche. Qualification must include historical releases, adjustment and survivorship/ownership, not merely coverage. No such comprehensive actor-level trading panel is currently verified.
+3. If a human participant study is warranted, require voluntary consent, validated psychological measures, repeated within-person observations, confidential natal-time collection only when needed, blinded scoring and prespecified analysis. An independent randomized narrative experiment can test belief/framing effects without claiming celestial effects. No human participants were recruited or measured.
+4. Only then consider mediation with a design that distinguishes the astronomical, psychological, decision, institutional and outcome clocks. Do not promote a two-variable correlation to a mechanism or undertake a new market fit simply because a proxy result is null.
+
+The portable [human-mediated method](../../skills/astrofinancial-sensemaking/references/human-mediated.md) generalizes these distinctions without requiring a new runtime.
