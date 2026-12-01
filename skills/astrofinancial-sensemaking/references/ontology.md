@@ -112,3 +112,16 @@ Relations: intends_action, assigns_probability_to, has_opportunity, constrained_
 | Security outcome | Instrument-specific adjusted return convention, corporate actions, session and actual information availability, separate from company accounting performance |
 
 Relations: constrains_opportunity, aggregates_to, exposes_sector_to, recorded_in_account, adjusted_or_restated_as, hypothesized_to_transmit_to, distinct_from_security_outcome. Neither common exposure nor issuer co-movement establishes causal mediation. See [material transmission](material-transmission.md).
+
+## Comparative sector-conditioned extension
+
+| Entity | Required meaning |
+|---|---|
+| Comparative security pair | Exact instruments, share rights, time-qualified control and sector/subsector, common sample and material confounders |
+| Event-screened price observation | Adjacent sessions, raw close convention, known action/factor screen and remaining incompleteness; not total-return qualification |
+| Filing availability | Exact document and version, reference period, CVM receipt date, verified announcement/session timestamp if known |
+| Comparative accounting sensitivity | Alternate valid residual construction, affected current/prior vintages and retained/excluded comparison pairs |
+| Explanatory comparator | Contemporaneous peer or index realization, training/evaluation windows, baseline and loss; not forecast |
+| Prospective exposure support | Distinct traditions, calculated flags, fixed observation clock, calendar status, exclusive/joint cells, runs and regime concentration; no outcome evidence |
+
+Relations: compares_with, shares_sector_exposure, differs_in_control, screened_for_known_actions, received_as_version, sensitive_to_vintage, explains_contemporaneously, requires_prior_availability, has_exclusive_support. Do not identify ownership effects, human mediation or forecasting skill from these comparisons. See [comparative sector-conditioned research](sector-conditioned.md).

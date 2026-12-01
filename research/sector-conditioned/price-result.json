@@ -1,0 +1,413 @@
+{
+  "acquisition_run": 46712271734,
+  "job": 142874683664,
+  "source_revision": "e566b3c7920a5b7c97dd4565aff436ec5431b2be",
+  "analysis": {
+    "archive": {
+      "bytes": 262721009,
+      "sha256": "d9472a983a5f6193e6e32687f3910a5e5f5ce38e298df88c299bfb370fc56924"
+    },
+    "calendar_version": "4.13.1",
+    "columns": {
+      "event": [
+        "id_event",
+        "description",
+        "ds_bovespa"
+      ],
+      "eventprice": [
+        "id_ticker",
+        "date",
+        "id_event",
+        "factor",
+        "applied"
+      ],
+      "price": [
+        "id_ticker",
+        "date",
+        "open",
+        "high",
+        "low",
+        "average",
+        "close",
+        "buy_offer",
+        "business",
+        "sell_offer",
+        "amount_stock",
+        "volume",
+        "factor"
+      ],
+      "ticker": [
+        "id_ticker",
+        "id_company",
+        "ticker",
+        "id_type",
+        "codisi",
+        "call",
+        "put",
+        "id_ticker_assist"
+      ],
+      "type": [
+        "id_type",
+        "ds_type"
+      ]
+    },
+    "coverage": {
+      "candidate_adjacent_returns": 497,
+      "common_event_screened_returns": 283,
+      "evaluation_2023": 139,
+      "excluded_event_or_neighbour_sessions": 173,
+      "expected_sessions": 498,
+      "removed_adjacent_returns": 214,
+      "train_2022": 144
+    },
+    "database_member": {
+      "basename": "Database_define.db",
+      "uncompressed_bytes": 1091792896
+    },
+    "index": {
+      "common_returns": 283,
+      "explanatory": {
+        "BBAS3": {
+          "beta": 1.0412220531829137,
+          "eval_mean_mse": 0.0002332245234860498,
+          "eval_mse": 0.00017276865963919256,
+          "eval_zero_mse": 0.00024298236066732601,
+          "evaluation_n": 139,
+          "intercept": 0.0017241267052394876,
+          "train_n": 144
+        },
+        "ITUB4": {
+          "beta": 0.8699812898192472,
+          "eval_mean_mse": 0.00023618076607551176,
+          "eval_mse": 0.00011489583673754026,
+          "eval_zero_mse": 0.00023909279445271422,
+          "evaluation_n": 139,
+          "intercept": 0.0007028057317048823,
+          "train_n": 144
+        },
+        "PETR4": {
+          "beta": 1.1274581699111472,
+          "eval_mean_mse": 0.00037455167705503404,
+          "eval_mse": 0.0003320485246535267,
+          "eval_zero_mse": 0.00039930471347421787,
+          "evaluation_n": 139,
+          "intercept": 0.004325052586692862,
+          "train_n": 144
+        },
+        "PRIO3": {
+          "beta": 1.0456136367755688,
+          "eval_mean_mse": 0.00045377780280230504,
+          "eval_mse": 0.000401635496728159,
+          "eval_zero_mse": 0.00046108329030849636,
+          "evaluation_n": 139,
+          "intercept": 0.0022222846694811304,
+          "train_n": 144
+        }
+      },
+      "missing_sessions": [],
+      "peer_same_index_sample": {
+        "BBAS3": {
+          "beta": 0.7756838055708517,
+          "eval_mean_mse": 0.0002332245234860498,
+          "eval_mse": 0.00017337484300770743,
+          "eval_zero_mse": 0.00024298236066732601,
+          "evaluation_n": 139,
+          "intercept": 0.001343967989037753,
+          "train_n": 144
+        },
+        "PETR4": {
+          "beta": 0.3779065955025029,
+          "eval_mean_mse": 0.00037455167705503404,
+          "eval_mse": 0.0003272748568291776,
+          "eval_zero_mse": 0.00039930471347421787,
+          "evaluation_n": 139,
+          "intercept": 0.00381501777200508,
+          "train_n": 144
+        }
+      },
+      "receipt": {
+        "metadata": {
+          "bytes": 895,
+          "sha256": "abfbe6c6d3cf1c2e8baeab86414ed47fbd85ca85f3a4d5aada6d064135a534b6",
+          "url": "https://www.ipeadata.gov.br/api/odata4/Metadados('GM366_IBVSP366')"
+        },
+        "name": "Índice de ações - Ibovespa - fechamento",
+        "observations": {
+          "bytes": 1414903,
+          "sha256": "006ad7a82eca7b9ebe474d2b127318f22b9dcf07423ee29e5629dd95467123f8",
+          "url": "https://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='GM366_IBVSP366')?%24filter=VALDATA+ge+2022-01-01T00%3A00%3A00-03%3A00+and+VALDATA+lt+2024-01-01T00%3A00%3A00-03%3A00"
+        },
+        "series": "GM366_IBVSP366",
+        "source": "Bolsa de Valores, Mercadorias e Futuros (BM&FBovespa)"
+      },
+      "outside_requested_range_count": 7844,
+      "extra_in_range_dates": [
+        "2022-02-05",
+        "2022-02-06",
+        "2022-02-12",
+        "2022-02-13",
+        "2022-02-19",
+        "2022-02-20",
+        "2022-02-26",
+        "2022-02-27",
+        "2022-02-28"
+      ],
+      "response_filter_note": "Server response included dates outside query; only exact scheduled 2022–2023 endpoints entered calculations. Original log retains date-only audit."
+    },
+    "license": "CC BY-NC 4.0, noncommercial research only",
+    "limits": [
+      "CC BY-NC research only, aggregates not underlying price rows; underlying rights not independently guaranteed",
+      "Known-event-screened raw close changes when factors constant, not total returns; event ledger may omit distributions",
+      "Current archive revision and calendar library, not point-in-time dataset; known event screen retrospective",
+      "Contemporaneous peer/index explains co-movement, not prediction; no astrology fit, no causal ownership effect"
+    ],
+    "paired_spread_comovement": {
+      "2022": {
+        "correlation": 0.23447856418975915,
+        "n": 144,
+        "same_sign": 81,
+        "spread_mean": -0.0010411893457071026,
+        "spread_sd": 0.028181570404068653
+      },
+      "2023": {
+        "correlation": 0.03330009947920626,
+        "n": 139,
+        "same_sign": 75,
+        "spread_mean": -0.0008306900438365426,
+        "spread_sd": 0.02690091082280326
+      },
+      "all": {
+        "correlation": 0.14809084742406192,
+        "n": 283,
+        "same_sign": 156,
+        "spread_mean": -0.0009377992292406438,
+        "spread_sd": 0.027511364935354728
+      }
+    },
+    "pairwise": {
+      "BBAS3-ITUB4": {
+        "2022": {
+          "correlation": 0.6665892235906358,
+          "n": 144,
+          "same_sign": 101,
+          "spread_mean": 0.0010984354311575457,
+          "spread_sd": 0.015778588925354147
+        },
+        "2023": {
+          "correlation": 0.5531321650835173,
+          "n": 139,
+          "same_sign": 106,
+          "spread_mean": 0.0014437680835654315,
+          "spread_sd": 0.014506587751190752
+        },
+        "all": {
+          "correlation": 0.6211499383691413,
+          "n": 283,
+          "same_sign": 207,
+          "spread_mean": 0.0012680511155557651,
+          "spread_sd": 0.015141312842231693
+        }
+      },
+      "BBAS3-PETR4": {
+        "2022": {
+          "correlation": 0.6078092904224761,
+          "n": 144,
+          "same_sign": 100,
+          "spread_mean": -0.0026397603928067464,
+          "spread_sd": 0.019650774259676724
+        },
+        "2023": {
+          "correlation": 0.26977921244216135,
+          "n": 139,
+          "same_sign": 78,
+          "spread_mean": -0.0016560822712257926,
+          "spread_sd": 0.021229557122463147
+        },
+        "all": {
+          "correlation": 0.4808863531552604,
+          "n": 283,
+          "same_sign": 178,
+          "spread_mean": -0.0021566110680726384,
+          "spread_sd": 0.020411032684094305
+        }
+      },
+      "BBAS3-PRIO3": {
+        "2022": {
+          "correlation": 0.26706555572293805,
+          "n": 144,
+          "same_sign": 96,
+          "spread_mean": -0.000500135615942098,
+          "spread_sd": 0.03024369073677279
+        },
+        "2023": {
+          "correlation": 0.18634348641948292,
+          "n": 139,
+          "same_sign": 72,
+          "spread_mean": 0.0006183758561761811,
+          "spread_sd": 0.023851867096250205
+        },
+        "all": {
+          "correlation": 0.23857091875512174,
+          "n": 283,
+          "same_sign": 168,
+          "spread_mean": 0.000049239276723770506,
+          "spread_sd": 0.027249675634459965
+        }
+      },
+      "ITUB4-PETR4": {
+        "2022": {
+          "correlation": 0.4557839789340159,
+          "n": 144,
+          "same_sign": 95,
+          "spread_mean": -0.0037381958239642923,
+          "spread_sd": 0.02200551675120781
+        },
+        "2023": {
+          "correlation": 0.19120155332518857,
+          "n": 139,
+          "same_sign": 75,
+          "spread_mean": -0.003099850354791224,
+          "spread_sd": 0.022363160579861416
+        },
+        "all": {
+          "correlation": 0.3468271251474449,
+          "n": 283,
+          "same_sign": 170,
+          "spread_mean": -0.003424662183628404,
+          "spread_sd": 0.022144820533784228
+        }
+      },
+      "ITUB4-PRIO3": {
+        "2022": {
+          "correlation": 0.3051693972412914,
+          "n": 144,
+          "same_sign": 84,
+          "spread_mean": -0.001598571047099644,
+          "spread_sd": 0.028468560460491833
+        },
+        "2023": {
+          "correlation": 0.14935620734641547,
+          "n": 139,
+          "same_sign": 75,
+          "spread_mean": -0.0008253922273892504,
+          "spread_sd": 0.02441248561576614
+        },
+        "all": {
+          "correlation": 0.24389209515107105,
+          "n": 283,
+          "same_sign": 159,
+          "spread_mean": -0.001218811838831995,
+          "spread_sd": 0.026509846547531638
+        }
+      },
+      "PETR4-PRIO3": {
+        "2022": {
+          "correlation": 0.456921853542196,
+          "n": 144,
+          "same_sign": 93,
+          "spread_mean": 0.0021396247768646483,
+          "spread_sd": 0.027341338210408815
+        },
+        "2023": {
+          "correlation": 0.35971071834670765,
+          "n": 139,
+          "same_sign": 90,
+          "spread_mean": 0.002274458127401974,
+          "spread_sd": 0.023142534011109335
+        },
+        "all": {
+          "correlation": 0.41997036272547245,
+          "n": 283,
+          "same_sign": 183,
+          "spread_mean": 0.002205850344796409,
+          "spread_sd": 0.02532136500017104
+        }
+      }
+    },
+    "peer_contemporaneous_explanation": {
+      "BBAS3": {
+        "beta": 0.7756838055708517,
+        "eval_mean_mse": 0.0002332245234860498,
+        "eval_mse": 0.00017337484300770743,
+        "eval_zero_mse": 0.00024298236066732601,
+        "evaluation_n": 139,
+        "intercept": 0.001343967989037753,
+        "train_n": 144
+      },
+      "PETR4": {
+        "beta": 0.3779065955025029,
+        "eval_mean_mse": 0.00037455167705503404,
+        "eval_mse": 0.0003272748568291776,
+        "eval_zero_mse": 0.00039930471347421787,
+        "evaluation_n": 139,
+        "intercept": 0.00381501777200508,
+        "train_n": 144
+      }
+    },
+    "period": [
+      "2022-01-03",
+      "2023-12-28"
+    ],
+    "series": {
+      "BBAS3": {
+        "event_dates": 16,
+        "event_factor_exact_overlap": 0,
+        "event_labels": {
+          "(1, 'ex-dividendos', 'ED', 1)": 5,
+          "(6, 'ex-juros', 'EJ', 1)": 12,
+          "(9, 'ex-direitos', 'EX', 1)": 4
+        },
+        "extra": [],
+        "factor_change_dates": 15,
+        "missing": [],
+        "rows": 498
+      },
+      "ITUB4": {
+        "event_dates": 32,
+        "event_factor_exact_overlap": 0,
+        "event_labels": {
+          "(6, 'ex-juros', 'EJ', 1)": 32
+        },
+        "extra": [],
+        "factor_change_dates": 17,
+        "missing": [],
+        "rows": 498
+      },
+      "PETR4": {
+        "event_dates": 8,
+        "event_factor_exact_overlap": 0,
+        "event_labels": {
+          "(1, 'ex-dividendos', 'ED', 1)": 8,
+          "(6, 'ex-juros', 'EJ', 1)": 6,
+          "(7, 'ex-restituicao', 'ER', 1)": 2
+        },
+        "extra": [],
+        "factor_change_dates": 8,
+        "missing": [],
+        "rows": 498
+      },
+      "PRIO3": {
+        "event_dates": 1,
+        "event_factor_exact_overlap": 0,
+        "event_labels": {
+          "(1, 'ex-dividendos', 'ED', 1)": 1
+        },
+        "extra": [],
+        "factor_change_dates": 0,
+        "missing": [],
+        "rows": 498
+      }
+    },
+    "source": "https://github.com/Ginfofinance/BovDbV3repository",
+    "tables": [
+      "company",
+      "event",
+      "eventprice",
+      "price",
+      "price5",
+      "sqlite_sequence",
+      "ticker",
+      "type"
+    ]
+  }
+}

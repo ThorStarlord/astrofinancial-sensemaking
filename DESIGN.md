@@ -63,3 +63,7 @@ Distinguish target-specific probability, intended action, perceived opportunity,
 ## Material reproduction and issuer transmission (v0.5.10)
 
 The research-specific public-data acquisition and offline replay remain under research/material-transmission, not the required runtime. The portable method qualifies resource stocks, economic flows, price/volume/mix, accounting identity and reporting vintages, sector-to-issuer exposure and security-return translation. Observed association is not a verified causal chain or celestial timing effect. Preserve the qualified shorter bank panel, Brent source fallback, vintage discrepancies, nominal-income context and all prior null results. The next evaluation needs permissioned adjusted security observations and separate publication clocks; do not re-use the spent panel for astrological validation.
+
+## Comparative sector-conditioned research (v0.5.11)
+
+Use matched case comparisons and time-qualified accounting/financial evidence before testing any shared-sky or institutional hypothesis. Distinguish sector/issuer/ownership contrasts, event-screened raw price and total returns, contemporaneous explanatory regressions and ex ante forecasts, exact filing version and information availability. Retain qualified historical price aggregate, official accounting and outcome-blind geometry separately. Preserve sparse overlap, null results and original frozen windows; do not fit astrology on the spent panel. Research-only scripts and dependencies remain outside the portable runtime.
