@@ -1,0 +1,2624 @@
+{
+  "acquisition_run": 46712271734,
+  "job": 142874683304,
+  "source_revision": "e566b3c7920a5b7c97dd4565aff436ec5431b2be",
+  "prior_panel_exact_comparisons": 96,
+  "analysis": {
+    "coverage": {
+      "archives": 8,
+      "issuer_quarters": 64,
+      "matched_quarters_per_sector": 12,
+      "filing_references": 64,
+      "filing_versions": 67
+    },
+    "annual": {
+      "2022": {
+        "BBAS3": {
+          "revenue": 236549.051,
+          "gross": 74346.567,
+          "attributable": 27630.407,
+          "provision": -18038.862
+        },
+        "ITUB4": {
+          "revenue": 283372,
+          "gross": 115570,
+          "attributable": 29702
+        },
+        "PETR4": {
+          "revenue": 641256,
+          "gross": 334100,
+          "attributable": 188328
+        },
+        "PRIO3": {
+          "revenue": 6363.475,
+          "gross": 4257.172,
+          "attributable": 3427.072
+        }
+      },
+      "2023": {
+        "BBAS3": {
+          "revenue": 265438.605,
+          "gross": 88748.731,
+          "attributable": 29860.965,
+          "provision": -25353.184,
+          "revenue_yoy": 12.212923230032313,
+          "gross_yoy": 19.371659756663682,
+          "attributable_yoy_difference": 2230.558000000001,
+          "attributable_yoy_pct_if_positive": 8.072838015017304
+        },
+        "ITUB4": {
+          "revenue": 313221,
+          "gross": 124526,
+          "attributable": 33105,
+          "revenue_yoy": 10.53350366302952,
+          "gross_yoy": 7.749415938392312,
+          "attributable_yoy_difference": 3403,
+          "attributable_yoy_pct_if_positive": 11.457140933270482
+        },
+        "PETR4": {
+          "revenue": 511994,
+          "gross": 269933,
+          "attributable": 124606,
+          "revenue_yoy": -20.15762815474631,
+          "gross_yoy": -19.20592636935049,
+          "attributable_yoy_difference": -63722,
+          "attributable_yoy_pct_if_positive": -33.83564844314175
+        },
+        "PRIO3": {
+          "revenue": 11905.041,
+          "gross": 7658.904,
+          "attributable": 5179.905,
+          "revenue_yoy": 87.08395962897629,
+          "gross_yoy": 79.9059093689426,
+          "attributable_yoy_difference": 1752.8329999999996,
+          "attributable_yoy_pct_if_positive": 51.14666397437813
+        }
+      },
+      "2024": {
+        "BBAS3": {
+          "revenue": 273505.274,
+          "gross": 104514.447,
+          "attributable": 26358.86,
+          "provision": -47705.982,
+          "revenue_yoy": 3.0389961550619127,
+          "gross_yoy": 17.764441048740174,
+          "attributable_yoy_difference": -3502.1049999999996,
+          "attributable_yoy_pct_if_positive": -11.72803692044112
+        },
+        "ITUB4": {
+          "revenue": 335328,
+          "gross": 135739,
+          "attributable": 41085,
+          "revenue_yoy": 7.057955884184008,
+          "gross_yoy": 9.004545235533135,
+          "attributable_yoy_difference": 7980,
+          "attributable_yoy_pct_if_positive": 24.10512007249661
+        },
+        "PETR4": {
+          "revenue": 490829,
+          "gross": 246462,
+          "attributable": 36606,
+          "revenue_yoy": -4.133837505908278,
+          "gross_yoy": -8.69512064104796,
+          "attributable_yoy_difference": -88000,
+          "attributable_yoy_pct_if_positive": -70.62260244290002
+        },
+        "PRIO3": {
+          "revenue": 14360.653,
+          "gross": 7274.777,
+          "attributable": 10301.606,
+          "revenue_yoy": 20.626657228647936,
+          "gross_yoy": -5.015430406230448,
+          "attributable_yoy_difference": 5121.701,
+          "attributable_yoy_pct_if_positive": 98.87635004889086
+        }
+      },
+      "2025": {
+        "BBAS3": {
+          "revenue": 319462.104,
+          "gross": 101010.718,
+          "attributable": 13698.124,
+          "provision": -66633.285,
+          "revenue_yoy": 16.802904502675165,
+          "gross_yoy": -3.352387254175504,
+          "attributable_yoy_difference": -12660.736,
+          "attributable_yoy_pct_if_positive": -48.032183485932244
+        },
+        "ITUB4": {
+          "revenue": 387118,
+          "gross": 138947,
+          "attributable": 44857,
+          "revenue_yoy": 15.444579635461398,
+          "gross_yoy": 2.36335909355454,
+          "attributable_yoy_difference": 3772,
+          "attributable_yoy_pct_if_positive": 9.180966289400017
+        },
+        "PETR4": {
+          "revenue": 497549,
+          "gross": 236998,
+          "attributable": 110129,
+          "revenue_yoy": 1.3691122570182346,
+          "gross_yoy": -3.839942871517721,
+          "attributable_yoy_difference": 73523,
+          "attributable_yoy_pct_if_positive": 200.84958749931707
+        },
+        "PRIO3": {
+          "revenue": 15583.96,
+          "gross": 3114.907,
+          "attributable": 2251.479,
+          "revenue_yoy": 8.518463610255033,
+          "gross_yoy": -57.182096440894334,
+          "attributable_yoy_difference": -8050.127,
+          "attributable_yoy_pct_if_positive": -78.14438836041681
+        }
+      }
+    },
+    "quarterly": {
+      "2022Q1": {
+        "BBAS3": {
+          "revenue": 48490.439,
+          "gross": 15395.344,
+          "attributable": 4567.917,
+          "provision": -5654.515
+        },
+        "ITUB4": {
+          "revenue": 65336,
+          "gross": 34963,
+          "attributable": 6651
+        },
+        "PETR4": {
+          "revenue": 141641,
+          "gross": 74766,
+          "attributable": 44561
+        },
+        "PRIO3": {
+          "revenue": 1529.995,
+          "gross": 1067.9,
+          "attributable": 1068.97
+        }
+      },
+      "2022Q2": {
+        "BBAS3": {
+          "revenue": 57469.566,
+          "gross": 17972.846,
+          "attributable": 8202.219,
+          "provision": -1359.403
+        },
+        "ITUB4": {
+          "revenue": 36100,
+          "gross": 28743,
+          "attributable": 7456
+        },
+        "PETR4": {
+          "revenue": 170960,
+          "gross": 95861,
+          "attributable": 54330
+        },
+        "PRIO3": {
+          "revenue": 1873.985,
+          "gross": 1216.649,
+          "attributable": 639.08
+        }
+      },
+      "2022Q3": {
+        "BBAS3": {
+          "revenue": 65638.828,
+          "gross": 19846.109,
+          "attributable": 7508.933,
+          "provision": -4042.214
+        },
+        "ITUB4": {
+          "revenue": 36723,
+          "gross": 29311,
+          "attributable": 8092
+        },
+        "PETR4": {
+          "revenue": 170076,
+          "gross": 86836,
+          "attributable": 46096
+        },
+        "PRIO3": {
+          "revenue": 1985.786,
+          "gross": 1373.475,
+          "attributable": 792.314
+        }
+      },
+      "2022Q4": {
+        "BBAS3": {
+          "revenue": 64950.21799999999,
+          "gross": 21132.267999999996,
+          "attributable": 7351.338,
+          "provision": -6982.730000000001
+        },
+        "ITUB4": {
+          "revenue": 175586,
+          "gross": 29157,
+          "attributable": 7503
+        },
+        "PETR4": {
+          "revenue": 158579,
+          "gross": 76637,
+          "attributable": 43341
+        },
+        "PRIO3": {
+          "revenue": 973.7090000000007,
+          "gross": 599.1479999999997,
+          "attributable": 926.7080000000001
+        }
+      },
+      "2023Q1": {
+        "BBAS3": {
+          "revenue": 65909.746,
+          "gross": 21215.834,
+          "attributable": 6691.197,
+          "provision": -6333.17,
+          "revenue_yoy": 35.92317858784493,
+          "gross_yoy": 37.806820035979705,
+          "attributable_yoy_difference": 2123.2799999999997,
+          "attributable_yoy_pct_if_positive": 46.4824557889296
+        },
+        "ITUB4": {
+          "revenue": 75704,
+          "gross": 27879,
+          "attributable": 7355,
+          "revenue_yoy": 15.868740051426467,
+          "gross_yoy": -20.261419214598288,
+          "attributable_yoy_difference": 704,
+          "attributable_yoy_pct_if_positive": 10.584874454969185
+        },
+        "PETR4": {
+          "revenue": 139068,
+          "gross": 73311,
+          "attributable": 38156,
+          "revenue_yoy": -1.8165644128465663,
+          "gross_yoy": -1.9460717438407826,
+          "attributable_yoy_difference": -6405,
+          "attributable_yoy_pct_if_positive": -14.37355535109176
+        },
+        "PRIO3": {
+          "revenue": 2814.955,
+          "gross": 1833.069,
+          "attributable": 1162.065,
+          "revenue_yoy": 83.98458818492871,
+          "gross_yoy": 71.65174641820393,
+          "attributable_yoy_difference": 93.09500000000003,
+          "attributable_yoy_pct_if_positive": 8.708850575787919
+        }
+      },
+      "2023Q2": {
+        "BBAS3": {
+          "revenue": 66896.468,
+          "gross": 22172.498,
+          "attributable": 8362.908,
+          "provision": -5137.779,
+          "revenue_yoy": 16.40329422358957,
+          "gross_yoy": 23.36664988950552,
+          "attributable_yoy_difference": 160.6890000000003,
+          "attributable_yoy_pct_if_positive": 1.9590918018648429
+        },
+        "ITUB4": {
+          "revenue": 82045,
+          "gross": 32265,
+          "attributable": 8619,
+          "revenue_yoy": 127.27146814404433,
+          "gross_yoy": 12.253418223567468,
+          "attributable_yoy_difference": 1163,
+          "attributable_yoy_pct_if_positive": 15.59817596566524
+        },
+        "PETR4": {
+          "revenue": 113840,
+          "gross": 57681,
+          "attributable": 28782,
+          "revenue_yoy": -33.41132428638278,
+          "gross_yoy": -39.82850168473102,
+          "attributable_yoy_difference": -25548,
+          "attributable_yoy_pct_if_positive": -47.023743787962445
+        },
+        "PRIO3": {
+          "revenue": 2311.206,
+          "gross": 1468.134,
+          "attributable": 840.969,
+          "revenue_yoy": 23.331083226386575,
+          "gross_yoy": 20.670300144084287,
+          "attributable_yoy_difference": 201.889,
+          "attributable_yoy_pct_if_positive": 31.59056769105588
+        }
+      },
+      "2023Q3": {
+        "BBAS3": {
+          "revenue": 70840.719,
+          "gross": 23204.775,
+          "attributable": 8035.059,
+          "provision": -6118.581,
+          "revenue_yoy": 7.925021147543965,
+          "gross_yoy": 16.923549094686518,
+          "attributable_yoy_difference": 526.1260000000002,
+          "attributable_yoy_pct_if_positive": 7.006667924723797
+        },
+        "ITUB4": {
+          "revenue": 80380,
+          "gross": 32408,
+          "attributable": 8358,
+          "revenue_yoy": 118.88189962693679,
+          "gross_yoy": 10.565999112961011,
+          "attributable_yoy_difference": 266,
+          "attributable_yoy_pct_if_positive": 3.287197231833905
+        },
+        "PETR4": {
+          "revenue": 124828,
+          "gross": 66315,
+          "attributable": 26625,
+          "revenue_yoy": -26.60457677744067,
+          "gross_yoy": -23.631903818692713,
+          "attributable_yoy_difference": -19471,
+          "attributable_yoy_pct_if_positive": -42.24010760152724
+        },
+        "PRIO3": {
+          "revenue": 4045.49,
+          "gross": 2417.892,
+          "attributable": 1628.824,
+          "revenue_yoy": 103.72235477538867,
+          "gross_yoy": 76.04193742150385,
+          "attributable_yoy_difference": 836.5100000000001,
+          "attributable_yoy_pct_if_positive": 105.5780915142229
+        }
+      },
+      "2023Q4": {
+        "BBAS3": {
+          "revenue": 61791.67199999999,
+          "gross": 22155.623999999996,
+          "attributable": 6771.8009999999995,
+          "provision": -7763.654000000002,
+          "revenue_yoy": -4.8630260178649465,
+          "gross_yoy": 4.842622665962781,
+          "attributable_yoy_difference": -579.5370000000003,
+          "attributable_yoy_pct_if_positive": -7.883422038273857
+        },
+        "ITUB4": {
+          "revenue": 75092,
+          "gross": 31974,
+          "attributable": 8773,
+          "revenue_yoy": -57.233492419669,
+          "gross_yoy": 9.66148780738758,
+          "attributable_yoy_difference": 1270,
+          "attributable_yoy_pct_if_positive": 16.92656270825004
+        },
+        "PETR4": {
+          "revenue": 134258,
+          "gross": 72626,
+          "attributable": 31043,
+          "revenue_yoy": -15.336835268225935,
+          "gross_yoy": -5.233764369690885,
+          "attributable_yoy_difference": -12298,
+          "attributable_yoy_pct_if_positive": -28.374979811264154
+        },
+        "PRIO3": {
+          "revenue": 2995.1979999999985,
+          "gross": 2201.617,
+          "attributable": 1548.0469999999996,
+          "revenue_yoy": 207.60709821928282,
+          "gross_yoy": 267.45795696555797,
+          "attributable_yoy_difference": 621.3389999999995,
+          "attributable_yoy_pct_if_positive": 67.0479805936713
+        }
+      },
+      "2024Q1": {
+        "BBAS3": {
+          "revenue": 66655.193,
+          "gross": 25698.776,
+          "attributable": 8029.522,
+          "provision": -9412.698,
+          "revenue_yoy": 1.131011793005543,
+          "gross_yoy": 21.13017098455805,
+          "attributable_yoy_difference": 1338.3249999999998,
+          "attributable_yoy_pct_if_positive": 20.001279292778264
+        },
+        "ITUB4": {
+          "revenue": 79968,
+          "gross": 33338,
+          "attributable": 9811,
+          "revenue_yoy": 5.63246327803022,
+          "gross_yoy": 19.581046665949287,
+          "attributable_yoy_difference": 2456,
+          "attributable_yoy_pct_if_positive": 33.39225016995242
+        },
+        "PETR4": {
+          "revenue": 117721,
+          "gross": 60701,
+          "attributable": 23700,
+          "revenue_yoy": -15.350044582506396,
+          "gross_yoy": -17.20069293830394,
+          "attributable_yoy_difference": -14456,
+          "attributable_yoy_pct_if_positive": -37.88657091938359
+        },
+        "PRIO3": {
+          "revenue": 3200.186,
+          "gross": 1812.547,
+          "attributable": 1045.553,
+          "revenue_yoy": 13.685156601082449,
+          "gross_yoy": -1.1195432359611068,
+          "attributable_yoy_difference": -116.51199999999994,
+          "attributable_yoy_pct_if_positive": -10.026289407219036
+        }
+      },
+      "2024Q2": {
+        "BBAS3": {
+          "revenue": 66597.527,
+          "gross": 25574.459,
+          "attributable": 8696.957,
+          "provision": -7299.781,
+          "revenue_yoy": -0.44687112629023806,
+          "gross_yoy": 15.343156192865592,
+          "attributable_yoy_difference": 334.0490000000009,
+          "attributable_yoy_pct_if_positive": 3.9944119916182297
+        },
+        "ITUB4": {
+          "revenue": 86189,
+          "gross": 34614,
+          "attributable": 10073,
+          "revenue_yoy": 5.050886708513613,
+          "gross_yoy": 7.280334728033466,
+          "attributable_yoy_difference": 1454,
+          "attributable_yoy_pct_if_positive": 16.869706462466638
+        },
+        "PETR4": {
+          "revenue": 122258,
+          "gross": 61047,
+          "attributable": -2605,
+          "revenue_yoy": 7.39458889669713,
+          "gross_yoy": 5.835543766578244,
+          "attributable_yoy_difference": -31387,
+          "attributable_yoy_pct_if_positive": null
+        },
+        "PRIO3": {
+          "revenue": 4595.041,
+          "gross": 2404.46,
+          "attributable": 1420.009,
+          "revenue_yoy": 98.81572650815203,
+          "gross_yoy": 63.776603498045816,
+          "attributable_yoy_difference": 579.04,
+          "attributable_yoy_pct_if_positive": 68.85390543527762
+        }
+      },
+      "2024Q3": {
+        "BBAS3": {
+          "revenue": 68547.731,
+          "gross": 26114.371,
+          "attributable": 5266.011,
+          "provision": -14479.271,
+          "revenue_yoy": -3.236822031690556,
+          "gross_yoy": 12.538781349959205,
+          "attributable_yoy_difference": -2769.048,
+          "attributable_yoy_pct_if_positive": -34.462074267282915
+        },
+        "ITUB4": {
+          "revenue": 77935,
+          "gross": 35320,
+          "attributable": 10366,
+          "revenue_yoy": -3.0418014431450646,
+          "gross_yoy": 8.985435694890143,
+          "attributable_yoy_difference": 2008,
+          "attributable_yoy_pct_if_positive": 24.02488633644413
+        },
+        "PETR4": {
+          "revenue": 129582,
+          "gross": 66578,
+          "attributable": 32555,
+          "revenue_yoy": 3.808440414009673,
+          "gross_yoy": 0.39659202292090523,
+          "attributable_yoy_difference": 5930,
+          "attributable_yoy_pct_if_positive": 22.272300469483564
+        },
+        "PRIO3": {
+          "revenue": 3578.288,
+          "gross": 1448.413,
+          "attributable": 887.149,
+          "revenue_yoy": -11.548712269712691,
+          "gross_yoy": -40.096042337705725,
+          "attributable_yoy_difference": -741.6750000000001,
+          "attributable_yoy_pct_if_positive": -45.53438554441732
+        }
+      },
+      "2024Q4": {
+        "BBAS3": {
+          "revenue": 71704.82299999997,
+          "gross": 27126.841,
+          "attributable": 4366.369999999999,
+          "provision": -16514.232000000004,
+          "revenue_yoy": 16.042859303111246,
+          "gross_yoy": 22.437720553481167,
+          "attributable_yoy_difference": -2405.4310000000005,
+          "attributable_yoy_pct_if_positive": -35.521288945141784
+        },
+        "ITUB4": {
+          "revenue": 91236,
+          "gross": 32467,
+          "attributable": 10835,
+          "revenue_yoy": 21.498961274170348,
+          "gross_yoy": 1.541877775692746,
+          "attributable_yoy_difference": 2062,
+          "attributable_yoy_pct_if_positive": 23.503932520232528
+        },
+        "PETR4": {
+          "revenue": 121268,
+          "gross": 58136,
+          "attributable": -17044,
+          "revenue_yoy": -9.675401093417157,
+          "gross_yoy": -19.95153250901881,
+          "attributable_yoy_difference": -48087,
+          "attributable_yoy_pct_if_positive": null
+        },
+        "PRIO3": {
+          "revenue": 2987.138000000001,
+          "gross": 1609.357,
+          "attributable": 6948.895,
+          "revenue_yoy": -0.269097401907914,
+          "gross_yoy": -26.901136755393885,
+          "attributable_yoy_difference": 5400.848000000001,
+          "attributable_yoy_pct_if_positive": 348.88139701184804
+        }
+      },
+      "2025Q1": {
+        "BBAS3": {
+          "revenue": 71720.089,
+          "gross": 23767.88,
+          "attributable": 3438.804,
+          "provision": -15455.871,
+          "revenue_yoy": 7.598651765962194,
+          "gross_yoy": -7.5135718526049615,
+          "attributable_yoy_difference": -4590.718,
+          "attributable_yoy_pct_if_positive": -57.172992364925335
+        },
+        "ITUB4": {
+          "revenue": 97490,
+          "gross": 35458,
+          "attributable": 10507,
+          "revenue_yoy": 21.91126450580232,
+          "gross_yoy": 6.359109724638556,
+          "attributable_yoy_difference": 696,
+          "attributable_yoy_pct_if_positive": 7.094078075629406
+        },
+        "PETR4": {
+          "revenue": 123144,
+          "gross": 60709,
+          "attributable": 35209,
+          "revenue_yoy": 4.60665471751005,
+          "gross_yoy": 0.013179354541104082,
+          "attributable_yoy_difference": 11509,
+          "attributable_yoy_pct_if_positive": 48.561181434599156
+        },
+        "PRIO3": {
+          "revenue": 4440.809,
+          "gross": 1400.923,
+          "attributable": 2072.659,
+          "revenue_yoy": 38.767215405604546,
+          "gross_yoy": -22.709700769138674,
+          "attributable_yoy_difference": 1027.106,
+          "attributable_yoy_pct_if_positive": 98.23567050163884
+        }
+      },
+      "2025Q2": {
+        "BBAS3": {
+          "revenue": 77532.482,
+          "gross": 24196.415,
+          "attributable": 2782.083,
+          "provision": -16179.908,
+          "revenue_yoy": 16.41946104094827,
+          "gross_yoy": -5.388360316830154,
+          "attributable_yoy_difference": -5914.874,
+          "attributable_yoy_pct_if_positive": -68.01084563255861
+        },
+        "ITUB4": {
+          "revenue": 102761,
+          "gross": 31531,
+          "attributable": 11137,
+          "revenue_yoy": 19.22751163141467,
+          "gross_yoy": -8.906800716473107,
+          "attributable_yoy_difference": 1064,
+          "attributable_yoy_pct_if_positive": 10.56289089645588
+        },
+        "PETR4": {
+          "revenue": 119128,
+          "gross": 56679,
+          "attributable": 26652,
+          "revenue_yoy": -2.5601596623533784,
+          "gross_yoy": -7.155142758857924,
+          "attributable_yoy_difference": 29257,
+          "attributable_yoy_pct_if_positive": null
+        },
+        "PRIO3": {
+          "revenue": 3327.79,
+          "gross": 514.572,
+          "attributable": 680.674,
+          "revenue_yoy": -27.57866578339563,
+          "gross_yoy": -78.59926969049184,
+          "attributable_yoy_difference": -739.335,
+          "attributable_yoy_pct_if_positive": -52.065515077721344
+        }
+      },
+      "2025Q3": {
+        "BBAS3": {
+          "revenue": 84767.065,
+          "gross": 25322.953,
+          "attributable": 2237.301,
+          "provision": -17682.282,
+          "revenue_yoy": 23.661372540544058,
+          "gross_yoy": -3.0305841944268885,
+          "attributable_yoy_difference": -3028.7100000000005,
+          "attributable_yoy_pct_if_positive": -57.51431206657184
+        },
+        "ITUB4": {
+          "revenue": 97389,
+          "gross": 35912,
+          "attributable": 11306,
+          "revenue_yoy": 24.961827163662022,
+          "gross_yoy": 1.6761041902604745,
+          "attributable_yoy_difference": 940,
+          "attributable_yoy_pct_if_positive": 9.068107273779669
+        },
+        "PETR4": {
+          "revenue": 127906,
+          "gross": 61117,
+          "attributable": 32705,
+          "revenue_yoy": -1.2933895139757068,
+          "gross_yoy": -8.202409204241645,
+          "attributable_yoy_difference": 150,
+          "attributable_yoy_pct_if_positive": 0.4607587160190496
+        },
+        "PRIO3": {
+          "revenue": 3563.082,
+          "gross": 832.619,
+          "attributable": 348.705,
+          "revenue_yoy": -0.424951820535413,
+          "gross_yoy": -42.515083750283935,
+          "attributable_yoy_difference": -538.444,
+          "attributable_yoy_pct_if_positive": -60.693750429747425
+        }
+      },
+      "2025Q4": {
+        "BBAS3": {
+          "revenue": 85442.468,
+          "gross": 27723.469999999987,
+          "attributable": 5239.936,
+          "provision": -17315.224000000002,
+          "revenue_yoy": 19.158606667225197,
+          "gross_yoy": 2.1994046413291723,
+          "attributable_yoy_difference": 873.5660000000007,
+          "attributable_yoy_pct_if_positive": 20.00668747724084
+        },
+        "ITUB4": {
+          "revenue": 89478,
+          "gross": 36046,
+          "attributable": 11907,
+          "revenue_yoy": -1.9268709719847399,
+          "gross_yoy": 11.023500785412876,
+          "attributable_yoy_difference": 1072,
+          "attributable_yoy_pct_if_positive": 9.89386248269497
+        },
+        "PETR4": {
+          "revenue": 127371,
+          "gross": 58493,
+          "attributable": 15563,
+          "revenue_yoy": 5.032654946069859,
+          "gross_yoy": 0.6140773359020191,
+          "attributable_yoy_difference": 32607,
+          "attributable_yoy_pct_if_positive": null
+        },
+        "PRIO3": {
+          "revenue": 4252.278999999999,
+          "gross": 366.7930000000001,
+          "attributable": -850.5590000000002,
+          "revenue_yoy": 42.35294787184245,
+          "gross_yoy": -77.20872373252175,
+          "attributable_yoy_difference": -7799.454000000001,
+          "attributable_yoy_pct_if_positive": null
+        }
+      }
+    },
+    "comparisons": {
+      "BBAS3-ITUB4": {
+        "revenue_yoy": {
+          "n": 12,
+          "pearson": 0.27879293790877097,
+          "same_sign": 10,
+          "opposite_sign": 2,
+          "periods": [
+            "2023Q1",
+            "2023Q2",
+            "2023Q3",
+            "2023Q4",
+            "2024Q1",
+            "2024Q2",
+            "2024Q3",
+            "2024Q4",
+            "2025Q1",
+            "2025Q2",
+            "2025Q3",
+            "2025Q4"
+          ]
+        },
+        "gross_yoy": {
+          "n": 12,
+          "pearson": -0.1640386343307391,
+          "same_sign": 9,
+          "opposite_sign": 3,
+          "periods": [
+            "2023Q1",
+            "2023Q2",
+            "2023Q3",
+            "2023Q4",
+            "2024Q1",
+            "2024Q2",
+            "2024Q3",
+            "2024Q4",
+            "2025Q1",
+            "2025Q2",
+            "2025Q3",
+            "2025Q4"
+          ]
+        },
+        "attributable_yoy_difference": {
+          "n": 12,
+          "pearson": 0.030125461627295604,
+          "same_sign": 6,
+          "opposite_sign": 6,
+          "periods": [
+            "2023Q1",
+            "2023Q2",
+            "2023Q3",
+            "2023Q4",
+            "2024Q1",
+            "2024Q2",
+            "2024Q3",
+            "2024Q4",
+            "2025Q1",
+            "2025Q2",
+            "2025Q3",
+            "2025Q4"
+          ]
+        }
+      },
+      "PETR4-PRIO3": {
+        "revenue_yoy": {
+          "n": 12,
+          "pearson": -0.19454529251354552,
+          "same_sign": 6,
+          "opposite_sign": 6,
+          "periods": [
+            "2023Q1",
+            "2023Q2",
+            "2023Q3",
+            "2023Q4",
+            "2024Q1",
+            "2024Q2",
+            "2024Q3",
+            "2024Q4",
+            "2025Q1",
+            "2025Q2",
+            "2025Q3",
+            "2025Q4"
+          ]
+        },
+        "gross_yoy": {
+          "n": 12,
+          "pearson": -0.025009161029717047,
+          "same_sign": 5,
+          "opposite_sign": 7,
+          "periods": [
+            "2023Q1",
+            "2023Q2",
+            "2023Q3",
+            "2023Q4",
+            "2024Q1",
+            "2024Q2",
+            "2024Q3",
+            "2024Q4",
+            "2025Q1",
+            "2025Q2",
+            "2025Q3",
+            "2025Q4"
+          ]
+        },
+        "attributable_yoy_difference": {
+          "n": 12,
+          "pearson": -0.756777954006976,
+          "same_sign": 2,
+          "opposite_sign": 10,
+          "periods": [
+            "2023Q1",
+            "2023Q2",
+            "2023Q3",
+            "2023Q4",
+            "2024Q1",
+            "2024Q2",
+            "2024Q3",
+            "2024Q4",
+            "2025Q1",
+            "2025Q2",
+            "2025Q3",
+            "2025Q4"
+          ]
+        }
+      }
+    },
+    "filing_clock": [
+      {
+        "ticker": "BBAS3",
+        "ref": "2022-03-31",
+        "kind": "itr",
+        "earliest_received": "2022-05-11",
+        "selected_received": "2022-05-11",
+        "selected_version": 1,
+        "selected_id": "114798",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=114798",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-05-11",
+            "doc_id": "114798"
+          }
+        ],
+        "days_to_selected_receipt": 41
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2022-06-30",
+        "kind": "itr",
+        "earliest_received": "2022-08-10",
+        "selected_received": "2022-08-10",
+        "selected_version": 1,
+        "selected_id": "119445",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=119445",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-08-10",
+            "doc_id": "119445"
+          }
+        ],
+        "days_to_selected_receipt": 41
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2022-09-30",
+        "kind": "itr",
+        "earliest_received": "2022-11-09",
+        "selected_received": "2022-11-09",
+        "selected_version": 1,
+        "selected_id": "121573",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=121573",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-11-09",
+            "doc_id": "121573"
+          }
+        ],
+        "days_to_selected_receipt": 40
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2022-12-31",
+        "kind": "dfp",
+        "earliest_received": "2023-02-13",
+        "selected_received": "2023-02-13",
+        "selected_version": 1,
+        "selected_id": "123498",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=123498",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-02-13",
+            "doc_id": "123498"
+          }
+        ],
+        "days_to_selected_receipt": 44
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2022-03-31",
+        "kind": "itr",
+        "earliest_received": "2022-05-09",
+        "selected_received": "2022-05-09",
+        "selected_version": 1,
+        "selected_id": "114510",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=114510",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-05-09",
+            "doc_id": "114510"
+          }
+        ],
+        "days_to_selected_receipt": 39
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2022-06-30",
+        "kind": "itr",
+        "earliest_received": "2022-08-08",
+        "selected_received": "2022-08-08",
+        "selected_version": 1,
+        "selected_id": "119296",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=119296",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-08-08",
+            "doc_id": "119296"
+          }
+        ],
+        "days_to_selected_receipt": 39
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2022-09-30",
+        "kind": "itr",
+        "earliest_received": "2022-11-10",
+        "selected_received": "2022-11-10",
+        "selected_version": 1,
+        "selected_id": "121658",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=121658",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-11-10",
+            "doc_id": "121658"
+          }
+        ],
+        "days_to_selected_receipt": 41
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2022-12-31",
+        "kind": "dfp",
+        "earliest_received": "2023-02-07",
+        "selected_received": "2023-02-07",
+        "selected_version": 1,
+        "selected_id": "123392",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=123392",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-02-07",
+            "doc_id": "123392"
+          }
+        ],
+        "days_to_selected_receipt": 38
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2022-03-31",
+        "kind": "itr",
+        "earliest_received": "2022-05-05",
+        "selected_received": "2022-05-05",
+        "selected_version": 1,
+        "selected_id": "114416",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=114416",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-05-05",
+            "doc_id": "114416"
+          }
+        ],
+        "days_to_selected_receipt": 35
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2022-06-30",
+        "kind": "itr",
+        "earliest_received": "2022-07-28",
+        "selected_received": "2022-07-28",
+        "selected_version": 1,
+        "selected_id": "118820",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=118820",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-07-28",
+            "doc_id": "118820"
+          }
+        ],
+        "days_to_selected_receipt": 28
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2022-09-30",
+        "kind": "itr",
+        "earliest_received": "2022-11-03",
+        "selected_received": "2022-11-03",
+        "selected_version": 1,
+        "selected_id": "121328",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=121328",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-11-03",
+            "doc_id": "121328"
+          }
+        ],
+        "days_to_selected_receipt": 34
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2022-12-31",
+        "kind": "dfp",
+        "earliest_received": "2023-03-02",
+        "selected_received": "2023-03-02",
+        "selected_version": 1,
+        "selected_id": "123817",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=123817",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-03-02",
+            "doc_id": "123817"
+          }
+        ],
+        "days_to_selected_receipt": 61
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2022-03-31",
+        "kind": "itr",
+        "earliest_received": "2022-05-04",
+        "selected_received": "2022-05-04",
+        "selected_version": 1,
+        "selected_id": "114282",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=114282",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-05-04",
+            "doc_id": "114282"
+          }
+        ],
+        "days_to_selected_receipt": 34
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2022-06-30",
+        "kind": "itr",
+        "earliest_received": "2022-08-03",
+        "selected_received": "2022-08-03",
+        "selected_version": 1,
+        "selected_id": "119205",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=119205",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-08-03",
+            "doc_id": "119205"
+          }
+        ],
+        "days_to_selected_receipt": 34
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2022-09-30",
+        "kind": "itr",
+        "earliest_received": "2022-10-31",
+        "selected_received": "2022-10-31",
+        "selected_version": 1,
+        "selected_id": "121259",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=121259",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2022-10-31",
+            "doc_id": "121259"
+          }
+        ],
+        "days_to_selected_receipt": 31
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2022-12-31",
+        "kind": "dfp",
+        "earliest_received": "2023-03-01",
+        "selected_received": "2023-03-01",
+        "selected_version": 1,
+        "selected_id": "123803",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=123803",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-03-01",
+            "doc_id": "123803"
+          }
+        ],
+        "days_to_selected_receipt": 60
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2023-03-31",
+        "kind": "itr",
+        "earliest_received": "2023-05-15",
+        "selected_received": "2023-05-15",
+        "selected_version": 1,
+        "selected_id": "126756",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=126756",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-05-15",
+            "doc_id": "126756"
+          }
+        ],
+        "days_to_selected_receipt": 45
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2023-06-30",
+        "kind": "itr",
+        "earliest_received": "2023-08-09",
+        "selected_received": "2023-08-09",
+        "selected_version": 1,
+        "selected_id": "129901",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=129901",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-08-09",
+            "doc_id": "129901"
+          }
+        ],
+        "days_to_selected_receipt": 40
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2023-09-30",
+        "kind": "itr",
+        "earliest_received": "2023-11-08",
+        "selected_received": "2023-11-08",
+        "selected_version": 1,
+        "selected_id": "131934",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=131934",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-11-08",
+            "doc_id": "131934"
+          }
+        ],
+        "days_to_selected_receipt": 39
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2023-12-31",
+        "kind": "dfp",
+        "earliest_received": "2024-02-08",
+        "selected_received": "2024-02-08",
+        "selected_version": 1,
+        "selected_id": "133944",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=133944",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-02-08",
+            "doc_id": "133944"
+          }
+        ],
+        "days_to_selected_receipt": 39
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2023-03-31",
+        "kind": "itr",
+        "earliest_received": "2023-05-08",
+        "selected_received": "2023-05-08",
+        "selected_version": 1,
+        "selected_id": "125859",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=125859",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-05-08",
+            "doc_id": "125859"
+          }
+        ],
+        "days_to_selected_receipt": 38
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2023-06-30",
+        "kind": "itr",
+        "earliest_received": "2023-08-07",
+        "selected_received": "2023-08-07",
+        "selected_version": 1,
+        "selected_id": "129776",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=129776",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-08-07",
+            "doc_id": "129776"
+          }
+        ],
+        "days_to_selected_receipt": 38
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2023-09-30",
+        "kind": "itr",
+        "earliest_received": "2023-11-06",
+        "selected_received": "2023-11-06",
+        "selected_version": 1,
+        "selected_id": "131805",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=131805",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-11-06",
+            "doc_id": "131805"
+          }
+        ],
+        "days_to_selected_receipt": 37
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2023-12-31",
+        "kind": "dfp",
+        "earliest_received": "2024-02-05",
+        "selected_received": "2024-02-05",
+        "selected_version": 1,
+        "selected_id": "133853",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=133853",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-02-05",
+            "doc_id": "133853"
+          }
+        ],
+        "days_to_selected_receipt": 36
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2023-03-31",
+        "kind": "itr",
+        "earliest_received": "2023-05-11",
+        "selected_received": "2023-05-11",
+        "selected_version": 1,
+        "selected_id": "126375",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=126375",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-05-11",
+            "doc_id": "126375"
+          }
+        ],
+        "days_to_selected_receipt": 41
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2023-06-30",
+        "kind": "itr",
+        "earliest_received": "2023-08-04",
+        "selected_received": "2023-08-04",
+        "selected_version": 1,
+        "selected_id": "129730",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=129730",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-08-04",
+            "doc_id": "129730"
+          }
+        ],
+        "days_to_selected_receipt": 35
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2023-09-30",
+        "kind": "itr",
+        "earliest_received": "2023-11-09",
+        "selected_received": "2023-11-09",
+        "selected_version": 1,
+        "selected_id": "132143",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=132143",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-11-09",
+            "doc_id": "132143"
+          }
+        ],
+        "days_to_selected_receipt": 40
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2023-12-31",
+        "kind": "dfp",
+        "earliest_received": "2024-03-08",
+        "selected_received": "2024-03-25",
+        "selected_version": 2,
+        "selected_id": "135086",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=135086",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-03-08",
+            "doc_id": "134555"
+          },
+          {
+            "version": 2,
+            "received": "2024-03-25",
+            "doc_id": "135086"
+          }
+        ],
+        "days_to_selected_receipt": 85
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2023-03-31",
+        "kind": "itr",
+        "earliest_received": "2023-05-03",
+        "selected_received": "2023-05-03",
+        "selected_version": 1,
+        "selected_id": "125710",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=125710",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-05-03",
+            "doc_id": "125710"
+          }
+        ],
+        "days_to_selected_receipt": 33
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2023-06-30",
+        "kind": "itr",
+        "earliest_received": "2023-08-02",
+        "selected_received": "2023-08-02",
+        "selected_version": 1,
+        "selected_id": "129676",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=129676",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-08-02",
+            "doc_id": "129676"
+          }
+        ],
+        "days_to_selected_receipt": 33
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2023-09-30",
+        "kind": "itr",
+        "earliest_received": "2023-10-31",
+        "selected_received": "2023-10-31",
+        "selected_version": 1,
+        "selected_id": "131719",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=131719",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2023-10-31",
+            "doc_id": "131719"
+          }
+        ],
+        "days_to_selected_receipt": 31
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2023-12-31",
+        "kind": "dfp",
+        "earliest_received": "2024-03-08",
+        "selected_received": "2024-03-08",
+        "selected_version": 1,
+        "selected_id": "134591",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=134591",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-03-08",
+            "doc_id": "134591"
+          }
+        ],
+        "days_to_selected_receipt": 68
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2024-03-31",
+        "kind": "itr",
+        "earliest_received": "2024-05-08",
+        "selected_received": "2024-05-08",
+        "selected_version": 1,
+        "selected_id": "136703",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=136703",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-05-08",
+            "doc_id": "136703"
+          }
+        ],
+        "days_to_selected_receipt": 38
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2024-06-30",
+        "kind": "itr",
+        "earliest_received": "2024-08-07",
+        "selected_received": "2024-08-07",
+        "selected_version": 1,
+        "selected_id": "140502",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=140502",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-08-07",
+            "doc_id": "140502"
+          }
+        ],
+        "days_to_selected_receipt": 38
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2024-09-30",
+        "kind": "itr",
+        "earliest_received": "2024-11-13",
+        "selected_received": "2024-11-13",
+        "selected_version": 1,
+        "selected_id": "143102",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=143102",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-11-13",
+            "doc_id": "143102"
+          }
+        ],
+        "days_to_selected_receipt": 44
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2024-12-31",
+        "kind": "dfp",
+        "earliest_received": "2025-02-19",
+        "selected_received": "2025-02-19",
+        "selected_version": 1,
+        "selected_id": "144874",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=144874",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-02-19",
+            "doc_id": "144874"
+          }
+        ],
+        "days_to_selected_receipt": 50
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2024-03-31",
+        "kind": "itr",
+        "earliest_received": "2024-05-06",
+        "selected_received": "2024-05-06",
+        "selected_version": 1,
+        "selected_id": "136434",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=136434",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-05-06",
+            "doc_id": "136434"
+          }
+        ],
+        "days_to_selected_receipt": 36
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2024-06-30",
+        "kind": "itr",
+        "earliest_received": "2024-08-06",
+        "selected_received": "2024-08-06",
+        "selected_version": 1,
+        "selected_id": "140428",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=140428",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-08-06",
+            "doc_id": "140428"
+          }
+        ],
+        "days_to_selected_receipt": 37
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2024-09-30",
+        "kind": "itr",
+        "earliest_received": "2024-11-04",
+        "selected_received": "2024-11-04",
+        "selected_version": 1,
+        "selected_id": "142517",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=142517",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-11-04",
+            "doc_id": "142517"
+          }
+        ],
+        "days_to_selected_receipt": 35
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2024-12-31",
+        "kind": "dfp",
+        "earliest_received": "2025-02-05",
+        "selected_received": "2025-02-05",
+        "selected_version": 1,
+        "selected_id": "144592",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=144592",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-02-05",
+            "doc_id": "144592"
+          }
+        ],
+        "days_to_selected_receipt": 36
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2024-03-31",
+        "kind": "itr",
+        "earliest_received": "2024-05-13",
+        "selected_received": "2024-05-13",
+        "selected_version": 1,
+        "selected_id": "137205",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=137205",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-05-13",
+            "doc_id": "137205"
+          }
+        ],
+        "days_to_selected_receipt": 43
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2024-06-30",
+        "kind": "itr",
+        "earliest_received": "2024-08-08",
+        "selected_received": "2024-08-08",
+        "selected_version": 1,
+        "selected_id": "140652",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=140652",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-08-08",
+            "doc_id": "140652"
+          }
+        ],
+        "days_to_selected_receipt": 39
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2024-09-30",
+        "kind": "itr",
+        "earliest_received": "2024-11-07",
+        "selected_received": "2024-11-07",
+        "selected_version": 1,
+        "selected_id": "142766",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=142766",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-11-07",
+            "doc_id": "142766"
+          }
+        ],
+        "days_to_selected_receipt": 38
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2024-12-31",
+        "kind": "dfp",
+        "earliest_received": "2025-02-26",
+        "selected_received": "2025-02-26",
+        "selected_version": 1,
+        "selected_id": "145077",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=145077",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-02-26",
+            "doc_id": "145077"
+          }
+        ],
+        "days_to_selected_receipt": 57
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2024-03-31",
+        "kind": "itr",
+        "earliest_received": "2024-05-07",
+        "selected_received": "2024-05-07",
+        "selected_version": 1,
+        "selected_id": "136634",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=136634",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-05-07",
+            "doc_id": "136634"
+          }
+        ],
+        "days_to_selected_receipt": 37
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2024-06-30",
+        "kind": "itr",
+        "earliest_received": "2024-08-06",
+        "selected_received": "2024-08-06",
+        "selected_version": 1,
+        "selected_id": "140433",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=140433",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-08-06",
+            "doc_id": "140433"
+          }
+        ],
+        "days_to_selected_receipt": 37
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2024-09-30",
+        "kind": "itr",
+        "earliest_received": "2024-11-05",
+        "selected_received": "2024-11-05",
+        "selected_version": 1,
+        "selected_id": "142576",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=142576",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2024-11-05",
+            "doc_id": "142576"
+          }
+        ],
+        "days_to_selected_receipt": 36
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2024-12-31",
+        "kind": "dfp",
+        "earliest_received": "2025-03-13",
+        "selected_received": "2025-03-13",
+        "selected_version": 1,
+        "selected_id": "145387",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=145387",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-03-13",
+            "doc_id": "145387"
+          }
+        ],
+        "days_to_selected_receipt": 72
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2025-03-31",
+        "kind": "itr",
+        "earliest_received": "2025-05-15",
+        "selected_received": "2025-05-15",
+        "selected_version": 1,
+        "selected_id": "147933",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=147933",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-05-15",
+            "doc_id": "147933"
+          }
+        ],
+        "days_to_selected_receipt": 45
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2025-06-30",
+        "kind": "itr",
+        "earliest_received": "2025-08-14",
+        "selected_received": "2025-08-14",
+        "selected_version": 1,
+        "selected_id": "151328",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=151328",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-08-14",
+            "doc_id": "151328"
+          }
+        ],
+        "days_to_selected_receipt": 45
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2025-09-30",
+        "kind": "itr",
+        "earliest_received": "2025-11-12",
+        "selected_received": "2025-11-12",
+        "selected_version": 1,
+        "selected_id": "153047",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=153047",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-11-12",
+            "doc_id": "153047"
+          }
+        ],
+        "days_to_selected_receipt": 43
+      },
+      {
+        "ticker": "BBAS3",
+        "ref": "2025-12-31",
+        "kind": "dfp",
+        "earliest_received": "2026-02-11",
+        "selected_received": "2026-02-11",
+        "selected_version": 1,
+        "selected_id": "154715",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154715",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2026-02-11",
+            "doc_id": "154715"
+          }
+        ],
+        "days_to_selected_receipt": 42
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2025-03-31",
+        "kind": "itr",
+        "earliest_received": "2025-05-08",
+        "selected_received": "2025-05-08",
+        "selected_version": 1,
+        "selected_id": "147122",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=147122",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-05-08",
+            "doc_id": "147122"
+          }
+        ],
+        "days_to_selected_receipt": 38
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2025-06-30",
+        "kind": "itr",
+        "earliest_received": "2025-08-05",
+        "selected_received": "2025-08-05",
+        "selected_version": 1,
+        "selected_id": "150600",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=150600",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-08-05",
+            "doc_id": "150600"
+          }
+        ],
+        "days_to_selected_receipt": 36
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2025-09-30",
+        "kind": "itr",
+        "earliest_received": "2025-11-04",
+        "selected_received": "2025-11-04",
+        "selected_version": 1,
+        "selected_id": "152641",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=152641",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-11-04",
+            "doc_id": "152641"
+          }
+        ],
+        "days_to_selected_receipt": 35
+      },
+      {
+        "ticker": "ITUB4",
+        "ref": "2025-12-31",
+        "kind": "dfp",
+        "earliest_received": "2026-02-04",
+        "selected_received": "2026-02-12",
+        "selected_version": 2,
+        "selected_id": "154741",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154741",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2026-02-04",
+            "doc_id": "154591"
+          },
+          {
+            "version": 2,
+            "received": "2026-02-12",
+            "doc_id": "154741"
+          }
+        ],
+        "days_to_selected_receipt": 43
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2025-03-31",
+        "kind": "itr",
+        "earliest_received": "2025-05-12",
+        "selected_received": "2025-05-12",
+        "selected_version": 1,
+        "selected_id": "147406",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=147406",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-05-12",
+            "doc_id": "147406"
+          }
+        ],
+        "days_to_selected_receipt": 42
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2025-06-30",
+        "kind": "itr",
+        "earliest_received": "2025-08-07",
+        "selected_received": "2025-08-07",
+        "selected_version": 2,
+        "selected_id": "150784",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=150784",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-08-07",
+            "doc_id": "150783"
+          },
+          {
+            "version": 2,
+            "received": "2025-08-07",
+            "doc_id": "150784"
+          }
+        ],
+        "days_to_selected_receipt": 38
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2025-09-30",
+        "kind": "itr",
+        "earliest_received": "2025-11-06",
+        "selected_received": "2025-11-06",
+        "selected_version": 1,
+        "selected_id": "152792",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=152792",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-11-06",
+            "doc_id": "152792"
+          }
+        ],
+        "days_to_selected_receipt": 37
+      },
+      {
+        "ticker": "PETR4",
+        "ref": "2025-12-31",
+        "kind": "dfp",
+        "earliest_received": "2026-03-05",
+        "selected_received": "2026-03-05",
+        "selected_version": 1,
+        "selected_id": "155122",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155122",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2026-03-05",
+            "doc_id": "155122"
+          }
+        ],
+        "days_to_selected_receipt": 64
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2025-03-31",
+        "kind": "itr",
+        "earliest_received": "2025-05-06",
+        "selected_received": "2025-05-06",
+        "selected_version": 1,
+        "selected_id": "146892",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=146892",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-05-06",
+            "doc_id": "146892"
+          }
+        ],
+        "days_to_selected_receipt": 36
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2025-06-30",
+        "kind": "itr",
+        "earliest_received": "2025-08-05",
+        "selected_received": "2025-08-05",
+        "selected_version": 1,
+        "selected_id": "150614",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=150614",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-08-05",
+            "doc_id": "150614"
+          }
+        ],
+        "days_to_selected_receipt": 36
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2025-09-30",
+        "kind": "itr",
+        "earliest_received": "2025-11-04",
+        "selected_received": "2025-11-04",
+        "selected_version": 1,
+        "selected_id": "152656",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=152656",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2025-11-04",
+            "doc_id": "152656"
+          }
+        ],
+        "days_to_selected_receipt": 35
+      },
+      {
+        "ticker": "PRIO3",
+        "ref": "2025-12-31",
+        "kind": "dfp",
+        "earliest_received": "2026-03-10",
+        "selected_received": "2026-03-10",
+        "selected_version": 1,
+        "selected_id": "155241",
+        "selected_document": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=155241",
+        "versions": [
+          {
+            "version": 1,
+            "received": "2026-03-10",
+            "doc_id": "155241"
+          }
+        ],
+        "days_to_selected_receipt": 69
+      }
+    ],
+    "filing_clock_summary": {
+      "BBAS3": {
+        "n": 16,
+        "min_days": 38,
+        "max_days": 50,
+        "median_days": 41.5,
+        "revised": 0
+      },
+      "ITUB4": {
+        "n": 16,
+        "min_days": 35,
+        "max_days": 43,
+        "median_days": 37.5,
+        "revised": 1
+      },
+      "PETR4": {
+        "n": 16,
+        "min_days": 28,
+        "max_days": 85,
+        "median_days": 39.5,
+        "revised": 2
+      },
+      "PRIO3": {
+        "n": 16,
+        "min_days": 31,
+        "max_days": 72,
+        "median_days": 36,
+        "revised": 0
+      }
+    },
+    "vintage_reconciliation": [
+      {
+        "ticker": "BBAS3",
+        "year": 2022,
+        "metric": "revenue",
+        "annual": 236549.051,
+        "september_ytd": 171598.833,
+        "sum_direct": 171598.83299999998,
+        "direct_minus_ytd": -2.9103830456733704e-11,
+        "q4_residual": 64950.21799999999,
+        "alternative_q4": 64950.21800000002
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2022,
+        "metric": "gross",
+        "annual": 74346.567,
+        "september_ytd": 53214.299,
+        "sum_direct": 53214.299,
+        "direct_minus_ytd": 0,
+        "q4_residual": 21132.267999999996,
+        "alternative_q4": 21132.267999999996
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2022,
+        "metric": "attributable",
+        "annual": 27630.407,
+        "september_ytd": 20279.069,
+        "sum_direct": 20279.069,
+        "direct_minus_ytd": 0,
+        "q4_residual": 7351.338,
+        "alternative_q4": 7351.338
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2022,
+        "metric": "provision",
+        "annual": -18038.862,
+        "september_ytd": -11056.132,
+        "sum_direct": -11056.132000000001,
+        "direct_minus_ytd": -1.8189894035458565e-12,
+        "q4_residual": -6982.730000000001,
+        "alternative_q4": -6982.73
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2022,
+        "metric": "revenue",
+        "annual": 283372,
+        "september_ytd": 107786,
+        "sum_direct": 138159,
+        "direct_minus_ytd": 30373,
+        "q4_residual": 175586,
+        "alternative_q4": 145213
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2022,
+        "metric": "gross",
+        "annual": 115570,
+        "september_ytd": 86413,
+        "sum_direct": 93017,
+        "direct_minus_ytd": 6604,
+        "q4_residual": 29157,
+        "alternative_q4": 22553
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2022,
+        "metric": "attributable",
+        "annual": 29702,
+        "september_ytd": 22199,
+        "sum_direct": 22199,
+        "direct_minus_ytd": 0,
+        "q4_residual": 7503,
+        "alternative_q4": 7503
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2022,
+        "metric": "revenue",
+        "annual": 641256,
+        "september_ytd": 482677,
+        "sum_direct": 482677,
+        "direct_minus_ytd": 0,
+        "q4_residual": 158579,
+        "alternative_q4": 158579
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2022,
+        "metric": "gross",
+        "annual": 334100,
+        "september_ytd": 257463,
+        "sum_direct": 257463,
+        "direct_minus_ytd": 0,
+        "q4_residual": 76637,
+        "alternative_q4": 76637
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2022,
+        "metric": "attributable",
+        "annual": 188328,
+        "september_ytd": 144987,
+        "sum_direct": 144987,
+        "direct_minus_ytd": 0,
+        "q4_residual": 43341,
+        "alternative_q4": 43341
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2022,
+        "metric": "revenue",
+        "annual": 6363.475,
+        "september_ytd": 5389.766,
+        "sum_direct": 5389.766,
+        "direct_minus_ytd": 0,
+        "q4_residual": 973.7090000000007,
+        "alternative_q4": 973.7090000000007
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2022,
+        "metric": "gross",
+        "annual": 4257.172,
+        "september_ytd": 3658.024,
+        "sum_direct": 3658.024,
+        "direct_minus_ytd": 0,
+        "q4_residual": 599.1479999999997,
+        "alternative_q4": 599.1479999999997
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2022,
+        "metric": "attributable",
+        "annual": 3427.072,
+        "september_ytd": 2500.364,
+        "sum_direct": 2500.364,
+        "direct_minus_ytd": 0,
+        "q4_residual": 926.7080000000001,
+        "alternative_q4": 926.7080000000001
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2023,
+        "metric": "revenue",
+        "annual": 265438.605,
+        "september_ytd": 203646.933,
+        "sum_direct": 203646.93299999996,
+        "direct_minus_ytd": -2.9103830456733704e-11,
+        "q4_residual": 61791.67199999999,
+        "alternative_q4": 61791.67200000002
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2023,
+        "metric": "gross",
+        "annual": 88748.731,
+        "september_ytd": 66593.107,
+        "sum_direct": 66593.10699999999,
+        "direct_minus_ytd": -1.4551915228366852e-11,
+        "q4_residual": 22155.623999999996,
+        "alternative_q4": 22155.62400000001
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2023,
+        "metric": "attributable",
+        "annual": 29860.965,
+        "september_ytd": 23089.164,
+        "sum_direct": 23089.164,
+        "direct_minus_ytd": 0,
+        "q4_residual": 6771.8009999999995,
+        "alternative_q4": 6771.8009999999995
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2023,
+        "metric": "provision",
+        "annual": -25353.184,
+        "september_ytd": -17589.53,
+        "sum_direct": -17589.53,
+        "direct_minus_ytd": 0,
+        "q4_residual": -7763.654000000002,
+        "alternative_q4": -7763.654000000002
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2023,
+        "metric": "revenue",
+        "annual": 313221,
+        "september_ytd": 238129,
+        "sum_direct": 238129,
+        "direct_minus_ytd": 0,
+        "q4_residual": 75092,
+        "alternative_q4": 75092
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2023,
+        "metric": "gross",
+        "annual": 124526,
+        "september_ytd": 92552,
+        "sum_direct": 92552,
+        "direct_minus_ytd": 0,
+        "q4_residual": 31974,
+        "alternative_q4": 31974
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2023,
+        "metric": "attributable",
+        "annual": 33105,
+        "september_ytd": 24332,
+        "sum_direct": 24332,
+        "direct_minus_ytd": 0,
+        "q4_residual": 8773,
+        "alternative_q4": 8773
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2023,
+        "metric": "revenue",
+        "annual": 511994,
+        "september_ytd": 377736,
+        "sum_direct": 377736,
+        "direct_minus_ytd": 0,
+        "q4_residual": 134258,
+        "alternative_q4": 134258
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2023,
+        "metric": "gross",
+        "annual": 269933,
+        "september_ytd": 197307,
+        "sum_direct": 197307,
+        "direct_minus_ytd": 0,
+        "q4_residual": 72626,
+        "alternative_q4": 72626
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2023,
+        "metric": "attributable",
+        "annual": 124606,
+        "september_ytd": 93563,
+        "sum_direct": 93563,
+        "direct_minus_ytd": 0,
+        "q4_residual": 31043,
+        "alternative_q4": 31043
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2023,
+        "metric": "revenue",
+        "annual": 11905.041,
+        "september_ytd": 8909.843,
+        "sum_direct": 9171.651,
+        "direct_minus_ytd": 261.8079999999991,
+        "q4_residual": 2995.1979999999985,
+        "alternative_q4": 2733.3899999999994
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2023,
+        "metric": "gross",
+        "annual": 7658.904,
+        "september_ytd": 5457.287,
+        "sum_direct": 5719.094999999999,
+        "direct_minus_ytd": 261.8079999999991,
+        "q4_residual": 2201.617,
+        "alternative_q4": 1939.809000000001
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2023,
+        "metric": "attributable",
+        "annual": 5179.905,
+        "september_ytd": 3631.858,
+        "sum_direct": 3631.858,
+        "direct_minus_ytd": 0,
+        "q4_residual": 1548.0469999999996,
+        "alternative_q4": 1548.0469999999996
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2024,
+        "metric": "revenue",
+        "annual": 273505.274,
+        "september_ytd": 201800.451,
+        "sum_direct": 201800.451,
+        "direct_minus_ytd": 0,
+        "q4_residual": 71704.82299999997,
+        "alternative_q4": 71704.82299999997
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2024,
+        "metric": "gross",
+        "annual": 104514.447,
+        "september_ytd": 77387.606,
+        "sum_direct": 77387.606,
+        "direct_minus_ytd": 0,
+        "q4_residual": 27126.841,
+        "alternative_q4": 27126.841
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2024,
+        "metric": "attributable",
+        "annual": 26358.86,
+        "september_ytd": 21992.49,
+        "sum_direct": 21992.489999999998,
+        "direct_minus_ytd": -3.637978807091713e-12,
+        "q4_residual": 4366.369999999999,
+        "alternative_q4": 4366.370000000003
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2024,
+        "metric": "provision",
+        "annual": -47705.982,
+        "september_ytd": -31191.75,
+        "sum_direct": -31191.75,
+        "direct_minus_ytd": 0,
+        "q4_residual": -16514.232000000004,
+        "alternative_q4": -16514.232000000004
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2024,
+        "metric": "revenue",
+        "annual": 335328,
+        "september_ytd": 244092,
+        "sum_direct": 244092,
+        "direct_minus_ytd": 0,
+        "q4_residual": 91236,
+        "alternative_q4": 91236
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2024,
+        "metric": "gross",
+        "annual": 135739,
+        "september_ytd": 103272,
+        "sum_direct": 103272,
+        "direct_minus_ytd": 0,
+        "q4_residual": 32467,
+        "alternative_q4": 32467
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2024,
+        "metric": "attributable",
+        "annual": 41085,
+        "september_ytd": 30250,
+        "sum_direct": 30250,
+        "direct_minus_ytd": 0,
+        "q4_residual": 10835,
+        "alternative_q4": 10835
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2024,
+        "metric": "revenue",
+        "annual": 490829,
+        "september_ytd": 369561,
+        "sum_direct": 369561,
+        "direct_minus_ytd": 0,
+        "q4_residual": 121268,
+        "alternative_q4": 121268
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2024,
+        "metric": "gross",
+        "annual": 246462,
+        "september_ytd": 188326,
+        "sum_direct": 188326,
+        "direct_minus_ytd": 0,
+        "q4_residual": 58136,
+        "alternative_q4": 58136
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2024,
+        "metric": "attributable",
+        "annual": 36606,
+        "september_ytd": 53650,
+        "sum_direct": 53650,
+        "direct_minus_ytd": 0,
+        "q4_residual": -17044,
+        "alternative_q4": -17044
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2024,
+        "metric": "revenue",
+        "annual": 14360.653,
+        "september_ytd": 11373.515,
+        "sum_direct": 11373.515000000001,
+        "direct_minus_ytd": 1.8189894035458565e-12,
+        "q4_residual": 2987.138000000001,
+        "alternative_q4": 2987.137999999999
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2024,
+        "metric": "gross",
+        "annual": 7274.777,
+        "september_ytd": 5665.42,
+        "sum_direct": 5665.42,
+        "direct_minus_ytd": 0,
+        "q4_residual": 1609.357,
+        "alternative_q4": 1609.357
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2024,
+        "metric": "attributable",
+        "annual": 10301.606,
+        "september_ytd": 3352.711,
+        "sum_direct": 3352.711,
+        "direct_minus_ytd": 0,
+        "q4_residual": 6948.895,
+        "alternative_q4": 6948.895
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2025,
+        "metric": "revenue",
+        "annual": 319462.104,
+        "september_ytd": 234019.636,
+        "sum_direct": 234019.636,
+        "direct_minus_ytd": 0,
+        "q4_residual": 85442.468,
+        "alternative_q4": 85442.468
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2025,
+        "metric": "gross",
+        "annual": 101010.718,
+        "september_ytd": 73287.248,
+        "sum_direct": 73287.24799999999,
+        "direct_minus_ytd": -1.4551915228366852e-11,
+        "q4_residual": 27723.469999999987,
+        "alternative_q4": 27723.47
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2025,
+        "metric": "attributable",
+        "annual": 13698.124,
+        "september_ytd": 8458.188,
+        "sum_direct": 8458.188,
+        "direct_minus_ytd": 0,
+        "q4_residual": 5239.936,
+        "alternative_q4": 5239.936
+      },
+      {
+        "ticker": "BBAS3",
+        "year": 2025,
+        "metric": "provision",
+        "annual": -66633.285,
+        "september_ytd": -49318.061,
+        "sum_direct": -49318.061,
+        "direct_minus_ytd": 0,
+        "q4_residual": -17315.224000000002,
+        "alternative_q4": -17315.224000000002
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2025,
+        "metric": "revenue",
+        "annual": 387118,
+        "september_ytd": 297640,
+        "sum_direct": 297640,
+        "direct_minus_ytd": 0,
+        "q4_residual": 89478,
+        "alternative_q4": 89478
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2025,
+        "metric": "gross",
+        "annual": 138947,
+        "september_ytd": 102901,
+        "sum_direct": 102901,
+        "direct_minus_ytd": 0,
+        "q4_residual": 36046,
+        "alternative_q4": 36046
+      },
+      {
+        "ticker": "ITUB4",
+        "year": 2025,
+        "metric": "attributable",
+        "annual": 44857,
+        "september_ytd": 32950,
+        "sum_direct": 32950,
+        "direct_minus_ytd": 0,
+        "q4_residual": 11907,
+        "alternative_q4": 11907
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2025,
+        "metric": "revenue",
+        "annual": 497549,
+        "september_ytd": 370178,
+        "sum_direct": 370178,
+        "direct_minus_ytd": 0,
+        "q4_residual": 127371,
+        "alternative_q4": 127371
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2025,
+        "metric": "gross",
+        "annual": 236998,
+        "september_ytd": 178505,
+        "sum_direct": 178505,
+        "direct_minus_ytd": 0,
+        "q4_residual": 58493,
+        "alternative_q4": 58493
+      },
+      {
+        "ticker": "PETR4",
+        "year": 2025,
+        "metric": "attributable",
+        "annual": 110129,
+        "september_ytd": 94566,
+        "sum_direct": 94566,
+        "direct_minus_ytd": 0,
+        "q4_residual": 15563,
+        "alternative_q4": 15563
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2025,
+        "metric": "revenue",
+        "annual": 15583.96,
+        "september_ytd": 11331.681,
+        "sum_direct": 11331.681,
+        "direct_minus_ytd": 0,
+        "q4_residual": 4252.278999999999,
+        "alternative_q4": 4252.278999999999
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2025,
+        "metric": "gross",
+        "annual": 3114.907,
+        "september_ytd": 2748.114,
+        "sum_direct": 2748.114,
+        "direct_minus_ytd": 0,
+        "q4_residual": 366.7930000000001,
+        "alternative_q4": 366.7930000000001
+      },
+      {
+        "ticker": "PRIO3",
+        "year": 2025,
+        "metric": "attributable",
+        "annual": 2251.479,
+        "september_ytd": 3102.038,
+        "sum_direct": 3102.038,
+        "direct_minus_ytd": 0,
+        "q4_residual": -850.5590000000002,
+        "alternative_q4": -850.5590000000002
+      }
+    ],
+    "limits": [
+      "latest available filings; not original information set",
+      "net attributed code ITUB4 3.09.01, others 3.11.01; exact captions verified",
+      "Q4 annual minus September YTD; mixed filing vintages",
+      "no causal ownership or price inference"
+    ]
+  }
+}
