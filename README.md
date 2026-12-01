@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.1
+# Astrofinancial Sensemaking — Research-driven skill 0.5.2
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -78,3 +78,7 @@ The [comparative resonance extension](research/comparative-resonance/README.md) 
 ## Contextual hypothesis construction (v0.5.1)
 
 The [executed contextual inquiry](research/contextual-hypotheses/RESULTS.md) reuses the 2,483-date comparative geometry and four actual official BCB policy/FX requests. Banking Moon-exclusive exposure remains distinguishable across policy contexts; oil FX extremes and same-edge fast/slow overlays expose important support limitations. The [portable contextual method](skills/astrofinancial-sensemaking/references/contextual-hypotheses.md) constructs rival outcomes, separates economic mechanisms and context, and counts regime episodes before market fitting. No equity return model, new financial validation or predictive result; original protocols unchanged.
+
+## Human-mediated research (v0.5.2)
+
+The [human-mediated method](skills/astrofinancial-sensemaking/references/human-mediated.md) prioritizes embodied human subjects, observable decisions, aggregate expectations and institutional constraints for psychological questions, without assuming a corporate psyche or established celestial influence. The [research inquiry](research/human-mediated/README.md) separates a bounded Focus aggregate-expectations study from the [reconciliation of previously documented corporate decisions](research/human-mediated/CASE-RECONCILIATION.md). Corporate event atlases, rival interpretations and frozen financial protocols remain intact. No new required runtime, individual profiling, or causal mediation claim.
