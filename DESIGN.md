@@ -31,3 +31,7 @@ Compose the existing financial, natal-resonance and comparative methods to const
 ## Human-mediated research (v0.5.2)
 
 Distinguish the embodied subject from institutional agency, measured psychological constructs from aggregate expectations, and documented actions from market outcomes. Prioritize human-mediated hypotheses for questions about subjectivity; preserve conventional economic, entity-centered, symbolic-event and belief-mediated alternatives. A proposed mediation path requires separate empirical identification of its links; aggregate association does not identify individual effects. Retain bounded public-data research and failure/negative results in the repository rather than impose a mandatory new engine. No personal birth or psychological data collection without authorization and consent.
+
+## Behavioral and financial transmission (v0.5.3)
+
+Extend the human-mediated perspective through actual independently reported role-based positions, distinguish compositional/clearing effects from psychological emergence, and evaluate expectation-to-behavior and behavior-to-finance links separately. Institutional role is not personality; reference date is not publication date. Preserve the prior negative Focus result and all competing explanations. A conventional downstream study does not raise the maturity of an astrological claim. Participant research remains separately consented and ethically qualified. No required new runtime or trading system.
