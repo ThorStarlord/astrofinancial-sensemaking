@@ -1,0 +1,428 @@
+{
+  "run": 46721922087,
+  "job": 142909357728,
+  "revision": "3d566ebb436343390450053761597734a5bb24ac",
+  "analysis": {
+    "method": "Swiss 2.10.03 Moshier; tropical and Lahiri geocentric apparent; minimum/reference not actual release time",
+    "rows": [
+      {
+        "fixed_moon": false,
+        "id": "copom-244",
+        "mercury_saturn_angle": 21.22965583189665,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2022-02-02T21:30:00+00:00",
+        "vedic": {
+          "mercury": 270.3201672312603,
+          "moon": 312.0675461110029,
+          "saturn": 291.54982306315696
+        },
+        "western": {
+          "mercury": 294.48232938494414,
+          "moon": 336.22970826468674,
+          "saturn": 315.7119852168408
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-245",
+        "mercury_saturn_angle": 20.600935312875833,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2022-03-16T21:30:00+00:00",
+        "vedic": {
+          "mercury": 316.98582008801014,
+          "moon": 134.78027104132715,
+          "saturn": 296.38488477513437
+        },
+        "western": {
+          "mercury": 341.1493409357033,
+          "moon": 158.94379188902028,
+          "saturn": 320.5484056228275
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-246",
+        "mercury_saturn_angle": 99.02944183690289,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2022-05-04T21:30:00+00:00",
+        "vedic": {
+          "mercury": 39.33929354989268,
+          "moon": 65.05314657976425,
+          "saturn": 300.3098517129897
+        },
+        "western": {
+          "mercury": 63.50435735088098,
+          "moon": 89.21821038075255,
+          "saturn": 324.4749155139781
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-247",
+        "mercury_saturn_angle": 96.688999126071,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2022-06-15T21:30:00+00:00",
+        "vedic": {
+          "mercury": 37.677024724518716,
+          "moon": 260.59189612186015,
+          "saturn": 300.98802559844773
+        },
+        "western": {
+          "mercury": 61.84413320489531,
+          "moon": 284.7590046022367,
+          "saturn": 325.1551340788243
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-248",
+        "mercury_saturn_angle": 173.37031243807456,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2022-08-03T21:30:00+00:00",
+        "vedic": {
+          "mercury": 125.16311433302394,
+          "moon": 178.00164134102738,
+          "saturn": 298.53342677109845
+        },
+        "western": {
+          "mercury": 149.3325191390178,
+          "moon": 202.17104614702126,
+          "saturn": 322.70283157709235
+        }
+      },
+      {
+        "fixed_moon": true,
+        "id": "copom-249",
+        "mercury_saturn_angle": 137.64263569355228,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": true,
+        "utc": "2022-09-21T21:30:00+00:00",
+        "vedic": {
+          "mercury": 157.56752569995237,
+          "moon": 108.28684245011165,
+          "saturn": 295.2101613935047
+        },
+        "western": {
+          "mercury": 181.73871543390254,
+          "moon": 132.45803218406178,
+          "saturn": 319.3813511274548
+        }
+      },
+      {
+        "fixed_moon": true,
+        "id": "copom-250",
+        "mercury_saturn_angle": 113.49886688718908,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": true,
+        "utc": "2022-10-26T21:30:00+00:00",
+        "vedic": {
+          "mercury": 180.92939184434366,
+          "moon": 207.93907898265698,
+          "saturn": 294.4282587315328
+        },
+        "western": {
+          "mercury": 205.10153478206928,
+          "moon": 232.11122192038258,
+          "saturn": 318.60040166925836
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-251",
+        "mercury_saturn_angle": 48.86935100030752,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2022-12-07T21:30:00+00:00",
+        "vedic": {
+          "mercury": 247.27649533096988,
+          "moon": 48.48124898873382,
+          "saturn": 296.14584633127737
+        },
+        "western": {
+          "mercury": 271.4506209710539,
+          "moon": 72.65537462881787,
+          "saturn": 320.31997197136144
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-252",
+        "mercury_saturn_angle": 38.01701989492915,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2023-02-01T21:30:00+00:00",
+        "vedic": {
+          "mercury": 263.7636818853015,
+          "moon": 66.4740977836232,
+          "saturn": 301.7807017802307
+        },
+        "western": {
+          "mercury": 287.9407638138114,
+          "moon": 90.65117971213307,
+          "saturn": 325.9577837087405
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-253",
+        "mercury_saturn_angle": 35.68894703716876,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2023-03-22T21:30:00+00:00",
+        "vedic": {
+          "mercury": 343.26177970122717,
+          "moon": 353.4703206246736,
+          "saturn": 307.5728326640584
+        },
+        "western": {
+          "mercury": 7.440506146017238,
+          "moon": 17.649047069463673,
+          "saturn": 331.7515591088485
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-254",
+        "mercury_saturn_angle": 64.48283428584921,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": false,
+        "utc": "2023-05-03T21:30:00+00:00",
+        "vedic": {
+          "mercury": 15.911914168989716,
+          "moon": 176.5820993665013,
+          "saturn": 311.42907988314045
+        },
+        "western": {
+          "mercury": 40.092012767352735,
+          "moon": 200.7621979648643,
+          "saturn": 335.60917848150353
+        }
+      },
+      {
+        "fixed_moon": true,
+        "id": "copom-255",
+        "mercury_saturn_angle": 101.98481865194788,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2023-06-21T21:30:00+00:00",
+        "vedic": {
+          "mercury": 54.99853024241136,
+          "moon": 107.4863241362301,
+          "saturn": 313.01371159046346
+        },
+        "western": {
+          "mercury": 79.18114629910967,
+          "moon": 131.66894019292837,
+          "saturn": 337.1963276471618
+        }
+      },
+      {
+        "fixed_moon": true,
+        "id": "copom-256",
+        "mercury_saturn_angle": 178.9423835686337,
+        "mercury_saturn_hard_6deg": true,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": false,
+        "utc": "2023-08-02T21:30:00+00:00",
+        "vedic": {
+          "mercury": 132.46556439111077,
+          "moon": 302.2666160573042,
+          "saturn": 311.4079479597444
+        },
+        "western": {
+          "mercury": 156.6502818406682,
+          "moon": 326.4513335068617,
+          "saturn": 335.5926654093019
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-257",
+        "mercury_saturn_angle": 172.0875250191439,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": true,
+        "utc": "2023-09-20T21:30:00+00:00",
+        "vedic": {
+          "mercury": 135.7972070172611,
+          "moon": 219.80770390715315,
+          "saturn": 307.884732036405
+        },
+        "western": {
+          "mercury": 159.98347657639906,
+          "moon": 243.99397346629115,
+          "saturn": 332.07100159554295
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-258",
+        "mercury_saturn_angle": 103.40665196421924,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2023-11-01T21:30:00+00:00",
+        "vedic": {
+          "mercury": 202.92415913229226,
+          "moon": 65.80912909935996,
+          "saturn": 306.33081109651147
+        },
+        "western": {
+          "mercury": 227.1119157367276,
+          "moon": 89.9968857037953,
+          "saturn": 330.51856770094685
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "copom-259",
+        "mercury_saturn_angle": 53.38695250660277,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "utc": "2023-12-13T21:30:00+00:00",
+        "vedic": {
+          "mercury": 254.2672576591164,
+          "moon": 249.32594129722708,
+          "saturn": 307.6542101657192
+        },
+        "western": {
+          "mercury": 278.4570433623522,
+          "moon": 273.5157270004629,
+          "saturn": 331.84399586895495
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "petr-policy-may",
+        "mercury_saturn_angle": 59.53832127108234,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": false,
+        "utc": "2023-05-16T03:00:00+00:00",
+        "vedic": {
+          "mercury": 11.706706316362707,
+          "moon": 346.8102965495536,
+          "saturn": 312.16838504528033
+        },
+        "western": {
+          "mercury": 35.88738948511275,
+          "moon": 10.990979718303635,
+          "saturn": 336.3490682140304
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "petr-policy-may",
+        "mercury_saturn_angle": 59.55291868695292,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": false,
+        "utc": "2023-05-16T12:00:00+00:00",
+        "vedic": {
+          "mercury": 11.740633314375089,
+          "moon": 351.9593082659658,
+          "saturn": 312.18771462742217
+        },
+        "western": {
+          "mercury": 35.92132198309352,
+          "moon": 16.139996934684195,
+          "saturn": 336.36840329614057
+        }
+      },
+      {
+        "fixed_moon": false,
+        "id": "petr-policy-may",
+        "mercury_saturn_angle": 59.601577588115674,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": true,
+        "utc": "2023-05-17T02:59:00+00:00",
+        "vedic": {
+          "mercury": 11.821012392059785,
+          "moon": 0.47390816543812664,
+          "saturn": 312.21943480394407
+        },
+        "western": {
+          "mercury": 36.00171298273052,
+          "moon": 24.65460875610885,
+          "saturn": 336.40013539461484
+        }
+      },
+      {
+        "fixed_moon": true,
+        "id": "petr-prices-aug",
+        "mercury_saturn_angle": 166.0515233414449,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": false,
+        "utc": "2023-08-15T03:00:00+00:00",
+        "vedic": {
+          "mercury": 144.51243329962318,
+          "moon": 103.9527477113476,
+          "saturn": 310.56395664106805
+        },
+        "western": {
+          "mercury": 168.69764187269615,
+          "moon": 128.13795628442057,
+          "saturn": 334.74916521414104
+        }
+      },
+      {
+        "fixed_moon": true,
+        "id": "petr-prices-aug",
+        "mercury_saturn_angle": 165.7750326416137,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": false,
+        "utc": "2023-08-15T12:00:00+00:00",
+        "vedic": {
+          "mercury": 144.76156410324123,
+          "moon": 108.40929906315424,
+          "saturn": 310.53659674485493
+        },
+        "western": {
+          "mercury": 168.9467875589443,
+          "moon": 132.5945225188573,
+          "saturn": 334.721820200558
+        }
+      },
+      {
+        "fixed_moon": true,
+        "id": "petr-prices-aug",
+        "mercury_saturn_angle": 165.3342153067694,
+        "mercury_saturn_hard_6deg": false,
+        "saturn_to_mercury": true,
+        "saturn_to_moon": false,
+        "utc": "2023-08-16T02:59:00+00:00",
+        "vedic": {
+          "mercury": 145.1566880328544,
+          "moon": 115.81647178341125,
+          "saturn": 310.4909033396238
+        },
+        "western": {
+          "mercury": 169.34193253456414,
+          "moon": 140.00171628512098,
+          "saturn": 334.67614784133355
+        }
+      }
+    ]
+  }
+}
