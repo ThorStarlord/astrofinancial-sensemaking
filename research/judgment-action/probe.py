@@ -18,6 +18,24 @@ def main():
     for s in w:
         header=next(s.values,())
         print("SHEET "+json.dumps({"sheet":s.title,"rows":s.max_row,"cols":s.max_column,"header":[str(x)[:200] for x in header]}),flush=True)
+        for i,row in enumerate(s.iter_rows(min_row=1,max_row=12,values_only=True),1):
+            names=[str(x).strip() if x is not None else "" for x in row]
+            if any("qsp3" in x.lower() for x in names) and any("qsp4" in x.lower() for x in names):
+                print("FIELDS "+json.dumps({"row":i,"names":names}),flush=True)
+                # Aggregate encoding counts only for questionnaire variables (not IDs or raw answers).
+                from collections import Counter
+                cols={j:x for j,x in enumerate(names) if any(k in x.lower() for k in ("qsp3","qsp4","qsp15","k2e")) and not any(k in x.lower() for k in ("text","other"))}
+                counts={j:Counter() for j in cols}
+                for record in s.iter_rows(min_row=i+1,values_only=True):
+                    for j in cols:
+                        v=record[j]
+                        if v is None: key="missing"
+                        elif isinstance(v,(int,float)): key=str(v) if v in (0,1,2,3,4,5,6,7,8,9,25,50,75,100,-1,-9,-99,999) else ("numeric_0_to_100" if 0<=v<=100 else "numeric_outside")
+                        elif isinstance(v,str) and v.strip().lower() in ("yes","no","true","false","na","n/a",".",""): key=v.strip().lower()
+                        else: key="other_string_or_type"
+                        counts[j][key]+=1
+                print("ENCODING "+json.dumps({cols[j]:dict(v) for j,v in counts.items()}),flush=True)
+                break
         # Only codebook-like worksheets, not response rows. Filter relevant variable names.
         if any(k in s.title.lower() for k in ("codebook","dictionary","variable","layout","description")):
             for row in s.values:
