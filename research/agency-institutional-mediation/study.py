@@ -7,7 +7,7 @@ import math
 import sys
 import time
 from collections import Counter
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urlencode, quote
 from urllib.request import Request,urlopen
@@ -99,18 +99,25 @@ def qualify_policy():
     if [x["number"] for x in MEETINGS]!=list(range(220,276)):raise ValueError("Wrong meeting sequence")
     if Counter(date.fromisoformat(x["decision_date"]).year for x in MEETINGS)!={y:8 for y in range(2019,2026)}:
         raise ValueError("Wrong annual meeting counts")
-    last=LEDGER["prior_target_pct"];changes={};dates=[]
+    last=LEDGER["prior_target_pct"];changes={};effective_differences=[];dates=[]
     for x in MEETINGS:
         d=date.fromisoformat(x["decision_date"]);e=date.fromisoformat(x["effective_date"]);v=x["target_pct"]
         if d.weekday()!=2 or d not in fx or not 1<=(e-d).days<=3 or (dates and d<=dates[-1]):
             raise ValueError(f"Meeting date qualification {x}")
         if abs(pol[d]-last)>1e-9 or abs(pol[e]-v)>1e-9:
             raise ValueError(f"Rate ledger/SGS mismatch {x}; {pol[d]} {pol[e]} prior {last}")
-        if v!=last:changes[e]=v
+        if v!=last:
+            # SGS 432 is a daily target series; holiday calendar representation is
+            # not necessarily the official first effective business day.
+            candidates=[t for t in (d+timedelta(days=1),e) if abs(pol[t]-v)<=1e-9]
+            if not candidates:raise ValueError("No qualified daily series target transition")
+            encoded=min(candidates)
+            changes[encoded]=v
+            if encoded!=e:effective_differences.append({"number":x["number"],"decision_date":str(d),"sgs_transition_date":str(encoded),"official_effective_date":str(e),"rate":v})
         last=v;dates.append(d)
     observed={d:pol[d] for a,d in zip(pd,pd[1:]) if START<=d<=END and pol[a]!=pol[d]}
     if observed!=changes:raise ValueError(f"Transition set mismatch {sorted(set(observed)^set(changes))}")
-    return fd,fx,pr+fr,{"meetings":len(MEETINGS),"target_transitions":len(changes),"exact_prior_hashes":4,"complete_transition_match":True}
+    return fd,fx,pr+fr,{"meetings":len(MEETINGS),"target_transitions":len(changes),"exact_prior_hashes":4,"complete_transition_match":True,"encoded_transition_effective_date_differences":effective_differences}
 
 def symbol(d):
     if swe.version!="2.10.03" or np.__version__!="2.3.5":raise ValueError("Unexpected versions")
