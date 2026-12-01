@@ -1,0 +1,884 @@
+{
+  "evidence_status": "Two independent cross-sectional public-use survey collections; descriptive weighted adult reports, not causal effects or celestial association",
+  "source_run": 46575875717,
+  "source_job": 142398094451,
+  "source_revision": "d02afeb2039ac8ed0a712f5eaa7fb1af033924dd",
+  "waves": [
+    {
+      "archive": {
+        "bytes": 74726402,
+        "sha256": "25f0fc46daa838af026485a10a43f8645a54c483504f569460374995a62fe177",
+        "status": 200,
+        "url": "https://www2.census.gov/programs-surveys/demo/datasets/hhp/2023/wk61/HPS_Week61_PUF_CSV.zip"
+      },
+      "code_counts": {
+        "EXPNS_DIF": {
+          "1": 25435,
+          "2": 17572,
+          "3": 10856,
+          "4": 8164,
+          "-88": 6043,
+          "-99": 384
+        },
+        "PRICECHNG": {
+          "1": 53357,
+          "2": 5872,
+          "3": 1015,
+          "4": 2750,
+          "-88": 5068,
+          "-99": 392
+        },
+        "PRICECONCRN": {
+          "1": 31496,
+          "2": 15706,
+          "3": 11207,
+          "4": 3832,
+          "-88": 5667,
+          "-99": 546
+        },
+        "PRICECOPE12": {
+          "1": 11893,
+          "-88": 15558,
+          "-99": 41003
+        },
+        "PRICECOPE15": {
+          "1": 5465,
+          "-88": 15558,
+          "-99": 47431
+        },
+        "PRICECOPE8": {
+          "1": 28272,
+          "-88": 15558,
+          "-99": 24624
+        },
+        "PRICESTRESS": {
+          "1": 20763,
+          "2": 15231,
+          "3": 13038,
+          "4": 3759,
+          "-88": 15558,
+          "-99": 105
+        },
+        "SPND_SRCRV4": {
+          "1": 5476,
+          "-88": 6645,
+          "-99": 56333
+        }
+      },
+      "concern_and_coping_by_stress": {
+        "1": {
+          "PRICECONCRN": {
+            "missing_or_ineligible_n": 114,
+            "n": 20649,
+            "pct": 92.6421346341743,
+            "weight_sum": 88949798.01975352,
+            "weighted_numerator": 82404991.63828616
+          },
+          "PRICECOPE12": {
+            "missing_or_ineligible_n": 0,
+            "n": 20763,
+            "pct": 37.067089180174044,
+            "weight_sum": 89540934.78882617,
+            "weighted_numerator": 33190218.15093568
+          },
+          "PRICECOPE15": {
+            "missing_or_ineligible_n": 0,
+            "n": 20763,
+            "pct": 23.435277758077017,
+            "weight_sum": 89540934.78882617,
+            "weighted_numerator": 20984166.774940025
+          },
+          "PRICECOPE8": {
+            "missing_or_ineligible_n": 0,
+            "n": 20763,
+            "pct": 64.90822048849518,
+            "weight_sum": 89540934.78882617,
+            "weighted_numerator": 58119427.380190976
+          },
+          "SPND_SRCRV4": {
+            "missing_or_ineligible_n": 382,
+            "n": 20381,
+            "pct": 23.663581153946176,
+            "weight_sum": 87435254.45918232,
+            "weighted_numerator": 20690312.39610795
+          }
+        },
+        "2": {
+          "PRICECONCRN": {
+            "missing_or_ineligible_n": 75,
+            "n": 15156,
+            "pct": 53.89553898597033,
+            "weight_sum": 55025627.89002603,
+            "weighted_numerator": 29656358.731743947
+          },
+          "PRICECOPE12": {
+            "missing_or_ineligible_n": 0,
+            "n": 15231,
+            "pct": 19.133161617249797,
+            "weight_sum": 55341234.123664826,
+            "weighted_numerator": 10588527.765861385
+          },
+          "PRICECOPE15": {
+            "missing_or_ineligible_n": 0,
+            "n": 15231,
+            "pct": 7.236899417972702,
+            "weight_sum": 55341234.123664826,
+            "weighted_numerator": 4004989.45019441
+          },
+          "PRICECOPE8": {
+            "missing_or_ineligible_n": 0,
+            "n": 15231,
+            "pct": 52.82363966869362,
+            "weight_sum": 55341234.123664826,
+            "weighted_numerator": 29233254.101692826
+          },
+          "SPND_SRCRV4": {
+            "missing_or_ineligible_n": 271,
+            "n": 14960,
+            "pct": 6.658931990794885,
+            "weight_sum": 54008784.54346995,
+            "weighted_numerator": 3596408.2318046037
+          }
+        },
+        "3": {
+          "PRICECONCRN": {
+            "missing_or_ineligible_n": 57,
+            "n": 12981,
+            "pct": 20.595622919618886,
+            "weight_sum": 39806719.479977064,
+            "weighted_numerator": 8198441.840766552
+          },
+          "PRICECOPE12": {
+            "missing_or_ineligible_n": 0,
+            "n": 13038,
+            "pct": 7.948221850841737,
+            "weight_sum": 39970004.64438586,
+            "weighted_numerator": 3176904.642927534
+          },
+          "PRICECOPE15": {
+            "missing_or_ineligible_n": 0,
+            "n": 13038,
+            "pct": 2.5988691600615668,
+            "weight_sum": 39970004.64438586,
+            "weighted_numerator": 1038768.12397812
+          },
+          "PRICECOPE8": {
+            "missing_or_ineligible_n": 0,
+            "n": 13038,
+            "pct": 33.82672605662408,
+            "weight_sum": 39970004.64438586,
+            "weighted_numerator": 13520543.975876328
+          },
+          "SPND_SRCRV4": {
+            "missing_or_ineligible_n": 200,
+            "n": 12838,
+            "pct": 3.180941432424595,
+            "weight_sum": 39153671.550553575,
+            "weighted_numerator": 1245455.360667
+          }
+        },
+        "4": {
+          "PRICECONCRN": {
+            "missing_or_ineligible_n": 18,
+            "n": 3741,
+            "pct": 11.364161913854138,
+            "weight_sum": 11269780.881420627,
+            "weighted_numerator": 1280716.146701218
+          },
+          "PRICECOPE12": {
+            "missing_or_ineligible_n": 0,
+            "n": 3759,
+            "pct": 1.7390790142549624,
+            "weight_sum": 11341172.772567438,
+            "weighted_numerator": 197231.95565811798
+          },
+          "PRICECOPE15": {
+            "missing_or_ineligible_n": 0,
+            "n": 3759,
+            "pct": 0.7446479429048645,
+            "weight_sum": 11341172.772567438,
+            "weighted_numerator": 84451.80975221
+          },
+          "PRICECOPE8": {
+            "missing_or_ineligible_n": 0,
+            "n": 3759,
+            "pct": 13.62950556062734,
+            "weight_sum": 11341172.772567438,
+            "weighted_numerator": 1545745.773677433
+          },
+          "SPND_SRCRV4": {
+            "missing_or_ineligible_n": 62,
+            "n": 3697,
+            "pct": 2.159403313683919,
+            "weight_sum": 11073120.136232227,
+            "weighted_numerator": 239113.32315
+          }
+        }
+      },
+      "dictionary": {
+        "items": {
+          "EXPNS_DIF": {
+            "description": "SPN4 | EXPNS_DIF | Description | Difficulty with expenses | In the last 7 days, how difficult has it been for your household to pay for usual household expenses, including but not limited to food, rent or mortgage, car payments, medical expenses, student loans, and so on? Select only one answer. | 1:4 | 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Not at all difficult\n2) A little difficult\n3) Somewhat difficult\n4) Very difficult \n-99) Question seen but category not selected\n-88) Missing / Did not report"
+          },
+          "PRICECHNG": {
+            "description": "INFLATE1 | PRICECHNG | Description | Perception of price changes | In the area where you live and shop, do you think the prices for goods and services have changed in the last 2 months? Select only one answer. | 1:4 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) I think prices have increased\n2) I do not think prices have changed\n3) I think prices have decreased\n4) I do not know\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "PRICECONCRN": {
+            "description": "INFLATE4 | PRICECONCRN | Description | Perception of price changes | In the area you live and shop, how concerned are you, if at all, that prices will increase in the next 6 months? Select only one answer. | 1:4 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Very concerned\n2) Somewhat concerned\n3) A little concerned\n4) Not at all concerned.\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "PRICECOPE12": {
+            "description": "INFLATE3 | PRICECOPE12 | Description | Coping with price changes | What changes, if any, have you made or do you plan to make to cope with the increase in prices? Select all that apply. | <blank>,1 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Increase use of credit cards, loans, and/or pawnshops\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "PRICECOPE15": {
+            "description": "INFLATE3 | PRICECOPE15 | Description | Coping with price changes | What changes, if any, have you made or do you plan to make to cope with the increase in prices? Select all that apply. | <blank>,1 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Ask friends and/or family for help\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "PRICECOPE8": {
+            "description": "INFLATE3 | PRICECOPE8 | Description | Coping with price changes | What changes, if any, have you made or do you plan to make to cope with the increase in prices? Select all that apply. | <blank>,1 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Delay major purchases (for example, home repair/renovation, vacations, vehicles, home appliances, cell phone or computer)\n-99) Question seen but category not selected\n-88) Missing / Did not report"
+          },
+          "PRICESTRESS": {
+            "description": "INFLATE2 | PRICESTRESS | Description | Stress of price changes | How stressful, if at all, has the increase in prices in the last two months been for you? Select only one answer. | 1:4 | 3.6, 3.7, 3.8, 3.9",
+            "values": "Values | 1) Very stressful\n2) Moderately stressful\n3) A little stressful\n4) Not at all stressful\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "SPND_SRCRV4": {
+            "description": "SPN6_4 | SPND_SRCRV4 | Description | Sources of income and funds for spending needs | Thinking about your experience in the last 7 days, which of the following did you or your household members use to meet your spending needs?  Select all that apply. | <blank>,1 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Borrowing from friends or family\n-99) Question seen but category not selected\n-88) Missing / Did not report"
+          }
+        },
+        "replicate_join_key_confirmed": true,
+        "sha256": "6b8b4b82844120ae36240da4583fa8561d1efab49005638715a0981df046e0e0",
+        "warnings": [
+          "PRICESTRESS description phase-list omits 3.10; column and value labels exist in both phase-3.10 PUFs; official phase questionnaire and published stress table corroborate item. Actual response counts checked."
+        ]
+      },
+      "joint_valid_n": 52305,
+      "members": [
+        "pulse2023_puf_61.csv",
+        "pulse2023_repwgt_puf_61.csv",
+        "pulse2023_data.dictionary_CSV_61.xlsx"
+      ],
+      "period": "2023-08-23 to 2023-09-04",
+      "person_weight_total": 254966751.9999195,
+      "protocol_sha256": "635507f6ce29cceaefe629817932bd9c66a7b9a1d12c3bf8f574c2cb01c3a811",
+      "records": 68454,
+      "replicate_status": "80 person replicate weights joined to all 68454 opaque records; SDR 4/80",
+      "response_rate_pct": 6.4,
+      "runner_sha256": "4014b53e43795d44be73eb083a03244f56b9876c2791d10e3d8f520be2dac467",
+      "stress_distribution": {
+        "1": {
+          "n": 52791,
+          "pct": 45.63912918762834,
+          "weight_sum": 196193346.3294443,
+          "weighted_numerator": 89540934.78882617
+        },
+        "2": {
+          "n": 52791,
+          "pct": 28.207497939678767,
+          "weight_sum": 196193346.3294443,
+          "weighted_numerator": 55341234.123664826
+        },
+        "3": {
+          "n": 52791,
+          "pct": 20.372762579455145,
+          "weight_sum": 196193346.3294443,
+          "weighted_numerator": 39970004.64438586
+        },
+        "4": {
+          "n": 52791,
+          "pct": 5.780610293237747,
+          "weight_sum": 196193346.3294443,
+          "weighted_numerator": 11341172.772567438
+        }
+      },
+      "valid_price_increase_n": 53357,
+      "valid_stress_among_price_increase_n": 52791,
+      "very_stressed_by_expense_difficulty": {
+        "1": {
+          "n": 18776,
+          "pct": 10.94883768677377,
+          "sdr_standard_error_pp": 0.49419616679157513,
+          "weight_sum": 55192019.72980913,
+          "weighted_numerator": 6042884.656268957
+        },
+        "2": {
+          "n": 15700,
+          "pct": 38.30131031475245,
+          "sdr_standard_error_pp": 0.7356830100360879,
+          "weight_sum": 60978717.93385447,
+          "weighted_numerator": 23355647.9818032
+        },
+        "3": {
+          "n": 10086,
+          "pct": 64.19976372277792,
+          "sdr_standard_error_pp": 0.8753361760785653,
+          "weight_sum": 42550099.840736896,
+          "weighted_numerator": 27317063.56155919
+        },
+        "4": {
+          "n": 7743,
+          "pct": 90.8218266730315,
+          "sdr_standard_error_pp": 0.5955974378563881,
+          "weight_sum": 34981732.974439055,
+          "weighted_numerator": 31771048.889267746
+        },
+        "all_eligible": {
+          "n": 52791,
+          "pct": 45.63912918762834,
+          "sdr_standard_error_pp": 0.3663016289723329,
+          "weight_sum": 196193346.3294443,
+          "weighted_numerator": 89540934.78882617
+        }
+      },
+      "week": 61,
+      "weighted_joint_by_expense": {
+        "1": {
+          "1": {
+            "n": 18776,
+            "pct": 10.94883768677377,
+            "weight_sum": 55192019.72980913,
+            "weighted_numerator": 6042884.656268957
+          },
+          "2": {
+            "n": 18776,
+            "pct": 27.54529801588651,
+            "weight_sum": 55192019.72980913,
+            "weighted_numerator": 15202806.315562803
+          },
+          "3": {
+            "n": 18776,
+            "pct": 44.53072209604459,
+            "weight_sum": 55192019.72980913,
+            "weighted_numerator": 24577404.925075404
+          },
+          "4": {
+            "n": 18776,
+            "pct": 16.975142201295125,
+            "weight_sum": 55192019.72980913,
+            "weighted_numerator": 9368923.83290196
+          }
+        },
+        "2": {
+          "1": {
+            "n": 15700,
+            "pct": 38.30131031475245,
+            "weight_sum": 60978717.93385447,
+            "weighted_numerator": 23355647.9818032
+          },
+          "2": {
+            "n": 15700,
+            "pct": 41.82187599137314,
+            "weight_sum": 60978717.93385447,
+            "weighted_numerator": 25502443.79542583
+          },
+          "3": {
+            "n": 15700,
+            "pct": 18.231438243035733,
+            "weight_sum": 60978717.93385447,
+            "weighted_numerator": 11117297.301505633
+          },
+          "4": {
+            "n": 15700,
+            "pct": 1.6453754508386853,
+            "weight_sum": 60978717.93385447,
+            "weighted_numerator": 1003328.8551198081
+          }
+        },
+        "3": {
+          "1": {
+            "n": 10086,
+            "pct": 64.19976372277792,
+            "weight_sum": 42550099.840736896,
+            "weighted_numerator": 27317063.56155919
+          },
+          "2": {
+            "n": 10086,
+            "pct": 27.03433817410556,
+            "weight_sum": 42550099.840736896,
+            "weighted_numerator": 11503137.884364365
+          },
+          "3": {
+            "n": 10086,
+            "pct": 7.732717485919036,
+            "weight_sum": 42550099.840736896,
+            "weighted_numerator": 3290279.0106606698
+          },
+          "4": {
+            "n": 10086,
+            "pct": 1.0331806171974813,
+            "weight_sum": 42550099.840736896,
+            "weighted_numerator": 439619.38415267
+          }
+        },
+        "4": {
+          "1": {
+            "n": 7743,
+            "pct": 90.8218266730315,
+            "weight_sum": 34981732.974439055,
+            "weighted_numerator": 31771048.889267746
+          },
+          "2": {
+            "n": 7743,
+            "pct": 7.097294038859012,
+            "weight_sum": 34981732.974439055,
+            "weighted_numerator": 2482756.4490844402
+          },
+          "3": {
+            "n": 7743,
+            "pct": 1.304093997021499,
+            "weight_sum": 34981732.974439055,
+            "weighted_numerator": 456194.67977375
+          },
+          "4": {
+            "n": 7743,
+            "pct": 0.7767852910879907,
+            "weight_sum": 34981732.974439055,
+            "weighted_numerator": 271732.95631312
+          }
+        }
+      }
+    },
+    {
+      "archive": {
+        "bytes": 86631659,
+        "sha256": "74e0f6a49b35504aeadd495f2e69f72b235e48b2fe4d7f39d58f0fef7e6e69b4",
+        "status": 200,
+        "url": "https://www2.census.gov/programs-surveys/demo/datasets/hhp/2023/wk63/HPS_Week63_PUF_CSV.zip"
+      },
+      "code_counts": {
+        "EXPNS_DIF": {
+          "1": 28580,
+          "2": 20771,
+          "3": 13899,
+          "4": 10490,
+          "-88": 5272,
+          "-99": 359
+        },
+        "PRICECHNG": {
+          "1": 63256,
+          "2": 7319,
+          "3": 972,
+          "4": 3269,
+          "-88": 4169,
+          "-99": 386
+        },
+        "PRICECONCRN": {
+          "1": 39441,
+          "2": 18485,
+          "3": 12176,
+          "4": 3901,
+          "-88": 4834,
+          "-99": 534
+        },
+        "PRICECOPE12": {
+          "1": 14205,
+          "-88": 16644,
+          "-99": 48522
+        },
+        "PRICECOPE15": {
+          "1": 6577,
+          "-88": 16644,
+          "-99": 56150
+        },
+        "PRICECOPE8": {
+          "1": 34458,
+          "-88": 16644,
+          "-99": 28269
+        },
+        "PRICESTRESS": {
+          "1": 26435,
+          "2": 18614,
+          "3": 13846,
+          "4": 3743,
+          "-88": 16644,
+          "-99": 89
+        },
+        "SPND_SRCRV4": {
+          "1": 6478,
+          "-88": 6021,
+          "-99": 66872
+        }
+      },
+      "concern_and_coping_by_stress": {
+        "1": {
+          "PRICECONCRN": {
+            "missing_or_ineligible_n": 139,
+            "n": 26296,
+            "pct": 93.2051296180472,
+            "weight_sum": 100529694.00113961,
+            "weighted_numerator": 93698831.59838839
+          },
+          "PRICECOPE12": {
+            "missing_or_ineligible_n": 0,
+            "n": 26435,
+            "pct": 35.03503253954368,
+            "weight_sum": 101272178.14974135,
+            "weighted_numerator": 35480740.568266526
+          },
+          "PRICECOPE15": {
+            "missing_or_ineligible_n": 0,
+            "n": 26435,
+            "pct": 22.681631658052247,
+            "weight_sum": 101272178.14974135,
+            "weighted_numerator": 22970182.420010805
+          },
+          "PRICECOPE8": {
+            "missing_or_ineligible_n": 0,
+            "n": 26435,
+            "pct": 64.99190610137674,
+            "weight_sum": 101272178.14974135,
+            "weighted_numerator": 65818718.92989887
+          },
+          "SPND_SRCRV4": {
+            "missing_or_ineligible_n": 543,
+            "n": 25892,
+            "pct": 22.607039868878214,
+            "weight_sum": 98324787.70973332,
+            "weighted_numerator": 22228323.958529275
+          }
+        },
+        "2": {
+          "PRICECONCRN": {
+            "missing_or_ineligible_n": 78,
+            "n": 18536,
+            "pct": 55.997222349384394,
+            "weight_sum": 54861574.218752965,
+            "weighted_numerator": 30720957.699647643
+          },
+          "PRICECOPE12": {
+            "missing_or_ineligible_n": 0,
+            "n": 18614,
+            "pct": 18.201001799073172,
+            "weight_sum": 55163654.138748676,
+            "weighted_numerator": 10040337.682228148
+          },
+          "PRICECOPE15": {
+            "missing_or_ineligible_n": 0,
+            "n": 18614,
+            "pct": 7.064073970485191,
+            "weight_sum": 55163654.138748676,
+            "weighted_numerator": 3896801.333183822
+          },
+          "PRICECOPE8": {
+            "missing_or_ineligible_n": 0,
+            "n": 18614,
+            "pct": 52.78653222115396,
+            "weight_sum": 55163654.138748676,
+            "weighted_numerator": 29118980.0663165
+          },
+          "SPND_SRCRV4": {
+            "missing_or_ineligible_n": 343,
+            "n": 18271,
+            "pct": 7.008317248279339,
+            "weight_sum": 53717491.94065588,
+            "weighted_numerator": 3764692.25302005
+          }
+        },
+        "3": {
+          "PRICECONCRN": {
+            "missing_or_ineligible_n": 58,
+            "n": 13788,
+            "pct": 19.28558011828739,
+            "weight_sum": 36554670.31165023,
+            "weighted_numerator": 7049780.229929119
+          },
+          "PRICECOPE12": {
+            "missing_or_ineligible_n": 0,
+            "n": 13846,
+            "pct": 8.071566278754599,
+            "weight_sum": 36719530.73351255,
+            "weighted_numerator": 2963841.26040313
+          },
+          "PRICECOPE15": {
+            "missing_or_ineligible_n": 0,
+            "n": 13846,
+            "pct": 2.909441202400777,
+            "weight_sum": 36719530.73351255,
+            "weighted_numerator": 1068333.1564890305
+          },
+          "PRICECOPE8": {
+            "missing_or_ineligible_n": 0,
+            "n": 13846,
+            "pct": 33.82827517510903,
+            "weight_sum": 36719530.73351255,
+            "weighted_numerator": 12421583.899541356
+          },
+          "SPND_SRCRV4": {
+            "missing_or_ineligible_n": 180,
+            "n": 13666,
+            "pct": 3.1216913265848616,
+            "weight_sum": 35969679.437215984,
+            "weighted_numerator": 1122862.36319195
+          }
+        },
+        "4": {
+          "PRICECONCRN": {
+            "missing_or_ineligible_n": 17,
+            "n": 3726,
+            "pct": 9.438353267741991,
+            "weight_sum": 9472897.668957572,
+            "weighted_numerator": 894085.546687912
+          },
+          "PRICECOPE12": {
+            "missing_or_ineligible_n": 0,
+            "n": 3743,
+            "pct": 2.192808206156454,
+            "weight_sum": 9548899.403644532,
+            "weighted_numerator": 209389.049720742
+          },
+          "PRICECOPE15": {
+            "missing_or_ineligible_n": 0,
+            "n": 3743,
+            "pct": 0.8837902241668812,
+            "weight_sum": 9548899.403644532,
+            "weighted_numerator": 84392.23944494
+          },
+          "PRICECOPE8": {
+            "missing_or_ineligible_n": 0,
+            "n": 3743,
+            "pct": 11.44114706272306,
+            "weight_sum": 9548899.403644532,
+            "weighted_numerator": 1092503.623642456
+          },
+          "SPND_SRCRV4": {
+            "missing_or_ineligible_n": 48,
+            "n": 3695,
+            "pct": 1.2180254383478266,
+            "weight_sum": 9248446.319773942,
+            "weighted_numerator": 112648.42882679001
+          }
+        }
+      },
+      "dictionary": {
+        "items": {
+          "EXPNS_DIF": {
+            "description": "SPN4 | EXPNS_DIF | Description | Difficulty with expenses | In the last 7 days, how difficult has it been for your household to pay for usual household expenses, including but not limited to food, rent or mortgage, car payments, medical expenses, student loans, and so on? Select only one answer. | 1:4 | 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Not at all difficult\n2) A little difficult\n3) Somewhat difficult\n4) Very difficult \n-99) Question seen but category not selected\n-88) Missing / Did not report"
+          },
+          "PRICECHNG": {
+            "description": "INFLATE1 | PRICECHNG | Description | Perception of price changes | In the area where you live and shop, do you think the prices for goods and services have changed in the last 2 months? Select only one answer. | 1:4 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) I think prices have increased\n2) I do not think prices have changed\n3) I think prices have decreased\n4) I do not know\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "PRICECONCRN": {
+            "description": "INFLATE4 | PRICECONCRN | Description | Perception of price changes | In the area you live and shop, how concerned are you, if at all, that prices will increase in the next 6 months? Select only one answer. | 1:4 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Very concerned\n2) Somewhat concerned\n3) A little concerned\n4) Not at all concerned.\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "PRICECOPE12": {
+            "description": "INFLATE3 | PRICECOPE12 | Description | Coping with price changes | What changes, if any, have you made or do you plan to make to cope with the increase in prices? Select all that apply. | <blank>,1 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Increase use of credit cards, loans, and/or pawnshops\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "PRICECOPE15": {
+            "description": "INFLATE3 | PRICECOPE15 | Description | Coping with price changes | What changes, if any, have you made or do you plan to make to cope with the increase in prices? Select all that apply. | <blank>,1 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Ask friends and/or family for help\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "PRICECOPE8": {
+            "description": "INFLATE3 | PRICECOPE8 | Description | Coping with price changes | What changes, if any, have you made or do you plan to make to cope with the increase in prices? Select all that apply. | <blank>,1 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Delay major purchases (for example, home repair/renovation, vacations, vehicles, home appliances, cell phone or computer)\n-99) Question seen but category not selected\n-88) Missing / Did not report"
+          },
+          "PRICESTRESS": {
+            "description": "INFLATE2 | PRICESTRESS | Description | Stress of price changes | How stressful, if at all, has the increase in prices in the last two months been for you? Select only one answer. | 1:4 | 3.6, 3.7, 3.8, 3.9",
+            "values": "Values | 1) Very stressful\n2) Moderately stressful\n3) A little stressful\n4) Not at all stressful\n-99) Question seen but category not selected\n -88) Missing / Did not report"
+          },
+          "SPND_SRCRV4": {
+            "description": "SPN6_4 | SPND_SRCRV4 | Description | Sources of income and funds for spending needs | Thinking about your experience in the last 7 days, which of the following did you or your household members use to meet your spending needs?  Select all that apply. | <blank>,1 | 3.6, 3.7, 3.8, 3.9, 3.10",
+            "values": "Values | 1) Borrowing from friends or family\n-99) Question seen but category not selected\n-88) Missing / Did not report"
+          }
+        },
+        "replicate_join_key_confirmed": true,
+        "sha256": "abaa22e9b86e1e3fd7feafe08cca3b03160efe6962c8f5e447d8c352e1adca9b",
+        "warnings": [
+          "PRICESTRESS description phase-list omits 3.10; column and value labels exist in both phase-3.10 PUFs; official phase questionnaire and published stress table corroborate item. Actual response counts checked."
+        ]
+      },
+      "joint_valid_n": 62062,
+      "members": [
+        "pulse2023_puf_63.csv",
+        "pulse2023_repwgt_puf_63.csv",
+        "pulse2023_data.dictionary_CSV_63.xlsx"
+      ],
+      "period": "2023-10-18 to 2023-10-30",
+      "person_weight_total": 254966751.9999355,
+      "protocol_sha256": "635507f6ce29cceaefe629817932bd9c66a7b9a1d12c3bf8f574c2cb01c3a811",
+      "records": 79371,
+      "replicate_status": "80 person replicate weights joined to all 79371 opaque records; SDR 4/80",
+      "response_rate_pct": 7.3,
+      "runner_sha256": "4014b53e43795d44be73eb083a03244f56b9876c2791d10e3d8f520be2dac467",
+      "stress_distribution": {
+        "1": {
+          "n": 62638,
+          "pct": 49.96055679238045,
+          "weight_sum": 202704262.42564714,
+          "weighted_numerator": 101272178.14974135
+        },
+        "2": {
+          "n": 62638,
+          "pct": 27.213859974445757,
+          "weight_sum": 202704262.42564714,
+          "weighted_numerator": 55163654.138748676
+        },
+        "3": {
+          "n": 62638,
+          "pct": 18.11482910823419,
+          "weight_sum": 202704262.42564714,
+          "weighted_numerator": 36719530.73351255
+        },
+        "4": {
+          "n": 62638,
+          "pct": 4.710754124939584,
+          "weight_sum": 202704262.42564714,
+          "weighted_numerator": 9548899.403644532
+        }
+      },
+      "valid_price_increase_n": 63256,
+      "valid_stress_among_price_increase_n": 62638,
+      "very_stressed_by_expense_difficulty": {
+        "1": {
+          "n": 20778,
+          "pct": 10.90086687003087,
+          "sdr_standard_error_pp": 0.4090202705839822,
+          "weight_sum": 51379812.42277632,
+          "weighted_numerator": 5600844.950278429
+        },
+        "2": {
+          "n": 18449,
+          "pct": 41.02096975570492,
+          "sdr_standard_error_pp": 0.6964212111368666,
+          "weight_sum": 60282051.415303424,
+          "weighted_numerator": 24728282.079190105
+        },
+        "3": {
+          "n": 12895,
+          "pct": 66.25885103878878,
+          "sdr_standard_error_pp": 0.7018015078431518,
+          "weight_sum": 47205079.60068802,
+          "weighted_numerator": 31277543.375361543
+        },
+        "4": {
+          "n": 9940,
+          "pct": 93.10994804301902,
+          "sdr_standard_error_pp": 0.4852725058118544,
+          "weight_sum": 41151665.76626827,
+          "weighted_numerator": 38316294.61380923
+        },
+        "all_eligible": {
+          "n": 62638,
+          "pct": 49.96055679238045,
+          "sdr_standard_error_pp": 0.3557661414413696,
+          "weight_sum": 202704262.42564714,
+          "weighted_numerator": 101272178.14974135
+        }
+      },
+      "week": 63,
+      "weighted_joint_by_expense": {
+        "1": {
+          "1": {
+            "n": 20778,
+            "pct": 10.90086687003087,
+            "weight_sum": 51379812.42277632,
+            "weighted_numerator": 5600844.950278429
+          },
+          "2": {
+            "n": 20778,
+            "pct": 29.380793578627447,
+            "weight_sum": 51379812.42277632,
+            "weighted_numerator": 15095796.629021892
+          },
+          "3": {
+            "n": 20778,
+            "pct": 44.48204936275097,
+            "weight_sum": 51379812.42277632,
+            "weighted_numerator": 22854793.524388216
+          },
+          "4": {
+            "n": 20778,
+            "pct": 15.236290188590708,
+            "weight_sum": 51379812.42277632,
+            "weighted_numerator": 7828377.319087778
+          }
+        },
+        "2": {
+          "1": {
+            "n": 18449,
+            "pct": 41.02096975570492,
+            "weight_sum": 60282051.415303424,
+            "weighted_numerator": 24728282.079190105
+          },
+          "2": {
+            "n": 18449,
+            "pct": 41.03889719438661,
+            "weight_sum": 60282051.415303424,
+            "weighted_numerator": 24739089.106993645
+          },
+          "3": {
+            "n": 18449,
+            "pct": 16.341719232051407,
+            "weight_sum": 60282051.415303424,
+            "weighted_numerator": 9851123.589609757
+          },
+          "4": {
+            "n": 18449,
+            "pct": 1.598413817857071,
+            "weight_sum": 60282051.415303424,
+            "weighted_numerator": 963556.639509914
+          }
+        },
+        "3": {
+          "1": {
+            "n": 12895,
+            "pct": 66.25885103878878,
+            "weight_sum": 47205079.60068802,
+            "weighted_numerator": 31277543.375361543
+          },
+          "2": {
+            "n": 12895,
+            "pct": 26.303527861679466,
+            "weight_sum": 47205079.60068802,
+            "weighted_numerator": 12416601.264894944
+          },
+          "3": {
+            "n": 12895,
+            "pct": 6.6989725005992105,
+            "weight_sum": 47205079.60068802,
+            "weighted_numerator": 3162255.301336058
+          },
+          "4": {
+            "n": 12895,
+            "pct": 0.7386485989325352,
+            "weight_sum": 47205079.60068802,
+            "weighted_numerator": 348679.65909547
+          }
+        },
+        "4": {
+          "1": {
+            "n": 9940,
+            "pct": 93.10994804301902,
+            "weight_sum": 41151665.76626827,
+            "weighted_numerator": 38316294.61380923
+          },
+          "2": {
+            "n": 9940,
+            "pct": 5.308403067143268,
+            "weight_sum": 41151665.76626827,
+            "weighted_numerator": 2184496.287717131
+          },
+          "3": {
+            "n": 9940,
+            "pct": 1.1068106423024469,
+            "weight_sum": 41151665.76626827,
+            "weighted_numerator": 455471.01618579
+          },
+          "4": {
+            "n": 9940,
+            "pct": 0.4748382475352703,
+            "weight_sum": 41151665.76626827,
+            "weighted_numerator": 195403.84855612
+          }
+        }
+      }
+    }
+  ]
+}

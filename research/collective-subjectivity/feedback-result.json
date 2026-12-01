@@ -1,0 +1,296 @@
+{
+  "evidence_status": "retrospective descriptive quarterly co-movements, not identified feedback",
+  "expected_change:next_policy_change": {
+    "+:+": 10,
+    "+:-": 1,
+    "+:0": 2,
+    "-:+": 1,
+    "-:-": 8,
+    "-:0": 4
+  },
+  "focus_receipts": [
+    {
+      "bytes": 34681,
+      "rows": 253,
+      "sha256": "45fc5dfc70579239e0212fb845c333cd01f814e1b227e30b4c20a83d9b0fa49a",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272019-01-01%27%29%20and%20%28Data%20le%20%272019-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+    },
+    {
+      "bytes": 34444,
+      "rows": 251,
+      "sha256": "b464fdf0aabe0b3577b4b170c12455ef1656911da5b018596113e05ba7d989d7",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272020-01-01%27%29%20and%20%28Data%20le%20%272020-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+    },
+    {
+      "bytes": 34577,
+      "rows": 251,
+      "sha256": "0ae35f7fb8bee47e1e2c67f902a021edce97f03ad53f8e83f8525625d32ad2e2",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272021-01-01%27%29%20and%20%28Data%20le%20%272021-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+    },
+    {
+      "bytes": 34606,
+      "rows": 251,
+      "sha256": "2097619d807cc08836eafaaf0fb404e9eb3477f7a33d5b2ddd8dd29337c60291",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272022-01-01%27%29%20and%20%28Data%20le%20%272022-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+    },
+    {
+      "bytes": 34340,
+      "rows": 249,
+      "sha256": "fd930b9a9625f16e7b7699b8a45a1cdf71f8081308eb83b3db736c4142f67b23",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272023-01-01%27%29%20and%20%28Data%20le%20%272023-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+    },
+    {
+      "bytes": 34888,
+      "rows": 253,
+      "sha256": "47dcc51f52369615e3f8bd197f09bef02ad0bcf5aadc42dec3a89cacd2b1bc3b",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272024-01-01%27%29%20and%20%28Data%20le%20%272024-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+    },
+    {
+      "bytes": 34747,
+      "rows": 252,
+      "sha256": "fc41fd1718e4f9a7558459cb8a8f9cb3dc39f63a3790447f3c46728e84a5978e",
+      "status": 200,
+      "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272025-01-01%27%29%20and%20%28Data%20le%20%272025-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+    }
+  ],
+  "ipca_receipt": {
+    "bytes": 3564,
+    "rows": 96,
+    "sha256": "21c0c7074aed38b390b915fbf142917d9cd199b4eea2cab04ff917e422eaab89",
+    "status": 200,
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F01%2F2018&dataFinal=31%2F12%2F2025"
+  },
+  "limits": [
+    "Different trailing and forward horizons; no forecast error",
+    "Reference-period revised historical data, not release vintage",
+    "No causal effect, no astrology fit or participant-level inference"
+  ],
+  "policy_receipts": [
+    {
+      "code": 432,
+      "rows": 2192,
+      "sha256": "bace5eedb6cee8779d4867d42eba1a8c86a13bf65aa45947198c90f7b2d06f07",
+      "status": 200,
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F01%2F2015&dataFinal=31%2F12%2F2020"
+    },
+    {
+      "code": 432,
+      "rows": 1826,
+      "sha256": "ac5e714e83cd0a5dd37386147c62af441a2e9ec11c1a110396192ffebf2fbf5a",
+      "status": 200,
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F01%2F2021&dataFinal=31%2F12%2F2025"
+    }
+  ],
+  "protocol_sha256": "635507f6ce29cceaefe629817932bd9c66a7b9a1d12c3bf8f574c2cb01c3a811",
+  "realized_change:expected_change": {
+    "+:+": 11,
+    "+:-": 2,
+    "-:+": 2,
+    "-:-": 12
+  },
+  "rows": [
+    {
+      "forward_12m_focus_median_pct": 3.89,
+      "quarter": "2019Q1",
+      "reference_date": "2019-03-29",
+      "selic_target_pct": 6.5,
+      "trailing_ipca_pct": 4.575365272922949
+    },
+    {
+      "forward_12m_focus_median_pct": 3.68,
+      "quarter": "2019Q2",
+      "reference_date": "2019-06-28",
+      "selic_target_pct": 6.5,
+      "trailing_ipca_pct": 3.366413898801901
+    },
+    {
+      "forward_12m_focus_median_pct": 3.48,
+      "quarter": "2019Q3",
+      "reference_date": "2019-09-30",
+      "selic_target_pct": 5.5,
+      "trailing_ipca_pct": 2.8935466755948713
+    },
+    {
+      "forward_12m_focus_median_pct": 3.73,
+      "quarter": "2019Q4",
+      "reference_date": "2019-12-31",
+      "selic_target_pct": 4.5,
+      "trailing_ipca_pct": 4.306039984113186
+    },
+    {
+      "forward_12m_focus_median_pct": 3.32,
+      "quarter": "2020Q1",
+      "reference_date": "2020-03-31",
+      "selic_target_pct": 3.75,
+      "trailing_ipca_pct": 3.302958571938297
+    },
+    {
+      "forward_12m_focus_median_pct": 3.2,
+      "quarter": "2020Q2",
+      "reference_date": "2020-06-30",
+      "selic_target_pct": 2.25,
+      "trailing_ipca_pct": 2.1321559928031864
+    },
+    {
+      "forward_12m_focus_median_pct": 3.23,
+      "quarter": "2020Q3",
+      "reference_date": "2020-09-30",
+      "selic_target_pct": 2,
+      "trailing_ipca_pct": 3.135161547136245
+    },
+    {
+      "forward_12m_focus_median_pct": 3.56,
+      "quarter": "2020Q4",
+      "reference_date": "2020-12-31",
+      "selic_target_pct": 2,
+      "trailing_ipca_pct": 4.517341500509886
+    },
+    {
+      "forward_12m_focus_median_pct": 3.9906,
+      "quarter": "2021Q1",
+      "reference_date": "2021-03-31",
+      "selic_target_pct": 2.75,
+      "trailing_ipca_pct": 6.09932712837189
+    },
+    {
+      "forward_12m_focus_median_pct": 4.2032,
+      "quarter": "2021Q2",
+      "reference_date": "2021-06-30",
+      "selic_target_pct": 4.25,
+      "trailing_ipca_pct": 8.346896570795526
+    },
+    {
+      "forward_12m_focus_median_pct": 4.6809,
+      "quarter": "2021Q3",
+      "reference_date": "2021-09-30",
+      "selic_target_pct": 6.25,
+      "trailing_ipca_pct": 10.246375616866722
+    },
+    {
+      "forward_12m_focus_median_pct": 5.0746,
+      "quarter": "2021Q4",
+      "reference_date": "2021-12-31",
+      "selic_target_pct": 9.25,
+      "trailing_ipca_pct": 10.061054893257904
+    },
+    {
+      "forward_12m_focus_median_pct": 5.585,
+      "quarter": "2022Q1",
+      "reference_date": "2022-03-31",
+      "selic_target_pct": 11.75,
+      "trailing_ipca_pct": 11.299315974556002
+    },
+    {
+      "forward_12m_focus_median_pct": 5.5572,
+      "quarter": "2022Q2",
+      "reference_date": "2022-06-30",
+      "selic_target_pct": 13.25,
+      "trailing_ipca_pct": 11.886729617590742
+    },
+    {
+      "forward_12m_focus_median_pct": 5.0914,
+      "quarter": "2022Q3",
+      "reference_date": "2022-09-30",
+      "selic_target_pct": 13.75,
+      "trailing_ipca_pct": 7.168596332032062
+    },
+    {
+      "forward_12m_focus_median_pct": 5.3004,
+      "quarter": "2022Q4",
+      "reference_date": "2022-12-30",
+      "selic_target_pct": 13.75,
+      "trailing_ipca_pct": 5.784841959607756
+    },
+    {
+      "forward_12m_focus_median_pct": 5.261,
+      "quarter": "2023Q1",
+      "reference_date": "2023-03-31",
+      "selic_target_pct": 13.75,
+      "trailing_ipca_pct": 4.65069442734789
+    },
+    {
+      "forward_12m_focus_median_pct": 4.1762,
+      "quarter": "2023Q2",
+      "reference_date": "2023-06-30",
+      "selic_target_pct": 13.75,
+      "trailing_ipca_pct": 3.161501468457617
+    },
+    {
+      "forward_12m_focus_median_pct": 4.0214,
+      "quarter": "2023Q3",
+      "reference_date": "2023-09-29",
+      "selic_target_pct": 12.75,
+      "trailing_ipca_pct": 5.185234629775626
+    },
+    {
+      "forward_12m_focus_median_pct": 3.875,
+      "quarter": "2023Q4",
+      "reference_date": "2023-12-29",
+      "selic_target_pct": 11.75,
+      "trailing_ipca_pct": 4.621113930566789
+    },
+    {
+      "forward_12m_focus_median_pct": 3.4606,
+      "quarter": "2024Q1",
+      "reference_date": "2024-03-28",
+      "selic_target_pct": 10.75,
+      "trailing_ipca_pct": 3.925596126881703
+    },
+    {
+      "forward_12m_focus_median_pct": 3.6098,
+      "quarter": "2024Q2",
+      "reference_date": "2024-06-28",
+      "selic_target_pct": 10.5,
+      "trailing_ipca_pct": 4.227578239682583
+    },
+    {
+      "forward_12m_focus_median_pct": 3.9481,
+      "quarter": "2024Q3",
+      "reference_date": "2024-09-30",
+      "selic_target_pct": 10.75,
+      "trailing_ipca_pct": 4.4247401273958875
+    },
+    {
+      "forward_12m_focus_median_pct": 4.9503,
+      "quarter": "2024Q4",
+      "reference_date": "2024-12-31",
+      "selic_target_pct": 12.25,
+      "trailing_ipca_pct": 4.831295791859591
+    },
+    {
+      "forward_12m_focus_median_pct": 5.1184,
+      "quarter": "2025Q1",
+      "reference_date": "2025-03-31",
+      "selic_target_pct": 14.25,
+      "trailing_ipca_pct": 5.477189641674851
+    },
+    {
+      "forward_12m_focus_median_pct": 4.6735,
+      "quarter": "2025Q2",
+      "reference_date": "2025-06-30",
+      "selic_target_pct": 15,
+      "trailing_ipca_pct": 5.35116523759851
+    },
+    {
+      "forward_12m_focus_median_pct": 4.2396,
+      "quarter": "2025Q3",
+      "reference_date": "2025-09-30",
+      "selic_target_pct": 15,
+      "trailing_ipca_pct": 5.172368758697643
+    },
+    {
+      "forward_12m_focus_median_pct": 4.0152,
+      "quarter": "2025Q4",
+      "reference_date": "2025-12-31",
+      "selic_target_pct": 15,
+      "trailing_ipca_pct": 4.264384904568952
+    }
+  ],
+  "runner_sha256": "812afffcf712d4f0bd314d2627eae22a62b036c46ba7f6b73f6493cdd18ca9ad"
+}
