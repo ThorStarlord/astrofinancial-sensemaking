@@ -15,7 +15,8 @@ def narrative_followup(z):
     outcomes=["inflation_12","dagcode_pudem","dagcode_energy","inflation_12_w2","z_con_understanding_w2"]
     df,rec=read(z,"processed/dag_pooled.dta",["Tr","finished_w2","inflation_12","dagcode_pudem","dagcode_energy","inflation_12_w2","con_understanding_w2"])
     labels={int(k):group_label(v) for k,v in rec["treatment_labels"].items()}
-    if labels!={1:"control",2:"energy",3:"pudem"}: raise ValueError("Unexpected narrative labels: "+str(labels))
+    if labels!={1:"baseline",2:"energy",3:"pudem"}: raise ValueError("Unexpected narrative labels: "+str(labels))
+    labels[1]="control"  # Table 4 uses Tr==1 as its reference arm; source label is baseline.
     if set(df.Tr.dropna())!={1,2,3} or df.Tr.isna().any(): raise ValueError("Unexpected treatment codes")
     reference=df.loc[(df.Tr==1)&(df.finished_w2==1),"con_understanding_w2"].dropna()
     mean=float(reference.mean()); sd=float(reference.std(ddof=1))
