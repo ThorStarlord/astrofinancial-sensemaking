@@ -9,6 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
 import numpy as np
 import swisseph as swe
@@ -28,8 +29,13 @@ def retrieve():
         lo=date(year,1,1);hi=date(year,12,31)
         url=URL+"?"+urlencode({"$filter":f"Indicador eq 'IPCA' and Suavizada eq 'S' and baseCalculo eq 0 and Data ge '{lo}' and Data le '{hi}'",
                                "$select":",".join(FIELDS),"$orderby":"Data asc","$top":1000,"$format":"json"})
-        with urlopen(Request(url,headers={"Accept":"application/json","User-Agent":"AstrofinancialSensemakingResearch/0.5"}),timeout=45) as resp:
-            raw=resp.read(2_000_001);status=resp.status
+        try:
+            with urlopen(Request(url,headers={"Accept":"application/json","User-Agent":"AstrofinancialSensemakingResearch/0.5"}),timeout=45) as resp:
+                raw=resp.read(2_000_001);status=resp.status
+        except HTTPError as e:
+            # Retain only an error response, never survey observations.
+            body=e.read(1500).decode("utf-8",errors="replace")
+            raise ValueError(f"Focus request {year} failed HTTP {e.code}: {body}") from e
         if status!=200 or len(raw)>2_000_000:raise ValueError("Invalid source response")
         obj=json.loads(raw)
         if any(k in obj for k in ("@odata.nextLink","odata.nextLink")):raise ValueError("Unexpected pagination")
