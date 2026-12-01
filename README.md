@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.14
+# Astrofinancial Sensemaking — Research-driven skill 0.5.15
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -131,3 +131,7 @@ The [executed inquiry](research/expectation-revision/README.md) extends 56 previ
 ## Market repricing and information effects (v0.5.14)
 
 The [executed inquiry](research/market-repricing/README.md) matches actual Treasury nominal offered yields across all 63 decisions, distinguishes arithmetic quote changes from market surprises, and executes a separately frozen real-yield/inflation-compensation extension on qualified same-tenor subsets. Source-qualified data, 63 prior nominal event records reproduced, explicit coverage and regime sensitivities, independent arithmetic replays. The [portable method](skills/astrofinancial-sensemaking/references/market-repricing.md) distinguishes repricing, real yield, inflation compensation, risk premia and rival policy/information effects. No DI/IRS shock series, psychology or celestial fit, no new required runtime.
+
+## Risk bearing and portfolio allocation (v0.5.15)
+
+The [executed inquiry](research/portfolio-allocation/README.md) qualifies four Treasury cash-flow sources, 116,483 selected records, 62/63 complete Copom windows and same-security quantity/effective-price decomposition. Distinguishes settled purchases, early redemptions, contractual cash, new products and allocation shares; retains weak and regime-sensitive relationships and incomplete support. The [portable method](skills/astrofinancial-sensemaking/references/portfolio-allocation.md) distinguishes actual cash allocation from risk-bearing exposure, private beliefs and market repricing. No participant linkage, causal or astrological fit, new required runtime or changes to frozen studies.

@@ -79,3 +79,7 @@ Represent expectation population/base, fixed target and reference/availability c
 ## Market repricing and information effects (v0.5.14)
 
 Represent offered yield, actual security/tenor and family, side/settlement/reference/availability clocks, constant-tenor bracket, nominal and real log-gross annual yield, compensation and distinct eligibility. Retain conventional policy, public-news, information, reaction-function, premium and liquidity rivals. Preserve no-extrapolation and same-maturity support, separate sensitivity and original outcome records. No automatic mapping to psychology, shock attribution or astrology; research-only runners outside portable runtime.
+
+## Observed portfolio allocation (v0.5.15)
+
+Represent issuer-side cash event, exact issue and family, settlement/availability, quantity and cash, voluntary vs contractual payments, reported product availability, effective average price and symmetric decomposition, allocation share and eventual qualified stock denominator. Preserve missing days/issue observations, source revisions, new product choice sets, separate quote and order clocks; aggregate allocation does not establish individual psychology or causal mediation. No required runtime addition.
