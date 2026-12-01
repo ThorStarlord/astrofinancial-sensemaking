@@ -1,0 +1,416 @@
+{
+  "cohorts": [
+    "dealer",
+    "asset_manager",
+    "leveraged_funds",
+    "other_reportable",
+    "nonreportable"
+  ],
+  "cot": {
+    "fields": {
+      "asset_manager_long": "asset_mgr_positions_long",
+      "asset_manager_short": "asset_mgr_positions_short",
+      "code": "cftc_contract_market_code",
+      "date": "report_date_as_yyyy_mm_dd",
+      "dealer_long": "dealer_positions_long_all",
+      "dealer_short": "dealer_positions_short_all",
+      "leveraged_funds_long": "lev_money_positions_long",
+      "leveraged_funds_short": "lev_money_positions_short",
+      "market": "market_and_exchange_names",
+      "nonreportable_long": "nonrept_positions_long_all",
+      "nonreportable_short": "nonrept_positions_short_all",
+      "oi": "open_interest_all",
+      "other_reportable_long": "other_rept_positions_long",
+      "other_reportable_short": "other_rept_positions_short"
+    },
+    "gap_days": {
+      "6": 3,
+      "7": 358,
+      "8": 3
+    },
+    "market_names": [
+      "BRAZILIAN REAL - CHICAGO MERCANTILE EXCHANGE"
+    ],
+    "net_identity_rows": 365,
+    "schema": {
+      "bytes": 152770,
+      "sha256": "a82276b40aceb4c82c0cd93a51f7522bf8cabca1006ba388a24ccd95f19a135d",
+      "status": 200,
+      "url": "https://publicreporting.cftc.gov/api/views/gpe5-46if.json"
+    },
+    "source": {
+      "bytes": 201501,
+      "sha256": "2d143f53d55772bc6ad9d168431f6233d3603d048ef51e5dc9623d356c764cc5",
+      "status": 200,
+      "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24select=cftc_contract_market_code%2Creport_date_as_yyyy_mm_dd%2Cmarket_and_exchange_names%2Copen_interest_all%2Cdealer_positions_long_all%2Cdealer_positions_short_all%2Casset_mgr_positions_long%2Casset_mgr_positions_short%2Clev_money_positions_long%2Clev_money_positions_short%2Cother_rept_positions_long%2Cother_rept_positions_short%2Cnonrept_positions_long_all%2Cnonrept_positions_short_all&%24where=cftc_contract_market_code%20%3D%20%27102741%27%20AND%20report_date_as_yyyy_mm_dd%20%3E%3D%20%272019-01-01T00%3A00%3A00%27%20AND%20report_date_as_yyyy_mm_dd%20%3C%20%272026-01-01T00%3A00%3A00%27&%24order=report_date_as_yyyy_mm_dd%20ASC&%24limit=1000"
+    },
+    "year_counts": {
+      "2019": 52,
+      "2020": 52,
+      "2021": 52,
+      "2022": 52,
+      "2023": 52,
+      "2024": 53,
+      "2025": 52
+    }
+  },
+  "cot_dates": 365,
+  "descriptive": {
+    "2019_2022": {
+      "mean_absolute_change": {
+        "asset_manager": 0.08744582704774277,
+        "dealer": 0.08522600393537967,
+        "leveraged_funds": 0.11290121342562608,
+        "nonreportable": 0.013520344759917225,
+        "other_reportable": 0.015289748956327393
+      },
+      "mean_gross_redistribution_index": 0.15719156906249654,
+      "mean_net_share": {
+        "asset_manager": -0.10531627490186873,
+        "dealer": 0.09128936390195168,
+        "leveraged_funds": -0.03197829480649088,
+        "nonreportable": 0.02018368428025178,
+        "other_reportable": 0.025821521526156153
+      },
+      "pair_contrasts": {
+        "asset_manager:leveraged_funds": {
+          "correlation": -0.48104974257130534,
+          "either_zero": 0,
+          "opposite_sign_changes": 157,
+          "same_sign_changes": 50
+        },
+        "dealer:asset_manager": {
+          "correlation": -0.3119914859743882,
+          "either_zero": 0,
+          "opposite_sign_changes": 111,
+          "same_sign_changes": 96
+        },
+        "dealer:leveraged_funds": {
+          "correlation": -0.6615227733796931,
+          "either_zero": 0,
+          "opposite_sign_changes": 140,
+          "same_sign_changes": 67
+        }
+      },
+      "signed_change_correlations": [
+        [
+          1,
+          -0.3119914859743882,
+          -0.6615227733796931,
+          0.017863886642797505,
+          -0.07631168641325403
+        ],
+        [
+          -0.3119914859743882,
+          0.9999999999999999,
+          -0.48104974257130534,
+          0.02834073561274655,
+          0.1783781807376905
+        ],
+        [
+          -0.6615227733796931,
+          -0.48104974257130534,
+          0.9999999999999999,
+          -0.18083009763673716,
+          -0.20719413668249298
+        ],
+        [
+          0.01786388664279751,
+          0.028340735612746547,
+          -0.18083009763673716,
+          1,
+          0.053074354098282255
+        ],
+        [
+          -0.07631168641325403,
+          0.1783781807376905,
+          -0.20719413668249298,
+          0.053074354098282255,
+          1
+        ]
+      ],
+      "weeks": 207
+    },
+    "2023_2025": {
+      "mean_absolute_change": {
+        "asset_manager": 0.09806024560211161,
+        "dealer": 0.10045602425181455,
+        "leveraged_funds": 0.07050475396933277,
+        "nonreportable": 0.01518164758873769,
+        "other_reportable": 0.02696090288092469
+      },
+      "mean_gross_redistribution_index": 0.15558178714646068,
+      "mean_net_share": {
+        "asset_manager": 0.25006412154805135,
+        "dealer": -0.26005875359547415,
+        "leveraged_funds": 0.024190499249249018,
+        "nonreportable": 0.02145611926963688,
+        "other_reportable": -0.035651986471463074
+      },
+      "pair_contrasts": {
+        "asset_manager:leveraged_funds": {
+          "correlation": -0.2333235911803645,
+          "either_zero": 0,
+          "opposite_sign_changes": 96,
+          "same_sign_changes": 61
+        },
+        "dealer:asset_manager": {
+          "correlation": -0.7238459021599061,
+          "either_zero": 0,
+          "opposite_sign_changes": 125,
+          "same_sign_changes": 32
+        },
+        "dealer:leveraged_funds": {
+          "correlation": -0.389274822031296,
+          "either_zero": 0,
+          "opposite_sign_changes": 85,
+          "same_sign_changes": 72
+        }
+      },
+      "signed_change_correlations": [
+        [
+          1,
+          -0.7238459021599061,
+          -0.389274822031296,
+          -0.13070318667220632,
+          -0.34749907989640766
+        ],
+        [
+          -0.7238459021599061,
+          1,
+          -0.2333235911803645,
+          -0.047150805343292,
+          0.11700230992620063
+        ],
+        [
+          -0.389274822031296,
+          -0.23332359118036447,
+          1,
+          -0.25087932370019883,
+          0.07045796024248595
+        ],
+        [
+          -0.13070318667220635,
+          -0.047150805343292,
+          -0.25087932370019883,
+          1,
+          0.017068039292881376
+        ],
+        [
+          -0.34749907989640766,
+          0.11700230992620063,
+          0.07045796024248595,
+          0.017068039292881376,
+          1
+        ]
+      ],
+      "weeks": 157
+    }
+  },
+  "evidence_status": "retrospective exploratory conventional transmission, not causal mediation or astrology",
+  "first": "2019-01-08",
+  "last": "2025-12-30",
+  "limits": [
+    "Aggregate positions and aggregate forecasts describe different populations",
+    "Net exposure changes are not trades or psychological measures",
+    "Reference-date retrospective data, no release-vintage verification",
+    "No astrological features, equity return model or causal inference"
+  ],
+  "previous_sources": {
+    "exact_prior_focus_hashes": 7,
+    "exact_prior_macro_hashes": 4,
+    "focus": [
+      {
+        "bytes": 34681,
+        "rows": 253,
+        "sha256": "45fc5dfc70579239e0212fb845c333cd01f814e1b227e30b4c20a83d9b0fa49a",
+        "status": 200,
+        "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272019-01-01%27%29%20and%20%28Data%20le%20%272019-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+      },
+      {
+        "bytes": 34444,
+        "rows": 251,
+        "sha256": "b464fdf0aabe0b3577b4b170c12455ef1656911da5b018596113e05ba7d989d7",
+        "status": 200,
+        "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272020-01-01%27%29%20and%20%28Data%20le%20%272020-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+      },
+      {
+        "bytes": 34577,
+        "rows": 251,
+        "sha256": "0ae35f7fb8bee47e1e2c67f902a021edce97f03ad53f8e83f8525625d32ad2e2",
+        "status": 200,
+        "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272021-01-01%27%29%20and%20%28Data%20le%20%272021-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+      },
+      {
+        "bytes": 34606,
+        "rows": 251,
+        "sha256": "2097619d807cc08836eafaaf0fb404e9eb3477f7a33d5b2ddd8dd29337c60291",
+        "status": 200,
+        "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272022-01-01%27%29%20and%20%28Data%20le%20%272022-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+      },
+      {
+        "bytes": 34340,
+        "rows": 249,
+        "sha256": "fd930b9a9625f16e7b7699b8a45a1cdf71f8081308eb83b3db736c4142f67b23",
+        "status": 200,
+        "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272023-01-01%27%29%20and%20%28Data%20le%20%272023-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+      },
+      {
+        "bytes": 34888,
+        "rows": 253,
+        "sha256": "47dcc51f52369615e3f8bd197f09bef02ad0bcf5aadc42dec3a89cacd2b1bc3b",
+        "status": 200,
+        "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272024-01-01%27%29%20and%20%28Data%20le%20%272024-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+      },
+      {
+        "bytes": 34747,
+        "rows": 252,
+        "sha256": "fc41fd1718e4f9a7558459cb8a8f9cb3dc39f63a3790447f3c46728e84a5978e",
+        "status": 200,
+        "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?%24filter=%28Indicador%20eq%20%27IPCA%27%29%20and%20%28Suavizada%20eq%20%27S%27%29%20and%20%28baseCalculo%20eq%200%29%20and%20%28Data%20ge%20%272025-01-01%27%29%20and%20%28Data%20le%20%272025-12-31%27%29&%24select=Indicador%2CData%2CSuavizada%2CbaseCalculo%2CMediana%2CDesvioPadrao%2CnumeroRespondentes&%24orderby=Data%20asc&%24top=1000&%24format=json"
+      }
+    ],
+    "macro": [
+      {
+        "code": 432,
+        "rows": 2192,
+        "sha256": "bace5eedb6cee8779d4867d42eba1a8c86a13bf65aa45947198c90f7b2d06f07",
+        "status": 200,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F01%2F2015&dataFinal=31%2F12%2F2020"
+      },
+      {
+        "code": 432,
+        "rows": 1826,
+        "sha256": "ac5e714e83cd0a5dd37386147c62af441a2e9ec11c1a110396192ffebf2fbf5a",
+        "status": 200,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F01%2F2021&dataFinal=31%2F12%2F2025"
+      },
+      {
+        "code": 1,
+        "rows": 1504,
+        "sha256": "7714404c9826689060e5316171ced3f5dcb3a8fb4e30f2fe10865c412c9564e7",
+        "status": 200,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F2015&dataFinal=31%2F12%2F2020"
+      },
+      {
+        "code": 1,
+        "rows": 1256,
+        "sha256": "45095b46a1ed6bb4511b4c0ec253c16df5d0b4bab8313690b8b2a5bbeeac81ba",
+        "status": 200,
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F2021&dataFinal=31%2F12%2F2025"
+      }
+    ]
+  },
+  "protocol_sha256": "74aaa61b32e108619396807c5e3a7fb5992a519fa6efdcebbe251adc34145b85",
+  "results": {
+    "asset_manager_expectations": {
+      "augmented_mse": 0.01507689091148721,
+      "baseline_mse": 0.015107126806997592,
+      "later": 157,
+      "later_first": "2023-01-03",
+      "later_gap_days": {
+        "6": 2,
+        "7": 152,
+        "8": 2
+      },
+      "later_last": "2025-12-30",
+      "meets_screen": false,
+      "paired_loss_interval_98_75_block12": [
+        -0.0005320561336753087,
+        0.0009097390355575336
+      ],
+      "paired_loss_interval_98_75_block4": [
+        -0.0006012278260360973,
+        0.0009761844873648393
+      ],
+      "purged_or_boundary": 2,
+      "relative_improvement": 0.0020014325620395,
+      "train_last": "2022-12-13",
+      "training": 204
+    },
+    "dealer_expectations": {
+      "augmented_mse": 0.02258789661138728,
+      "baseline_mse": 0.022016509004155735,
+      "later": 157,
+      "later_first": "2023-01-03",
+      "later_gap_days": {
+        "6": 2,
+        "7": 152,
+        "8": 2
+      },
+      "later_last": "2025-12-30",
+      "meets_screen": false,
+      "paired_loss_interval_98_75_block12": [
+        -0.0028635524446200215,
+        0.0008413298217158484
+      ],
+      "paired_loss_interval_98_75_block4": [
+        -0.0029397419756932988,
+        0.0007856783857230766
+      ],
+      "purged_or_boundary": 2,
+      "relative_improvement": -0.025952688826538804,
+      "train_last": "2022-12-13",
+      "training": 204
+    },
+    "fx_positions": {
+      "augmented_mse": 0.0002636345482147203,
+      "baseline_mse": 0.00022436717598121016,
+      "later": 137,
+      "later_first": "2023-01-09",
+      "later_gap_days": {
+        "7": 135,
+        "63": 1
+      },
+      "later_last": "2025-10-13",
+      "meets_screen": false,
+      "paired_loss_interval_98_75_block12": [
+        -0.00006913522262014814,
+        -0.000012095909959529135
+      ],
+      "paired_loss_interval_98_75_block4": [
+        -0.00006910225201747636,
+        -0.000011078807989172446
+      ],
+      "purged_or_boundary": 3,
+      "relative_improvement": -0.17501388989625918,
+      "train_last": "2022-12-12",
+      "training": 191
+    },
+    "leveraged_funds_expectations": {
+      "augmented_mse": 0.008528348198309051,
+      "baseline_mse": 0.00804498069336992,
+      "later": 157,
+      "later_first": "2023-01-03",
+      "later_gap_days": {
+        "6": 2,
+        "7": 152,
+        "8": 2
+      },
+      "later_last": "2025-12-30",
+      "meets_screen": false,
+      "paired_loss_interval_98_75_block12": [
+        -0.0016733980382101572,
+        0.00041010374883395246
+      ],
+      "paired_loss_interval_98_75_block4": [
+        -0.0017225884786172309,
+        0.0004139605597340602
+      ],
+      "purged_or_boundary": 2,
+      "relative_improvement": -0.06008311559249425,
+      "train_last": "2022-12-13",
+      "training": 204
+    }
+  },
+  "runner_sha256": "c7c4e078ed73c34e3c1d4e2f6aa31a83219731c274938a50381a32747ca521b2",
+  "stage_a_eligible": 363,
+  "stage_a_exclusions": {
+    "nonconsecutive_or_insufficient_cot_history": 2
+  },
+  "stage_b_eligible": 331,
+  "stage_b_exclusions": {
+    "known_reporting_disruption": 33,
+    "nonconsecutive_or_insufficient_cot_history": 1
+  }
+}
