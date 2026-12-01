@@ -27,3 +27,7 @@ Extend the skill through actual issuer, commodity and cross-market inquiries. Th
 ## Contextual construction (v0.5.1)
 
 Compose the existing financial, natal-resonance and comparative methods to construct discriminating contextual propositions. Distinguish same-edge fast/slow overlay from ordinary union overlap, and evaluate exclusive exposure in lagged financial contexts and their complements before fitting. Count economic episodes and slow configurations separately from date counts and masked runs. Keep research-specific execution and exact receipts in the repository, not a mandatory new runtime subsystem. Preserve rejected designs and negative prior market findings; do not tune frozen studies.
+
+## Human-mediated research (v0.5.2)
+
+Distinguish the embodied subject from institutional agency, measured psychological constructs from aggregate expectations, and documented actions from market outcomes. Prioritize human-mediated hypotheses for questions about subjectivity; preserve conventional economic, entity-centered, symbolic-event and belief-mediated alternatives. A proposed mediation path requires separate empirical identification of its links; aggregate association does not identify individual effects. Retain bounded public-data research and failure/negative results in the repository rather than impose a mandatory new engine. No personal birth or psychological data collection without authorization and consent.
