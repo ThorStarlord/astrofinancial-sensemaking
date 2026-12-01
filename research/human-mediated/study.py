@@ -7,9 +7,10 @@ import sys
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import urlencode, quote
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
+from xml.etree import ElementTree as ET
 
 import numpy as np
 import swisseph as swe
@@ -23,12 +24,39 @@ URL="https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/Expec
 FIELDS=("Indicador","Data","Suavizada","baseCalculo","Mediana","DesvioPadrao","numeroRespondentes")
 CUTOFF=date(2022,12,31)
 
+def source_schema():
+    url=URL.rsplit("/",1)[0]+"/$metadata"
+    with urlopen(Request(url,headers={"Accept":"application/xml","User-Agent":"AstrofinancialSensemakingResearch/0.5"}),timeout=30) as resp:
+        raw=resp.read(3_000_001)
+    if len(raw)>3_000_000:raise ValueError("Metadata response too large")
+    root=ET.fromstring(raw)
+    local=lambda x:x.tag.rsplit("}",1)[-1]
+    matches=[e for e in root.iter() if local(e)=="EntitySet" and e.get("Name")==URL.rsplit("/",1)[-1]]
+    if len(matches)!=1:raise ValueError("Entity set not uniquely documented")
+    name=matches[0].get("EntityType").rsplit(".",1)[-1]
+    types=[e for e in root.iter() if local(e)=="EntityType" and e.get("Name")==name]
+    if len(types)!=1:raise ValueError("Entity type not uniquely documented")
+    fields={e.get("Name"):e.get("Type") for e in types[0] if local(e)=="Property"}
+    if not set(FIELDS)<=fields.keys():raise ValueError("Source schema lacks required fields")
+    print("FOCUS_SCHEMA "+json.dumps({k:fields[k] for k in FIELDS}),flush=True)
+    smooth=fields["Suavizada"]
+    if smooth=="Edm.String":literal="'S'";value="S"
+    elif smooth=="Edm.Boolean":literal="true";value=True
+    else:raise ValueError("Unrecognized smoothed selection schema")
+    if fields["Data"]=="Edm.String":
+        date_literal=lambda d:f"'{d}'"
+    elif fields["Data"]=="Edm.Date":
+        date_literal=lambda d:str(d)
+    else:raise ValueError("Unrecognized reference date schema")
+    return literal,value,date_literal,{"url":url,"sha256":hashlib.sha256(raw).hexdigest(),"fields":{k:fields[k] for k in FIELDS}}
+
 def retrieve():
+    literal,smooth,date_literal,schema=source_schema()
     data={}; receipts=[]
     for year in range(2019,2026):
         lo=date(year,1,1);hi=date(year,12,31)
-        url=URL+"?"+urlencode({"$filter":f"Indicador eq 'IPCA' and Suavizada eq true and baseCalculo eq 0 and Data ge '{lo}' and Data le '{hi}'",
-                               "$select":",".join(FIELDS),"$orderby":"Data asc","$top":1000,"$format":"json"})
+        url=URL+"?"+urlencode({"$filter":f"(Indicador eq 'IPCA') and (Suavizada eq {literal}) and (baseCalculo eq 0) and (Data ge {date_literal(lo)}) and (Data le {date_literal(hi)})",
+                               "$select":",".join(FIELDS),"$orderby":"Data asc","$top":1000,"$format":"json"},quote_via=quote)
         try:
             with urlopen(Request(url,headers={"Accept":"application/json","User-Agent":"AstrofinancialSensemakingResearch/0.5"}),timeout=45) as resp:
                 raw=resp.read(2_000_001);status=resp.status
@@ -44,7 +72,7 @@ def retrieve():
         prev=None
         for row in rows:
             if not set(FIELDS)<=row.keys():raise ValueError("Missing required fields")
-            if row["Indicador"]!="IPCA" or row["Suavizada"] is not True or row["baseCalculo"]!=0:raise ValueError("Selection mismatch")
+            if row["Indicador"]!="IPCA" or row["Suavizada"]!=smooth or row["baseCalculo"]!=0:raise ValueError("Selection mismatch")
             d=date.fromisoformat(row["Data"][:10])
             m=float(row["Mediana"]);s=float(row["DesvioPadrao"]);n=row["numeroRespondentes"]
             if not lo<=d<=hi or d.weekday()>4 or d in data or (prev is not None and d<=prev):raise ValueError("Invalid reference date")
@@ -53,7 +81,7 @@ def retrieve():
         receipts.append({"url":url,"status":status,"rows":len(rows),"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()})
     dates=sorted(data);gaps=Counter((b-a).days for a,b in zip(dates,dates[1:]))
     if max(gaps)>7:raise ValueError("Reference date gap exceeds seven days")
-    return dates,np.asarray([data[d] for d in dates],dtype=float),receipts,dict(gaps)
+    return dates,np.asarray([data[d] for d in dates],dtype=float),receipts,dict(gaps),schema
 
 def macro(dates):
     pd,pv,pr=acquire(432);fd,fv,fr=acquire(1)
@@ -104,7 +132,7 @@ def compare(x,extra,y,tr,ho):
             "other_mean_abs_change_pp":float(y[ho][~m].mean())}
 
 def main():
-    dates,p,receipts,gaps=retrieve();mac,mr,coverage=macro(dates);sky=astronomy(dates)
+    dates,p,receipts,gaps,schema=retrieve();mac,mr,coverage=macro(dates);sky=astronomy(dates)
     delta=np.diff(p[:,:2],axis=0,prepend=np.full((1,2),np.nan));i=np.arange(20,len(dates)-1);j=i+1
     tr=np.array([dates[k]<=CUTOFF for k in j]);ho=np.array([dates[k]>CUTOFF for k in j]);tr[np.flatnonzero(tr)[-5:]]=False
     if tr.sum()<500 or ho.sum()<500:raise ValueError("Insufficient partition sizes")
@@ -126,7 +154,7 @@ def main():
             "source":"BCB Focus 12-month smoothed IPCA, baseCalculo=0, ODbL",
             "protocol_sha256":hashlib.sha256(Path(__file__).with_name("PROTOCOL.md").read_bytes()).hexdigest(),
             "runner_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-            "survey_receipts":receipts,"macro_receipts":mr,"date_coverage_comparison":coverage,
+            "schema":schema,"survey_receipts":receipts,"macro_receipts":mr,"date_coverage_comparison":coverage,
             "observations":len(dates),"first":str(dates[0]),"last":str(dates[-1]),"year_counts":dict(Counter(d.year for d in dates)),"gap_days":gaps,
             "training":int(tr.sum()),"purge":int((~(tr|ho)).sum()),"later":int(ho.sum()),
             "training_last_target":str(dates[j[tr][-1]]),"later_first_target":str(dates[j[ho][0]]),"later_last_target":str(dates[j[ho][-1]]),
