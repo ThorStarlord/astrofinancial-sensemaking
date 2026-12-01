@@ -8,7 +8,7 @@ Andre, Haaland, Roth, Wiederholt and Wohlfart, *Narratives about the Macroeconom
 
 - [Archive probe](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46597323773): success.
 - [Initial analysis](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46597549802): factorial success; narrative branch returned not_evaluable because the confidence score is constructed in Table 4, not present as a source column.
-- [Source-qualified follow-up](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46601150608): separate follow-up using the documented confidence transformation and Table 8 attention outcomes. See subsequent result disposition below.
+- [Source-qualified follow-up](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46601150608): separate follow-up using the documented confidence transformation and Table 8 attention outcomes. The final result is retained below.
 
 ## Actual factorial findings
 
@@ -24,6 +24,17 @@ Four cells: spending high 247, spending low 251, energy high 237, energy low 242
 ## Attention experiment: actual unadjusted contrasts
 
 [Successful follow-up run](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46601378168) and [aggregate receipt](followup-attempt.json). The author Table 8 processed attention data contain 1,126 records, 569 baseline and 557 primed, with no missing selected outcomes. The government-spending narrative code is observed in 15.99% of baseline and 25.13% of primed responses: difference +9.14 percentage points (approximate 95% interval +4.44 to +13.84). Mean expected inflation is 6.654% versus 7.113%: difference +0.459 pp (approximate interval +0.110 to +0.808). These are unadjusted contrasts of the processed sample, not a reproduction of the author-controlled regression. Cue assignment does not measure attention itself or establish that adopting the narrative mediates the forecast response. Table 4's actual baseline label was verified, but its initial guard rejected the label; a narrow correction preserves the source code and does not change estimands.
+
+## Narrative follow-up: completed analysis
+
+[Final successful run 46601613233](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46601613233) and [retained aggregate result](followup-result.json). All 2,397 records have a first-wave forecast, and 1,329 have a follow-up forecast: baseline 428/817, energy 438/779, pent-up demand 463/801. The initial missing-derived-column failure, serialization failure and baseline label mismatch are preserved in earlier receipts and history. The final analysis applies Table 4's source-defined confidence standardization to the 428 completed baseline responses (mean 4.03738, sample SD 1.29257).
+
+| Arm minus baseline | First-wave inflation (pp) | Follow-up inflation (pp) | Follow-up confidence (SD units) |
+|---|---:|---:|---:|
+| Energy | -0.033 [-0.335, 0.270] | -0.068 [-0.438, 0.302] | +0.139 [0.011, 0.266] |
+| Pent-up demand | -0.672 [-0.964, -0.380] | -0.569 [-0.919, -0.220] | +0.320 [0.197, 0.444] |
+
+Intervals are approximate unadjusted independent-cell normal intervals, not multiplicity-adjusted. Follow-up energy narrative coding increases by 29.05 percentage points in the energy arm and pent-up-demand coding by 37.59 pp in the corresponding arm. Paired descriptive mean revisions among observed follow-up respondents: baseline -0.1023 pp, energy -0.1037 pp, pent-up demand +0.0523 pp. Neither selected follow-up contrasts nor paired changes identify a persistence effect in the initial population; retention rates differ, and first-wave observations are already post-treatment. Confidence in understanding inflation is not uncertainty about a point forecast. All ten narrative contrasts independently recomputed from retained group statistics. The separate attention contrasts recur unchanged. No actual behavior, astrology, or latent mediation effect measured.
 
 ## Research reconciliation
 

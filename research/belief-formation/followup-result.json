@@ -1,0 +1,409 @@
+{
+  "source_run": 46601613233,
+  "source_job": 142483979887,
+  "source_revision": "9b8dbeae6376874c7ca87d6f1d35c8a91b1a426b",
+  "archive": {
+    "bytes": 44242264,
+    "md5": "e132c04abad62809984d6065b735f696",
+    "sha256": "88064ca96747255697e518f9ea6b4267b3c0a0a3271dd9c0deb679ea0c46e8e0",
+    "url": "https://zenodo.org/records/15311300/files/narratives_replication.zip?download=1"
+  },
+  "attention": {
+    "analysis_source": {
+      "bytes": 1108,
+      "member": "ReplicationDirectory/analysis/table8.do",
+      "sha256": "4dbddd381c77993f6ba4de7cf683cf1fa50b6fbefa0273a3ffbabca201510f32"
+    },
+    "contrasts": {
+      "dagcode_govspend": {
+        "difference": 0.09141679787210544,
+        "normal_95": [
+          0.044418736699367495,
+          0.13841485904484338
+        ],
+        "se": 0.02397860263915201
+      },
+      "inflation_12": {
+        "difference": 0.45922003211130935,
+        "normal_95": [
+          0.10994399897486684,
+          0.8084960652477519
+        ],
+        "se": 0.17820205772267475
+      }
+    },
+    "data": {
+      "bytes": 7652578,
+      "columns": [
+        "Tr",
+        "dagcode_govspend",
+        "inflation_12"
+      ],
+      "labels": {
+        "Tr": "treatment",
+        "dagcode_govspend": "Dummy. Was the auxiliary code 'govspend' assigned?",
+        "inflation_12": "12-month inflation expectations"
+      },
+      "member": "ReplicationDirectory/processed/attention_experiment.dta",
+      "rows": 1126,
+      "sha256": "757e29577b0bcaf4f417e67d77acd8e7ab3387b2e982cdfa7557751d63061c1e",
+      "treatment_labels": {
+        "1": "baseline",
+        "2": "prime_govspending"
+      }
+    },
+    "groups": {
+      "attention": {
+        "dagcode_govspend": {
+          "assigned": 557,
+          "mean": 0.2513464991023339,
+          "missing": 0,
+          "n": 557,
+          "sd": 0.4341772383793863,
+          "twenty_count": 0,
+          "zero_count": 417
+        },
+        "inflation_12": {
+          "assigned": 557,
+          "mean": 7.113016160215039,
+          "missing": 0,
+          "n": 557,
+          "sd": 3.178267065614686,
+          "twenty_count": 14,
+          "zero_count": 0
+        }
+      },
+      "control": {
+        "dagcode_govspend": {
+          "assigned": 569,
+          "mean": 0.15992970123022848,
+          "missing": 0,
+          "n": 569,
+          "sd": 0.36686336345259196,
+          "twenty_count": 0,
+          "zero_count": 478
+        },
+        "inflation_12": {
+          "assigned": 569,
+          "mean": 6.653796128103729,
+          "missing": 0,
+          "n": 569,
+          "sd": 2.7839079173149353,
+          "twenty_count": 8,
+          "zero_count": 0
+        }
+      }
+    },
+    "outcomes": [
+      "dagcode_govspend",
+      "inflation_12"
+    ]
+  },
+  "method": "unadjusted contrasts; available cases; approximate independent-cell normal intervals",
+  "narrative": {
+    "analysis_source": {
+      "bytes": 1964,
+      "member": "ReplicationDirectory/analysis/table4.do",
+      "sha256": "bbfab4bf71630ced95bb759b03d54f3df5a0cb3cf178719d3ddffc6c4c192ce2"
+    },
+    "contrasts_vs_control": {
+      "energy": {
+        "dagcode_energy": {
+          "difference": 0.29051977979772114,
+          "normal_95": [
+            0.23146328995333462,
+            0.34957626964210764
+          ],
+          "se": 0.030130862165503324
+        },
+        "dagcode_pudem": {
+          "difference": 0.013058507233388809,
+          "normal_95": [
+            -0.011264183851704114,
+            0.03738119831848173
+          ],
+          "se": 0.012409536267904553
+        },
+        "inflation_12": {
+          "difference": -0.03281248716552554,
+          "normal_95": [
+            -0.33533066549133383,
+            0.26970569116028276
+          ],
+          "se": 0.1543460093499022
+        },
+        "inflation_12_w2": {
+          "difference": -0.06762790542576091,
+          "normal_95": [
+            -0.437573837081435,
+            0.30231802622991316
+          ],
+          "se": 0.18874792431411944
+        },
+        "z_con_understanding_w2": {
+          "difference": 0.13888003484507025,
+          "normal_95": [
+            0.01126996955039336,
+            0.26649010013974717
+          ],
+          "se": 0.06510717617075351
+        }
+      },
+      "pudem": {
+        "dagcode_energy": {
+          "difference": -0.07804142023778284,
+          "normal_95": [
+            -0.12309569743290927,
+            -0.0329871430426564
+          ],
+          "se": 0.022986876119962467
+        },
+        "dagcode_pudem": {
+          "difference": 0.3758503058073111,
+          "normal_95": [
+            0.32844621022058934,
+            0.42325440139403286
+          ],
+          "se": 0.024185763054449867
+        },
+        "inflation_12": {
+          "difference": -0.6718330659490066,
+          "normal_95": [
+            -0.9639446057033156,
+            -0.37972152619469757
+          ],
+          "se": 0.14903649987464748
+        },
+        "inflation_12_w2": {
+          "difference": -0.5693382123470432,
+          "normal_95": [
+            -0.918511657198624,
+            -0.22016476749546227
+          ],
+          "se": 0.17814971676101068
+        },
+        "z_con_understanding_w2": {
+          "difference": 0.3203088085372785,
+          "normal_95": [
+            0.19703719063220654,
+            0.44358042644235046
+          ],
+          "se": 0.06289368260462856
+        }
+      }
+    },
+    "control_scale": {
+      "mean": 4.037383177570093,
+      "n": 428,
+      "sd": 1.2925673571374996
+    },
+    "data": {
+      "bytes": 18143988,
+      "columns": [
+        "Tr",
+        "finished_w2",
+        "inflation_12",
+        "dagcode_pudem",
+        "dagcode_energy",
+        "inflation_12_w2",
+        "con_understanding_w2"
+      ],
+      "labels": {
+        "Tr": "treatment",
+        "con_understanding_w2": "How confident are you in your understanding of why inflation has increased?\nPlea",
+        "dagcode_energy": "Dummy. Was the auxiliary code 'energy' assigned?",
+        "dagcode_pudem": "Dummy. Was the auxiliary code 'pudem' assigned?",
+        "finished_w2": "Finished",
+        "inflation_12": "12-month inflation expectations",
+        "inflation_12_w2": "12-month inflation expectations"
+      },
+      "member": "ReplicationDirectory/processed/dag_pooled.dta",
+      "rows": 2397,
+      "sha256": "18db93e0c3cde7968d1296b586756176128eaf3163adb785c703b7263920dd1e",
+      "treatment_labels": {
+        "1": "baseline",
+        "2": "energy",
+        "3": "pudem"
+      }
+    },
+    "groups": {
+      "control": {
+        "finished_w2": 428,
+        "outcomes": {
+          "dagcode_energy": {
+            "assigned": 817,
+            "mean": 0.17523364485981308,
+            "missing": 389,
+            "n": 428,
+            "sd": 0.3806117245444346,
+            "twenty_count": 0,
+            "zero_count": 353
+          },
+          "dagcode_pudem": {
+            "assigned": 817,
+            "mean": 0.028037383177570093,
+            "missing": 389,
+            "n": 428,
+            "sd": 0.16527283100825377,
+            "twenty_count": 0,
+            "zero_count": 416
+          },
+          "inflation_12": {
+            "assigned": 817,
+            "mean": 8.262607094707512,
+            "missing": 0,
+            "n": 817,
+            "sd": 3.0394909203802425,
+            "twenty_count": 15,
+            "zero_count": 0
+          },
+          "inflation_12_w2": {
+            "assigned": 817,
+            "mean": 8.127102791705978,
+            "missing": 389,
+            "n": 428,
+            "sd": 2.5892977324171644,
+            "twenty_count": 4,
+            "zero_count": 0
+          },
+          "z_con_understanding_w2": {
+            "assigned": 817,
+            "mean": 3.2320978707545446e-16,
+            "missing": 389,
+            "n": 428,
+            "sd": 1,
+            "twenty_count": 0,
+            "zero_count": 0
+          }
+        },
+        "paired_revision": {
+          "assigned": 817,
+          "mean": -0.10233645350019509,
+          "missing": 389,
+          "n": 428,
+          "sd": 2.165515148162523,
+          "twenty_count": 0,
+          "zero_count": 192
+        }
+      },
+      "energy": {
+        "finished_w2": 438,
+        "outcomes": {
+          "dagcode_energy": {
+            "assigned": 779,
+            "mean": 0.4657534246575342,
+            "missing": 341,
+            "n": 438,
+            "sd": 0.49939620607331286,
+            "twenty_count": 0,
+            "zero_count": 234
+          },
+          "dagcode_pudem": {
+            "assigned": 779,
+            "mean": 0.0410958904109589,
+            "missing": 341,
+            "n": 438,
+            "sd": 0.1987390108793822,
+            "twenty_count": 0,
+            "zero_count": 420
+          },
+          "inflation_12": {
+            "assigned": 779,
+            "mean": 8.229794607541987,
+            "missing": 0,
+            "n": 779,
+            "sd": 3.1223498896839583,
+            "twenty_count": 15,
+            "zero_count": 1
+          },
+          "inflation_12_w2": {
+            "assigned": 779,
+            "mean": 8.059474886280217,
+            "missing": 341,
+            "n": 438,
+            "sd": 2.9568534119292558,
+            "twenty_count": 7,
+            "zero_count": 0
+          },
+          "z_con_understanding_w2": {
+            "assigned": 779,
+            "mean": 0.13888003484507058,
+            "missing": 341,
+            "n": 438,
+            "sd": 0.9128489230808282,
+            "twenty_count": 0,
+            "zero_count": 0
+          }
+        },
+        "paired_revision": {
+          "assigned": 779,
+          "mean": -0.1036757976497145,
+          "missing": 341,
+          "n": 438,
+          "sd": 1.8875681304996386,
+          "twenty_count": 0,
+          "zero_count": 187
+        }
+      },
+      "pudem": {
+        "finished_w2": 463,
+        "outcomes": {
+          "dagcode_energy": {
+            "assigned": 801,
+            "mean": 0.09719222462203024,
+            "missing": 338,
+            "n": 463,
+            "sd": 0.2965397482245424,
+            "twenty_count": 0,
+            "zero_count": 418
+          },
+          "dagcode_pudem": {
+            "assigned": 801,
+            "mean": 0.4038876889848812,
+            "missing": 338,
+            "n": 463,
+            "sd": 0.4912062239614849,
+            "twenty_count": 0,
+            "zero_count": 276
+          },
+          "inflation_12": {
+            "assigned": 801,
+            "mean": 7.5907740287585055,
+            "missing": 0,
+            "n": 801,
+            "sd": 2.9553569826206574,
+            "twenty_count": 7,
+            "zero_count": 2
+          },
+          "inflation_12_w2": {
+            "assigned": 801,
+            "mean": 7.557764579358935,
+            "missing": 338,
+            "n": 463,
+            "sd": 2.7279396996349665,
+            "twenty_count": 3,
+            "zero_count": 1
+          },
+          "z_con_understanding_w2": {
+            "assigned": 801,
+            "mean": 0.32030880853727883,
+            "missing": 338,
+            "n": 463,
+            "sd": 0.8658372758914599,
+            "twenty_count": 0,
+            "zero_count": 0
+          }
+        },
+        "paired_revision": {
+          "assigned": 801,
+          "mean": 0.052343414102723224,
+          "missing": 338,
+          "n": 463,
+          "sd": 1.8371406813937616,
+          "twenty_count": 0,
+          "zero_count": 199
+        }
+      }
+    }
+  }
+}
