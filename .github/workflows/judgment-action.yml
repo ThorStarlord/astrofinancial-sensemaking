@@ -14,4 +14,4 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install openpyxl==3.1.5
-      - run: python research/judgment-action/probe.py
+      - run: python research/judgment-action/study.py
