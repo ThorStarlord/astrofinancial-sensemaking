@@ -1,0 +1,19 @@
+name: Bounded inflation information inquiry
+on:
+  push:
+    branches: [research/information-transmission-20261201]
+permissions:
+  contents: read
+jobs:
+  investigate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Retrieve and compare fixed-horizon public aggregates
+        run: python research/information-transmission/study.py
