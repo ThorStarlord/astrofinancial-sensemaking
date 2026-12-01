@@ -1,0 +1,3 @@
+# Data notices
+
+Secretaria do Tesouro Nacional, [Vendas do Tesouro Direto](https://www.tesourotransparente.gov.br/ckan/dataset/vendas-do-tesouro-direto) and [Resgates do Tesouro Direto](https://www.tesourotransparente.gov.br/ckan/dataset/resgates-do-tesouro-direto), ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). Retained derived database records attributed under ODbL; no raw source panel or individual operations retained. Previous BCB and Treasury derived fields retain attribution. Source receipt identifies exact resources and digests. Authored code and prose under repository license. No new runtime dependency.

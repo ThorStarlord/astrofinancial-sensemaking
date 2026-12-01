@@ -163,3 +163,15 @@ Relations: anticipates_target, differs_from_forecast, conditionally_guides, revi
 | Policy/information rival | Defined policy, authority outlook, shared public news, policy-rule misperception, risk premium or constraints; requires independent evidence |
 
 Relations: quotes_security, reprices_same_issue, brackets_tenor, decomposes_compensation, competes_with_explanation. No link to identified shock or internal state merely from observed direction. See [market repricing](market-repricing.md).
+
+## Observed allocation extension
+
+| Entity | Meaning |
+|---|---|
+| Settled flow | Issuer perspective, cash event kind, source issue, family, reference/availability and amount/quantity; distinct from order |
+| Contractual payment | Source-reported maturity, coupon or payout; distinct from voluntary early repurchase |
+| Allocation share | Cash by family over same-side gross reported cash; no linked-person inference |
+| Same-issue decomposition | Complete matched windows, effective cash per unit, quantity and price components |
+| Exposure denominator | Qualified outstanding holdings and eligible choice set; separate revaluation and flows |
+
+Relations: settles_issue, pays_contractual_cash, allocates_reported_cash, decomposes_same_issue, conditions_on_exposure. See [portfolio allocation](portfolio-allocation.md).

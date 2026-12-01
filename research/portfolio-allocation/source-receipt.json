@@ -1,0 +1,267 @@
+{
+  "run": 46771861521,
+  "job": 143087173499,
+  "revision": "dae74537b659ee08408b1fe3cc485544bf53b9b2",
+  "arithmetic_checks": 8063,
+  "source": {
+    "calendar": {
+      "coupon": {
+        "dates": 53,
+        "extra_dates": [],
+        "missing_candidate_dates": null
+      },
+      "early": {
+        "dates": 1961,
+        "extra_dates": [],
+        "missing_candidate_dates": [
+          "2019-01-02",
+          "2020-01-02",
+          "2021-01-04",
+          "2022-01-03",
+          "2023-01-02",
+          "2024-01-02",
+          "2025-01-02",
+          "2026-01-02",
+          "2026-11-30"
+        ]
+      },
+      "maturity": {
+        "dates": 28,
+        "extra_dates": [],
+        "missing_candidate_dates": null
+      },
+      "sales": {
+        "dates": 1965,
+        "extra_dates": [],
+        "missing_candidate_dates": [
+          "2024-09-25",
+          "2024-10-02",
+          "2024-10-16",
+          "2024-10-23",
+          "2026-11-30"
+        ]
+      }
+    },
+    "candidate_sessions": 1970,
+    "monthly_cutoff": "2026-10-31",
+    "receipts": {
+      "coupon": {
+        "csv": {
+          "bytes": 39760,
+          "sha256": "af49f4d762930658adbcfda4e729adddd84e8797a24f6a313a4c2d4bfe98f510",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/de2af5cf-9dbd-4566-b933-da6871cce030/download/cupomjurostesourodireto.csv"
+        },
+        "duplicate_extra_rows": 0,
+        "encoding": "utf-8-sig",
+        "family_cash_through_oct2026": {
+          "tesouro igpm+ com juros semestrais": 40736420.16,
+          "tesouro ipca+ com juros semestrais": 5134546991.93,
+          "tesouro prefixado com juros semestrais": 2450465307.54
+        },
+        "fields": [
+          "Tipo Titulo",
+          "Vencimento do Titulo",
+          "Data Resgate",
+          "PU",
+          "Quantidade",
+          "Valor"
+        ],
+        "flags": {},
+        "kind": "coupon",
+        "license": "odc-odbl",
+        "metadata": {
+          "bytes": 7853,
+          "sha256": "6b6f4e4717619f6cc49551cce2f5ec57de9dbce1f20f0ae19d22127f8e090af3",
+          "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resgates-do-tesouro-direto"
+        },
+        "modified": "2026-12-01T10:22:02.154689",
+        "negative_cash_total": 0,
+        "residual": {
+          "max_brl": 0.00985892,
+          "median_brl": 0.0028945,
+          "n": 245
+        },
+        "selected_rows": 245,
+        "source_max": "2026-11-16",
+        "source_min": "2005-06-01",
+        "source_rows": 443,
+        "types": {
+          "tesouro igpm+ com juros semestrais": 21,
+          "tesouro ipca+ com juros semestrais": 137,
+          "tesouro prefixado com juros semestrais": 87
+        },
+        "unique_keys": 245
+      },
+      "early": {
+        "csv": {
+          "bytes": 6522840,
+          "sha256": "82f6eebcbeb5407b1497544e62dc5cf451ef62bafd5668232039f92cdb497fb9",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/30c2b3f5-6edd-499a-8514-062bfda0f61a/download/recomprastesourodireto.csv"
+        },
+        "duplicate_extra_rows": 0,
+        "encoding": "utf-8-sig",
+        "family_cash_through_oct2026": {
+          "tesouro educa+": 672120210.89,
+          "tesouro igpm+ com juros semestrais": 19057279.67,
+          "tesouro ipca+": 49244013849.94,
+          "tesouro ipca+ com juros semestrais": 12220507237.72,
+          "tesouro prefixado": 24050209149.23,
+          "tesouro prefixado com juros semestrais": 4937474260.51,
+          "tesouro renda+": 2318530207.22,
+          "tesouro reserva": 1753893373.33,
+          "tesouro selic": 140009369535.09
+        },
+        "fields": [
+          "Tipo Titulo",
+          "Vencimento do Titulo",
+          "Data Resgate",
+          "Quantidade",
+          "Valor"
+        ],
+        "flags": {},
+        "kind": "early",
+        "license": "odc-odbl",
+        "metadata": {
+          "bytes": 7853,
+          "sha256": "6b6f4e4717619f6cc49551cce2f5ec57de9dbce1f20f0ae19d22127f8e090af3",
+          "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resgates-do-tesouro-direto"
+        },
+        "modified": "2026-12-01T10:22:05.424325",
+        "negative_cash_total": 0,
+        "residual": {
+          "max_brl": null,
+          "median_brl": null,
+          "n": 0
+        },
+        "selected_rows": 73404,
+        "source_max": "2026-11-27",
+        "source_min": "2005-01-06",
+        "source_rows": 104232,
+        "types": {
+          "tesouro educa+": 13216,
+          "tesouro igpm+ com juros semestrais": 302,
+          "tesouro ipca+": 9085,
+          "tesouro ipca+ com juros semestrais": 15125,
+          "tesouro prefixado": 9718,
+          "tesouro prefixado com juros semestrais": 10467,
+          "tesouro renda+": 7264,
+          "tesouro reserva": 198,
+          "tesouro selic": 8029
+        },
+        "unique_keys": 73404
+      },
+      "maturity": {
+        "csv": {
+          "bytes": 8057,
+          "sha256": "ef9d4fdd8e9da3dbb851bd0f29cc661ab26ac1a9564ab7d209ff80cd2cefbe6d",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/9180ec46-5d73-49ab-bd26-f16e2b323f74/download/vencimentostesourodireto.csv"
+        },
+        "duplicate_extra_rows": 0,
+        "encoding": "utf-8-sig",
+        "family_cash_through_oct2026": {
+          "tesouro educa+": 214706221.24,
+          "tesouro igpm+ com juros semestrais": 25579657.45,
+          "tesouro ipca+": 29006551723.59,
+          "tesouro ipca+ com juros semestrais": 2577945809.07,
+          "tesouro prefixado": 15029860020,
+          "tesouro prefixado com juros semestrais": 273764650,
+          "tesouro selic": 25951417214.6
+        },
+        "fields": [
+          "Tipo Titulo",
+          "Vencimento do Titulo",
+          "Data Resgate",
+          "PU",
+          "Quantidade",
+          "Valor"
+        ],
+        "flags": {},
+        "kind": "maturity",
+        "license": "odc-odbl",
+        "metadata": {
+          "bytes": 7853,
+          "sha256": "6b6f4e4717619f6cc49551cce2f5ec57de9dbce1f20f0ae19d22127f8e090af3",
+          "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=resgates-do-tesouro-direto"
+        },
+        "modified": "2026-12-01T10:22:08.812212",
+        "negative_cash_total": 0,
+        "residual": {
+          "max_brl": 0.00964895,
+          "median_brl": 0.001722435,
+          "n": 34
+        },
+        "selected_rows": 34,
+        "source_max": "2026-11-16",
+        "source_min": "2005-01-04",
+        "source_rows": 102,
+        "types": {
+          "tesouro educa+": 11,
+          "tesouro igpm+ com juros semestrais": 1,
+          "tesouro ipca+": 3,
+          "tesouro ipca+ com juros semestrais": 3,
+          "tesouro prefixado": 8,
+          "tesouro prefixado com juros semestrais": 3,
+          "tesouro selic": 5
+        },
+        "unique_keys": 34
+      },
+      "sales": {
+        "csv": {
+          "bytes": 7564671,
+          "sha256": "26cc54fa4019fefb600a88c8c984e145115c582c8fe14e22b8c2ff8e3a5d6398",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f0468ecc-ae97-4287-89c2-6d8139fb4343/resource/e5f90e3a-8f8d-4895-9c56-4bb2f7877920/download/vendastesourodireto.csv"
+        },
+        "duplicate_extra_rows": 11,
+        "encoding": "utf-8-sig",
+        "family_cash_through_oct2026": {
+          "tesouro educa+": 4343232491.8,
+          "tesouro ipca+": 107522645328.55,
+          "tesouro ipca+ com juros semestrais": 26360110761.17,
+          "tesouro prefixado": 55380125224.95,
+          "tesouro prefixado com juros semestrais": 10043843493.04,
+          "tesouro renda+": 15886851090.02,
+          "tesouro reserva": 9669799072.87,
+          "tesouro selic": 219676449062.99
+        },
+        "fields": [
+          "Tipo Titulo",
+          "Vencimento do Titulo",
+          "Data de Liquidacao da Venda",
+          "PU",
+          "Quantidade",
+          "Valor"
+        ],
+        "flags": {},
+        "kind": "sales",
+        "license": "odc-odbl",
+        "metadata": {
+          "bytes": 5088,
+          "sha256": "e91f386b4c7c2665cb9fb86e2e0d938ec05a402c8835883a6cc26eadd2db7069",
+          "url": "https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id=vendas-do-tesouro-direto"
+        },
+        "modified": "2026-12-01T10:22:12.074172",
+        "negative_cash_total": 0,
+        "residual": {
+          "max_brl": 98.69427625,
+          "median_brl": 0.009629385,
+          "n": 42800
+        },
+        "selected_rows": 42800,
+        "source_max": "2026-11-27",
+        "source_min": "2002-01-04",
+        "source_rows": 102433,
+        "types": {
+          "tesouro educa+": 14335,
+          "tesouro ipca+": 5898,
+          "tesouro ipca+ com juros semestrais": 5709,
+          "tesouro prefixado": 3932,
+          "tesouro prefixado com juros semestrais": 1915,
+          "tesouro renda+": 7600,
+          "tesouro reserva": 204,
+          "tesouro selic": 3207
+        },
+        "unique_keys": 42789
+      }
+    }
+  }
+}
