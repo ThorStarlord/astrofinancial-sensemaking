@@ -51,3 +51,7 @@ Separate externally available information, actual exposure, attention, perceived
 ## Fixed-horizon information updating (v0.5.7)
 
 Extend the existing information-interpretation method with fixed-target release comparisons, source vintage and correction handling. Distinguish different forecast horizons and distribution changes from individual interpretation, communication and action. Reconcile concurrent research rather than duplicate references. The 2026 IPCA inquiry is descriptive; no identified social, financial or astrological effect and no new runtime.
+
+## Belief formation and cognitive mediation (v0.5.8)
+
+Separate externally available information, assignment/exposure, attention, prior belief, interpretation, reported causal model, confidence, uncertainty, target-specific expectation, revision, choice and material action. Randomized information and narrative contrasts identify different questions than latent-mechanism effects. Compare factorial cells and interaction contrasts rather than infer mediation from group differences. Preserve follow-up attrition, source-specific standardization, within-person versus composition changes and distinction between cue assignment and measured attention. Same-data reanalysis is not independent replication. Keep Western, Vedic, shared-sky, natal-response, symbolic framing and interpersonal hypotheses distinct, with ordinary economic and psychological rivals. Research-only scripts and public aggregate results do not add portable runtime dependencies.

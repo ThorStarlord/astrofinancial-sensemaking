@@ -1,0 +1,32 @@
+# Experimental belief formation and cognitive mediation
+
+Question: does the same information produce different target-specific economic judgments when the assigned causal narrative changes?
+
+## Sources, scope and execution
+
+Andre, Haaland, Roth, Wiederholt and Wohlfart, *Narratives about the Macroeconomy*, [article](https://doi.org/10.1093/restud/rdag014), [replication archive](https://doi.org/10.5281/zenodo.15311300), CC BY 4.0 as listed on Zenodo. No respondent records retained or published; only independently calculated aggregate statistics and source identifiers. The archive was downloaded in hosted Actions and verified against the published MD5. The SHA-256, data member checksums and outcome labels appear in [factorial-result.json](factorial-result.json). No authors' code was executed. See [protocol](PROTOCOL.md), [amendment](FOLLOWUP.md), [source probe](probe.py), [study](study.py), and [follow-up analysis](followup.py).
+
+- [Archive probe](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46597323773): success.
+- [Initial analysis](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46597549802): factorial success; narrative branch returned not_evaluable because the confidence score is constructed in Table 4, not present as a source column.
+- [Source-qualified follow-up](https://github.com/ThorStarlord/astrofinancial-sensemaking/actions/runs/46601150608): separate follow-up using the documented confidence transformation and Table 8 attention outcomes. See subsequent result disposition below.
+
+## Actual factorial findings
+
+All 977 processed records have the two outcomes and assigned treatment. Independent unadjusted mean contrasts, percentage points, and approximate normal intervals calculated from cell sample variances. Narrative-specific high-minus-low information effects:
+
+| Outcome | Spending narrative (498) | Energy narrative (479) | Difference of contrasts |
+|---|---:|---:|---:|
+| Expected spending growth | 4.824 [3.559, 6.089] | 6.800 [4.385, 9.216] | -1.976 [-4.703, 0.750] |
+| Expected inflation | 1.821 [1.263, 2.380] | 0.283 [-0.250, 0.816] | 1.538 [0.766, 2.311] |
+
+Four cells: spending high 247, spending low 251, energy high 237, energy low 242. The inflation result shows differentiated assignment effects in the processed sample. The spending response is large under both narratives; its interaction interval includes zero. The corresponding author-adjusted Table 6 results are directionally concordant but have different estimands. This is same-data reanalysis, not independent replication, and the processed sample does not itself establish recruitment-level balance, no spillovers, a pre-treatment belief or a causal mediation pathway. Intervals are approximate and unadjusted for multiplicity. No astrological test, participant profiling or financial action was performed.
+
+## Research reconciliation
+
+The existing aggregate expectation work cannot identify why different actors form different judgments. This experiment distinguishes response to information from its narrative-dependent downstream implications. The evidence supports retaining separate entities for prior belief, attention cue, assigned/adopted narrative, target-specific expectations, confidence, revision and choice. See the [portable method](../../skills/astrofinancial-sensemaking/references/cognitive-mediation.md). Do not transfer this experiment's effects to Brazilian investors or use its outcomes to choose astrological features.
+
+The next responsibility is actual judgment-to-action research: qualify a public licensed dataset with observed choices or spending, information/expectations, time and opportunity constraints. Compare behavior and belief assignment effects, preserve selection and identification limits, and distinguish intended from actual action. No recruitment or new astrological fit on spent samples.
+
+## Reproduction
+
+From this directory use Python 3.11 and pandas 2.2.3 with network access to the licensed archive: run probe.py, study.py, and followup.py separately. The follow-up retains initial failure rather than rewriting study.py. Dependencies are research-only, not required by the skill.

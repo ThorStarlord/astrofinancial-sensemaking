@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.7
+# Astrofinancial Sensemaking — Research-driven skill 0.5.8
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -103,3 +103,7 @@ The [information-interpretation inquiry](research/information-interpretation/REA
 ## Fixed-horizon information updating (v0.5.7)
 
 The complementary [2026 IPCA release inquiry](research/information-transmission/README.md) uses 1,876 BCB monthly forecast records across all ten January–October reference months and separate FX observations. It distinguishes same-target discrepancies, different fixed forecast horizons, dispersion, respondent counts and correction-related releases. The existing information-interpretation method now incorporates these results alongside the earlier Copom calculation-base inquiry. No social or astrological effect identified; no new required runtime.
+
+## Belief formation and cognitive mediation (v0.5.8)
+
+The [experimental belief-formation inquiry](research/belief-formation/README.md) independently reanalyzes public, licensed processed experimental data from Andre et al., *Narratives about the Macroeconomy*. All 977 factorial records have assigned treatment and both outcomes. The high-minus-low spending-information contrast for inflation expectations is 1.82 pp under the spending narrative versus 0.28 pp under the energy narrative; their difference is 1.54 pp (approximate 95% interval 0.77–2.31). These unadjusted estimates are not independent replication. The [portable cognitive-mediation method](skills/astrofinancial-sensemaking/references/cognitive-mediation.md) distinguishes information acceptance, causal interpretation, attention, confidence, revision, and action. No astrological effect, causal mediation path, individual profiling, new runtime or transfer to Brazilian markets is established.
