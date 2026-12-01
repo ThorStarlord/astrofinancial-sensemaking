@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.9
+# Astrofinancial Sensemaking — Research-driven skill 0.5.10
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -111,3 +111,7 @@ The [experimental belief-formation inquiry](research/belief-formation/README.md)
 ## Judgment, agency and material action (v0.5.9)
 
 The [matched judgment-to-action inquiry](research/judgment-action/README.md) compares four-month purchase probabilities and subsequent reported purchases in 14,114 matched New York Fed SCE panel pairs, yielding 78,745 valid category observations. Higher probability bins rank later reported behavior, but strong calibration differences persist and five of six category Brier scores exceed the same-sample constant reference. The [portable method](skills/astrofinancial-sensemaking/references/judgment-action.md) separates intention, opportunity, resource constraints, actual action and downstream financial consequences. This is observational survey evidence, not transaction verification or an astrology/causal mediation test; no new required runtime.
+
+## Material reproduction and issuer transmission (v0.5.10)
+
+The [executed material-transmission inquiry](research/material-transmission/README.md) reconciles 28 quarters of Brazilian macro/sector and Petrobras observations, 16 selected Banco do Brasil DRE quarters, 14 actual CVM archives, public fuel volumes, income/debt and price context. It retains all eight descriptive comparisons, sensitivity to shocks/accounting regimes, actual issuer evidence, exact offline replay and gaps. The [portable material-transmission method](skills/astrofinancial-sensemaking/references/material-transmission.md) distinguishes actor, stock/flow, material opportunity, industry exposure, account/vintage and security-return translation. Separate Western and Vedic future symbolic questions remain untested; no causal chain, prediction, trade or new required runtime.

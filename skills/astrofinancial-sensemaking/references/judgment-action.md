@@ -45,3 +45,5 @@ An increase in inflation expectations could lead a household to accelerate a veh
 ## Next inquiry
 
 Choose an actual decision-to-material consequence research object, ideally involving qualified Brazilian institutional or issuer records. Compare competing economic mechanisms, observed decisions, realized actions and ordinary timing/constraint explanations. Preserve incomplete links and use a separate prospective research design if celestial timing is later tested.
+
+The executed [material transmission inquiry](material-transmission.md) now gives a source-qualified bridge to actual Brazilian macro, sector and issuer outcomes; it identifies independent financial mechanisms and limitations without matching the same human actors or establishing a causal chain.

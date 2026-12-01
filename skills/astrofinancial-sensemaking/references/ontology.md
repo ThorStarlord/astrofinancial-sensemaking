@@ -99,3 +99,16 @@ Relations: assigned_information, assigned_cue, attends_to, endorses_model, expec
 | Financial transmission mechanism | Independently sourced links from observed action or aggregation to issuer, institutional or financial outcomes, with rivals and identification limits |
 
 Relations: intends_action, assigns_probability_to, has_opportunity, constrained_by, reports_realization, implements_decision, matched_with, evaluated_for_calibration, hypothesized_to_transmit_to. Do not identify an action from its expected probability, a constraint from a forecast miss, or a financial consequence from a subjective judgment alone. See [judgment and material action](judgment-action.md).
+
+## Material reproduction and issuer transmission
+
+| Entity | Required meaning |
+|---|---|
+| Material resource/constraint | Actor/population, income/asset/debt/opportunity, real/nominal, eligibility and horizon |
+| Economic stock/flow | Unit, coverage, aggregation rule, reference period and non-overlap; rate denominator if known |
+| Sectoral exposure | Product/service, domestic/export mix, actual quantity versus price or estimated opportunity, actor/issuer scope |
+| Issuer account observation | Exact registrant, consolidation, code/caption, statement, period start/end, version, currency/scale and publication clock |
+| Accounting bridge | Qualified mapping between observed action, sector quantity, issuer price/volume/mix, revenues, costs, financing and result; gaps, rivals and vintage discrepancies |
+| Security outcome | Instrument-specific adjusted return convention, corporate actions, session and actual information availability, separate from company accounting performance |
+
+Relations: constrains_opportunity, aggregates_to, exposes_sector_to, recorded_in_account, adjusted_or_restated_as, hypothesized_to_transmit_to, distinct_from_security_outcome. Neither common exposure nor issuer co-movement establishes causal mediation. See [material transmission](material-transmission.md).
