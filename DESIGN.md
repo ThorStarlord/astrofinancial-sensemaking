@@ -35,3 +35,7 @@ Distinguish the embodied subject from institutional agency, measured psychologic
 ## Behavioral and financial transmission (v0.5.3)
 
 Extend the human-mediated perspective through actual independently reported role-based positions, distinguish compositional/clearing effects from psychological emergence, and evaluate expectation-to-behavior and behavior-to-finance links separately. Institutional role is not personality; reference date is not publication date. Preserve the prior negative Focus result and all competing explanations. A conventional downstream study does not raise the maturity of an astrological claim. Participant research remains separately consented and ethically qualified. No required new runtime or trading system.
+
+## Subjectivity, agency and institutional mediation (v0.5.4)
+
+Treat institutions as durable social relations and decision arrangements rather than individual minds. Differentiate human judgments, authorized roles, aggregation procedures, public institutional acts and material consequences. Match the actual authority and regulation at the event date. A policy decision and a survey expectation have distinct populations, targets and clocks; a same-horizon median discrepancy is not a market-implied surprise. The actual Copom inquiry covers decisions including holds, and separates daily-series encoding from declared implementation dates. Preserve independent conventional, Western and Vedic analysis; descriptive results and symbolic contrasts do not identify psychological or causal effects. No new required runtime.
