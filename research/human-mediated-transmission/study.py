@@ -6,6 +6,7 @@ import json
 import math
 import re
 import sys
+import time
 from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
@@ -82,12 +83,22 @@ def cot():
     if any(not 45<=years[y]<=54 for y in range(2019,2026)):raise ValueError("Year coverage failure")
     return dates,np.array(net),np.array(interests),{"schema":receipt,"source":rec,"fields":fields,"market_names":sorted(market_names),"year_counts":dict(years),"net_identity_rows":len(dates),"gap_days":dict(Counter((b-a).days for a,b in zip(dates,dates[1:])))}
 
+def retry_macro(code):
+    for attempt in range(3):
+        try:
+            return focus.acquire(code)
+        except HTTPError as e:
+            if e.code not in (502,503,504) or attempt==2:raise
+            print(f"Transient macro HTTP {e.code}; retry same SGS {code} request sequence",flush=True)
+            time.sleep(2*(attempt+1))
+
 def previous_data():
     prior=json.loads((ROOT/"human-mediated"/"aggregate-result.json").read_text())
     days,p,sr,_,_=focus.retrieve()
-    pd,pv,pr=focus.acquire(432);fd,fv,fr=focus.acquire(1)
     if [r["sha256"] for r in sr]!=[r["sha256"] for r in prior["survey_receipts"]]:
         raise ValueError("Focus source revision differs from frozen prior study; stop before fitting")
+    print("FOCUS_REPLAY "+json.dumps({"exact_prior_focus_hashes":len(sr),"dates":len(days)}),flush=True)
+    pd,pv,pr=retry_macro(432);fd,fv,fr=retry_macro(1)
     if [r["sha256"] for r in pr+fr]!=[r["sha256"] for r in prior["macro_receipts"]]:
         raise ValueError("Macro source revision differs from frozen prior study; stop before fitting")
     if days!=[d for d in fd if START<=d<=END]:raise ValueError("Focus versus FX reference dates mismatch")
@@ -157,6 +168,8 @@ def descriptive(dates,net):
 def main():
     if np.__version__!="2.3.5":raise ValueError("Pinned NumPy required")
     dates,net,oi,cot_receipt=cot()
+    descriptive_result=descriptive(dates,net)
+    print("CFTC_QUALIFIED "+json.dumps({"cot":cot_receipt,"dates":len(dates),"first":str(dates[0]),"last":str(dates[-1]),"descriptive":descriptive_result},sort_keys=True,allow_nan=False),flush=True)
     f,p,pd,pv,fd,fv,source=previous_data()
     first_exclusions=Counter();second_exclusions=Counter()
     x=[[] for _ in range(3)];e=[];y=[[] for _ in range(3)];targets=[]
@@ -192,7 +205,7 @@ def main():
     out={"evidence_status":"retrospective exploratory conventional transmission, not causal mediation or astrology",
          "protocol_sha256":hashlib.sha256((HERE/"PROTOCOL.md").read_bytes()).hexdigest(),"runner_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
          "cot":cot_receipt,"previous_sources":source,"cot_dates":len(dates),"first":str(dates[0]),"last":str(dates[-1]),"cohorts":COHORTS,
-         "descriptive":descriptive(dates,net),"stage_a_exclusions":dict(first_exclusions),"stage_b_exclusions":dict(second_exclusions),
+         "descriptive":descriptive_result,"stage_a_exclusions":dict(first_exclusions),"stage_b_exclusions":dict(second_exclusions),
          "stage_a_eligible":len(targets),"stage_b_eligible":len(bt),"results":results,
          "limits":["Aggregate positions and aggregate forecasts describe different populations","Net exposure changes are not trades or psychological measures","Reference-date retrospective data, no release-vintage verification","No astrological features, equity return model or causal inference"]}
     print("TRANSMISSION_RESULT "+json.dumps(out,sort_keys=True,allow_nan=False),flush=True)
