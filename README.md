@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.2
+# Astrofinancial Sensemaking — Research-driven skill 0.5.3
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -82,3 +82,7 @@ The [executed contextual inquiry](research/contextual-hypotheses/RESULTS.md) reu
 ## Human-mediated research (v0.5.2)
 
 The [human-mediated method](skills/astrofinancial-sensemaking/references/human-mediated.md) prioritizes embodied human subjects, observable decisions, aggregate expectations and institutional constraints for psychological questions, without assuming a corporate psyche or established celestial influence. The [research inquiry](research/human-mediated/README.md) separates a bounded Focus aggregate-expectations study from the [reconciliation of previously documented corporate decisions](research/human-mediated/CASE-RECONCILIATION.md). Corporate event atlases, rival interpretations and frozen financial protocols remain intact. No new required runtime, individual profiling, or causal mediation claim.
+
+## Behavioral and financial transmission (v0.5.3)
+
+The [executed cohort/FX inquiry](research/human-mediated-transmission/README.md) uses 365 weekly CFTC Brazilian-real futures observations and exactly reproduced BCB sources to study role-based exposure changes and two conventional financial links. All four prespecified comparisons failed the incremental improvement screen. [Behavioral-transmission guidance](skills/astrofinancial-sensemaking/references/behavioral-transmission.md) separates aggregation, clearing constraints, role heterogeneity, institutional mechanisms and actual psychological measures. [Competing mechanism designs](research/human-mediated-transmission/MECHANISM-DESIGNS.md) retain distinct research routes without participant recruitment, causal claims or additional astrological fitting on spent samples.
