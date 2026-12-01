@@ -27,7 +27,7 @@ def retrieve():
     data={}; receipts=[]
     for year in range(2019,2026):
         lo=date(year,1,1);hi=date(year,12,31)
-        url=URL+"?"+urlencode({"$filter":f"Indicador eq 'IPCA' and Suavizada eq 'S' and baseCalculo eq 0 and Data ge '{lo}' and Data le '{hi}'",
+        url=URL+"?"+urlencode({"$filter":f"Indicador eq 'IPCA' and Suavizada eq true and baseCalculo eq 0 and Data ge '{lo}' and Data le '{hi}'",
                                "$select":",".join(FIELDS),"$orderby":"Data asc","$top":1000,"$format":"json"})
         try:
             with urlopen(Request(url,headers={"Accept":"application/json","User-Agent":"AstrofinancialSensemakingResearch/0.5"}),timeout=45) as resp:
@@ -44,7 +44,7 @@ def retrieve():
         prev=None
         for row in rows:
             if not set(FIELDS)<=row.keys():raise ValueError("Missing required fields")
-            if row["Indicador"]!="IPCA" or row["Suavizada"]!="S" or row["baseCalculo"]!=0:raise ValueError("Selection mismatch")
+            if row["Indicador"]!="IPCA" or row["Suavizada"] is not True or row["baseCalculo"]!=0:raise ValueError("Selection mismatch")
             d=date.fromisoformat(row["Data"][:10])
             m=float(row["Mediana"]);s=float(row["DesvioPadrao"]);n=row["numeroRespondentes"]
             if not lo<=d<=hi or d.weekday()>4 or d in data or (prev is not None and d<=prev):raise ValueError("Invalid reference date")
