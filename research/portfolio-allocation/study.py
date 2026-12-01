@@ -12,7 +12,8 @@ ROOT=HERE.parent
 START=date(2019,1,1);STOP=date(2026,10,31);END=date(2026,11,30)
 PKGS={"sales":("vendas-do-tesouro-direto","f0468ecc-ae97-4287-89c2-6d8139fb4343","e5f90e3a-8f8d-4895-9c56-4bb2f7877920"),"early":("resgates-do-tesouro-direto","f30db6e4-6123-416c-b094-be8dfc823601","30c2b3f5-6edd-499a-8514-062bfda0f61a"),"maturity":("resgates-do-tesouro-direto","f30db6e4-6123-416c-b094-be8dfc823601","9180ec46-5d73-49ab-bd26-f16e2b323f74"),"coupon":("resgates-do-tesouro-direto","f30db6e4-6123-416c-b094-be8dfc823601","de2af5cf-9dbd-4566-b933-da6871cce030")}
 FAMS={"tesouro selic":"selic","tesouro prefixado":"fixed","tesouro prefixado com juros semestrais":"fixed","tesouro ipca+":"ipca","tesouro ipca+ com juros semestrais":"ipca","tesouro educa+":"payout","tesouro renda+ aposentadoria extra":"payout","tesouro renda+":"payout","tesouro igpm+ com juros semestrais":"igpm","tesouro igp-m+ com juros semestrais":"igpm","tesouro igp-m + com juros semestrais":"igpm"}
-GROUPS=["selic","fixed","ipca","payout","igpm"]
+FAMS["tesouro reserva"]="reserve"
+GROUPS=["selic","fixed","ipca","payout","igpm","reserve","unclassified"]
 KINDS=list(PKGS)
 def norm(s):return unicodedata.normalize("NFKD",s).encode("ascii","ignore").decode().strip().lower()
 def get(u,lim):
@@ -51,7 +52,7 @@ def load(kind):
         n+=1;date0=dt(a[d]);dates.add(date0)
         if not START<=date0<=END:continue
         selected+=1;k=norm(a[t]);types[k]+=1
-        if k not in FAMS:raise ValueError("Unmapped family "+k)
+        if k not in FAMS:bad["unclassified family"]+=1
         mat=dt(a[m]);val=num(a[v]);qty=num(a[q]) if q and a[q].strip() else None;pu=num(a[u]) if u and a[u].strip() else None
         if val<0 or (qty is not None and qty<0):
             bad["negative cash or quantity"]+=1;negative.append(float(val))
@@ -72,7 +73,7 @@ def load(kind):
 def make_daily(rows):
     daily={};issues={}
     for (d,k,m),(v,q,n,c) in rows.items():
-        x=daily.setdefault(d,{g:Decimal(0) for g in GROUPS});x[FAMS[k]]+=v
+        x=daily.setdefault(d,{g:Decimal(0) for g in GROUPS});x[FAMS.get(k,"unclassified")]+=v
         issues[d,k,m]=(v,q,n,c)
     return daily,issues
 def stat(v):
