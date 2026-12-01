@@ -39,14 +39,15 @@ def index():
     if "value" in m: m=m["value"][0]
     if m["SERCODIGO"]!=code or "ibovespa" not in m["SERNOME"].lower() or "fechamento" not in m["SERNOME"].lower(): raise ValueError("Wrong index")
     x,xr=fetch(f"ValoresSerie(SERCODIGO='{code}')?"+urlencode({"$filter":"VALDATA ge 2022-01-01T00:00:00-03:00 and VALDATA lt 2024-01-01T00:00:00-03:00"}))
-    p={}
+    p={};outside=0
     for row in x["value"]:
         if row["SERCODIGO"]!=code: raise ValueError("Wrong row")
         d=row["VALDATA"][:10];v=row["VALVALOR"]
         if v is None: continue
+        if not START<=d<=END: outside+=1;continue
         if d in p or not math.isfinite(float(v)) or float(v)<=0: raise ValueError("Invalid index row")
         p[d]=float(v)
-    return p,{"metadata":mr,"observations":xr,"series":code,"name":m["SERNOME"],"source":m.get("FNTNOME")}
+    return p,{"metadata":mr,"observations":xr,"series":code,"name":m["SERNOME"],"source":m.get("FNTNOME"),"outside_requested_range_count":outside}
 def summary(x,y):
     n=len(x)
     if n<3:return {"n":n,"status":"not_evaluable"}

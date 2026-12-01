@@ -5,7 +5,7 @@ import exchange_calendars as xc
 from datetime import timedelta,date
 if swe.version!="2.10.03" or xc.__version__!="4.13.1":raise ValueError("Version guard")
 swe.set_sid_mode(swe.SIDM_LAHIRI)
-days=[x.date() for x in xc.get_calendar("BVMF").sessions_in_range("2027-01-01","2027-12-31")]
+days=[x.date() for x in xc.get_calendar("BVMF",start="2026-12-01",end="2028-01-10").sessions_in_range("2027-01-01","2027-12-31")]
 def lon(jd,body,sid=False):
     flags=swe.FLG_MOSEPH|(swe.FLG_SIDEREAL if sid else 0);p,actual=swe.calc_ut(jd,body,flags)
     if not actual&swe.FLG_MOSEPH or bool(actual&swe.FLG_SIDEREAL)!=sid:raise ValueError("Unexpected ephemeris flags")
