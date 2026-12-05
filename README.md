@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.16
+# Astrofinancial Sensemaking — Research-driven skill 0.5.17
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -140,3 +140,8 @@ The [executed inquiry](research/portfolio-allocation/README.md) qualifies four T
 ## Integrated research synthesis (v0.5.16)
 
 The [integrated inquiry](research/integrated-synthesis-v1/README.md) reconstructs the earlier Petrobras analysis through institutional, expectation and allocation methods and aligns seven completed 2026 Copom events across retained survey, offered-yield, settled-cash and independent geometry records. Recent cases distinguish net allocation from gross purchases, quotes from beliefs, and Western angular from Vedic directed relationships. The [portable synthesis method](skills/astrofinancial-sensemaking/references/integrated-synthesis.md) connects competing mechanisms and discriminating observations. Retained-data synthesis, not independent replication or new celestial fit. Stock catalog identified at metadata level; CSV download blocked. No new required runtime or changes to frozen studies.
+
+
+## Stock exposure and holder base (v0.5.17)
+
+The [executed aggregate inquiry](research/stock-exposure-v1/README.md) matches five dated official June–October 2026 Treasury releases against retained cash ledgers, with four opening-stock denominators and group-level descriptive redemption intensities. Distinguishes accrual stock from market valuation, net cash from stock change, and registered/active persons from operations. Includes offline replay and a regression test; issue-level stock CSV acquisition blocked, no full quantity reconciliation, participant linkage, causal or celestial fit. No new required runtime.
