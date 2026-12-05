@@ -1,0 +1,236 @@
+{
+  "run": 47460169194,
+  "job": 145483472031,
+  "revision": "28ff3bd1d15aef97a15b5d19c642de470ddd034a",
+  "same_source_digests_as_initial_run": true,
+  "checks": [
+    {
+      "month": "2026-07",
+      "kind": "sales",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "early",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "maturity",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "coupon",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "sales",
+      "difference_brl": "-0.000001",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "early",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "maturity",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "coupon",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "sales",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "early",
+      "difference_brl": "6E-7",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "maturity",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "coupon",
+      "difference_brl": "0",
+      "within_cent": true
+    },
+    {
+      "month": "2026-06",
+      "kind": "stock",
+      "difference_brl": "0E-11",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "stock",
+      "difference_brl": "0E-11",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "stock",
+      "difference_brl": "0E-10",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "stock",
+      "difference_brl": "0E-11",
+      "within_cent": true
+    }
+  ],
+  "months": [
+    {
+      "closing": "2026-07",
+      "payout": [
+        {
+          "key": [
+            "tesouro educa+",
+            "2030-12-15"
+          ],
+          "cash_brl": "21273373.45",
+          "reported_maturity_quantity": "269316.00",
+          "q_open": "270214.13",
+          "q_close": "267576.98",
+          "reported_flow_q": {
+            "sales": "0",
+            "early": "2637.15",
+            "maturity": "269316.00"
+          },
+          "unreported_categories": [
+            "sales"
+          ],
+          "complete_reported_quantities": true,
+          "residual_without_maturity_retirement": "0.00",
+          "residual_with_maturity_retirement": "269316.00",
+          "reported_pu_open": "3660.856885",
+          "reported_pu_close": "3609.220533"
+        }
+      ],
+      "boundaries": []
+    },
+    {
+      "closing": "2026-08",
+      "payout": [
+        {
+          "key": [
+            "tesouro educa+",
+            "2030-12-15"
+          ],
+          "cash_brl": "21052132.75",
+          "reported_maturity_quantity": "266328.60",
+          "q_open": "267576.98",
+          "q_close": "264535.83",
+          "reported_flow_q": {
+            "sales": "0",
+            "early": "3041.15",
+            "maturity": "266328.60"
+          },
+          "unreported_categories": [
+            "sales"
+          ],
+          "complete_reported_quantities": true,
+          "residual_without_maturity_retirement": "0.00",
+          "residual_with_maturity_retirement": "266328.60",
+          "reported_pu_open": "3609.220533",
+          "reported_pu_close": "3546.345512"
+        }
+      ],
+      "boundaries": [
+        {
+          "key": [
+            "tesouro ipca+",
+            "2026-08-15"
+          ],
+          "status": "opening_only",
+          "reported_sum_change_brl": "-11432613793.84",
+          "cash_brl": {
+            "sales": "0",
+            "early": "158174903.74",
+            "maturity": "11299573598.35",
+            "coupon": "0"
+          },
+          "opening_q": "2415961.39",
+          "closing_q": null,
+          "reported_flow_q": {
+            "sales": null,
+            "early": "33464.55",
+            "maturity": "2382496.84"
+          }
+        },
+        {
+          "key": [
+            "tesouro ipca+ com juros semestrais",
+            "2026-08-15"
+          ],
+          "status": "opening_only",
+          "reported_sum_change_brl": "-1290428626.68",
+          "cash_brl": {
+            "sales": "0",
+            "early": "10931235.47",
+            "maturity": "1245830365.19",
+            "coupon": "36830495.34"
+          },
+          "opening_q": "264927.83",
+          "closing_q": null,
+          "reported_flow_q": {
+            "sales": null,
+            "early": "2246.51",
+            "maturity": "262681.32"
+          }
+        }
+      ]
+    },
+    {
+      "closing": "2026-09",
+      "payout": [
+        {
+          "key": [
+            "tesouro educa+",
+            "2030-12-15"
+          ],
+          "cash_brl": "20773461.45",
+          "reported_maturity_quantity": "263646.66",
+          "q_open": "264535.83",
+          "q_close": "262212.99",
+          "reported_flow_q": {
+            "sales": "0",
+            "early": "2322.84",
+            "maturity": "263646.66"
+          },
+          "unreported_categories": [
+            "sales"
+          ],
+          "complete_reported_quantities": true,
+          "residual_without_maturity_retirement": "0.00",
+          "residual_with_maturity_retirement": "263646.66",
+          "reported_pu_open": "3546.345512",
+          "reported_pu_close": "3496.698239"
+        }
+      ],
+      "boundaries": []
+    }
+  ]
+}

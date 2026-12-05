@@ -19,3 +19,6 @@ Preserve missing links and existing frozen designs. For qualitative inquiries no
 
 
 When a mechanism invokes risk bearing, use the outstanding-stock and holder-base method in [portfolio allocation](portfolio-allocation.md). A change in cash flow, accrual stock or active holder count may diverge. These are separate observable margins, not direct measurements of sentiment. Preserve actual opportunity, eligibility and timing gaps.
+
+
+When the investigation concerns accumulated financial capacity, exact-issue stock/cash reconciliation can separate ownership-quantity change, accrual-unit-value change and contractual exits. Use the [portfolio method](portfolio-allocation.md) only with compatible stock and cash observations. Neither an aggregate quantity identity nor the accounting-unit-value contribution measures subjective motivation or establishes an astrological transmission mechanism.

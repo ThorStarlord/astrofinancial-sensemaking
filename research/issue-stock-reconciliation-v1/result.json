@@ -1,0 +1,1288 @@
+{
+  "run": 47460049977,
+  "job": 145483088689,
+  "revision": "ea1e4805a9d88ff42c3427b2d56931fcb01870cd",
+  "receipts": {
+    "stock": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/4d4dac3b-96d2-4011-92c9-ddf7d8392622/resource/650cdc18-0513-4bb1-9222-003ad1c11ac7/download/estoquetesourodireto.csv",
+      "sha256": "2b28248d914835410f716751003bb223be90f4c63c30c3458e8d95f0a463ad22",
+      "metadata_sha256": "11b97299683180dff17a7d193d107a7a11b47381035f24bd2994356b261d0826",
+      "bytes": 722496,
+      "modified": "2026-11-16T10:20:16.091993",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Mes Estoque",
+        "PU",
+        "Quantidade",
+        "Valor Estoque"
+      ],
+      "source_rows": 9193,
+      "min_month": "2002-01",
+      "max_month": "2026-09",
+      "selected_keys": 240,
+      "quantity_decimal_digits": {
+        "2": 240
+      },
+      "selected_rows": 240,
+      "flags": {},
+      "previous_sha256": "2b28248d914835410f716751003bb223be90f4c63c30c3458e8d95f0a463ad22",
+      "matches_previous": true
+    },
+    "sales": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f0468ecc-ae97-4287-89c2-6d8139fb4343/resource/e5f90e3a-8f8d-4895-9c56-4bb2f7877920/download/vendastesourodireto.csv",
+      "sha256": "8d9cd2f11df019b66ae2a433ddc78599f2e3d17db02becca084e4b6996edd9ab",
+      "metadata_sha256": "1edc3ba33bad8a940045825772cf79961be98e999427bfdf75fe9ef8f7d1f22f",
+      "bytes": 7572334,
+      "modified": "2026-12-04T10:21:12.425290",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data de Liquidacao da Venda",
+        "PU",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 102544,
+      "min_month": "2002-01",
+      "max_month": "2026-12",
+      "selected_keys": 111,
+      "quantity_decimal_digits": {
+        "2": 2400
+      },
+      "selected_rows": 2400,
+      "flags": {},
+      "previous_sha256": "26cc54fa4019fefb600a88c8c984e145115c582c8fe14e22b8c2ff8e3a5d6398",
+      "matches_previous": false
+    },
+    "early": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/30c2b3f5-6edd-499a-8514-062bfda0f61a/download/recomprastesourodireto.csv",
+      "sha256": "2403d5ae4e1193a9d88b1a86293eb6842cd00fb4ca25d98156f3992fa41d88fc",
+      "metadata_sha256": "5944bbbe6d20b13f17796056256bbd0d961c3349d2ac70cf235fd1e2b9216966",
+      "bytes": 6533220,
+      "modified": "2026-12-04T10:21:06.656481",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data Resgate",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 104406,
+      "min_month": "2005-01",
+      "max_month": "2026-12",
+      "selected_keys": 180,
+      "quantity_decimal_digits": {
+        "2": 3821
+      },
+      "selected_rows": 3821,
+      "flags": {},
+      "previous_sha256": "82f6eebcbeb5407b1497544e62dc5cf451ef62bafd5668232039f92cdb497fb9",
+      "matches_previous": false
+    },
+    "maturity": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/9180ec46-5d73-49ab-bd26-f16e2b323f74/download/vencimentostesourodireto.csv",
+      "sha256": "1e2bfd59bdecd2e9ab35018ddcf537e540d43f649735c2d3ee9bf2d400ff5cf2",
+      "metadata_sha256": "5944bbbe6d20b13f17796056256bbd0d961c3349d2ac70cf235fd1e2b9216966",
+      "bytes": 8057,
+      "modified": "2026-12-04T10:21:09.192474",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data Resgate",
+        "PU",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 102,
+      "min_month": "2005-01",
+      "max_month": "2026-11",
+      "selected_keys": 5,
+      "quantity_decimal_digits": {
+        "2": 5
+      },
+      "selected_rows": 5,
+      "flags": {},
+      "previous_sha256": "ef9d4fdd8e9da3dbb851bd0f29cc661ab26ac1a9564ab7d209ff80cd2cefbe6d",
+      "matches_previous": false
+    },
+    "coupon": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/de2af5cf-9dbd-4566-b933-da6871cce030/download/cupomjurostesourodireto.csv",
+      "sha256": "14fa7f67df4de96f66f8d1f5d8e70304fb529e363793ddd5247383c2b92f07cb",
+      "metadata_sha256": "5944bbbe6d20b13f17796056256bbd0d961c3349d2ac70cf235fd1e2b9216966",
+      "bytes": 39760,
+      "modified": "2026-12-04T10:21:03.269652",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data Resgate",
+        "PU",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 443,
+      "min_month": "2005-06",
+      "max_month": "2026-11",
+      "selected_keys": 13,
+      "quantity_decimal_digits": {
+        "2": 13
+      },
+      "selected_rows": 13,
+      "flags": {},
+      "previous_sha256": "af49f4d762930658adbcfda4e729adddd84e8797a24f6a313a4c2d4bfe98f510",
+      "matches_previous": false
+    }
+  },
+  "checks": [
+    {
+      "month": "2026-07",
+      "kind": "sales",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "early",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "maturity",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "coupon",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "sales",
+      "difference_brl": "-0.000001",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "early",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "maturity",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "coupon",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "sales",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "early",
+      "difference_brl": "6E-7",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "maturity",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "coupon",
+      "difference_brl": "0",
+      "within_cent": true
+    },
+    {
+      "month": "2026-06",
+      "kind": "stock",
+      "difference_brl": "0E-11",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "stock",
+      "difference_brl": "0E-11",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "stock",
+      "difference_brl": "0E-10",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "stock",
+      "difference_brl": "0E-11",
+      "within_cent": true
+    }
+  ],
+  "months": [
+    {
+      "opening": "2026-06",
+      "closing": "2026-07",
+      "key_counts": {
+        "continuing": 61
+      },
+      "quantity_diagnostic": {
+        "payout_maturity_unresolved": 1,
+        "le_0.1": 60,
+        "at_least_one_unreported_category": 60
+      },
+      "totals_brl": {
+        "sales": "11666305145.60",
+        "early": "3958757916.98",
+        "maturity": "21273373.45",
+        "coupon": "313212665.06",
+        "net_cash": "7373061190.11",
+        "opening_stock": "262469032641.55",
+        "closing_stock": "272257162096.65",
+        "continuing_change": "9788129455.10",
+        "quantity_effect": "7822260062.869539040",
+        "accrual_pu_effect": "1965869325.892488610",
+        "reporting_effect": "66.33797235",
+        "continuing_net_cash": "7373061190.11",
+        "absolute_quantity_residual_at_opening_pu": "961.87640665",
+        "signed_quantity_residual_at_opening_pu": "961.87640665",
+        "stock_change": "9788129455.10",
+        "cash_stock_residual": "2415068264.99",
+        "boundary_change": "0",
+        "boundary_net_cash": "0"
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "counts": {
+            "continuing": 19,
+            "payout_maturity_unresolved": 1,
+            "le_0.1": 18
+          },
+          "money_brl": {
+            "sales": "225907908.11",
+            "early": "31370499.11",
+            "maturity": "21273373.45",
+            "coupon": "0",
+            "net_cash": "173264035.55",
+            "opening_stock": "3373358432.82",
+            "closing_stock": "3572526620.90",
+            "continuing_change": "199168188.08",
+            "quantity_effect": "201739978.696959880",
+            "accrual_pu_effect": "-2571790.604975670",
+            "reporting_effect": "-0.01198421",
+            "continuing_net_cash": "173264035.55",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "199168188.08",
+            "cash_stock_residual": "25904152.53",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "counts": {
+            "continuing": 1,
+            "le_0.1": 1
+          },
+          "money_brl": {
+            "sales": "0",
+            "early": "0",
+            "maturity": "0",
+            "coupon": "2261111.22",
+            "net_cash": "-2261111.22",
+            "opening_stock": "45214453.48",
+            "closing_stock": "42799646.45",
+            "continuing_change": "-2414807.03",
+            "quantity_effect": "0E-8",
+            "accrual_pu_effect": "-2414807.03334178",
+            "reporting_effect": "0.00334178",
+            "continuing_net_cash": "-2261111.22",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "-2414807.03",
+            "cash_stock_residual": "-153695.81",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro ipca+": {
+          "counts": {
+            "continuing": 7,
+            "le_0.1": 7
+          },
+          "money_brl": {
+            "sales": "2742473431.72",
+            "early": "672809868.92",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "2069663562.80",
+            "opening_stock": "91486615909.39",
+            "closing_stock": "94116995494.20",
+            "continuing_change": "2630379584.81",
+            "quantity_effect": "2086424634.959502775",
+            "accrual_pu_effect": "543954949.862907175",
+            "reporting_effect": "-0.01240995",
+            "continuing_net_cash": "2069663562.80",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "2630379584.81",
+            "cash_stock_residual": "560716022.01",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "counts": {
+            "continuing": 10,
+            "le_0.1": 10
+          },
+          "money_brl": {
+            "sales": "419759425.20",
+            "early": "154045695.58",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "265713729.62",
+            "opening_stock": "22581870638.15",
+            "closing_stock": "22978725307.60",
+            "continuing_change": "396854669.45",
+            "quantity_effect": "263426366.499826410",
+            "accrual_pu_effect": "133428302.939636070",
+            "reporting_effect": "0.01053752",
+            "continuing_net_cash": "265713729.62",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "396854669.45",
+            "cash_stock_residual": "131140939.83",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro prefixado": {
+          "counts": {
+            "continuing": 5,
+            "le_0.1": 5
+          },
+          "money_brl": {
+            "sales": "1604003838.47",
+            "early": "351324174.87",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "1252679663.60",
+            "opening_stock": "27247677725.20",
+            "closing_stock": "28824658683.30",
+            "continuing_change": "1576980958.10",
+            "quantity_effect": "1289563505.18351493",
+            "accrual_pu_effect": "287417452.92070074",
+            "reporting_effect": "-0.00421567",
+            "continuing_net_cash": "1252679663.60",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "1576980958.10",
+            "cash_stock_residual": "324301294.50",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro prefixado com juros semestrais": {
+          "counts": {
+            "continuing": 6,
+            "le_0.1": 6
+          },
+          "money_brl": {
+            "sales": "198641443.16",
+            "early": "69302613.72",
+            "maturity": "0",
+            "coupon": "310951553.84",
+            "net_cash": "-181612724.40",
+            "opening_stock": "5896209169.80",
+            "closing_stock": "5771243001.87",
+            "continuing_change": "-124966167.93",
+            "quantity_effect": "134636575.785223605",
+            "accrual_pu_effect": "-259602743.717935045",
+            "reporting_effect": "0.00271144",
+            "continuing_net_cash": "-181612724.40",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "-124966167.93",
+            "cash_stock_residual": "56646556.47",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro renda+": {
+          "counts": {
+            "continuing": 8,
+            "le_0.1": 8
+          },
+          "money_brl": {
+            "sales": "505654085.98",
+            "early": "71261283.30",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "434392802.68",
+            "opening_stock": "14733419122.62",
+            "closing_stock": "15271163367.81",
+            "continuing_change": "537744245.19",
+            "quantity_effect": "485684105.740204280",
+            "accrual_pu_effect": "52060139.463448430",
+            "reporting_effect": "-0.01365271",
+            "continuing_net_cash": "434392802.68",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "537744245.19",
+            "cash_stock_residual": "103351442.51",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro reserva": {
+          "counts": {
+            "continuing": 1,
+            "le_0.1": 1
+          },
+          "money_brl": {
+            "sales": "1789894874.92",
+            "early": "256206076.61",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "1533688798.31",
+            "opening_stock": "3503703266.54",
+            "closing_stock": "5090338660.72",
+            "continuing_change": "1586635394.18",
+            "quantity_effect": "1534788280.56626127",
+            "accrual_pu_effect": "51847113.60654759",
+            "reporting_effect": "0.00719114",
+            "continuing_net_cash": "1533688798.31",
+            "absolute_quantity_residual_at_opening_pu": "0.10678765",
+            "signed_quantity_residual_at_opening_pu": "0.10678765",
+            "stock_change": "1586635394.18",
+            "cash_stock_residual": "52946595.87",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro selic": {
+          "counts": {
+            "continuing": 4,
+            "le_0.1": 4
+          },
+          "money_brl": {
+            "sales": "4179970138.04",
+            "early": "2352437704.87",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "1827532433.17",
+            "opening_stock": "93600963923.55",
+            "closing_stock": "96588711313.80",
+            "continuing_change": "2987747390.25",
+            "quantity_effect": "1825996615.43804589",
+            "accrual_pu_effect": "1161750708.45550110",
+            "reporting_effect": "66.35645301",
+            "continuing_net_cash": "1827532433.17",
+            "absolute_quantity_residual_at_opening_pu": "961.76961900",
+            "signed_quantity_residual_at_opening_pu": "961.76961900",
+            "stock_change": "2987747390.25",
+            "cash_stock_residual": "1160214957.08",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        }
+      },
+      "largest_quantity_residual_examples": [
+        {
+          "key": [
+            "tesouro selic",
+            "2031-03-01"
+          ],
+          "q_open": "2221647.68",
+          "q_close": "2365692.40",
+          "reported_flow_q": {
+            "sales": "215772.79",
+            "early": "71728.12",
+            "maturity": "0"
+          },
+          "unreported_categories": [
+            "maturity"
+          ],
+          "quantity_residual": "0.05",
+          "abs_residual_brl_at_opening_pu": "961.76961900"
+        },
+        {
+          "key": [
+            "tesouro reserva",
+            "2036-01-01"
+          ],
+          "q_open": "328100044.02",
+          "q_close": "470955424.56",
+          "reported_flow_q": {
+            "sales": "166690404.78",
+            "early": "23835024.25",
+            "maturity": "0"
+          },
+          "unreported_categories": [
+            "maturity"
+          ],
+          "quantity_residual": "0.01",
+          "abs_residual_brl_at_opening_pu": "0.10678765"
+        },
+        {
+          "key": [
+            "tesouro educa+",
+            "2031-12-15"
+          ],
+          "q_open": "180490.19",
+          "q_close": "206182.42",
+          "reported_flow_q": {
+            "sales": "28311.29",
+            "early": "2619.06",
+            "maturity": "0"
+          },
+          "unreported_categories": [
+            "maturity"
+          ],
+          "quantity_residual": "0.00",
+          "abs_residual_brl_at_opening_pu": "0E-8"
+        }
+      ],
+      "boundaries": [],
+      "payout_maturity_unresolved": [
+        {
+          "key": [
+            "tesouro educa+",
+            "2030-12-15"
+          ],
+          "cash_brl": "21273373.45",
+          "reported_maturity_quantity": "269316.00"
+        }
+      ]
+    },
+    {
+      "opening": "2026-07",
+      "closing": "2026-08",
+      "key_counts": {
+        "continuing": 59,
+        "opening_only": 2
+      },
+      "quantity_diagnostic": {
+        "payout_maturity_unresolved": 1,
+        "le_0.1": 58,
+        "at_least_one_unreported_category": 58
+      },
+      "totals_brl": {
+        "sales": "15003688456.72",
+        "early": "4386651680.31",
+        "maturity": "12566456096.29",
+        "coupon": "263313112.67",
+        "net_cash": "-2212732432.55",
+        "opening_stock": "272257162096.65",
+        "closing_stock": "271991924729.70",
+        "continuing_change": "12457805053.57",
+        "quantity_effect": "10845548733.263265280",
+        "accrual_pu_effect": "1612256325.731171270",
+        "reporting_effect": "-5.42443655",
+        "continuing_net_cash": "10538608165.54",
+        "absolute_quantity_residual_at_opening_pu": "195.74880214",
+        "signed_quantity_residual_at_opening_pu": "195.74880214",
+        "boundary_change": "-12723042420.52",
+        "boundary_net_cash": "-12751340598.09",
+        "stock_change": "-265237366.95",
+        "cash_stock_residual": "1947495065.60"
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "counts": {
+            "continuing": 19,
+            "payout_maturity_unresolved": 1,
+            "le_0.1": 18
+          },
+          "money_brl": {
+            "sales": "256427009.65",
+            "early": "37929453.74",
+            "maturity": "21052132.75",
+            "coupon": "0",
+            "net_cash": "197445423.16",
+            "opening_stock": "3572526620.90",
+            "closing_stock": "3786279937.45",
+            "continuing_change": "213753316.55",
+            "quantity_effect": "224937656.511147240",
+            "accrual_pu_effect": "-11184339.968035370",
+            "reporting_effect": "0.00688813",
+            "continuing_net_cash": "197445423.16",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "213753316.55",
+            "cash_stock_residual": "16307893.39",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "counts": {
+            "continuing": 1,
+            "le_0.1": 1
+          },
+          "money_brl": {
+            "sales": "0",
+            "early": "83561.11",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "-83561.11",
+            "opening_stock": "42799646.45",
+            "closing_stock": "42915323.66",
+            "continuing_change": "115677.21",
+            "quantity_effect": "-81033.06555300",
+            "accrual_pu_effect": "196710.27771824",
+            "reporting_effect": "-0.00216524",
+            "continuing_net_cash": "-83561.11",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "115677.21",
+            "cash_stock_residual": "199238.32",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro ipca+": {
+          "counts": {
+            "opening_only": 1,
+            "continuing": 6,
+            "le_0.1": 6
+          },
+          "money_brl": {
+            "sales": "4292928430.06",
+            "early": "697114181.12",
+            "maturity": "11299573598.35",
+            "coupon": "0",
+            "net_cash": "-7703759349.41",
+            "opening_stock": "94116995494.20",
+            "closing_stock": "86710105363.95",
+            "boundary_change": "-11432613793.84",
+            "boundary_net_cash": "-11457748502.09",
+            "continuing_change": "4025723663.59",
+            "quantity_effect": "3743020018.845391900",
+            "accrual_pu_effect": "282703644.738740870",
+            "reporting_effect": "0.00586723",
+            "continuing_net_cash": "3753989152.68",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "-7406890130.25",
+            "cash_stock_residual": "296869219.16"
+          }
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "counts": {
+            "opening_only": 1,
+            "continuing": 9,
+            "le_0.1": 9
+          },
+          "money_brl": {
+            "sales": "524493900.15",
+            "early": "147973341.36",
+            "maturity": "1245830365.19",
+            "coupon": "263313112.67",
+            "net_cash": "-1132622919.07",
+            "opening_stock": "22978725307.60",
+            "closing_stock": "21911813218.39",
+            "boundary_change": "-1290428626.68",
+            "boundary_net_cash": "-1293592096.00",
+            "continuing_change": "223516537.47",
+            "quantity_effect": "381199196.570840495",
+            "accrual_pu_effect": "-157682659.075892675",
+            "reporting_effect": "-0.02494782",
+            "continuing_net_cash": "160969176.93",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "-1066912089.21",
+            "cash_stock_residual": "65710829.86"
+          }
+        },
+        "tesouro prefixado": {
+          "counts": {
+            "continuing": 5,
+            "le_0.1": 5
+          },
+          "money_brl": {
+            "sales": "2297545987.63",
+            "early": "364282107.43",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "1933263880.20",
+            "opening_stock": "28824658683.30",
+            "closing_stock": "31076344368.71",
+            "continuing_change": "2251685685.41",
+            "quantity_effect": "1981780753.422265575",
+            "accrual_pu_effect": "269904931.976982495",
+            "reporting_effect": "0.01075193",
+            "continuing_net_cash": "1933263880.20",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "2251685685.41",
+            "cash_stock_residual": "318421805.21",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro prefixado com juros semestrais": {
+          "counts": {
+            "continuing": 6,
+            "le_0.1": 6
+          },
+          "money_brl": {
+            "sales": "211515810.64",
+            "early": "59316106.09",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "152199704.55",
+            "opening_stock": "5771243001.87",
+            "closing_stock": "5977504713.85",
+            "continuing_change": "206261711.98",
+            "quantity_effect": "154069830.790687755",
+            "accrual_pu_effect": "52191881.188679785",
+            "reporting_effect": "0.00063246",
+            "continuing_net_cash": "152199704.55",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "206261711.98",
+            "cash_stock_residual": "54062007.43",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro renda+": {
+          "counts": {
+            "continuing": 8,
+            "le_0.1": 8
+          },
+          "money_brl": {
+            "sales": "378425875.04",
+            "early": "123347430.04",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "255078445.00",
+            "opening_stock": "15271163367.81",
+            "closing_stock": "15580014170.13",
+            "continuing_change": "308850802.32",
+            "quantity_effect": "280582984.821960185",
+            "accrual_pu_effect": "28267817.506600655",
+            "reporting_effect": "-0.00856084",
+            "continuing_net_cash": "255078445.00",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "308850802.32",
+            "cash_stock_residual": "53772357.32",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro reserva": {
+          "counts": {
+            "continuing": 1,
+            "le_0.1": 1
+          },
+          "money_brl": {
+            "sales": "1669546640.90",
+            "early": "329367960.62",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "1340178680.28",
+            "opening_stock": "5090338660.72",
+            "closing_stock": "6493614627.01",
+            "continuing_change": "1403275966.29",
+            "quantity_effect": "1340295800.04690777",
+            "accrual_pu_effect": "62980166.25986145",
+            "reporting_effect": "-0.01676922",
+            "continuing_net_cash": "1340178680.28",
+            "absolute_quantity_residual_at_opening_pu": "0.32425608",
+            "signed_quantity_residual_at_opening_pu": "0.32425608",
+            "stock_change": "1403275966.29",
+            "cash_stock_residual": "63097286.01",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro selic": {
+          "counts": {
+            "continuing": 4,
+            "le_0.1": 4
+          },
+          "money_brl": {
+            "sales": "5372804802.65",
+            "early": "2627237538.80",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "2745567263.85",
+            "opening_stock": "96588711313.80",
+            "closing_stock": "100413333006.55",
+            "continuing_change": "3824621692.75",
+            "quantity_effect": "2739743525.31961736",
+            "accrual_pu_effect": "1084878172.82651582",
+            "reporting_effect": "-5.39613318",
+            "continuing_net_cash": "2745567263.85",
+            "absolute_quantity_residual_at_opening_pu": "195.42454606",
+            "signed_quantity_residual_at_opening_pu": "195.42454606",
+            "stock_change": "3824621692.75",
+            "cash_stock_residual": "1079054428.90",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        }
+      },
+      "largest_quantity_residual_examples": [
+        {
+          "key": [
+            "tesouro selic",
+            "2028-03-01"
+          ],
+          "q_open": "889771.15",
+          "q_close": "867862.50",
+          "reported_flow_q": {
+            "sales": "0",
+            "early": "21908.66",
+            "maturity": "0"
+          },
+          "unreported_categories": [
+            "sales",
+            "maturity"
+          ],
+          "quantity_residual": "0.01",
+          "abs_residual_brl_at_opening_pu": "195.42454606"
+        },
+        {
+          "key": [
+            "tesouro reserva",
+            "2036-01-01"
+          ],
+          "q_open": "470955424.56",
+          "q_close": "594284266.59",
+          "reported_flow_q": {
+            "sales": "153627399.30",
+            "early": "30298557.30",
+            "maturity": "0"
+          },
+          "unreported_categories": [
+            "maturity"
+          ],
+          "quantity_residual": "0.03",
+          "abs_residual_brl_at_opening_pu": "0.32425608"
+        },
+        {
+          "key": [
+            "tesouro educa+",
+            "2031-12-15"
+          ],
+          "q_open": "206182.42",
+          "q_close": "223709.32",
+          "reported_flow_q": {
+            "sales": "20107.12",
+            "early": "2580.22",
+            "maturity": "0"
+          },
+          "unreported_categories": [
+            "maturity"
+          ],
+          "quantity_residual": "0.00",
+          "abs_residual_brl_at_opening_pu": "0E-8"
+        }
+      ],
+      "boundaries": [
+        {
+          "key": [
+            "tesouro ipca+",
+            "2026-08-15"
+          ],
+          "status": "opening_only",
+          "reported_sum_change_brl": "-11432613793.84",
+          "cash_brl": {
+            "sales": "0",
+            "early": "158174903.74",
+            "maturity": "11299573598.35",
+            "coupon": "0"
+          }
+        },
+        {
+          "key": [
+            "tesouro ipca+ com juros semestrais",
+            "2026-08-15"
+          ],
+          "status": "opening_only",
+          "reported_sum_change_brl": "-1290428626.68",
+          "cash_brl": {
+            "sales": "0",
+            "early": "10931235.47",
+            "maturity": "1245830365.19",
+            "coupon": "36830495.34"
+          }
+        }
+      ],
+      "payout_maturity_unresolved": [
+        {
+          "key": [
+            "tesouro educa+",
+            "2030-12-15"
+          ],
+          "cash_brl": "21052132.75",
+          "reported_maturity_quantity": "266328.60"
+        }
+      ]
+    },
+    {
+      "opening": "2026-08",
+      "closing": "2026-09",
+      "key_counts": {
+        "continuing": 59
+      },
+      "quantity_diagnostic": {
+        "payout_maturity_unresolved": 1,
+        "le_0.1": 58,
+        "at_least_one_unreported_category": 58
+      },
+      "totals_brl": {
+        "sales": "8770086570.59",
+        "early": "3923480361.83",
+        "maturity": "20773461.45",
+        "coupon": "0",
+        "net_cash": "4825832747.31",
+        "opening_stock": "271991924729.70",
+        "closing_stock": "279348825440.99",
+        "continuing_change": "7356900711.29",
+        "quantity_effect": "4818952994.319230275",
+        "accrual_pu_effect": "2537947843.256505245",
+        "reporting_effect": "-126.28573552",
+        "continuing_net_cash": "4825832747.31",
+        "absolute_quantity_residual_at_opening_pu": "591.34714504",
+        "signed_quantity_residual_at_opening_pu": "-591.34714504",
+        "stock_change": "7356900711.29",
+        "cash_stock_residual": "2531067963.98",
+        "boundary_change": "0",
+        "boundary_net_cash": "0"
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "counts": {
+            "continuing": 19,
+            "payout_maturity_unresolved": 1,
+            "le_0.1": 18
+          },
+          "money_brl": {
+            "sales": "113007690.53",
+            "early": "31886406.62",
+            "maturity": "20773461.45",
+            "coupon": "0",
+            "net_cash": "60347822.46",
+            "opening_stock": "3786279937.45",
+            "closing_stock": "3878971520.33",
+            "continuing_change": "92691582.88",
+            "quantity_effect": "83035588.403399090",
+            "accrual_pu_effect": "9655994.494790390",
+            "reporting_effect": "-0.01818948",
+            "continuing_net_cash": "60347822.46",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "92691582.88",
+            "cash_stock_residual": "32343760.42",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "counts": {
+            "continuing": 1,
+            "le_0.1": 1
+          },
+          "money_brl": {
+            "sales": "0",
+            "early": "186645.12",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "-186645.12",
+            "opening_stock": "42915323.66",
+            "closing_stock": "43694492.11",
+            "continuing_change": "779168.45",
+            "quantity_effect": "-179187.86505600",
+            "accrual_pu_effect": "958356.31421994",
+            "reporting_effect": "0.00083606",
+            "continuing_net_cash": "-186645.12",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "779168.45",
+            "cash_stock_residual": "965813.57",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro ipca+": {
+          "counts": {
+            "continuing": 6,
+            "le_0.1": 6
+          },
+          "money_brl": {
+            "sales": "1483086419.33",
+            "early": "451768579.66",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "1031317839.67",
+            "opening_stock": "86710105363.95",
+            "closing_stock": "88386226879.91",
+            "continuing_change": "1676121515.96",
+            "quantity_effect": "983434006.806832765",
+            "accrual_pu_effect": "692687509.152049445",
+            "reporting_effect": "0.00111779",
+            "continuing_net_cash": "1031317839.67",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "1676121515.96",
+            "cash_stock_residual": "644803676.29",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "counts": {
+            "continuing": 9,
+            "le_0.1": 9
+          },
+          "money_brl": {
+            "sales": "269244414.41",
+            "early": "125460629.50",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "143783784.91",
+            "opening_stock": "21911813218.39",
+            "closing_stock": "22209486084.05",
+            "continuing_change": "297672865.66",
+            "quantity_effect": "133416909.017729065",
+            "accrual_pu_effect": "164255956.623510265",
+            "reporting_effect": "0.01876067",
+            "continuing_net_cash": "143783784.91",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "297672865.66",
+            "cash_stock_residual": "153889080.75",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro prefixado": {
+          "counts": {
+            "continuing": 5,
+            "le_0.1": 5
+          },
+          "money_brl": {
+            "sales": "1395761419.64",
+            "early": "309174603.64",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "1086586816.00",
+            "opening_stock": "31076344368.71",
+            "closing_stock": "32499752566.63",
+            "continuing_change": "1423408197.92",
+            "quantity_effect": "1099393331.132401155",
+            "accrual_pu_effect": "324014866.793925315",
+            "reporting_effect": "-0.00632647",
+            "continuing_net_cash": "1086586816.00",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "1423408197.92",
+            "cash_stock_residual": "336821381.92",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro prefixado com juros semestrais": {
+          "counts": {
+            "continuing": 6,
+            "le_0.1": 6
+          },
+          "money_brl": {
+            "sales": "156039706.62",
+            "early": "52605220.37",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "103434486.25",
+            "opening_stock": "5977504713.85",
+            "closing_stock": "6138183457.74",
+            "continuing_change": "160678743.89",
+            "quantity_effect": "101799094.295025850",
+            "accrual_pu_effect": "58879649.585083100",
+            "reporting_effect": "0.00989105",
+            "continuing_net_cash": "103434486.25",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "160678743.89",
+            "cash_stock_residual": "57244257.64",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro renda+": {
+          "counts": {
+            "continuing": 8,
+            "le_0.1": 8
+          },
+          "money_brl": {
+            "sales": "313590945.89",
+            "early": "148337997.07",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "165252948.82",
+            "opening_stock": "15580014170.13",
+            "closing_stock": "15868141871.02",
+            "continuing_change": "288127700.89",
+            "quantity_effect": "181902700.577155185",
+            "accrual_pu_effect": "106225000.305999285",
+            "reporting_effect": "0.00684553",
+            "continuing_net_cash": "165252948.82",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "288127700.89",
+            "cash_stock_residual": "122874752.07",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro reserva": {
+          "counts": {
+            "continuing": 1,
+            "le_0.1": 1
+          },
+          "money_brl": {
+            "sales": "1273720640.44",
+            "early": "379690637.08",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "894030003.36",
+            "opening_stock": "6493614627.01",
+            "closing_stock": "7463341913.55",
+            "continuing_change": "969727286.54",
+            "quantity_effect": "894613698.313492905",
+            "accrual_pu_effect": "75113588.158789275",
+            "reporting_effect": "0.06771782",
+            "continuing_net_cash": "894030003.36",
+            "absolute_quantity_residual_at_opening_pu": "0E-8",
+            "signed_quantity_residual_at_opening_pu": "0E-8",
+            "stock_change": "969727286.54",
+            "cash_stock_residual": "75697283.18",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        },
+        "tesouro selic": {
+          "counts": {
+            "continuing": 4,
+            "le_0.1": 4
+          },
+          "money_brl": {
+            "sales": "3765635333.73",
+            "early": "2424369642.77",
+            "maturity": "0",
+            "coupon": "0",
+            "net_cash": "1341265690.96",
+            "opening_stock": "100413333006.55",
+            "closing_stock": "102861026655.65",
+            "continuing_change": "2447693649.10",
+            "quantity_effect": "1341536853.638250260",
+            "accrual_pu_effect": "1106156921.828138230",
+            "reporting_effect": "-126.36638849",
+            "continuing_net_cash": "1341265690.96",
+            "absolute_quantity_residual_at_opening_pu": "591.34714504",
+            "signed_quantity_residual_at_opening_pu": "-591.34714504",
+            "stock_change": "2447693649.10",
+            "cash_stock_residual": "1106427958.14",
+            "boundary_change": "0",
+            "boundary_net_cash": "0"
+          }
+        }
+      },
+      "largest_quantity_residual_examples": [
+        {
+          "key": [
+            "tesouro selic",
+            "2031-03-01"
+          ],
+          "q_open": "2558581.21",
+          "q_close": "2673357.42",
+          "reported_flow_q": {
+            "sales": "190099.03",
+            "early": "75322.80",
+            "maturity": "0"
+          },
+          "unreported_categories": [
+            "maturity"
+          ],
+          "quantity_residual": "-0.02",
+          "abs_residual_brl_at_opening_pu": "393.77591936"
+        },
+        {
+          "key": [
+            "tesouro selic",
+            "2028-03-01"
+          ],
+          "q_open": "867862.50",
+          "q_close": "849623.49",
+          "reported_flow_q": {
+            "sales": "0",
+            "early": "18239.00",
+            "maturity": "0"
+          },
+          "unreported_categories": [
+            "sales",
+            "maturity"
+          ],
+          "quantity_residual": "-0.01",
+          "abs_residual_brl_at_opening_pu": "197.57122568"
+        },
+        {
+          "key": [
+            "tesouro educa+",
+            "2031-12-15"
+          ],
+          "q_open": "223709.32",
+          "q_close": "227138.36",
+          "reported_flow_q": {
+            "sales": "5805.88",
+            "early": "2376.84",
+            "maturity": "0"
+          },
+          "unreported_categories": [
+            "maturity"
+          ],
+          "quantity_residual": "0.00",
+          "abs_residual_brl_at_opening_pu": "0E-8"
+        }
+      ],
+      "boundaries": [],
+      "payout_maturity_unresolved": [
+        {
+          "key": [
+            "tesouro educa+",
+            "2030-12-15"
+          ],
+          "cash_brl": "20773461.45",
+          "reported_maturity_quantity": "263646.66"
+        }
+      ]
+    }
+  ]
+}

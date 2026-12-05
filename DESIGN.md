@@ -93,3 +93,8 @@ Compose domain methods around a concrete beneficiary phenomenon, not a mandatory
 ## Stock exposure and holder base (v0.5.17)
 
 Extend portfolio allocation through published aggregate stock, cash and holder counts. Use aligned reference periods, rounded-vintage-aware source comparisons, opening accrual stock denominators and explicit residuals; do not infer individual hazard, market valuation or within-person behavior. Actual stock source schema and aggregate coverage through September verified; compatible same-issue quantity/accrual and payout reconciliation remains a separate gap. Replay remains research-only; no change to frozen studies or mandatory runtime.
+
+
+## Exact-issue stock reconciliation (v0.5.18)
+
+Extend the portfolio method with exact reported stock membership, reported value/quantity/PU decomposition and separate contractual retirement/payment categories. Reacquired cash vintages are not byte-identical to earlier sources despite matched monthly totals. Keep absent keys and quantities explicit, use monetary components across titles, and preserve payout-specific semantics and residuals. Research-only execution; no new mandatory runtime.
