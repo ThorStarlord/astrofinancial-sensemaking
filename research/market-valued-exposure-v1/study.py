@@ -41,22 +41,28 @@ def read_quotes():
     require(set(f)=={"tipo titulo","data vencimento","data base","taxa compra manha","taxa venda manha",
                       "pu compra manha","pu venda manha","pu base manha"},"quote schema")
     quotes,flags,counts={},Counter(),Counter()
-    targets={endpoint(m) for m in MONTHS}
+    targets={endpoint(m) for m in MONTHS} | {"2026-08-04","2026-08-05","2026-08-06","2026-09-15","2026-09-16","2026-09-17"}
+    event_prices={}
     n=0
     for row in reader:
         n+=1
         date=datetime.strptime(row[f["data base"]].strip(),"%d/%m/%Y").date().isoformat()
         if date not in targets: continue
         k=(date[:7],norm(row[f["tipo titulo"]]),datetime.strptime(row[f["data vencimento"]].strip(),"%d/%m/%Y").date().isoformat())
-        require(k not in quotes,"duplicate endpoint quote key")
         counts[date]+=1
         try:
             price=num(row[f["pu base manha"]])
             if price<=0: flags["nonpositive"]+=1; price=None
         except ValueError:
             flags["missing_or_invalid"]+=1; price=None
-        quotes[k]=price
-    return quotes,{"url":rs[0]["url"],"sha256":sha,"metadata_sha256":mh,"bytes":len(b),
+        if date==endpoint(date[:7]):
+            require(k not in quotes,"duplicate endpoint quote key")
+            quotes[k]=price
+        else:
+            ek=(date,k[1],k[2])
+            require(ek not in event_prices,"duplicate event quote key")
+            event_prices[ek]=price
+    return quotes,event_prices,{"url":rs[0]["url"],"sha256":sha,"metadata_sha256":mh,"bytes":len(b),
                    "modified":rs[0].get("last_modified"),"license":p["license_id"],"encoding":enc,
                    "headers":reader.fieldnames,"source_rows":n,"endpoint_rows":dict(counts),"flags":dict(flags)}
 
@@ -162,18 +168,58 @@ def analyze(stock,quotes,flows):
             "nominal_examples":examples}
 
 
+
+def integrated_event_context(stock,prices):
+    """Retained event identities and prior-reference quantities; retrospective only."""
+    portfolio={r["number"]:r for r in json.loads((ROOT/"portfolio-allocation/event-rows.json").read_text(encoding="utf-8"))}
+    rates={r["number"]:r for r in json.loads((ROOT/"market-repricing/event-rows.json").read_text(encoding="utf-8"))}
+    geo={r["number"]:r for r in json.loads((ROOT/"expectation-revision/geometry-result.json").read_text(encoding="utf-8"))["analysis"]["rows"]}
+    synthesis={r["number"]:r for r in json.loads((ROOT/"integrated-synthesis-v1/crosswalk.json").read_text(encoding="utf-8"))}
+    out=[]
+    for number in (280,281):
+        p,r,g,z=portfolio[number],rates[number],geo[number],synthesis[number]
+        require(p["eligible"] and p["date"]==r["date"]==z["date"]==g["reference"][:10],"event identity")
+        require(p["after_dates"]==r["dates"][2:],"after window")
+        require(p["short_yield_bp"]==r["short"]["after_bp"] and p["long_yield_bp"]==r["long"]["after_bp"],"yield identity")
+        opening=max(m for m in MONTHS if endpoint(m)<p["before_dates"][0])
+        date0,date1,date2=r["dates"][:3]
+        issues={}
+        for side in ("short","long"):
+            mat=r[side]["maturity"]
+            key=(opening,"tesouro prefixado",mat)
+            a=stock.get(key)
+            px=[prices.get((d,key[1],mat)) for d in (date0,date1,date2)]
+            if a is None or any(v is None for v in px):
+                issues[side]={"maturity":mat,"status":"missing_opening_stock_or_exact_base_pu"}
+                continue
+            v,q,pu=a
+            issues[side]={"maturity":mat,"opening_reference_qty":q,"opening_reference_accrual":v,
+                          "base_pu":px,"constant_reference_qty_mark_before":q*px[0],
+                          "constant_reference_qty_mark_decision":q*px[1],
+                          "constant_reference_qty_mark_next":q*px[2],
+                          "constant_qty_price_change_before":q*(px[1]-px[0]),
+                          "constant_qty_price_change_after":q*(px[2]-px[1]),
+                          "retained_flow_decomposition":p["issue"][side],
+                          "offered_yield_change_bp":r[side]["after_bp"]}
+        out.append({"number":number,"date":p["date"],"opening_month":opening,"before_dates":p["before_dates"],
+                    "after_dates":p["after_dates"],"quote_dates":[date0,date1,date2],
+                    "geometry":g,"survey_and_cash_context":z,"issues":issues})
+    return out
+
+
 def main():
     with ThreadPoolExecutor(max_workers=2) as ex:
         loaded=dict(zip(old["PKGS"],ex.map(old["load"],old["PKGS"])))
     stock=loaded["stock"][0]
     flows={k:loaded[k][0] for k in old["KINDS"]}
-    quotes,quote_receipt=read_quotes()
+    quotes,event_prices,quote_receipt=read_quotes()
     receipts={k:v[1] for k,v in loaded.items()}
     prior=json.loads((ROOT/"issue-stock-reconciliation-v1/result.json").read_text(encoding="utf-8"))
     opp=json.loads((ROOT/"exposure-opportunity-v1/result.json").read_text(encoding="utf-8"))
     for k,v in receipts.items(): v["matches_prior"]=v["sha256"]==prior["receipts"][k]["sha256"]
     quote_receipt["matches_prior"]=quote_receipt["sha256"]==opp["sources"]["quotes"]["sha256"]
     result=analyze(stock,quotes,flows)
+    result["integrated_event_context"]=integrated_event_context(stock,event_prices)
     checks=[]
     for p,t in zip(prior["months"],result["transitions"]):
         for k in old["KINDS"]:
