@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.17
+# Astrofinancial Sensemaking — Research-driven skill 0.5.18
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -145,3 +145,8 @@ The [integrated inquiry](research/integrated-synthesis-v1/README.md) reconstruct
 ## Stock exposure and holder base (v0.5.17)
 
 The [executed aggregate inquiry](research/stock-exposure-v1/README.md) matches five dated official June–October 2026 Treasury releases against retained cash ledgers, with four opening-stock denominators and group-level descriptive redemption intensities. Distinguishes accrual stock from market valuation, net cash from stock change, and registered/active persons from operations. Includes offline replay and a regression test; actual stock CSV inspected (9,193 rows through September 2026, 16 total/group rounding checks); October publication-only; no full quantity reconciliation, participant linkage, causal or celestial fit. No new required runtime.
+
+
+## Individual-security stock reconciliation (v0.5.18)
+
+The [executed inquiry](research/issue-stock-reconciliation-v1/README.md) reacquires five official aggregate sources and reconciles three monthly transitions at exact title/maturity identity. All 16 aggregate comparisons match earlier retained values to the cent; the four cash sources have new digests, so source vintages are explicit. Decomposes continuing-stock value into quantity, accrual-PU and reporting components, identifies two August maturity boundaries, and obtains 176 eligible quantity comparisons within 0.1 units. Payout contract observations remain separate. No market-return, individual motive, causal or celestial claim; no required runtime or frozen-study changes.
