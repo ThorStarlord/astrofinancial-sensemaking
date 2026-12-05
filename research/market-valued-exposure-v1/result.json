@@ -1,0 +1,1270 @@
+{
+  "run": 47467637774,
+  "job": 145508289935,
+  "revision": "9b57775ca60b43a61751ab351ce6f9e8d844e66e",
+  "sources": {
+    "stock": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/4d4dac3b-96d2-4011-92c9-ddf7d8392622/resource/650cdc18-0513-4bb1-9222-003ad1c11ac7/download/estoquetesourodireto.csv",
+      "sha256": "2b28248d914835410f716751003bb223be90f4c63c30c3458e8d95f0a463ad22",
+      "metadata_sha256": "11b97299683180dff17a7d193d107a7a11b47381035f24bd2994356b261d0826",
+      "bytes": 722496,
+      "modified": "2026-11-16T10:20:16.091993",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Mes Estoque",
+        "PU",
+        "Quantidade",
+        "Valor Estoque"
+      ],
+      "source_rows": 9193,
+      "min_month": "2002-01",
+      "max_month": "2026-09",
+      "selected_keys": 240,
+      "quantity_decimal_digits": {
+        "2": 240
+      },
+      "selected_rows": 240,
+      "flags": {},
+      "matches_prior": true
+    },
+    "sales": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f0468ecc-ae97-4287-89c2-6d8139fb4343/resource/e5f90e3a-8f8d-4895-9c56-4bb2f7877920/download/vendastesourodireto.csv",
+      "sha256": "8d9cd2f11df019b66ae2a433ddc78599f2e3d17db02becca084e4b6996edd9ab",
+      "metadata_sha256": "1edc3ba33bad8a940045825772cf79961be98e999427bfdf75fe9ef8f7d1f22f",
+      "bytes": 7572334,
+      "modified": "2026-12-04T10:21:12.425290",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data de Liquidacao da Venda",
+        "PU",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 102544,
+      "min_month": "2002-01",
+      "max_month": "2026-12",
+      "selected_keys": 111,
+      "quantity_decimal_digits": {
+        "2": 2400
+      },
+      "selected_rows": 2400,
+      "flags": {},
+      "matches_prior": true
+    },
+    "early": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/30c2b3f5-6edd-499a-8514-062bfda0f61a/download/recomprastesourodireto.csv",
+      "sha256": "2403d5ae4e1193a9d88b1a86293eb6842cd00fb4ca25d98156f3992fa41d88fc",
+      "metadata_sha256": "5944bbbe6d20b13f17796056256bbd0d961c3349d2ac70cf235fd1e2b9216966",
+      "bytes": 6533220,
+      "modified": "2026-12-04T10:21:06.656481",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data Resgate",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 104406,
+      "min_month": "2005-01",
+      "max_month": "2026-12",
+      "selected_keys": 180,
+      "quantity_decimal_digits": {
+        "2": 3821
+      },
+      "selected_rows": 3821,
+      "flags": {},
+      "matches_prior": true
+    },
+    "maturity": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/9180ec46-5d73-49ab-bd26-f16e2b323f74/download/vencimentostesourodireto.csv",
+      "sha256": "1e2bfd59bdecd2e9ab35018ddcf537e540d43f649735c2d3ee9bf2d400ff5cf2",
+      "metadata_sha256": "5944bbbe6d20b13f17796056256bbd0d961c3349d2ac70cf235fd1e2b9216966",
+      "bytes": 8057,
+      "modified": "2026-12-04T10:21:09.192474",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data Resgate",
+        "PU",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 102,
+      "min_month": "2005-01",
+      "max_month": "2026-11",
+      "selected_keys": 5,
+      "quantity_decimal_digits": {
+        "2": 5
+      },
+      "selected_rows": 5,
+      "flags": {},
+      "matches_prior": true
+    },
+    "coupon": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/de2af5cf-9dbd-4566-b933-da6871cce030/download/cupomjurostesourodireto.csv",
+      "sha256": "14fa7f67df4de96f66f8d1f5d8e70304fb529e363793ddd5247383c2b92f07cb",
+      "metadata_sha256": "5944bbbe6d20b13f17796056256bbd0d961c3349d2ac70cf235fd1e2b9216966",
+      "bytes": 39760,
+      "modified": "2026-12-04T10:21:03.269652",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data Resgate",
+        "PU",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 443,
+      "min_month": "2005-06",
+      "max_month": "2026-11",
+      "selected_keys": 13,
+      "quantity_decimal_digits": {
+        "2": 13
+      },
+      "selected_rows": 13,
+      "flags": {},
+      "matches_prior": true
+    },
+    "quotes": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv",
+      "sha256": "9e58e3c963e9ce7b3ab810dd13a1336c9fb69e8fc748de9bc73c44333095ae97",
+      "metadata_sha256": "9835617c8f7e94b9afb22095a0aa69bebd94e0d0f4325dd0a1056a233053508e",
+      "bytes": 14750958,
+      "modified": "2026-12-04T10:21:14.180863",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Data Vencimento",
+        "Data Base",
+        "Taxa Compra Manha",
+        "Taxa Venda Manha",
+        "PU Compra Manha",
+        "PU Venda Manha",
+        "PU Base Manha"
+      ],
+      "source_rows": 179348,
+      "endpoint_rows": {
+        "2026-09-30": 58,
+        "2026-08-31": 58,
+        "2026-07-31": 60,
+        "2026-06-30": 60
+      },
+      "flags": {},
+      "matches_prior": true
+    }
+  },
+  "checks": [
+    {
+      "month": "2026-07",
+      "kind": "sales",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "early",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "maturity",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "coupon",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "sales",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "early",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "maturity",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "coupon",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "sales",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "early",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "maturity",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "coupon",
+      "difference": "0",
+      "within_cent": true
+    },
+    {
+      "month": "2026-06",
+      "kind": "stock",
+      "difference": "0E-11",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "stock",
+      "difference": "0E-11",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "stock",
+      "difference": "0E-10",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "stock",
+      "difference": "0E-11",
+      "within_cent": true
+    }
+  ],
+  "endpoints": {
+    "2026-06": {
+      "quote_date": "2026-06-30",
+      "exact": {
+        "n": 61,
+        "covered_n": 52,
+        "total_accrual": "262469032641.55",
+        "covered_accrual": "244231910252.39",
+        "covered_mark": "230044518364.9665",
+        "gap": "-14187391887.4235",
+        "gap_pct_covered": "-5.808983712555089958507964194",
+        "coverage_pct_accrual": "93.05170510760171732647727466",
+        "missing_accrual": "18237122389.16",
+        "missing": {
+          "no_exact_date_key": {
+            "n": 8,
+            "accrual": "14733419122.62"
+          },
+          "separate_par_product": {
+            "n": 1,
+            "accrual": "3503703266.54"
+          }
+        }
+      },
+      "alias": {
+        "n": 61,
+        "covered_n": 60,
+        "total_accrual": "262469032641.55",
+        "covered_accrual": "258965329375.01",
+        "covered_mark": "242699655669.3004",
+        "gap": "-16265673705.7096",
+        "gap_pct_covered": "-6.281023697251431303739276800",
+        "coverage_pct_accrual": "98.66509841893426158303020099",
+        "missing_accrual": "3503703266.54",
+        "missing": {
+          "separate_par_product": {
+            "n": 1,
+            "accrual": "3503703266.54"
+          }
+        }
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "n": 19,
+          "covered_n": 19,
+          "total_accrual": "3373358432.82",
+          "covered_accrual": "3373358432.82",
+          "covered_mark": "3203464310.8312",
+          "gap": "-169894121.9888",
+          "gap_pct_covered": "-5.036349542220894176056197628",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "n": 1,
+          "covered_n": 1,
+          "total_accrual": "45214453.48",
+          "covered_accrual": "45214453.48",
+          "covered_mark": "45698501.2066",
+          "gap": "484047.7266",
+          "gap_pct_covered": "1.070559720055251677455418842",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro ipca+": {
+          "n": 7,
+          "covered_n": 7,
+          "total_accrual": "91486615909.39",
+          "covered_accrual": "91486615909.39",
+          "covered_mark": "81353866153.8072",
+          "gap": "-10132749755.5828",
+          "gap_pct_covered": "-11.07566353270565688754363338",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "n": 10,
+          "covered_n": 10,
+          "total_accrual": "22581870638.15",
+          "covered_accrual": "22581870638.15",
+          "covered_mark": "19620082106.3186",
+          "gap": "-2961788531.8314",
+          "gap_pct_covered": "-13.11578026147988745558316562",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro prefixado": {
+          "n": 5,
+          "covered_n": 5,
+          "total_accrual": "27247677725.20",
+          "covered_accrual": "27247677725.20",
+          "covered_mark": "26618540536.9384",
+          "gap": "-629137188.2616",
+          "gap_pct_covered": "-2.308957095744503803611803003",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro prefixado com juros semestrais": {
+          "n": 6,
+          "covered_n": 6,
+          "total_accrual": "5896209169.80",
+          "covered_accrual": "5896209169.80",
+          "covered_mark": "5502686247.8498",
+          "gap": "-393522921.9502",
+          "gap_pct_covered": "-6.674168276895582667291824814",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro renda+": {
+          "n": 8,
+          "covered_n": 8,
+          "total_accrual": "14733419122.62",
+          "covered_accrual": "14733419122.62",
+          "covered_mark": "12655137304.3339",
+          "gap": "-2078281818.2861",
+          "gap_pct_covered": "-14.10590305610287518875730368",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro reserva": {
+          "n": 1,
+          "covered_n": 0,
+          "total_accrual": "3503703266.54",
+          "covered_accrual": "0",
+          "covered_mark": "0",
+          "gap": "0",
+          "gap_pct_covered": null,
+          "coverage_pct_accrual": "0E+2",
+          "missing_accrual": "3503703266.54",
+          "missing": {
+            "separate_par_product": {
+              "n": 1,
+              "accrual": "3503703266.54"
+            }
+          }
+        },
+        "tesouro selic": {
+          "n": 4,
+          "covered_n": 4,
+          "total_accrual": "93600963923.55",
+          "covered_accrual": "93600963923.55",
+          "covered_mark": "93700180508.0147",
+          "gap": "99216584.4647",
+          "gap_pct_covered": "0.1059995328100858478693773183",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        }
+      },
+      "largest_absolute_gaps": [
+        {
+          "key": [
+            "tesouro ipca+",
+            "2035-05-15"
+          ],
+          "accrual": "20396424932.90",
+          "mark": "16405196755.0818",
+          "gap": "-3991228177.8182"
+        },
+        {
+          "key": [
+            "tesouro ipca+",
+            "2045-05-15"
+          ],
+          "accrual": "12598306106.75",
+          "mark": "8897030523.5770",
+          "gap": "-3701275583.1730"
+        },
+        {
+          "key": [
+            "tesouro ipca+",
+            "2029-05-15"
+          ],
+          "accrual": "26379482659.18",
+          "mark": "25205768608.5900",
+          "gap": "-1173714050.5900"
+        }
+      ]
+    },
+    "2026-07": {
+      "quote_date": "2026-07-31",
+      "exact": {
+        "n": 61,
+        "covered_n": 52,
+        "total_accrual": "272257162096.65",
+        "covered_accrual": "251895660068.12",
+        "covered_mark": "237235716023.1020",
+        "gap": "-14659944045.0180",
+        "gap_pct_covered": "-5.819847805656325986238473000",
+        "coverage_pct_accrual": "92.52122446596950737099083958",
+        "missing_accrual": "20361502028.53",
+        "missing": {
+          "no_exact_date_key": {
+            "n": 8,
+            "accrual": "15271163367.81"
+          },
+          "separate_par_product": {
+            "n": 1,
+            "accrual": "5090338660.72"
+          }
+        }
+      },
+      "alias": {
+        "n": 61,
+        "covered_n": 60,
+        "total_accrual": "272257162096.65",
+        "covered_accrual": "267166823435.93",
+        "covered_mark": "250230486408.8464",
+        "gap": "-16936337027.0836",
+        "gap_pct_covered": "-6.339236589810017666018804284",
+        "coverage_pct_accrual": "98.13031965017215821051885096",
+        "missing_accrual": "5090338660.72",
+        "missing": {
+          "separate_par_product": {
+            "n": 1,
+            "accrual": "5090338660.72"
+          }
+        }
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "n": 19,
+          "covered_n": 19,
+          "total_accrual": "3572526620.90",
+          "covered_accrual": "3572526620.90",
+          "covered_mark": "3403173869.3686",
+          "gap": "-169352751.5314",
+          "gap_pct_covered": "-4.740419582618427732147567606",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "n": 1,
+          "covered_n": 1,
+          "total_accrual": "42799646.45",
+          "covered_accrual": "42799646.45",
+          "covered_mark": "43554540.5273",
+          "gap": "754894.0773",
+          "gap_pct_covered": "1.763785778422008436941188798",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro ipca+": {
+          "n": 7,
+          "covered_n": 7,
+          "total_accrual": "94116995494.20",
+          "covered_accrual": "94116995494.20",
+          "covered_mark": "83720104937.0844",
+          "gap": "-10396890557.1156",
+          "gap_pct_covered": "-11.04677269235216164136521482",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "n": 10,
+          "covered_n": 10,
+          "total_accrual": "22978725307.60",
+          "covered_accrual": "22978725307.60",
+          "covered_mark": "19943471523.0628",
+          "gap": "-3035253784.5372",
+          "gap_pct_covered": "-13.20897370896947881664401815",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro prefixado": {
+          "n": 5,
+          "covered_n": 5,
+          "total_accrual": "28824658683.30",
+          "covered_accrual": "28824658683.30",
+          "covered_mark": "28126328140.9974",
+          "gap": "-698330542.3026",
+          "gap_pct_covered": "-2.422684514586076656428458602",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro prefixado com juros semestrais": {
+          "n": 6,
+          "covered_n": 6,
+          "total_accrual": "5771243001.87",
+          "covered_accrual": "5771243001.87",
+          "covered_mark": "5311084583.7751",
+          "gap": "-460158418.0949",
+          "gap_pct_covered": "-7.973298264269921097728036672",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro renda+": {
+          "n": 8,
+          "covered_n": 8,
+          "total_accrual": "15271163367.81",
+          "covered_accrual": "15271163367.81",
+          "covered_mark": "12994770385.7444",
+          "gap": "-2276392982.0656",
+          "gap_pct_covered": "-14.90648045101787108886971050",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro reserva": {
+          "n": 1,
+          "covered_n": 0,
+          "total_accrual": "5090338660.72",
+          "covered_accrual": "0",
+          "covered_mark": "0",
+          "gap": "0",
+          "gap_pct_covered": null,
+          "coverage_pct_accrual": "0E+2",
+          "missing_accrual": "5090338660.72",
+          "missing": {
+            "separate_par_product": {
+              "n": 1,
+              "accrual": "5090338660.72"
+            }
+          }
+        },
+        "tesouro selic": {
+          "n": 4,
+          "covered_n": 4,
+          "total_accrual": "96588711313.80",
+          "covered_accrual": "96588711313.80",
+          "covered_mark": "96687998428.2864",
+          "gap": "99287114.4864",
+          "gap_pct_covered": "0.1027937044980684702222200071",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        }
+      },
+      "largest_absolute_gaps": [
+        {
+          "key": [
+            "tesouro ipca+",
+            "2035-05-15"
+          ],
+          "accrual": "20402145051.24",
+          "mark": "16247505585.9680",
+          "gap": "-4154639465.2720"
+        },
+        {
+          "key": [
+            "tesouro ipca+",
+            "2045-05-15"
+          ],
+          "accrual": "12597790447.01",
+          "mark": "8811721602.4450",
+          "gap": "-3786068844.5650"
+        },
+        {
+          "key": [
+            "tesouro renda+",
+            "2084-12-15"
+          ],
+          "accrual": "6689444860.41",
+          "mark": "5657563267.1844",
+          "gap": "-1031881593.2256"
+        }
+      ]
+    },
+    "2026-08": {
+      "quote_date": "2026-08-31",
+      "exact": {
+        "n": 59,
+        "covered_n": 50,
+        "total_accrual": "271991924729.70",
+        "covered_accrual": "249918295932.56",
+        "covered_mark": "237971319100.6503",
+        "gap": "-11946976831.9097",
+        "gap_pct_covered": "-4.780353029909250855075771954",
+        "coverage_pct_accrual": "91.88445435684301294111825709",
+        "missing_accrual": "22073628797.14",
+        "missing": {
+          "no_exact_date_key": {
+            "n": 8,
+            "accrual": "15580014170.13"
+          },
+          "separate_par_product": {
+            "n": 1,
+            "accrual": "6493614627.01"
+          }
+        }
+      },
+      "alias": {
+        "n": 59,
+        "covered_n": 58,
+        "total_accrual": "271991924729.70",
+        "covered_accrual": "265498310102.69",
+        "covered_mark": "252301951075.0859",
+        "gap": "-13196359027.6041",
+        "gap_pct_covered": "-4.970411684541413555944827829",
+        "coverage_pct_accrual": "97.61257080206950220231496374",
+        "missing_accrual": "6493614627.01",
+        "missing": {
+          "separate_par_product": {
+            "n": 1,
+            "accrual": "6493614627.01"
+          }
+        }
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "n": 19,
+          "covered_n": 19,
+          "total_accrual": "3786279937.45",
+          "covered_accrual": "3786279937.45",
+          "covered_mark": "3680436463.2094",
+          "gap": "-105843474.2406",
+          "gap_pct_covered": "-2.795447668665616825758880075",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "n": 1,
+          "covered_n": 1,
+          "total_accrual": "42915323.66",
+          "covered_accrual": "42915323.66",
+          "covered_mark": "44140273.9470",
+          "gap": "1224950.2870",
+          "gap_pct_covered": "2.854342417884959276571840726",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro ipca+": {
+          "n": 6,
+          "covered_n": 6,
+          "total_accrual": "86710105363.95",
+          "covered_accrual": "86710105363.95",
+          "covered_mark": "78308549622.7295",
+          "gap": "-8401555741.2205",
+          "gap_pct_covered": "-9.689246375559674176557121958",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "n": 9,
+          "covered_n": 9,
+          "total_accrual": "21911813218.39",
+          "covered_accrual": "21911813218.39",
+          "covered_mark": "19413950213.6882",
+          "gap": "-2497863004.7018",
+          "gap_pct_covered": "-11.39961800425265695957072318",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro prefixado": {
+          "n": 5,
+          "covered_n": 5,
+          "total_accrual": "31076344368.71",
+          "covered_accrual": "31076344368.71",
+          "covered_mark": "30441347742.8039",
+          "gap": "-634996625.9061",
+          "gap_pct_covered": "-2.043344025191915254622259506",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro prefixado com juros semestrais": {
+          "n": 6,
+          "covered_n": 6,
+          "total_accrual": "5977504713.85",
+          "covered_accrual": "5977504713.85",
+          "covered_mark": "5568122781.2103",
+          "gap": "-409381932.6397",
+          "gap_pct_covered": "-6.848709490619952763050718175",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro renda+": {
+          "n": 8,
+          "covered_n": 8,
+          "total_accrual": "15580014170.13",
+          "covered_accrual": "15580014170.13",
+          "covered_mark": "14330631974.4356",
+          "gap": "-1249382195.6944",
+          "gap_pct_covered": "-8.019133885575760846363540316",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro reserva": {
+          "n": 1,
+          "covered_n": 0,
+          "total_accrual": "6493614627.01",
+          "covered_accrual": "0",
+          "covered_mark": "0",
+          "gap": "0",
+          "gap_pct_covered": null,
+          "coverage_pct_accrual": "0E+2",
+          "missing_accrual": "6493614627.01",
+          "missing": {
+            "separate_par_product": {
+              "n": 1,
+              "accrual": "6493614627.01"
+            }
+          }
+        },
+        "tesouro selic": {
+          "n": 4,
+          "covered_n": 4,
+          "total_accrual": "100413333006.55",
+          "covered_accrual": "100413333006.55",
+          "covered_mark": "100514772003.0620",
+          "gap": "101438996.5120",
+          "gap_pct_covered": "0.1010214415503796647985483481",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        }
+      },
+      "largest_absolute_gaps": [
+        {
+          "key": [
+            "tesouro ipca+",
+            "2035-05-15"
+          ],
+          "accrual": "20342848941.63",
+          "mark": "16702116504.6694",
+          "gap": "-3640732436.9606"
+        },
+        {
+          "key": [
+            "tesouro ipca+",
+            "2045-05-15"
+          ],
+          "accrual": "12547357518.68",
+          "mark": "9150418128.2660",
+          "gap": "-3396939390.4140"
+        },
+        {
+          "key": [
+            "tesouro ipca+ com juros semestrais",
+            "2055-05-15"
+          ],
+          "accrual": "3399965667.50",
+          "mark": "2636087718.9388",
+          "gap": "-763877948.5612"
+        }
+      ]
+    },
+    "2026-09": {
+      "quote_date": "2026-09-30",
+      "exact": {
+        "n": 59,
+        "covered_n": 50,
+        "total_accrual": "279348825440.99",
+        "covered_accrual": "256017341656.42",
+        "covered_mark": "247461663694.4211",
+        "gap": "-8555677961.9989",
+        "gap_pct_covered": "-3.341835325155738008626808043",
+        "coverage_pct_accrual": "91.64790338826802326735286758",
+        "missing_accrual": "23331483784.57",
+        "missing": {
+          "separate_par_product": {
+            "n": 1,
+            "accrual": "7463341913.55"
+          },
+          "no_exact_date_key": {
+            "n": 8,
+            "accrual": "15868141871.02"
+          }
+        }
+      },
+      "alias": {
+        "n": 59,
+        "covered_n": 58,
+        "total_accrual": "279348825440.99",
+        "covered_accrual": "271885483527.44",
+        "covered_mark": "263217923944.4651",
+        "gap": "-8667559582.9749",
+        "gap_pct_covered": "-3.187944965108859113316408104",
+        "coverage_pct_accrual": "97.32830739425229271040850606",
+        "missing_accrual": "7463341913.55",
+        "missing": {
+          "separate_par_product": {
+            "n": 1,
+            "accrual": "7463341913.55"
+          }
+        }
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "n": 19,
+          "covered_n": 19,
+          "total_accrual": "3878971520.33",
+          "covered_accrual": "3878971520.33",
+          "covered_mark": "3842316303.2612",
+          "gap": "-36655217.0688",
+          "gap_pct_covered": "-0.9449725752480283872174835231",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "n": 1,
+          "covered_n": 1,
+          "total_accrual": "43694492.11",
+          "covered_accrual": "43694492.11",
+          "covered_mark": "45080418.0609",
+          "gap": "1385925.9509",
+          "gap_pct_covered": "3.171855041617051994153502932",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro ipca+": {
+          "n": 6,
+          "covered_n": 6,
+          "total_accrual": "88386226879.91",
+          "covered_accrual": "88386226879.91",
+          "covered_mark": "82311056737.5437",
+          "gap": "-6075170142.3663",
+          "gap_pct_covered": "-6.873435326773942374441243428",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "n": 9,
+          "covered_n": 9,
+          "total_accrual": "22209486084.05",
+          "covered_accrual": "22209486084.05",
+          "covered_mark": "20249209608.9310",
+          "gap": "-1960276475.1190",
+          "gap_pct_covered": "-8.826302723532154507633468583",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro prefixado": {
+          "n": 5,
+          "covered_n": 5,
+          "total_accrual": "32499752566.63",
+          "covered_accrual": "32499752566.63",
+          "covered_mark": "32228011415.4499",
+          "gap": "-271741151.1801",
+          "gap_pct_covered": "-0.8361329847757597299976708804",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro prefixado com juros semestrais": {
+          "n": 6,
+          "covered_n": 6,
+          "total_accrual": "6138183457.74",
+          "covered_accrual": "6138183457.74",
+          "covered_mark": "5868370664.1984",
+          "gap": "-269812793.5416",
+          "gap_pct_covered": "-4.395645640101828945111088846",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro renda+": {
+          "n": 8,
+          "covered_n": 8,
+          "total_accrual": "15868141871.02",
+          "covered_accrual": "15868141871.02",
+          "covered_mark": "15756260250.0440",
+          "gap": "-111881620.9760",
+          "gap_pct_covered": "-0.7050707126606265887315362703",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        },
+        "tesouro reserva": {
+          "n": 1,
+          "covered_n": 0,
+          "total_accrual": "7463341913.55",
+          "covered_accrual": "0",
+          "covered_mark": "0",
+          "gap": "0",
+          "gap_pct_covered": null,
+          "coverage_pct_accrual": "0E+2",
+          "missing_accrual": "7463341913.55",
+          "missing": {
+            "separate_par_product": {
+              "n": 1,
+              "accrual": "7463341913.55"
+            }
+          }
+        },
+        "tesouro selic": {
+          "n": 4,
+          "covered_n": 4,
+          "total_accrual": "102861026655.65",
+          "covered_accrual": "102861026655.65",
+          "covered_mark": "102917618546.9760",
+          "gap": "56591891.3260",
+          "gap_pct_covered": "0.05501781691860207905488466416",
+          "coverage_pct_accrual": "100",
+          "missing_accrual": "0.00",
+          "missing": {}
+        }
+      },
+      "largest_absolute_gaps": [
+        {
+          "key": [
+            "tesouro ipca+",
+            "2035-05-15"
+          ],
+          "accrual": "20391022832.18",
+          "mark": "17262509578.9047",
+          "gap": "-3128513253.2753"
+        },
+        {
+          "key": [
+            "tesouro ipca+",
+            "2045-05-15"
+          ],
+          "accrual": "12548216610.59",
+          "mark": "9694843462.6596",
+          "gap": "-2853373147.9304"
+        },
+        {
+          "key": [
+            "tesouro ipca+ com juros semestrais",
+            "2055-05-15"
+          ],
+          "accrual": "3406054199.68",
+          "mark": "2734892583.3690",
+          "gap": "-671161616.3110"
+        }
+      ]
+    }
+  },
+  "transitions": [
+    {
+      "month": "2026-07",
+      "common_marked_n": 60,
+      "opening_n": 61,
+      "closing_n": 61,
+      "opening_marked_n": 60,
+      "closing_marked_n": 60,
+      "opening_only_keys": [],
+      "closing_only_keys": [],
+      "common": {
+        "market_open": "242699655669.3004",
+        "market_close": "250230486408.8464",
+        "market_change": "7530830739.5460",
+        "market_quantity_effect": "6107306187.03035",
+        "market_price_effect": "1423524552.51565",
+        "accrual_open": "258965329375.01",
+        "accrual_close": "267166823435.93",
+        "accrual_quantity_effect": "6287471782.303277770",
+        "accrual_pu_effect": "1914022212.285941020",
+        "accrual_reporting_effect": "66.33078121",
+        "accrual_change": "8201494060.92",
+        "gap_change": "-670663321.3740"
+      },
+      "opening_covered_accrual": "258965329375.01",
+      "opening_covered_mark": "242699655669.3004",
+      "cash_intensity": {
+        "sales": {
+          "all_cash": "11666305145.60",
+          "covered_cash": "9876410270.68",
+          "uncovered_cash": "1789894874.92",
+          "cash_over_accrual_pct": "3.813796346605874147961062138",
+          "cash_over_mark_pct": "4.069396078640291337899188820"
+        },
+        "early": {
+          "all_cash": "3958757916.98",
+          "covered_cash": "3702551840.37",
+          "uncovered_cash": "256206076.61",
+          "cash_over_accrual_pct": "1.429748086087733274272553855",
+          "cash_over_mark_pct": "1.525569465749490852576941127"
+        },
+        "maturity": {
+          "all_cash": "21273373.45",
+          "covered_cash": "21273373.45",
+          "uncovered_cash": "0.00",
+          "cash_over_accrual_pct": "0.008214757358192083864262720011",
+          "cash_over_mark_pct": "0.008765308459681887647559815133"
+        },
+        "coupon": {
+          "all_cash": "313212665.06",
+          "covered_cash": "313212665.06",
+          "uncovered_cash": "0.00",
+          "cash_over_accrual_pct": "0.1209477213864539951711678256",
+          "cash_over_mark_pct": "0.1290536091599486112487581843"
+        }
+      }
+    },
+    {
+      "month": "2026-08",
+      "common_marked_n": 58,
+      "opening_n": 61,
+      "closing_n": 59,
+      "opening_marked_n": 60,
+      "closing_marked_n": 58,
+      "opening_only_keys": [
+        [
+          "tesouro ipca+",
+          "2026-08-15"
+        ],
+        [
+          "tesouro ipca+ com juros semestrais",
+          "2026-08-15"
+        ]
+      ],
+      "closing_only_keys": [],
+      "common": {
+        "market_open": "237559915672.4913",
+        "market_close": "252301951075.0859",
+        "market_change": "14742035402.5946",
+        "market_quantity_effect": "9373257878.14795",
+        "market_price_effect": "5368777524.44665",
+        "accrual_open": "254443781015.41",
+        "accrual_close": "265498310102.69",
+        "accrual_quantity_effect": "9505252933.216357510",
+        "accrual_pu_effect": "1549276159.471309820",
+        "accrual_reporting_effect": "-5.40766733",
+        "accrual_change": "11054529087.28",
+        "gap_change": "3687506315.3146"
+      },
+      "opening_covered_accrual": "267166823435.93",
+      "opening_covered_mark": "250230486408.8464",
+      "cash_intensity": {
+        "sales": {
+          "all_cash": "15003688456.72",
+          "covered_cash": "13334141815.82",
+          "uncovered_cash": "1669546640.90",
+          "cash_over_accrual_pct": "4.990942230152201770987674925",
+          "cash_over_mark_pct": "5.328743914134276325484545507"
+        },
+        "early": {
+          "all_cash": "4386651680.31",
+          "covered_cash": "4057283719.69",
+          "uncovered_cash": "329367960.62",
+          "cash_over_accrual_pct": "1.518633065105476393408958850",
+          "cash_over_mark_pct": "1.621418628048737558817412138"
+        },
+        "maturity": {
+          "all_cash": "12566456096.29",
+          "covered_cash": "12566456096.29",
+          "uncovered_cash": "0.00",
+          "cash_over_accrual_pct": "4.703599022766985098315100996",
+          "cash_over_mark_pct": "5.021952471353921324821493335"
+        },
+        "coupon": {
+          "all_cash": "263313112.67",
+          "covered_cash": "263313112.67",
+          "uncovered_cash": "0.00",
+          "cash_over_accrual_pct": "0.09855756387849026141411929857",
+          "cash_over_mark_pct": "0.1052282303602999709588569234"
+        }
+      }
+    },
+    {
+      "month": "2026-09",
+      "common_marked_n": 58,
+      "opening_n": 59,
+      "closing_n": 59,
+      "opening_marked_n": 58,
+      "closing_marked_n": 58,
+      "opening_only_keys": [],
+      "closing_only_keys": [],
+      "common": {
+        "market_open": "252301951075.0859",
+        "market_close": "263217923944.4651",
+        "market_change": "10915972869.3792",
+        "market_quantity_effect": "3938915668.68340",
+        "market_price_effect": "6977057200.69580",
+        "accrual_open": "265498310102.69",
+        "accrual_close": "271885483527.44",
+        "accrual_quantity_effect": "3924339296.005737370",
+        "accrual_pu_effect": "2462834255.097715970",
+        "accrual_reporting_effect": "-126.35345334",
+        "accrual_change": "6387173424.75",
+        "gap_change": "4528799444.6292"
+      },
+      "opening_covered_accrual": "265498310102.69",
+      "opening_covered_mark": "252301951075.0859",
+      "cash_intensity": {
+        "sales": {
+          "all_cash": "8770086570.59",
+          "covered_cash": "7496365930.15",
+          "uncovered_cash": "1273720640.44",
+          "cash_over_accrual_pct": "2.823507964043364220180486001",
+          "cash_over_mark_pct": "2.971188252095227182852830897"
+        },
+        "early": {
+          "all_cash": "3923480361.83",
+          "covered_cash": "3543789724.75",
+          "uncovered_cash": "379690637.08",
+          "cash_over_accrual_pct": "1.334769220707779830031754587",
+          "cash_over_mark_pct": "1.404582766660950786071299605"
+        },
+        "maturity": {
+          "all_cash": "20773461.45",
+          "covered_cash": "20773461.45",
+          "uncovered_cash": "0.00",
+          "cash_over_accrual_pct": "0.007824329067090934206324823560",
+          "cash_over_mark_pct": "0.008233571465255038302565510956"
+        },
+        "coupon": {
+          "all_cash": "0",
+          "covered_cash": "0",
+          "uncovered_cash": "0",
+          "cash_over_accrual_pct": "0E+2",
+          "cash_over_mark_pct": "0E+4"
+        }
+      }
+    }
+  ],
+  "nominal_examples": [
+    {
+      "key": [
+        "tesouro prefixado",
+        "2032-01-01"
+      ],
+      "months": {
+        "2026-06": {
+          "reported_accrual": "8237802746.45",
+          "qty": "16871909.92",
+          "accrual_pu": "488.255496",
+          "base_pu": "475.48",
+          "mark": "8022255728.7616",
+          "status": "exact"
+        },
+        "2026-07": {
+          "reported_accrual": "8949987456.25",
+          "qty": "18149720.07",
+          "accrual_pu": "493.119862",
+          "base_pu": "476.69",
+          "mark": "8651790060.1683",
+          "status": "exact"
+        },
+        "2026-08": {
+          "reported_accrual": "9905811465.28",
+          "qty": "19917358.13",
+          "accrual_pu": "497.345652",
+          "base_pu": "484.19",
+          "mark": "9643785632.9647",
+          "status": "exact"
+        },
+        "2026-09": {
+          "reported_accrual": "10636410445.33",
+          "qty": "21162511.89",
+          "accrual_pu": "502.606236",
+          "base_pu": "501.50",
+          "mark": "10612999712.8350",
+          "status": "exact"
+        }
+      }
+    },
+    {
+      "key": [
+        "tesouro prefixado",
+        "2029-01-01"
+      ],
+      "months": {
+        "2026-06": {
+          "reported_accrual": "6207626001.35",
+          "qty": "8379938.38",
+          "accrual_pu": "740.772273",
+          "base_pu": "716.00",
+          "mark": "6000035880.0800",
+          "status": "exact"
+        },
+        "2026-07": {
+          "reported_accrual": "7051158672.10",
+          "qty": "9440345.13",
+          "accrual_pu": "746.917467",
+          "base_pu": "725.74",
+          "mark": "6851236074.6462",
+          "status": "exact"
+        },
+        "2026-08": {
+          "reported_accrual": "8337581574.00",
+          "qty": "11083644.91",
+          "accrual_pu": "752.241852",
+          "base_pu": "734.76",
+          "mark": "8143818934.0716",
+          "status": "exact"
+        },
+        "2026-09": {
+          "reported_accrual": "9001556164.28",
+          "qty": "11855123.22",
+          "accrual_pu": "759.296719",
+          "base_pu": "748.36",
+          "mark": "8871900012.9192",
+          "status": "exact"
+        }
+      }
+    }
+  ]
+}
