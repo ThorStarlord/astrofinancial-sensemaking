@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.19
+# Astrofinancial Sensemaking — Research-driven skill 0.5.20
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -155,3 +155,8 @@ The [executed inquiry](research/issue-stock-reconciliation-v1/README.md) reacqui
 ## Exposure-conditioned choices and observed opportunity (v0.5.19)
 
 The [executed inquiry](research/exposure-opportunity-v1/README.md) aligns July–September 2026 holdings, settlement and 3,836 quotation rows from five official aggregate sources, preserving exact label and maturity identity. 70 opening issue-months have positive purchase quotations without recorded purchases; 27 purchased issue-months lack an exact quote match; a separately executed label-only sensitivity resolves 24 RendA+ cases at exact maturities, leaving three Reserva cases outside the price feed. Source-linked product-menu, channel and redemption restrictions prevent interpreting those observations as revealed preferences. Separate observed price, actual transaction, eligibility and opening exposure; descriptive intensity, not causal or individual behavior. No new celestial test, required runtime or frozen-study changes.
+
+
+## Market-valued patrimonial exposure (v0.5.20)
+
+The [executed inquiry](research/market-valued-exposure-v1/README.md) reconciles six official aggregate resources and 236 exact month-end D0 reference-price rows with June–September 2026 stock quantities. All 16 monthly checks match prior observations; all source digests match. The qualified label mapping covers 236 of 240 stock records (97.33–98.67% of accrual stock by month); Reserva is separately excluded under its par-pricing convention. Contrasts market-reference and accrual valuation, continuing quantity and price effects, and same-numerator cash intensity. Not a closing portfolio balance, return, actor-level behavior or celestial fit. Research-only runner, no new mandatory runtime or frozen-study changes.
