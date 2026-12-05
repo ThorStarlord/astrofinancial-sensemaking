@@ -1,0 +1,87 @@
+{
+  "scope": "Consecutive June–October 2026 official published aggregates, June is the opening denominator for four transitions. BRL billions, rounded source values; counts as published. No microdata.",
+  "sources": [
+    {
+      "period": "2026-06",
+      "published": "2026-07-28",
+      "modified": "2026-10-26",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/julho/tesouro-direto-divulga-balanco-de-junho",
+      "stock_bn": 262.5,
+      "groups_bn": {
+        "selic": 97.1,
+        "inflation": 132.2,
+        "fixed": 33.1
+      },
+      "active": 3689486,
+      "registered": 35853678,
+      "sales_bn": 14.76,
+      "redemption_bn": 4.66,
+      "net_bn": 10.1
+    },
+    {
+      "period": "2026-07",
+      "published": "2026-08-25",
+      "url": "https://www.gov.br/tesouronacional/pt-br/noticias/investimentos-no-tesouro-direto-somam-r-11-67-bilhoes-em-julho",
+      "stock_bn": 272.3,
+      "groups_bn": {
+        "selic": 101.7,
+        "inflation": 136,
+        "fixed": 34.6
+      },
+      "active": 3808491,
+      "registered": 36124180,
+      "sales_bn": 11.67,
+      "redemption_bn": 4.29,
+      "net_bn": 7.37
+    },
+    {
+      "period": "2026-08",
+      "published": "2026-09-25",
+      "url": "https://www.gov.br/tesouronacional/pt-br/noticias/investimentos-no-tesouro-direto-somam-r-15-00-bilhoes-em-agosto",
+      "stock_bn": 272,
+      "groups_bn": {
+        "selic": 106.9,
+        "inflation": 128,
+        "fixed": 37.1
+      },
+      "active": 3832453,
+      "registered": 36439397,
+      "sales_bn": 15,
+      "redemption_bn": 17.22,
+      "net_bn": -2.21
+    },
+    {
+      "period": "2026-09",
+      "published": "2026-10-29",
+      "modified": "2026-11-03",
+      "url": "https://www.gov.br/tesouronacional/pt-br/noticias/investimentos-no-tesouro-direto-somam-r-8-77-bilhoes-em-setembro",
+      "stock_bn": 279.3,
+      "groups_bn": {
+        "selic": 110.3,
+        "inflation": 130.4,
+        "fixed": 38.6
+      },
+      "active": 3924677,
+      "registered": 36746622,
+      "sales_bn": 8.77,
+      "redemption_bn": 3.94,
+      "net_bn": 4.83
+    },
+    {
+      "period": "2026-10",
+      "published": "2026-11-27",
+      "url": "https://www.gov.br/tesouronacional/pt-br/noticias/investimentos-no-tesouro-direto-somam-r-10-56-bilhoes-em-outubro",
+      "stock_bn": 285.2,
+      "groups_bn": {
+        "selic": 112.3,
+        "inflation": 132.3,
+        "fixed": 40.6
+      },
+      "active": 3987860,
+      "registered": 37097172,
+      "sales_bn": 10.56,
+      "redemption_bn": 7.69,
+      "net_bn": 2.87
+    }
+  ]
+}
