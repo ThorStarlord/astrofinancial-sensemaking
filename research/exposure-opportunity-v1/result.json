@@ -1,0 +1,2800 @@
+{
+  "run": 47460740631,
+  "job": 145485384070,
+  "revision": "50af827f2dfb20968ec3565097687087c7aa413b",
+  "sources": {
+    "stock": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/4d4dac3b-96d2-4011-92c9-ddf7d8392622/resource/650cdc18-0513-4bb1-9222-003ad1c11ac7/download/estoquetesourodireto.csv",
+      "sha256": "2b28248d914835410f716751003bb223be90f4c63c30c3458e8d95f0a463ad22",
+      "metadata_sha256": "11b97299683180dff17a7d193d107a7a11b47381035f24bd2994356b261d0826",
+      "bytes": 722496,
+      "modified": "2026-11-16T10:20:16.091993",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Mes Estoque",
+        "PU",
+        "Quantidade",
+        "Valor Estoque"
+      ],
+      "source_rows": 9193,
+      "min_month": "2002-01",
+      "max_month": "2026-09",
+      "selected_keys": 240,
+      "quantity_decimal_digits": {
+        "2": 240
+      },
+      "selected_rows": 240,
+      "flags": {},
+      "matches_prior": true
+    },
+    "sales": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f0468ecc-ae97-4287-89c2-6d8139fb4343/resource/e5f90e3a-8f8d-4895-9c56-4bb2f7877920/download/vendastesourodireto.csv",
+      "sha256": "8d9cd2f11df019b66ae2a433ddc78599f2e3d17db02becca084e4b6996edd9ab",
+      "metadata_sha256": "1edc3ba33bad8a940045825772cf79961be98e999427bfdf75fe9ef8f7d1f22f",
+      "bytes": 7572334,
+      "modified": "2026-12-04T10:21:12.425290",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data de Liquidacao da Venda",
+        "PU",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 102544,
+      "min_month": "2002-01",
+      "max_month": "2026-12",
+      "selected_keys": 111,
+      "quantity_decimal_digits": {
+        "2": 2400
+      },
+      "selected_rows": 2400,
+      "flags": {},
+      "matches_prior": true
+    },
+    "early": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/30c2b3f5-6edd-499a-8514-062bfda0f61a/download/recomprastesourodireto.csv",
+      "sha256": "2403d5ae4e1193a9d88b1a86293eb6842cd00fb4ca25d98156f3992fa41d88fc",
+      "metadata_sha256": "5944bbbe6d20b13f17796056256bbd0d961c3349d2ac70cf235fd1e2b9216966",
+      "bytes": 6533220,
+      "modified": "2026-12-04T10:21:06.656481",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data Resgate",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 104406,
+      "min_month": "2005-01",
+      "max_month": "2026-12",
+      "selected_keys": 180,
+      "quantity_decimal_digits": {
+        "2": 3821
+      },
+      "selected_rows": 3821,
+      "flags": {},
+      "matches_prior": true
+    },
+    "maturity": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/f30db6e4-6123-416c-b094-be8dfc823601/resource/9180ec46-5d73-49ab-bd26-f16e2b323f74/download/vencimentostesourodireto.csv",
+      "sha256": "1e2bfd59bdecd2e9ab35018ddcf537e540d43f649735c2d3ee9bf2d400ff5cf2",
+      "metadata_sha256": "5944bbbe6d20b13f17796056256bbd0d961c3349d2ac70cf235fd1e2b9216966",
+      "bytes": 8057,
+      "modified": "2026-12-04T10:21:09.192474",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Vencimento do Titulo",
+        "Data Resgate",
+        "PU",
+        "Quantidade",
+        "Valor"
+      ],
+      "source_rows": 102,
+      "min_month": "2005-01",
+      "max_month": "2026-11",
+      "selected_keys": 5,
+      "quantity_decimal_digits": {
+        "2": 5
+      },
+      "selected_rows": 5,
+      "flags": {},
+      "matches_prior": true
+    },
+    "quotes": {
+      "url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv",
+      "sha256": "9e58e3c963e9ce7b3ab810dd13a1336c9fb69e8fc748de9bc73c44333095ae97",
+      "metadata_sha256": "9835617c8f7e94b9afb22095a0aa69bebd94e0d0f4325dd0a1056a233053508e",
+      "bytes": 14750958,
+      "modified": "2026-12-04T10:21:14.180863",
+      "license": "odc-odbl",
+      "encoding": "utf-8-sig",
+      "headers": [
+        "Tipo Titulo",
+        "Data Vencimento",
+        "Data Base",
+        "Taxa Compra Manha",
+        "Taxa Venda Manha",
+        "PU Compra Manha",
+        "PU Venda Manha",
+        "PU Base Manha"
+      ],
+      "source_rows": 179348,
+      "source_date_min": "2004-12-31",
+      "source_date_max": "2026-12-03",
+      "selected_rows": 3836,
+      "selected_issue_months": 178,
+      "observed_quote_dates": {
+        "2026-09": 21,
+        "2026-08": 21,
+        "2026-07": 23
+      },
+      "selected_labels": {
+        "tesouro selic": 260,
+        "tesouro prefixado": 325,
+        "tesouro ipca+ com juros semestrais": 618,
+        "tesouro ipca+": 423,
+        "tesouro igpm+ com juros semestrais": 65,
+        "tesouro prefixado com juros semestrais": 390,
+        "tesouro renda+ aposentadoria extra": 520,
+        "tesouro educa+": 1235
+      },
+      "flags": {},
+      "matches_prior_repricing": false
+    }
+  },
+  "checks": [
+    {
+      "month": "2026-07",
+      "metric": "opening_stock_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "metric": "purchase_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "metric": "early_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "metric": "maturity_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "metric": "opening_stock_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "metric": "purchase_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "metric": "early_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "metric": "maturity_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "metric": "opening_stock_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "metric": "purchase_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "metric": "early_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "metric": "maturity_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    }
+  ],
+  "months": [
+    {
+      "month": "2026-07",
+      "totals": {
+        "issue_months": 69,
+        "opening_stock_keys": 61,
+        "closing_stock_keys": 61,
+        "opening_stock_brl": "262469032641.55",
+        "purchase_cash_brl": "11666305145.60",
+        "early_cash_brl": "3958757916.98",
+        "purchase_cash_opening_keys_brl": "11666305145.60",
+        "early_cash_opening_keys_brl": "3958757916.98",
+        "purchase_cash_over_opening_stock_pct": "4.444831082809108766872795380",
+        "early_cash_over_opening_stock_pct": "1.508276186770732679721379280",
+        "purchase_qty_intensity": {
+          "n": 61,
+          "median_pct": "4.066091931354762535503820421",
+          "max_pct": "50.80474928855512440659379342"
+        },
+        "early_qty_intensity": {
+          "n": 61,
+          "median_pct": "0.7547450931092843889754137479",
+          "max_pct": "7.264559906169073241199012260"
+        },
+        "purchase_reported_rows": 37,
+        "early_reported_rows": 60,
+        "positive_buy_quote_keys": 60,
+        "positive_sell_quote_keys": 60,
+        "maturity_cash_brl": "21273373.45"
+      },
+      "states": {
+        "no_exact_quote/reported_purchase": {
+          "issue_months": 9,
+          "opening_stock_keys": 9,
+          "closing_stock_keys": 9,
+          "opening_stock_brl": "18237122389.16",
+          "purchase_cash_brl": "2295548960.90",
+          "early_cash_brl": "327467359.91",
+          "purchase_cash_opening_keys_brl": "2295548960.90",
+          "early_cash_opening_keys_brl": "327467359.91",
+          "purchase_cash_over_opening_stock_pct": "12.58723230516046754108200031",
+          "early_cash_over_opening_stock_pct": "1.795608720072219207432794124",
+          "purchase_qty_intensity": {
+            "n": 9,
+            "median_pct": "4.066091931354762535503820421",
+            "max_pct": "50.80474928855512440659379342"
+          },
+          "early_qty_intensity": {
+            "n": 9,
+            "median_pct": "0.4253425060240388993532384557",
+            "max_pct": "7.264559906169073241199012260"
+          },
+          "purchase_reported_rows": 9,
+          "early_reported_rows": 9,
+          "positive_buy_quote_keys": 0,
+          "positive_sell_quote_keys": 0,
+          "maturity_cash_brl": "0"
+        },
+        "positive_buy_quote/no_reported_purchase": {
+          "issue_months": 32,
+          "opening_stock_keys": 24,
+          "closing_stock_keys": 24,
+          "opening_stock_brl": "158289871688.66",
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "1775086988.34",
+          "purchase_cash_opening_keys_brl": "0",
+          "early_cash_opening_keys_brl": "1775086988.34",
+          "purchase_cash_over_opening_stock_pct": "0E+2",
+          "early_cash_over_opening_stock_pct": "1.121415394050868073124711769",
+          "purchase_qty_intensity": {
+            "n": 24,
+            "median_pct": "0",
+            "max_pct": "0"
+          },
+          "early_qty_intensity": {
+            "n": 24,
+            "median_pct": "0.7163939715936807462074528995",
+            "max_pct": "2.283944696410488916577588569"
+          },
+          "purchase_reported_rows": 0,
+          "early_reported_rows": 23,
+          "positive_buy_quote_keys": 32,
+          "positive_sell_quote_keys": 32,
+          "maturity_cash_brl": "21273373.45"
+        },
+        "positive_buy_quote/reported_purchase": {
+          "issue_months": 28,
+          "opening_stock_keys": 28,
+          "closing_stock_keys": 28,
+          "opening_stock_brl": "85942038563.73",
+          "purchase_cash_brl": "9370756184.70",
+          "early_cash_brl": "1856203568.73",
+          "purchase_cash_opening_keys_brl": "9370756184.70",
+          "early_cash_opening_keys_brl": "1856203568.73",
+          "purchase_cash_over_opening_stock_pct": "10.90357680746791978945285865",
+          "early_cash_over_opening_stock_pct": "2.159831905026943393862281932",
+          "purchase_qty_intensity": {
+            "n": 28,
+            "median_pct": "6.94762178706340583920833732",
+            "max_pct": "23.88090019221199354840109025"
+          },
+          "early_qty_intensity": {
+            "n": 28,
+            "median_pct": "0.842963603395001342955706137",
+            "max_pct": "3.228600135193353430369301401"
+          },
+          "purchase_reported_rows": 28,
+          "early_reported_rows": 28,
+          "positive_buy_quote_keys": 28,
+          "positive_sell_quote_keys": 28,
+          "maturity_cash_brl": "0"
+        }
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "989215258.23",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "9326464.38",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "9326464.38",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.9428144483626158108416463219",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "0.9759482229889310377662337643",
+              "max_pct": "0.9759482229889310377662337643"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "21273373.45"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 18,
+            "opening_stock_keys": 18,
+            "closing_stock_keys": 18,
+            "opening_stock_brl": "2384143174.59",
+            "purchase_cash_brl": "225907908.11",
+            "early_cash_brl": "22044034.73",
+            "purchase_cash_opening_keys_brl": "225907908.11",
+            "early_cash_opening_keys_brl": "22044034.73",
+            "purchase_cash_over_opening_stock_pct": "9.475433795994625136704634488",
+            "early_cash_over_opening_stock_pct": "0.9246103575046789069523554733",
+            "purchase_qty_intensity": {
+              "n": 18,
+              "median_pct": "6.53237051619195857974986134",
+              "max_pct": "16.86609077710155679245884020"
+            },
+            "early_qty_intensity": {
+              "n": 18,
+              "median_pct": "0.799036952025581223595239621",
+              "max_pct": "1.978046809139341056638537149"
+            },
+            "purchase_reported_rows": 18,
+            "early_reported_rows": 18,
+            "positive_buy_quote_keys": 18,
+            "positive_sell_quote_keys": 18,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "45214453.48",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "0",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "0",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0E+2",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 0,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro ipca+": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 4,
+            "opening_stock_keys": 4,
+            "closing_stock_keys": 4,
+            "opening_stock_brl": "70944377362.86",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "520834095.43",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "520834095.43",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.7341442899217848224811553326",
+            "purchase_qty_intensity": {
+              "n": 4,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 4,
+              "median_pct": "0.6513396862580054826266659595",
+              "max_pct": "1.695464584710430920382417427"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 4,
+            "positive_buy_quote_keys": 4,
+            "positive_sell_quote_keys": 4,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "20542238546.53",
+            "purchase_cash_brl": "2742473431.72",
+            "early_cash_brl": "151975773.49",
+            "purchase_cash_opening_keys_brl": "2742473431.72",
+            "early_cash_opening_keys_brl": "151975773.49",
+            "purchase_cash_over_opening_stock_pct": "13.35041176504718999209138039",
+            "early_cash_over_opening_stock_pct": "0.7398208970544341435845552713",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "6.963617256978871836120601883",
+              "max_pct": "23.88090019221199354840109025"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.6994310786247765773743366975",
+              "max_pct": "0.9450472571751966426958502327"
+            },
+            "purchase_reported_rows": 3,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 7,
+            "opening_stock_keys": 7,
+            "closing_stock_keys": 7,
+            "opening_stock_brl": "17818202905.52",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "110490389.24",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "110490389.24",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.6200983894159751032144671240",
+            "purchase_qty_intensity": {
+              "n": 7,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 7,
+              "median_pct": "0.6630482147256645697048134453",
+              "max_pct": "1.756759863712484962835397374"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 7,
+            "positive_buy_quote_keys": 7,
+            "positive_sell_quote_keys": 7,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "4763667732.63",
+            "purchase_cash_brl": "419759425.20",
+            "early_cash_brl": "43555306.34",
+            "purchase_cash_opening_keys_brl": "419759425.20",
+            "early_cash_opening_keys_brl": "43555306.34",
+            "purchase_cash_over_opening_stock_pct": "8.811685632999694289175539122",
+            "early_cash_over_opening_stock_pct": "0.9143229289829856997130964064",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "5.337239048065609533409641562",
+              "max_pct": "19.71105108437205884645449946"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.9937325796733568032755380609",
+              "max_pct": "1.194224415749270725261186765"
+            },
+            "purchase_reported_rows": 3,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro prefixado": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "12802248977.40",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "124478173.17",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "124478173.17",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.9723148908425634068703032565",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.9552659248197311104297614749",
+              "max_pct": "1.147071335576136148075813982"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 2,
+            "opening_stock_keys": 2,
+            "closing_stock_keys": 2,
+            "opening_stock_brl": "14445428747.80",
+            "purchase_cash_brl": "1604003838.47",
+            "early_cash_brl": "226846001.70",
+            "purchase_cash_opening_keys_brl": "1604003838.47",
+            "early_cash_opening_keys_brl": "226846001.70",
+            "purchase_cash_over_opening_stock_pct": "11.10388529460771786701983348",
+            "early_cash_over_opening_stock_pct": "1.570365308364751975838893279",
+            "purchase_qty_intensity": {
+              "n": 2,
+              "median_pct": "11.76007781515631460153766549",
+              "max_pct": "14.53789305787234201595644669"
+            },
+            "early_qty_intensity": {
+              "n": 2,
+              "median_pct": "1.646224471889743546189493608",
+              "max_pct": "1.883781512961435403776799609"
+            },
+            "purchase_reported_rows": 2,
+            "early_reported_rows": 2,
+            "positive_buy_quote_keys": 2,
+            "positive_sell_quote_keys": 2,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro prefixado com juros semestrais": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 5,
+            "opening_stock_keys": 5,
+            "closing_stock_keys": 5,
+            "opening_stock_brl": "4823913729.28",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "46933243.85",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "46933243.85",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.9729287562736966078614058377",
+            "purchase_qty_intensity": {
+              "n": 5,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 5,
+              "median_pct": "0.7274102998409233041274595380",
+              "max_pct": "1.522358145434655117044096497"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 5,
+            "positive_buy_quote_keys": 5,
+            "positive_sell_quote_keys": 5,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "1072295440.52",
+            "purchase_cash_brl": "198641443.16",
+            "early_cash_brl": "22369369.87",
+            "purchase_cash_opening_keys_brl": "198641443.16",
+            "early_cash_opening_keys_brl": "22369369.87",
+            "purchase_cash_over_opening_stock_pct": "18.52487995879854009397331686",
+            "early_cash_over_opening_stock_pct": "2.086120021097187160498847852",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "20.13411149122802333380565681",
+              "max_pct": "20.13411149122802333380565681"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "2.277411647685304534145139171",
+              "max_pct": "2.277411647685304534145139171"
+            },
+            "purchase_reported_rows": 1,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro renda+": {
+          "no_exact_quote/reported_purchase": {
+            "issue_months": 8,
+            "opening_stock_keys": 8,
+            "closing_stock_keys": 8,
+            "opening_stock_brl": "14733419122.62",
+            "purchase_cash_brl": "505654085.98",
+            "early_cash_brl": "71261283.30",
+            "purchase_cash_opening_keys_brl": "505654085.98",
+            "early_cash_opening_keys_brl": "71261283.30",
+            "purchase_cash_over_opening_stock_pct": "3.432021323575033419142522326",
+            "early_cash_over_opening_stock_pct": "0.4836710522311389892202032089",
+            "purchase_qty_intensity": {
+              "n": 8,
+              "median_pct": "3.962665420018406643471995910",
+              "max_pct": "4.457859354206566998005310098"
+            },
+            "early_qty_intensity": {
+              "n": 8,
+              "median_pct": "0.4066311228729056794932400020",
+              "max_pct": "0.7444379614904020766323640137"
+            },
+            "purchase_reported_rows": 8,
+            "early_reported_rows": 8,
+            "positive_buy_quote_keys": 0,
+            "positive_sell_quote_keys": 0,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro renda+ aposentadoria extra": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 8,
+            "opening_stock_keys": 0,
+            "closing_stock_keys": 0,
+            "opening_stock_brl": "0",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "0",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "0",
+            "purchase_cash_over_opening_stock_pct": null,
+            "early_cash_over_opening_stock_pct": null,
+            "purchase_qty_intensity": {
+              "n": 0,
+              "median_pct": null,
+              "max_pct": null
+            },
+            "early_qty_intensity": {
+              "n": 0,
+              "median_pct": null,
+              "max_pct": null
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 0,
+            "positive_buy_quote_keys": 8,
+            "positive_sell_quote_keys": 8,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro reserva": {
+          "no_exact_quote/reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "3503703266.54",
+            "purchase_cash_brl": "1789894874.92",
+            "early_cash_brl": "256206076.61",
+            "purchase_cash_opening_keys_brl": "1789894874.92",
+            "early_cash_opening_keys_brl": "256206076.61",
+            "purchase_cash_over_opening_stock_pct": "51.08580090138651242540791218",
+            "early_cash_over_opening_stock_pct": "7.312436502735298785580130990",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "50.80474928855512440659379342",
+              "max_pct": "50.80474928855512440659379342"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "7.264559906169073241199012260",
+              "max_pct": "7.264559906169073241199012260"
+            },
+            "purchase_reported_rows": 1,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 0,
+            "positive_sell_quote_keys": 0,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro selic": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "50866699001.89",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "963024622.27",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "963024622.27",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "1.893231998864754159143403716",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "1.671516953143921835842030927",
+              "max_pct": "2.283944696410488916577588569"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "42734264921.66",
+            "purchase_cash_brl": "4179970138.04",
+            "early_cash_brl": "1389413082.60",
+            "purchase_cash_opening_keys_brl": "4179970138.04",
+            "early_cash_opening_keys_brl": "1389413082.60",
+            "purchase_cash_over_opening_stock_pct": "9.781308150971303251549825339",
+            "early_cash_over_opening_stock_pct": "3.251285789394195237501832661",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "9.712286603427596584531351074",
+              "max_pct": "9.712286603427596584531351074"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "3.228600135193353430369301401",
+              "max_pct": "3.228600135193353430369301401"
+            },
+            "purchase_reported_rows": 1,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "0"
+          }
+        }
+      },
+      "opening_only": [],
+      "purchases_without_exact_quote": [
+        {
+          "label": "tesouro renda+",
+          "maturity": "2049-12-15",
+          "opening_stock_brl": "2812713528.70",
+          "closing_stock_present": true,
+          "opening_quantity": "1328791.68",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "90002933.24",
+          "early_cash_brl": "9170878.07",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "3.533571191535455730728235746",
+          "early_qty_intensity_pct": "0.3639795517082105751896339387"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2054-12-15",
+          "opening_stock_brl": "1706961633.56",
+          "closing_stock_present": true,
+          "opening_quantity": "1115541.92",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "61698256.40",
+          "early_cash_brl": "3961779.52",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "4.066091931354762535503820421",
+          "early_qty_intensity_pct": "0.2641012361059457093284311539"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2059-12-15",
+          "opening_stock_brl": "1213690055.66",
+          "closing_stock_present": true,
+          "opening_quantity": "1098220.83",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "47968717.81",
+          "early_cash_brl": "4487630.96",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "4.457859354206566998005310098",
+          "early_qty_intensity_pct": "0.4253425060240388993532384557"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2064-12-15",
+          "opening_stock_brl": "1191982702.97",
+          "closing_stock_present": true,
+          "opening_quantity": "1478218.15",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "40116251.43",
+          "early_cash_brl": "3963804.59",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "3.859238908682050751440171398",
+          "early_qty_intensity_pct": "0.3879197397217724596332415483"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2069-12-15",
+          "opening_stock_brl": "552964131.92",
+          "closing_stock_present": true,
+          "opening_quantity": "952536.87",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "19968727.56",
+          "early_cash_brl": "3032529.78",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "4.152021957953186630980488976",
+          "early_qty_intensity_pct": "0.6422848492993242350818399292"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2074-12-15",
+          "opening_stock_brl": "402968795.10",
+          "closing_stock_present": true,
+          "opening_quantity": "979819.55",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "14933722.86",
+          "early_cash_brl": "1279194.72",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "4.204086354472106624122778526",
+          "early_qty_intensity_pct": "0.3734565206419896398270477457"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2079-12-15",
+          "opening_stock_brl": "386213254.75",
+          "closing_stock_present": true,
+          "opening_quantity": "1360598.63",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "8994312.11",
+          "early_cash_brl": "1934465.53",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "2.595831659774639049871746527",
+          "early_qty_intensity_pct": "0.5680712760970514868150352320"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2084-12-15",
+          "opening_stock_brl": "6465925019.96",
+          "closing_stock_present": true,
+          "opening_quantity": "33093915.51",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "221971164.57",
+          "early_cash_brl": "43431000.13",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "3.803749935904758705295914983",
+          "early_qty_intensity_pct": "0.7444379614904020766323640137"
+        },
+        {
+          "label": "tesouro reserva",
+          "maturity": "2036-01-01",
+          "opening_stock_brl": "3503703266.54",
+          "closing_stock_present": true,
+          "opening_quantity": "328100044.02",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "1789894874.92",
+          "early_cash_brl": "256206076.61",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "50.80474928855512440659379342",
+          "early_qty_intensity_pct": "7.264559906169073241199012260"
+        }
+      ],
+      "quoted_no_purchase_largest_opening": [
+        {
+          "label": "tesouro ipca+",
+          "maturity": "2029-05-15",
+          "opening_stock_brl": "26379482659.18",
+          "closing_stock_present": true,
+          "opening_quantity": "6736124.25",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "176802298.18",
+          "maturity_cash_brl": "0",
+          "quote_days": 23,
+          "positive_buy_days": 23,
+          "positive_sell_days": 23,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "0.6950741741439819789547379563"
+        },
+        {
+          "label": "tesouro ipca+",
+          "maturity": "2035-05-15",
+          "opening_stock_brl": "20396424932.90",
+          "closing_stock_present": true,
+          "opening_quantity": "6895315.51",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "93492057.06",
+          "maturity_cash_brl": "0",
+          "quote_days": 23,
+          "positive_buy_days": 23,
+          "positive_sell_days": 23,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "0.5692176078538862973653833572"
+        },
+        {
+          "label": "tesouro selic",
+          "maturity": "2029-03-01",
+          "opening_stock_brl": "18826548667.24",
+          "closing_stock_present": true,
+          "opening_quantity": "978250.66",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "315527800.63",
+          "maturity_cash_brl": "0",
+          "quote_days": 23,
+          "positive_buy_days": 23,
+          "positive_sell_days": 23,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "1.661229648442046540505272953"
+        }
+      ],
+      "largest_early_quantity_intensity": [
+        {
+          "label": "tesouro reserva",
+          "maturity": "2036-01-01",
+          "opening_stock_brl": "3503703266.54",
+          "closing_stock_present": true,
+          "opening_quantity": "328100044.02",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "1789894874.92",
+          "early_cash_brl": "256206076.61",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "50.80474928855512440659379342",
+          "early_qty_intensity_pct": "7.264559906169073241199012260"
+        },
+        {
+          "label": "tesouro selic",
+          "maturity": "2031-03-01",
+          "opening_stock_brl": "42734264921.66",
+          "closing_stock_present": true,
+          "opening_quantity": "2221647.68",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "4179970138.04",
+          "early_cash_brl": "1389413082.60",
+          "maturity_cash_brl": "0",
+          "quote_days": 23,
+          "positive_buy_days": 23,
+          "positive_sell_days": 23,
+          "state": "positive_buy_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "9.712286603427596584531351074",
+          "early_qty_intensity_pct": "3.228600135193353430369301401"
+        },
+        {
+          "label": "tesouro selic",
+          "maturity": "2028-03-01",
+          "opening_stock_brl": "17580232042.06",
+          "closing_stock_present": true,
+          "opening_quantity": "910568.02",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "404135971.58",
+          "maturity_cash_brl": "0",
+          "quote_days": 23,
+          "positive_buy_days": 23,
+          "positive_sell_days": 23,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "2.283944696410488916577588569"
+        }
+      ]
+    },
+    {
+      "month": "2026-08",
+      "totals": {
+        "issue_months": 69,
+        "opening_stock_keys": 61,
+        "closing_stock_keys": 59,
+        "opening_stock_brl": "272257162096.65",
+        "purchase_cash_brl": "15003688456.72",
+        "early_cash_brl": "4386651680.31",
+        "purchase_cash_opening_keys_brl": "15003688456.72",
+        "early_cash_opening_keys_brl": "4386651680.31",
+        "purchase_cash_over_opening_stock_pct": "5.510851704020099139968473697",
+        "early_cash_over_opening_stock_pct": "1.611216265727753189160961923",
+        "purchase_qty_intensity": {
+          "n": 61,
+          "median_pct": "3.650876396995004239668531680",
+          "max_pct": "34.71804893374024119317436727"
+        },
+        "early_qty_intensity": {
+          "n": 61,
+          "median_pct": "0.9537394531651463254985136612",
+          "max_pct": "6.433423572582705405583533470"
+        },
+        "purchase_reported_rows": 37,
+        "early_reported_rows": 61,
+        "positive_buy_quote_keys": 60,
+        "positive_sell_quote_keys": 60,
+        "maturity_cash_brl": "12566456096.29"
+      },
+      "states": {
+        "no_exact_quote/reported_purchase": {
+          "issue_months": 9,
+          "opening_stock_keys": 9,
+          "closing_stock_keys": 9,
+          "opening_stock_brl": "20361502028.53",
+          "purchase_cash_brl": "2047972515.94",
+          "early_cash_brl": "452715390.66",
+          "purchase_cash_opening_keys_brl": "2047972515.94",
+          "early_cash_opening_keys_brl": "452715390.66",
+          "purchase_cash_over_opening_stock_pct": "10.05806208731769830382975025",
+          "early_cash_over_opening_stock_pct": "2.223388972118398368915126916",
+          "purchase_qty_intensity": {
+            "n": 9,
+            "median_pct": "3.650876396995004239668531680",
+            "max_pct": "32.62036942106137230559984273"
+          },
+          "early_qty_intensity": {
+            "n": 9,
+            "median_pct": "0.6315795378483855275400547077",
+            "max_pct": "6.433423572582705405583533470"
+          },
+          "purchase_reported_rows": 9,
+          "early_reported_rows": 9,
+          "positive_buy_quote_keys": 0,
+          "positive_sell_quote_keys": 0,
+          "maturity_cash_brl": "0"
+        },
+        "positive_buy_quote/no_reported_purchase": {
+          "issue_months": 32,
+          "opening_stock_keys": 24,
+          "closing_stock_keys": 22,
+          "opening_stock_brl": "157548013518.63",
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "1816035253.07",
+          "purchase_cash_opening_keys_brl": "0",
+          "early_cash_opening_keys_brl": "1816035253.07",
+          "purchase_cash_over_opening_stock_pct": "0E+2",
+          "early_cash_over_opening_stock_pct": "1.152686861935745345098477324",
+          "purchase_qty_intensity": {
+            "n": 24,
+            "median_pct": "0",
+            "max_pct": "0"
+          },
+          "early_qty_intensity": {
+            "n": 24,
+            "median_pct": "0.809377879066579357343574021",
+            "max_pct": "2.462280329048654814218240274"
+          },
+          "purchase_reported_rows": 0,
+          "early_reported_rows": 24,
+          "positive_buy_quote_keys": 32,
+          "positive_sell_quote_keys": 32,
+          "maturity_cash_brl": "12566456096.29"
+        },
+        "positive_buy_quote/reported_purchase": {
+          "issue_months": 28,
+          "opening_stock_keys": 28,
+          "closing_stock_keys": 28,
+          "opening_stock_brl": "94347646549.49",
+          "purchase_cash_brl": "12955715940.78",
+          "early_cash_brl": "2117901036.58",
+          "purchase_cash_opening_keys_brl": "12955715940.78",
+          "early_cash_opening_keys_brl": "2117901036.58",
+          "purchase_cash_over_opening_stock_pct": "13.73189095287510660631276027",
+          "early_cash_over_opening_stock_pct": "2.244784172193480537091560076",
+          "purchase_qty_intensity": {
+            "n": 28,
+            "median_pct": "8.57044910509275843424891004",
+            "max_pct": "34.71804893374024119317436727"
+          },
+          "early_qty_intensity": {
+            "n": 28,
+            "median_pct": "1.101658361680700448548984803",
+            "max_pct": "3.427034300824570430204704551"
+          },
+          "purchase_reported_rows": 28,
+          "early_reported_rows": 28,
+          "positive_buy_quote_keys": 28,
+          "positive_sell_quote_keys": 28,
+          "maturity_cash_brl": "0"
+        }
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "965744330.37",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "10671594.40",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "10671594.40",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "1.105012378991803575769409567",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "1.136551432787678521523039837",
+              "max_pct": "1.136551432787678521523039837"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "21052132.75"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 18,
+            "opening_stock_keys": 18,
+            "closing_stock_keys": 18,
+            "opening_stock_brl": "2606782290.53",
+            "purchase_cash_brl": "256427009.65",
+            "early_cash_brl": "27257859.34",
+            "purchase_cash_opening_keys_brl": "256427009.65",
+            "early_cash_opening_keys_brl": "27257859.34",
+            "purchase_cash_over_opening_stock_pct": "9.836916975443482088032351368",
+            "early_cash_over_opening_stock_pct": "1.045651546698901610325725416",
+            "purchase_qty_intensity": {
+              "n": 18,
+              "median_pct": "7.86703175997368621068070118",
+              "max_pct": "19.41748607101385974070246833"
+            },
+            "early_qty_intensity": {
+              "n": 18,
+              "median_pct": "1.117804450152596551516266819",
+              "max_pct": "2.132493155354802970096624019"
+            },
+            "purchase_reported_rows": 18,
+            "early_reported_rows": 18,
+            "positive_buy_quote_keys": 18,
+            "positive_sell_quote_keys": 18,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "42799646.45",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "83561.11",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "83561.11",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.1952378510827628577291670595",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "0.1888966546402463212376508812",
+              "max_pct": "0.1888966546402463212376508812"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro ipca+": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 4,
+            "opening_stock_keys": 4,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "70819000900.71",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "498881208.45",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "498881208.45",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.7044454201626536043335301549",
+            "purchase_qty_intensity": {
+              "n": 4,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 4,
+              "median_pct": "0.702034657418164769691519198",
+              "max_pct": "1.385144238584044590215905727"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 4,
+            "positive_buy_quote_keys": 4,
+            "positive_sell_quote_keys": 4,
+            "maturity_cash_brl": "11299573598.35"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "23297994593.49",
+            "purchase_cash_brl": "4292928430.06",
+            "early_cash_brl": "198232972.67",
+            "purchase_cash_opening_keys_brl": "4292928430.06",
+            "early_cash_opening_keys_brl": "198232972.67",
+            "purchase_cash_over_opening_stock_pct": "18.42617145794833243678593883",
+            "early_cash_over_opening_stock_pct": "0.8508585229279385696252535009",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "5.243988758238781249181275696",
+              "max_pct": "34.71804893374024119317436727"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.8083108347827059196825932630",
+              "max_pct": "1.008379794388615124743452714"
+            },
+            "purchase_reported_rows": 3,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 7,
+            "opening_stock_keys": 7,
+            "closing_stock_keys": 6,
+            "opening_stock_brl": "17802139478.66",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "104889494.48",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "104889494.48",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.5891960042540641101470824959",
+            "purchase_qty_intensity": {
+              "n": 7,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 7,
+              "median_pct": "0.6393670128018241255458038863",
+              "max_pct": "0.8532422944619006663190953425"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 7,
+            "positive_buy_quote_keys": 7,
+            "positive_sell_quote_keys": 7,
+            "maturity_cash_brl": "1245830365.19"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "5176585828.94",
+            "purchase_cash_brl": "524493900.15",
+            "early_cash_brl": "43083846.88",
+            "purchase_cash_opening_keys_brl": "524493900.15",
+            "early_cash_opening_keys_brl": "43083846.88",
+            "purchase_cash_over_opening_stock_pct": "10.13204296194195731893398834",
+            "early_cash_over_opening_stock_pct": "0.8322830588287995298937267890",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "5.714479431709090320991308516",
+              "max_pct": "22.85485176265829213188801204"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.9537394531651463254985136612",
+              "max_pct": "0.9739686070259302816842125128"
+            },
+            "purchase_reported_rows": 3,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro prefixado": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "12823512554.95",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "123620695.32",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "123620695.32",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.9640158637524101362091753734",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.9725362086811746204009204603",
+              "max_pct": "0.9915821882308715171667983404"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 2,
+            "opening_stock_keys": 2,
+            "closing_stock_keys": 2,
+            "opening_stock_brl": "16001146128.35",
+            "purchase_cash_brl": "2297545987.63",
+            "early_cash_brl": "240661412.11",
+            "purchase_cash_opening_keys_brl": "2297545987.63",
+            "early_cash_opening_keys_brl": "240661412.11",
+            "purchase_cash_over_opening_stock_pct": "14.35863387035336986114275680",
+            "early_cash_over_opening_stock_pct": "1.504026087753855357409567095",
+            "purchase_qty_intensity": {
+              "n": 2,
+              "median_pct": "15.13939339648600902347743942",
+              "max_pct": "19.19907657020162355017628471"
+            },
+            "early_qty_intensity": {
+              "n": 2,
+              "median_pct": "1.566191836519022816319819790",
+              "max_pct": "1.791876331538315273437465946"
+            },
+            "purchase_reported_rows": 2,
+            "early_reported_rows": 2,
+            "positive_buy_quote_keys": 2,
+            "positive_sell_quote_keys": 2,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro prefixado com juros semestrais": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 5,
+            "opening_stock_keys": 5,
+            "closing_stock_keys": 5,
+            "opening_stock_brl": "4571944528.97",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "39338387.14",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "39338387.14",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.8604301056308404093432353217",
+            "purchase_qty_intensity": {
+              "n": 5,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 5,
+              "median_pct": "0.7707851995097026587491969403",
+              "max_pct": "1.174309397960757808139359566"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 5,
+            "positive_buy_quote_keys": 5,
+            "positive_sell_quote_keys": 5,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "1199298472.90",
+            "purchase_cash_brl": "211515810.64",
+            "early_cash_brl": "19977718.95",
+            "purchase_cash_opening_keys_brl": "211515810.64",
+            "early_cash_opening_keys_brl": "19977718.95",
+            "purchase_cash_over_opening_stock_pct": "17.63662803042997187493542084",
+            "early_cash_over_opening_stock_pct": "1.665783739530016373124325355",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "18.04471040831055155566913555",
+              "max_pct": "18.04471040831055155566913555"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "1.711940534379767710555310969",
+              "max_pct": "1.711940534379767710555310969"
+            },
+            "purchase_reported_rows": 1,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro renda+": {
+          "no_exact_quote/reported_purchase": {
+            "issue_months": 8,
+            "opening_stock_keys": 8,
+            "closing_stock_keys": 8,
+            "opening_stock_brl": "15271163367.81",
+            "purchase_cash_brl": "378425875.04",
+            "early_cash_brl": "123347430.04",
+            "purchase_cash_opening_keys_brl": "378425875.04",
+            "early_cash_opening_keys_brl": "123347430.04",
+            "purchase_cash_over_opening_stock_pct": "2.478042215419434181049466492",
+            "early_cash_over_opening_stock_pct": "0.8077146912068491068564214793",
+            "purchase_qty_intensity": {
+              "n": 8,
+              "median_pct": "3.601668118184852273219107820",
+              "max_pct": "4.514208620492265368899955026"
+            },
+            "early_qty_intensity": {
+              "n": 8,
+              "median_pct": "0.6246692905690460271169741155",
+              "max_pct": "1.272077962189835609269589510"
+            },
+            "purchase_reported_rows": 8,
+            "early_reported_rows": 8,
+            "positive_buy_quote_keys": 0,
+            "positive_sell_quote_keys": 0,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro renda+ aposentadoria extra": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 8,
+            "opening_stock_keys": 0,
+            "closing_stock_keys": 0,
+            "opening_stock_brl": "0",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "0",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "0",
+            "purchase_cash_over_opening_stock_pct": null,
+            "early_cash_over_opening_stock_pct": null,
+            "purchase_qty_intensity": {
+              "n": 0,
+              "median_pct": null,
+              "max_pct": null
+            },
+            "early_qty_intensity": {
+              "n": 0,
+              "median_pct": null,
+              "max_pct": null
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 0,
+            "positive_buy_quote_keys": 8,
+            "positive_sell_quote_keys": 8,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro reserva": {
+          "no_exact_quote/reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "5090338660.72",
+            "purchase_cash_brl": "1669546640.90",
+            "early_cash_brl": "329367960.62",
+            "purchase_cash_opening_keys_brl": "1669546640.90",
+            "early_cash_opening_keys_brl": "329367960.62",
+            "purchase_cash_over_opening_stock_pct": "32.79834117488465774379008536",
+            "early_cash_over_opening_stock_pct": "6.470452804281842022062452274",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "32.62036942106137230559984273",
+              "max_pct": "32.62036942106137230559984273"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "6.433423572582705405583533470",
+              "max_pct": "6.433423572582705405583533470"
+            },
+            "purchase_reported_rows": 1,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 0,
+            "positive_sell_quote_keys": 0,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro selic": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "50522872078.52",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "1038550312.17",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "1038550312.17",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "2.055604262869180383876671862",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "1.820996478565523513865901960",
+              "max_pct": "2.462280329048654814218240274"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "46065839235.28",
+            "purchase_cash_brl": "5372804802.65",
+            "early_cash_brl": "1588687226.63",
+            "purchase_cash_opening_keys_brl": "5372804802.65",
+            "early_cash_opening_keys_brl": "1588687226.63",
+            "purchase_cash_over_opening_stock_pct": "11.66331687828055850406089847",
+            "early_cash_over_opening_stock_pct": "3.448731756553536174996921444",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "11.58062223136025630382039525",
+              "max_pct": "11.58062223136025630382039525"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "3.427034300824570430204704551",
+              "max_pct": "3.427034300824570430204704551"
+            },
+            "purchase_reported_rows": 1,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "0"
+          }
+        }
+      },
+      "opening_only": [
+        {
+          "label": "tesouro ipca+",
+          "maturity": "2026-08-15",
+          "opening_stock_brl": "11432613793.84",
+          "closing_stock_present": false,
+          "opening_quantity": "2415961.39",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "158174903.74",
+          "maturity_cash_brl": "11299573598.35",
+          "quote_days": 10,
+          "positive_buy_days": 10,
+          "positive_sell_days": 10,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "1.385144238584044590215905727"
+        },
+        {
+          "label": "tesouro ipca+ com juros semestrais",
+          "maturity": "2026-08-15",
+          "opening_stock_brl": "1290428626.68",
+          "closing_stock_present": false,
+          "opening_quantity": "264927.83",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "10931235.47",
+          "maturity_cash_brl": "1245830365.19",
+          "quote_days": 10,
+          "positive_buy_days": 10,
+          "positive_sell_days": 10,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "0.8479705586234560559379511016"
+        }
+      ],
+      "purchases_without_exact_quote": [
+        {
+          "label": "tesouro renda+",
+          "maturity": "2049-12-15",
+          "opening_stock_brl": "2913473193.33",
+          "closing_stock_present": true,
+          "opening_quantity": "1370908.95",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "120414570.99",
+          "early_cash_brl": "18064242.34",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "4.514208620492265368899955026",
+          "early_qty_intensity_pct": "0.6867188371627451990885317366"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2054-12-15",
+          "opening_stock_brl": "1777085141.86",
+          "closing_stock_present": true,
+          "opening_quantity": "1157954.72",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "69168742.71",
+          "early_cash_brl": "9728663.77",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "4.325982625641873112275063743",
+          "early_qty_intensity_pct": "0.6177590432897065266938935229"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2059-12-15",
+          "opening_stock_brl": "1265655537.64",
+          "closing_stock_present": true,
+          "opening_quantity": "1142506.77",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "41322869.40",
+          "early_cash_brl": "4694435.18",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "3.650876396995004239668531680",
+          "early_qty_intensity_pct": "0.4232316277653216882032130103"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2064-12-15",
+          "opening_stock_brl": "1236524184.44",
+          "closing_stock_present": true,
+          "opening_quantity": "1529531.82",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "34427217.82",
+          "early_cash_brl": "6710461.41",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "3.166262994123260541255035806",
+          "early_qty_intensity_pct": "0.6315795378483855275400547077"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2069-12-15",
+          "opening_stock_brl": "573589404.04",
+          "closing_stock_present": true,
+          "opening_quantity": "985968.41",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "19902620.32",
+          "early_cash_brl": "2134042.99",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "3.942249021953958950875515373",
+          "early_qty_intensity_pct": "0.4338384431606688088515939370"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2074-12-15",
+          "opening_stock_brl": "419468040.43",
+          "closing_stock_present": true,
+          "opening_quantity": "1017352.81",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "13205871.90",
+          "early_cash_brl": "1894564.97",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "3.552459839374700306769683960",
+          "early_qty_intensity_pct": "0.5257880990174883381901702321"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2079-12-15",
+          "opening_stock_brl": "395923005.66",
+          "closing_stock_present": true,
+          "opening_quantity": "1388188.31",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "6548611.78",
+          "early_cash_brl": "2853108.33",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "1.826554784919633849963770405",
+          "early_qty_intensity_pct": "0.8151206805653045731238004734"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2084-12-15",
+          "opening_stock_brl": "6689444860.41",
+          "closing_stock_present": true,
+          "opening_quantity": "34106361.63",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "73435370.12",
+          "early_cash_brl": "77267911.05",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "1.183833955612696645180091583",
+          "early_qty_intensity_pct": "1.272077962189835609269589510"
+        },
+        {
+          "label": "tesouro reserva",
+          "maturity": "2036-01-01",
+          "opening_stock_brl": "5090338660.72",
+          "closing_stock_present": true,
+          "opening_quantity": "470955424.56",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "1669546640.90",
+          "early_cash_brl": "329367960.62",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "32.62036942106137230559984273",
+          "early_qty_intensity_pct": "6.433423572582705405583533470"
+        }
+      ],
+      "quoted_no_purchase_largest_opening": [
+        {
+          "label": "tesouro ipca+",
+          "maturity": "2029-05-15",
+          "opening_stock_brl": "26386451608.62",
+          "closing_stock_present": true,
+          "opening_quantity": "6689303.19",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "176842801.57",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "0.6901727831535170705874373740"
+        },
+        {
+          "label": "tesouro ipca+",
+          "maturity": "2035-05-15",
+          "opening_stock_brl": "20402145051.24",
+          "closing_stock_present": true,
+          "opening_quantity": "6856066.16",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "99324266.72",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "0.5986731901665312984669331137"
+        },
+        {
+          "label": "tesouro selic",
+          "maturity": "2029-03-01",
+          "opening_stock_brl": "18741421094.13",
+          "closing_stock_present": true,
+          "opening_quantity": "961999.67",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "344079425.46",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "1.820571310590990119570415237"
+        }
+      ],
+      "largest_early_quantity_intensity": [
+        {
+          "label": "tesouro reserva",
+          "maturity": "2036-01-01",
+          "opening_stock_brl": "5090338660.72",
+          "closing_stock_present": true,
+          "opening_quantity": "470955424.56",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "1669546640.90",
+          "early_cash_brl": "329367960.62",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "32.62036942106137230559984273",
+          "early_qty_intensity_pct": "6.433423572582705405583533470"
+        },
+        {
+          "label": "tesouro selic",
+          "maturity": "2031-03-01",
+          "opening_stock_brl": "46065839235.28",
+          "closing_stock_present": true,
+          "opening_quantity": "2365692.40",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "5372804802.65",
+          "early_cash_brl": "1588687226.63",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "11.58062223136025630382039525",
+          "early_qty_intensity_pct": "3.427034300824570430204704551"
+        },
+        {
+          "label": "tesouro selic",
+          "maturity": "2028-03-01",
+          "opening_stock_brl": "17388312294.17",
+          "closing_stock_present": true,
+          "opening_quantity": "889771.15",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "430672599.64",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "2.462280329048654814218240274"
+        }
+      ]
+    },
+    {
+      "month": "2026-09",
+      "totals": {
+        "issue_months": 67,
+        "opening_stock_keys": 59,
+        "closing_stock_keys": 59,
+        "opening_stock_brl": "271991924729.70",
+        "purchase_cash_brl": "8770086570.59",
+        "early_cash_brl": "3923480361.83",
+        "purchase_cash_opening_keys_brl": "8770086570.59",
+        "early_cash_opening_keys_brl": "3923480361.83",
+        "purchase_cash_over_opening_stock_pct": "3.224392260654625052030295207",
+        "early_cash_over_opening_stock_pct": "1.442498840996501777475027725",
+        "purchase_qty_intensity": {
+          "n": 59,
+          "median_pct": "2.815231186006075289209265692",
+          "max_pct": "19.51685104596906471503025089"
+        },
+        "early_qty_intensity": {
+          "n": 59,
+          "median_pct": "0.6515722448322930466281387708",
+          "max_pct": "5.814199243110404754624382391"
+        },
+        "purchase_reported_rows": 37,
+        "early_reported_rows": 59,
+        "positive_buy_quote_keys": 58,
+        "positive_sell_quote_keys": 58,
+        "maturity_cash_brl": "20773461.45"
+      },
+      "states": {
+        "no_exact_quote/reported_purchase": {
+          "issue_months": 9,
+          "opening_stock_keys": 9,
+          "closing_stock_keys": 9,
+          "opening_stock_brl": "22073628797.14",
+          "purchase_cash_brl": "1587311586.33",
+          "early_cash_brl": "528028634.15",
+          "purchase_cash_opening_keys_brl": "1587311586.33",
+          "early_cash_opening_keys_brl": "528028634.15",
+          "purchase_cash_over_opening_stock_pct": "7.190986135164428439902471556",
+          "early_cash_over_opening_stock_pct": "2.392124280980999166009607701",
+          "purchase_qty_intensity": {
+            "n": 9,
+            "median_pct": "2.815231186006075289209265692",
+            "max_pct": "19.51685104596906471503025089"
+          },
+          "early_qty_intensity": {
+            "n": 9,
+            "median_pct": "0.4487035173696706016074303510",
+            "max_pct": "5.814199243110404754624382391"
+          },
+          "purchase_reported_rows": 9,
+          "early_reported_rows": 9,
+          "positive_buy_quote_keys": 0,
+          "positive_sell_quote_keys": 0,
+          "maturity_cash_brl": "0"
+        },
+        "positive_buy_quote/no_reported_purchase": {
+          "issue_months": 30,
+          "opening_stock_keys": 22,
+          "closing_stock_keys": 22,
+          "opening_stock_brl": "143921390215.29",
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "1440844271.40",
+          "purchase_cash_opening_keys_brl": "0",
+          "early_cash_opening_keys_brl": "1440844271.40",
+          "purchase_cash_over_opening_stock_pct": "0E+2",
+          "early_cash_over_opening_stock_pct": "1.001132819273536166782438654",
+          "purchase_qty_intensity": {
+            "n": 22,
+            "median_pct": "0",
+            "max_pct": "0"
+          },
+          "early_qty_intensity": {
+            "n": 22,
+            "median_pct": "0.621445722305840639230111426",
+            "max_pct": "2.101600195883564504745855478"
+          },
+          "purchase_reported_rows": 0,
+          "early_reported_rows": 22,
+          "positive_buy_quote_keys": 30,
+          "positive_sell_quote_keys": 30,
+          "maturity_cash_brl": "20773461.45"
+        },
+        "positive_buy_quote/reported_purchase": {
+          "issue_months": 28,
+          "opening_stock_keys": 28,
+          "closing_stock_keys": 28,
+          "opening_stock_brl": "105996905717.27",
+          "purchase_cash_brl": "7182774984.26",
+          "early_cash_brl": "1954607456.28",
+          "purchase_cash_opening_keys_brl": "7182774984.26",
+          "early_cash_opening_keys_brl": "1954607456.28",
+          "purchase_cash_over_opening_stock_pct": "6.776400627598429613038931575",
+          "early_cash_over_opening_stock_pct": "1.844023127895456297091184519",
+          "purchase_qty_intensity": {
+            "n": 28,
+            "median_pct": "4.365805807774247325037546329",
+            "max_pct": "11.10121982461398475811464914"
+          },
+          "early_qty_intensity": {
+            "n": 28,
+            "median_pct": "0.685066008342633837651612440",
+            "max_pct": "2.943928443842515360300015648"
+          },
+          "purchase_reported_rows": 28,
+          "early_reported_rows": 28,
+          "positive_buy_quote_keys": 28,
+          "positive_sell_quote_keys": 28,
+          "maturity_cash_brl": "0"
+        }
+      },
+      "by_label": {
+        "tesouro educa+": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "938135453.48",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "8087139.19",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "8087139.19",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.8620438722362397931107768286",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "0.8780814304058546624856073372",
+              "max_pct": "0.8780814304058546624856073372"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "20773461.45"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 18,
+            "opening_stock_keys": 18,
+            "closing_stock_keys": 18,
+            "opening_stock_brl": "2848144483.97",
+            "purchase_cash_brl": "113007690.53",
+            "early_cash_brl": "23799267.43",
+            "purchase_cash_opening_keys_brl": "113007690.53",
+            "early_cash_opening_keys_brl": "23799267.43",
+            "purchase_cash_over_opening_stock_pct": "3.967765370262386225595664545",
+            "early_cash_over_opening_stock_pct": "0.8356060433010912452357991883",
+            "purchase_qty_intensity": {
+              "n": 18,
+              "median_pct": "4.022869587677596844578951048",
+              "max_pct": "10.81732243055382093070255713"
+            },
+            "early_qty_intensity": {
+              "n": 18,
+              "median_pct": "0.638028402846676575018713277",
+              "max_pct": "1.417346198068170378259233944"
+            },
+            "purchase_reported_rows": 18,
+            "early_reported_rows": 18,
+            "positive_buy_quote_keys": 18,
+            "positive_sell_quote_keys": 18,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro igpm+ com juros semestrais": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "42915323.66",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "186645.12",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "186645.12",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.4349148604323959559763460025",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "0.4129181441394011654614618335",
+              "max_pct": "0.4129181441394011654614618335"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro ipca+": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "59205769653.06",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "284721541.69",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "284721541.69",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.4809016813030897041165741438",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.5553731416922609062445970543",
+              "max_pct": "0.6908998267216910556124949768"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "27504335710.89",
+            "purchase_cash_brl": "1483086419.33",
+            "early_cash_brl": "167047037.97",
+            "purchase_cash_opening_keys_brl": "1483086419.33",
+            "early_cash_opening_keys_brl": "167047037.97",
+            "purchase_cash_over_opening_stock_pct": "5.392191380004100076183819636",
+            "early_cash_over_opening_stock_pct": "0.6073480186029717517378046554",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "3.553682517681717978334175830",
+              "max_pct": "7.543293318599122595144787351"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.6088112992530911633060188191",
+              "max_pct": "0.9917363241893821509186249897"
+            },
+            "purchase_reported_rows": 3,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro ipca+ com juros semestrais": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 6,
+            "opening_stock_keys": 6,
+            "closing_stock_keys": 6,
+            "opening_stock_brl": "16291084576.10",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "77375278.07",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "77375278.07",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.4749547380259395521658487549",
+            "purchase_qty_intensity": {
+              "n": 6,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 6,
+              "median_pct": "0.4932593956943121804063800913",
+              "max_pct": "0.6546891230141855995340747732"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 6,
+            "positive_buy_quote_keys": 6,
+            "positive_sell_quote_keys": 6,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "5620728642.29",
+            "purchase_cash_brl": "269244414.41",
+            "early_cash_brl": "48085351.43",
+            "purchase_cash_opening_keys_brl": "269244414.41",
+            "early_cash_opening_keys_brl": "48085351.43",
+            "purchase_cash_over_opening_stock_pct": "4.790204821208097133725612052",
+            "early_cash_over_opening_stock_pct": "0.8555003183788115184497719539",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "3.569774264620305997226319449",
+              "max_pct": "7.594006335042093060126678353"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.7774499467704590889295881369",
+              "max_pct": "1.168215151169532196976654154"
+            },
+            "purchase_reported_rows": 3,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro prefixado": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "12832951329.43",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "105465251.80",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "105465251.80",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.8218316199651981399184627734",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "0.8788524197806582713221191302",
+              "max_pct": "0.9296511778678493015919110678"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 2,
+            "opening_stock_keys": 2,
+            "closing_stock_keys": 2,
+            "opening_stock_brl": "18243393039.28",
+            "purchase_cash_brl": "1395761419.64",
+            "early_cash_brl": "203709351.84",
+            "purchase_cash_opening_keys_brl": "1395761419.64",
+            "early_cash_opening_keys_brl": "203709351.84",
+            "purchase_cash_over_opening_stock_pct": "7.650777553467025443118790490",
+            "early_cash_over_opening_stock_pct": "1.116619871102879352710260587",
+            "purchase_qty_intensity": {
+              "n": 2,
+              "median_pct": "7.752329896785800684683656995",
+              "max_pct": "8.327754700687176742113799819"
+            },
+            "early_qty_intensity": {
+              "n": 2,
+              "median_pct": "1.146273956231225431560412822",
+              "max_pct": "1.367243819434125123014248568"
+            },
+            "purchase_reported_rows": 2,
+            "early_reported_rows": 2,
+            "positive_buy_quote_keys": 2,
+            "positive_sell_quote_keys": 2,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro prefixado com juros semestrais": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 5,
+            "opening_stock_keys": 5,
+            "closing_stock_keys": 5,
+            "opening_stock_brl": "4572584378.84",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "32955983.61",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "32955983.61",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "0.7207299172543748015023125215",
+            "purchase_qty_intensity": {
+              "n": 5,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 5,
+              "median_pct": "0.7718539792725684499767551525",
+              "max_pct": "1.304122927558142142804762997"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 5,
+            "positive_buy_quote_keys": 5,
+            "positive_sell_quote_keys": 5,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "1404920335.01",
+            "purchase_cash_brl": "156039706.62",
+            "early_cash_brl": "19649236.76",
+            "purchase_cash_opening_keys_brl": "156039706.62",
+            "early_cash_opening_keys_brl": "19649236.76",
+            "purchase_cash_over_opening_stock_pct": "11.10665870025216299043566650",
+            "early_cash_over_opening_stock_pct": "1.398601491511626518727044929",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "11.10121982461398475811464914",
+              "max_pct": "11.10121982461398475811464914"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "1.403109084899915932783433145",
+              "max_pct": "1.403109084899915932783433145"
+            },
+            "purchase_reported_rows": 1,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro renda+": {
+          "no_exact_quote/reported_purchase": {
+            "issue_months": 8,
+            "opening_stock_keys": 8,
+            "closing_stock_keys": 8,
+            "opening_stock_brl": "15580014170.13",
+            "purchase_cash_brl": "313590945.89",
+            "early_cash_brl": "148337997.07",
+            "purchase_cash_opening_keys_brl": "313590945.89",
+            "early_cash_opening_keys_brl": "148337997.07",
+            "purchase_cash_over_opening_stock_pct": "2.012777026167386276940609470",
+            "early_cash_over_opening_stock_pct": "0.9521043784054675497645769611",
+            "purchase_qty_intensity": {
+              "n": 8,
+              "median_pct": "2.592042861512118861020188955",
+              "max_pct": "3.460269237242940321391108636"
+            },
+            "early_qty_intensity": {
+              "n": 8,
+              "median_pct": "0.4485272575246218694464535694",
+              "max_pct": "1.694591362110030509532244711"
+            },
+            "purchase_reported_rows": 8,
+            "early_reported_rows": 8,
+            "positive_buy_quote_keys": 0,
+            "positive_sell_quote_keys": 0,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro renda+ aposentadoria extra": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 8,
+            "opening_stock_keys": 0,
+            "closing_stock_keys": 0,
+            "opening_stock_brl": "0",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "0",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "0",
+            "purchase_cash_over_opening_stock_pct": null,
+            "early_cash_over_opening_stock_pct": null,
+            "purchase_qty_intensity": {
+              "n": 0,
+              "median_pct": null,
+              "max_pct": null
+            },
+            "early_qty_intensity": {
+              "n": 0,
+              "median_pct": null,
+              "max_pct": null
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 0,
+            "positive_buy_quote_keys": 8,
+            "positive_sell_quote_keys": 8,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro reserva": {
+          "no_exact_quote/reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "6493614627.01",
+            "purchase_cash_brl": "1273720640.44",
+            "early_cash_brl": "379690637.08",
+            "purchase_cash_opening_keys_brl": "1273720640.44",
+            "early_cash_opening_keys_brl": "379690637.08",
+            "purchase_cash_over_opening_stock_pct": "19.61497122329982861296875074",
+            "early_cash_over_opening_stock_pct": "5.847138441210969111547168860",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "19.51685104596906471503025089",
+              "max_pct": "19.51685104596906471503025089"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "5.814199243110404754624382391",
+              "max_pct": "5.814199243110404754624382391"
+            },
+            "purchase_reported_rows": 1,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 0,
+            "positive_sell_quote_keys": 0,
+            "maturity_cash_brl": "0"
+          }
+        },
+        "tesouro selic": {
+          "positive_buy_quote/no_reported_purchase": {
+            "issue_months": 3,
+            "opening_stock_keys": 3,
+            "closing_stock_keys": 3,
+            "opening_stock_brl": "50037949500.72",
+            "purchase_cash_brl": "0",
+            "early_cash_brl": "932052431.92",
+            "purchase_cash_opening_keys_brl": "0",
+            "early_cash_opening_keys_brl": "932052431.92",
+            "purchase_cash_over_opening_stock_pct": "0E+2",
+            "early_cash_over_opening_stock_pct": "1.862691099895267738900360160",
+            "purchase_qty_intensity": {
+              "n": 3,
+              "median_pct": "0",
+              "max_pct": "0"
+            },
+            "early_qty_intensity": {
+              "n": 3,
+              "median_pct": "1.753596276691777233400829782",
+              "max_pct": "2.101600195883564504745855478"
+            },
+            "purchase_reported_rows": 0,
+            "early_reported_rows": 3,
+            "positive_buy_quote_keys": 3,
+            "positive_sell_quote_keys": 3,
+            "maturity_cash_brl": "0"
+          },
+          "positive_buy_quote/reported_purchase": {
+            "issue_months": 1,
+            "opening_stock_keys": 1,
+            "closing_stock_keys": 1,
+            "opening_stock_brl": "50375383505.83",
+            "purchase_cash_brl": "3765635333.73",
+            "early_cash_brl": "1492317210.85",
+            "purchase_cash_opening_keys_brl": "3765635333.73",
+            "early_cash_opening_keys_brl": "1492317210.85",
+            "purchase_cash_over_opening_stock_pct": "7.475149709369852781257213819",
+            "early_cash_over_opening_stock_pct": "2.962393746694340192105376164",
+            "purchase_qty_intensity": {
+              "n": 1,
+              "median_pct": "7.429861098682890741623167005",
+              "max_pct": "7.429861098682890741623167005"
+            },
+            "early_qty_intensity": {
+              "n": 1,
+              "median_pct": "2.943928443842515360300015648",
+              "max_pct": "2.943928443842515360300015648"
+            },
+            "purchase_reported_rows": 1,
+            "early_reported_rows": 1,
+            "positive_buy_quote_keys": 1,
+            "positive_sell_quote_keys": 1,
+            "maturity_cash_brl": "0"
+          }
+        }
+      },
+      "opening_only": [],
+      "purchases_without_exact_quote": [
+        {
+          "label": "tesouro renda+",
+          "maturity": "2049-12-15",
+          "opening_stock_brl": "3026898507.52",
+          "closing_stock_present": true,
+          "opening_quantity": "1423380.35",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "67216792.60",
+          "early_cash_brl": "12577924.56",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "2.368854537018162432831112218",
+          "early_qty_intensity_pct": "0.4483509976795731372854767877"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2054-12-15",
+          "opening_stock_brl": "1843308003.86",
+          "closing_stock_present": true,
+          "opening_quantity": "1200894.27",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "48037801.94",
+          "early_cash_brl": "6930396.05",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "2.815231186006075289209265692",
+          "early_qty_intensity_pct": "0.4138415948974425533731624850"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2059-12-15",
+          "opening_stock_brl": "1307222886.91",
+          "closing_stock_present": true,
+          "opening_quantity": "1179382.83",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "35280009.30",
+          "early_cash_brl": "4649946.59",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "2.928011933156598523653256848",
+          "early_qty_intensity_pct": "0.3944223946349973570498732799"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2064-12-15",
+          "opening_stock_brl": "1268647081.11",
+          "closing_stock_present": true,
+          "opening_quantity": "1568300.61",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "26992053.73",
+          "early_cash_brl": "5000324.60",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "2.354597694124470180496837274",
+          "early_qty_intensity_pct": "0.4487035173696706016074303510"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2069-12-15",
+          "opening_stock_brl": "593599327.78",
+          "closing_stock_present": true,
+          "opening_quantity": "1020560.23",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "18223324.69",
+          "early_cash_brl": "2592275.38",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "3.376589542392809094667543531",
+          "early_qty_intensity_pct": "0.4880309709893359258179206141"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2074-12-15",
+          "opening_stock_brl": "432353873.37",
+          "closing_stock_present": true,
+          "opening_quantity": "1048144.74",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "13674842.39",
+          "early_cash_brl": "1719295.21",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "3.460269237242940321391108636",
+          "early_qty_intensity_pct": "0.4451436735731746361671385194"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2079-12-15",
+          "opening_stock_brl": "400986675.37",
+          "closing_stock_present": true,
+          "opening_quantity": "1402228.92",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "5784537.68",
+          "early_cash_brl": "3364246.33",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "1.553254942138834221162690041",
+          "early_qty_intensity_pct": "0.9016152655017270646507561690"
+        },
+        {
+          "label": "tesouro renda+",
+          "maturity": "2084-12-15",
+          "opening_stock_brl": "6706997814.21",
+          "closing_stock_present": true,
+          "opening_quantity": "34076264.81",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "98381583.56",
+          "early_cash_brl": "111503588.35",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "1.528652811287975197537502644",
+          "early_qty_intensity_pct": "1.694591362110030509532244711"
+        },
+        {
+          "label": "tesouro reserva",
+          "maturity": "2036-01-01",
+          "opening_stock_brl": "6493614627.01",
+          "closing_stock_present": true,
+          "opening_quantity": "594284266.59",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "1273720640.44",
+          "early_cash_brl": "379690637.08",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "19.51685104596906471503025089",
+          "early_qty_intensity_pct": "5.814199243110404754624382391"
+        }
+      ],
+      "quoted_no_purchase_largest_opening": [
+        {
+          "label": "tesouro ipca+",
+          "maturity": "2029-05-15",
+          "opening_stock_brl": "26315563192.75",
+          "closing_stock_present": true,
+          "opening_quantity": "6643135.44",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "143645830.56",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "0.5553731416922609062445970543"
+        },
+        {
+          "label": "tesouro ipca+",
+          "maturity": "2035-05-15",
+          "opening_stock_brl": "20342848941.63",
+          "closing_stock_present": true,
+          "opening_quantity": "6815020.73",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "77526861.45",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "0.4566829835600514747076932222"
+        },
+        {
+          "label": "tesouro selic",
+          "maturity": "2029-03-01",
+          "opening_stock_brl": "18603912604.90",
+          "closing_stock_present": true,
+          "opening_quantity": "944485.78",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "317372419.20",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "1.691564906355710299841676812"
+        }
+      ],
+      "largest_early_quantity_intensity": [
+        {
+          "label": "tesouro reserva",
+          "maturity": "2036-01-01",
+          "opening_stock_brl": "6493614627.01",
+          "closing_stock_present": true,
+          "opening_quantity": "594284266.59",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "1273720640.44",
+          "early_cash_brl": "379690637.08",
+          "maturity_cash_brl": "0",
+          "quote_days": 0,
+          "positive_buy_days": 0,
+          "positive_sell_days": 0,
+          "state": "no_exact_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "19.51685104596906471503025089",
+          "early_qty_intensity_pct": "5.814199243110404754624382391"
+        },
+        {
+          "label": "tesouro selic",
+          "maturity": "2031-03-01",
+          "opening_stock_brl": "50375383505.83",
+          "closing_stock_present": true,
+          "opening_quantity": "2558581.21",
+          "purchase_present": true,
+          "early_present": true,
+          "purchase_cash_brl": "3765635333.73",
+          "early_cash_brl": "1492317210.85",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/reported_purchase",
+          "purchase_qty_intensity_pct": "7.429861098682890741623167005",
+          "early_qty_intensity_pct": "2.943928443842515360300015648"
+        },
+        {
+          "label": "tesouro selic",
+          "maturity": "2028-03-01",
+          "opening_stock_brl": "17146465762.04",
+          "closing_stock_present": true,
+          "opening_quantity": "867862.50",
+          "purchase_present": false,
+          "early_present": true,
+          "purchase_cash_brl": "0",
+          "early_cash_brl": "362560454.52",
+          "maturity_cash_brl": "0",
+          "quote_days": 21,
+          "positive_buy_days": 21,
+          "positive_sell_days": 21,
+          "state": "positive_buy_quote/no_reported_purchase",
+          "purchase_qty_intensity_pct": "0",
+          "early_qty_intensity_pct": "2.101600195883564504745855478"
+        }
+      ]
+    }
+  ]
+}

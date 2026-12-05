@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.18
+# Astrofinancial Sensemaking — Research-driven skill 0.5.19
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -150,3 +150,8 @@ The [executed aggregate inquiry](research/stock-exposure-v1/README.md) matches f
 ## Individual-security stock reconciliation (v0.5.18)
 
 The [executed inquiry](research/issue-stock-reconciliation-v1/README.md) reacquires five official aggregate sources and reconciles three monthly transitions at exact title/maturity identity. All 16 aggregate comparisons match earlier retained values to the cent; the four cash sources have new digests, so source vintages are explicit. Decomposes continuing-stock value into quantity, accrual-PU and reporting components, identifies two August maturity boundaries, and obtains 176 eligible quantity comparisons within 0.1 units. Three amortizing Educa+ observations reconcile exactly without subtracting contractual payment quantities; both observed maturity boundaries have exact reported opening-quantity coverage. The distinct evidence classes and limitations are preserved. No market-return, individual motive, causal or celestial claim; no required runtime or frozen-study changes.
+
+
+## Exposure-conditioned choices and observed opportunity (v0.5.19)
+
+The [executed inquiry](research/exposure-opportunity-v1/README.md) aligns July–September 2026 holdings, settlement and 3,836 quotation rows from five official aggregate sources, preserving exact label and maturity identity. 70 opening issue-months have positive purchase quotations without recorded purchases; 27 purchased issue-months lack an exact quote match; a separately executed label-only sensitivity resolves 24 RendA+ cases at exact maturities, leaving three Reserva cases outside the price feed. Source-linked product-menu, channel and redemption restrictions prevent interpreting those observations as revealed preferences. Separate observed price, actual transaction, eligibility and opening exposure; descriptive intensity, not causal or individual behavior. No new celestial test, required runtime or frozen-study changes.

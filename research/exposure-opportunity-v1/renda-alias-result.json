@@ -1,0 +1,142 @@
+{
+  "run": 47460910511,
+  "job": 145485945338,
+  "revision": "0e370e7c748578d5a708278736af8eb603c7498d",
+  "same_source_digests_as_initial_run": true,
+  "checks": [
+    {
+      "month": "2026-07",
+      "metric": "opening_stock_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "metric": "purchase_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "metric": "early_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "metric": "maturity_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "metric": "opening_stock_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "metric": "purchase_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "metric": "early_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "metric": "maturity_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "metric": "opening_stock_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "metric": "purchase_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "metric": "early_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "metric": "maturity_cash_brl",
+      "difference_brl": "0.00",
+      "within_cent": true
+    }
+  ],
+  "sensitivity": [
+    {
+      "month": "2026-07",
+      "opening_renda_keys": 8,
+      "renda_purchase_keys": 8,
+      "long_label_quote_keys": 8,
+      "matched_exact_maturity_keys": 8,
+      "matched_maturities": [
+        "2049-12-15",
+        "2054-12-15",
+        "2059-12-15",
+        "2064-12-15",
+        "2069-12-15",
+        "2074-12-15",
+        "2079-12-15",
+        "2084-12-15"
+      ],
+      "unmatched_purchase_keys": [],
+      "matched_purchase_cash_brl": "505654085.98",
+      "remaining_no_exact_quote_purchase_cash_brl": "1789894874.92"
+    },
+    {
+      "month": "2026-08",
+      "opening_renda_keys": 8,
+      "renda_purchase_keys": 8,
+      "long_label_quote_keys": 8,
+      "matched_exact_maturity_keys": 8,
+      "matched_maturities": [
+        "2049-12-15",
+        "2054-12-15",
+        "2059-12-15",
+        "2064-12-15",
+        "2069-12-15",
+        "2074-12-15",
+        "2079-12-15",
+        "2084-12-15"
+      ],
+      "unmatched_purchase_keys": [],
+      "matched_purchase_cash_brl": "378425875.04",
+      "remaining_no_exact_quote_purchase_cash_brl": "1669546640.90"
+    },
+    {
+      "month": "2026-09",
+      "opening_renda_keys": 8,
+      "renda_purchase_keys": 8,
+      "long_label_quote_keys": 8,
+      "matched_exact_maturity_keys": 8,
+      "matched_maturities": [
+        "2049-12-15",
+        "2054-12-15",
+        "2059-12-15",
+        "2064-12-15",
+        "2069-12-15",
+        "2074-12-15",
+        "2079-12-15",
+        "2084-12-15"
+      ],
+      "unmatched_purchase_keys": [],
+      "matched_purchase_cash_brl": "313590945.89",
+      "remaining_no_exact_quote_purchase_cash_brl": "1273720640.44"
+    }
+  ]
+}
