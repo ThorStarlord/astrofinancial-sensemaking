@@ -103,3 +103,8 @@ Extend the portfolio method with exact reported stock membership, reported value
 ## Exposure-conditioned choices (v0.5.19)
 
 Treat offering menu, quote coverage, actor eligibility, holdings, orders/settlement and contractual payments as distinct observations. Exact issue identity and separately qualified alias sensitivity preserve data scope; do not infer executable opportunity from a positive quote or infer rejected alternatives from absent purchases. Opening-quantity and currency intensity denominators are descriptive, not eligible risk sets. Retain observed composition and timing rivals without fitting spent outcomes or adding a portable runtime dependency.
+
+
+## Market-valued patrimonial exposure (v0.5.20)
+
+Distinguish reported accrual stock from a market-reference mark of reported quantities at exact reference prices. Require date, unit and issue compatibility; retain covered and unmarked populations, product-specific valuation conventions and source vintages. Compare continuing-key price/quantity effects and identical cash numerators on matched accrual/mark denominators. No imputation of missing prices, inference of contemporaneous account balances, portfolio return, actor eligibility or risk sensitivity. Research-only execution.
