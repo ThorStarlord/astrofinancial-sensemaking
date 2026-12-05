@@ -1,3 +1,4 @@
+import json
 import runpy
 import unittest
 from decimal import Decimal as D
@@ -36,3 +37,19 @@ class ExposureOpportunityTest(unittest.TestCase):
         self.assertEqual(row["quoted_no_purchase_largest_opening"][0]["purchase_present"],False)
         self.assertIsNone(row["purchases_without_exact_quote"][0]["purchase_qty_intensity_pct"])
         self.assertIsNone(m["intensity"]([D(10),D(1),0,1],D(10)))
+
+    def test_retained_real_evidence(self):
+        result = json.loads((STUDY.parent / "result.json").read_text(encoding="utf-8"))
+        alias = json.loads((STUDY.parent / "renda-alias-result.json").read_text(encoding="utf-8"))
+        self.assertEqual(result["sources"]["quotes"]["selected_rows"],3836)
+        self.assertEqual(len(result["checks"]),12)
+        self.assertTrue(all(c["within_cent"] for c in result["checks"]))
+        self.assertEqual(sum(r["totals"]["opening_stock_keys"] for r in result["months"]),181)
+        self.assertEqual(sum(r["states"]["positive_buy_quote/no_reported_purchase"]["opening_stock_keys"] for r in result["months"]),70)
+        self.assertEqual(sum(len(r["purchases_without_exact_quote"]) for r in result["months"]),27)
+        self.assertTrue(alias["same_source_digests_as_initial_run"])
+        self.assertEqual(sum(r["matched_exact_maturity_keys"] for r in alias["sensitivity"]),24)
+        self.assertTrue(all(not r["unmatched_purchase_keys"] for r in alias["sensitivity"]))
+        for r,a in zip(result["months"],alias["sensitivity"]):
+            total = D(r["states"]["no_exact_quote/reported_purchase"]["purchase_cash_brl"])
+            self.assertEqual(total,D(a["matched_purchase_cash_brl"])+D(a["remaining_no_exact_quote_purchase_cash_brl"]))
