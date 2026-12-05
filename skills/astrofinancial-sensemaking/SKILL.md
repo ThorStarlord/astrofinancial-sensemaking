@@ -60,6 +60,8 @@ Use bundled source-linked methods or an actually available and permitted upstrea
 
 ## 3. Synthesize and investigate
 
+For multi-mechanism questions, use [integrated synthesis](references/integrated-synthesis.md): connect relevant observations and symbolic hypotheses to competing explanations, preserving identity, clocks, evidence ceilings and discriminating observations. Do not infer missing intermediaries or flatten traditions into a score. Reused records are not independent evidence; a useful answer need not apply every specialized method.
+
 Compare independent findings, retain disagreement and ordinary financial explanations. Distinguish the observations, attributed symbolic interpretations, newly proposed financial mappings and empirical evidence. Explore rival hypotheses that could produce different outcomes: for example, a symbolic association with persistence may imply longer trends rather than peaks. Define the outcome and comparator before choosing a test. Do not make a traditional rule into a return direction or count shared geometry as independent confirmation. Use [examples](references/examples.md) and the [report contract](references/report.md) selectively.
 
 For explicit empirical work, read [research protocol](references/research.md) and [workspace protocol](references/workspace-protocol.md). Reuse the relevant executed upstream methods, but compare label, window, adjustment and dependence semantics before substituting them into a study. Freeze the research specification before inspecting reserved outcomes; use qualified, permitted session-aligned inputs and Python 3.11+ with NumPy for the starter lunar study:
