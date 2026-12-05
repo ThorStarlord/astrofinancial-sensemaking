@@ -1,3 +1,4 @@
+import json
 import runpy
 import unittest
 from decimal import Decimal as D
@@ -41,3 +42,29 @@ class IssueStockReconciliationTest(unittest.TestCase):
         self.assertEqual(row["totals_brl"]["boundary_change"], D(10))
         self.assertEqual(row["totals_brl"]["net_cash"], D(13))
         self.assertEqual(row["largest_quantity_residual_examples"][0]["quantity_residual"], D(0))
+
+    def test_retained_real_result(self):
+        folder = STUDY.parent
+        result = json.loads((folder / "result.json").read_text(encoding="utf-8"))
+        supplement = json.loads((folder / "payout-boundary-result.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(result["receipts"]), 5)
+        self.assertEqual(len(result["checks"]), 16)
+        self.assertTrue(all(c["within_cent"] for c in result["checks"]))
+        self.assertEqual(sum(m["quantity_diagnostic"]["le_0.1"] for m in result["months"]), 176)
+        self.assertEqual(sum(m["key_counts"]["continuing"] for m in result["months"]), 179)
+        self.assertTrue(supplement["same_source_digests_as_initial_run"])
+        for month in result["months"]:
+            t = {k: D(v) for k, v in month["totals_brl"].items()}
+            self.assertEqual(t["stock_change"], t["continuing_change"] + t["boundary_change"])
+            self.assertEqual(t["continuing_change"], t["quantity_effect"] + t["accrual_pu_effect"] + t["reporting_effect"])
+        payouts = [p for m in supplement["months"] for p in m["payout"]]
+        self.assertEqual(len(payouts), 3)
+        for p in payouts:
+            self.assertEqual(D(p["residual_without_maturity_retirement"]), D(0))
+            self.assertEqual(D(p["residual_with_maturity_retirement"]), D(p["reported_maturity_quantity"]))
+        boundaries = [b for m in supplement["months"] for b in m["boundaries"]]
+        self.assertEqual(len(boundaries), 2)
+        for b in boundaries:
+            self.assertIsNone(b["closing_q"])
+            self.assertIsNone(b["reported_flow_q"]["sales"])
+            self.assertEqual(D(b["opening_q"]), D(b["reported_flow_q"]["early"]) + D(b["reported_flow_q"]["maturity"]))
