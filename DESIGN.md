@@ -98,3 +98,8 @@ Extend portfolio allocation through published aggregate stock, cash and holder c
 ## Exact-issue stock reconciliation (v0.5.18)
 
 Extend the portfolio method with exact reported stock membership, reported value/quantity/PU decomposition and separate contractual retirement/payment categories. Reacquired cash vintages are not byte-identical to earlier sources despite matched monthly totals. Keep absent keys and quantities explicit, use monetary components across titles, and preserve payout-specific semantics and residuals. Research-only execution; no new mandatory runtime.
+
+
+## Exposure-conditioned choices (v0.5.19)
+
+Treat offering menu, quote coverage, actor eligibility, holdings, orders/settlement and contractual payments as distinct observations. Exact issue identity and separately qualified alias sensitivity preserve data scope; do not infer executable opportunity from a positive quote or infer rejected alternatives from absent purchases. Opening-quantity and currency intensity denominators are descriptive, not eligible risk sets. Retain observed composition and timing rivals without fitting spent outcomes or adding a portable runtime dependency.
