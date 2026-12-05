@@ -22,3 +22,6 @@ When a mechanism invokes risk bearing, use the outstanding-stock and holder-base
 
 
 When the investigation concerns accumulated financial capacity, exact-issue stock/cash reconciliation can separate ownership-quantity change, accrual-unit-value change and contractual exits. Use the [portfolio method](portfolio-allocation.md) only with compatible stock and cash observations. Neither an aggregate quantity identity nor the accounting-unit-value contribution measures subjective motivation or establishes an astrological transmission mechanism.
+
+
+When the question concerns observed choice, the [opportunity and eligibility method](portfolio-allocation.md#opportunity-eligibility-and-exposure-conditioned-behavior) distinguishes issuer offering, published quote, actor access, existing exposure and realized action. In the executed Treasury case, quoted securities without reported purchases and purchases outside the exact quote feed expose ordinary menu and source-identity rivals to symbolic timing hypotheses. Do not call these measured preferences or treat opening aggregate quantity as eligible lots. Separate the date of the decision, quote, order, settlement, and holdings; investigate the actual missing link before proposing a causal test.
