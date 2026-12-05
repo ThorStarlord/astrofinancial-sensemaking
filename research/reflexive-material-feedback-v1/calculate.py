@@ -1,4 +1,4 @@
-"""Research-only historical reference geometry. Requires optional pyswisseph 2.10.03.
+"""Research-only historical reference geometry. Requires optional pyswisseph==2.10.3.2 (engine 2.10.03).
 Print observations, not charts of authenticated announcement times or market signals.
 """
 import json
