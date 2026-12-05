@@ -1,0 +1,191 @@
+[
+  {
+    "number": 276,
+    "date": "2026-01-28",
+    "direction": "hold",
+    "target_pct": 15,
+    "base0_discrepancy_bp": 0,
+    "base1_discrepancy_bp": 0,
+    "base0_next_a5_revision_pp": 0,
+    "base1_next_a5_revision_pp": 0,
+    "short_yield_bp": -15,
+    "long_yield_bp": -11,
+    "voluntary_net_change_scaled_pp": -6.747194,
+    "western_signs": {
+      "mercury": "Aquarius",
+      "moon": "Gemini",
+      "saturn": "Pisces"
+    },
+    "vedic_signs": {
+      "mercury": "Capricorn",
+      "moon": "Taurus",
+      "saturn": "Pisces"
+    },
+    "mercury_saturn_angle_deg": 44.321072,
+    "western_hard_6deg": false,
+    "vedic_saturn_to_mercury": false,
+    "vedic_saturn_to_moon": true
+  },
+  {
+    "number": 277,
+    "date": "2026-03-18",
+    "direction": "cut",
+    "target_pct": 14.75,
+    "base0_discrepancy_bp": 0,
+    "base1_discrepancy_bp": 0,
+    "base0_next_a5_revision_pp": 0,
+    "base1_next_a5_revision_pp": 0.25,
+    "short_yield_bp": 16,
+    "long_yield_bp": 34,
+    "voluntary_net_change_scaled_pp": -5.984781,
+    "western_signs": {
+      "mercury": "Pisces",
+      "moon": "Pisces",
+      "saturn": "Aries"
+    },
+    "vedic_signs": {
+      "mercury": "Aquarius",
+      "moon": "Pisces",
+      "saturn": "Pisces"
+    },
+    "mercury_saturn_angle_deg": 25.236599,
+    "western_hard_6deg": false,
+    "vedic_saturn_to_mercury": false,
+    "vedic_saturn_to_moon": false
+  },
+  {
+    "number": 278,
+    "date": "2026-04-29",
+    "direction": "cut",
+    "target_pct": 14.5,
+    "base0_discrepancy_bp": 0,
+    "base1_discrepancy_bp": 0,
+    "base0_next_a5_revision_pp": 0,
+    "base1_next_a5_revision_pp": 0,
+    "short_yield_bp": 4,
+    "long_yield_bp": 9,
+    "voluntary_net_change_scaled_pp": 4.692709,
+    "western_signs": {
+      "mercury": "Aries",
+      "moon": "Libra",
+      "saturn": "Aries"
+    },
+    "vedic_signs": {
+      "mercury": "Pisces",
+      "moon": "Virgo",
+      "saturn": "Pisces"
+    },
+    "mercury_saturn_angle_deg": 14.908375,
+    "western_hard_6deg": false,
+    "vedic_saturn_to_mercury": false,
+    "vedic_saturn_to_moon": true
+  },
+  {
+    "number": 279,
+    "date": "2026-06-17",
+    "direction": "cut",
+    "target_pct": 14.25,
+    "base0_discrepancy_bp": 0,
+    "base1_discrepancy_bp": 0,
+    "base0_next_a5_revision_pp": 0,
+    "base1_next_a5_revision_pp": 0.25,
+    "short_yield_bp": 19,
+    "long_yield_bp": 37,
+    "voluntary_net_change_scaled_pp": -5.609511,
+    "western_signs": {
+      "mercury": "Cancer",
+      "moon": "Leo",
+      "saturn": "Aries"
+    },
+    "vedic_signs": {
+      "mercury": "Gemini",
+      "moon": "Cancer",
+      "saturn": "Pisces"
+    },
+    "mercury_saturn_angle_deg": 97.594229,
+    "western_hard_6deg": false,
+    "vedic_saturn_to_mercury": false,
+    "vedic_saturn_to_moon": false
+  },
+  {
+    "number": 280,
+    "date": "2026-08-05",
+    "direction": "cut",
+    "target_pct": 14,
+    "base0_discrepancy_bp": 0,
+    "base1_discrepancy_bp": 0,
+    "base0_next_a5_revision_pp": -0.25,
+    "base1_next_a5_revision_pp": 0,
+    "short_yield_bp": 8,
+    "long_yield_bp": 10,
+    "voluntary_net_change_scaled_pp": -3.463607,
+    "western_signs": {
+      "mercury": "Cancer",
+      "moon": "Taurus",
+      "saturn": "Aries"
+    },
+    "vedic_signs": {
+      "mercury": "Cancer",
+      "moon": "Aries",
+      "saturn": "Pisces"
+    },
+    "mercury_saturn_angle_deg": 99.937637,
+    "western_hard_6deg": false,
+    "vedic_saturn_to_mercury": false,
+    "vedic_saturn_to_moon": false
+  },
+  {
+    "number": 281,
+    "date": "2026-09-16",
+    "direction": "cut",
+    "target_pct": 13.75,
+    "base0_discrepancy_bp": 0,
+    "base1_discrepancy_bp": 0,
+    "base0_next_a5_revision_pp": -0.25,
+    "base1_next_a5_revision_pp": -0.25,
+    "short_yield_bp": -4,
+    "long_yield_bp": -15,
+    "voluntary_net_change_scaled_pp": -5.668054,
+    "western_signs": {
+      "mercury": "Libra",
+      "moon": "Sagittarius",
+      "saturn": "Aries"
+    },
+    "vedic_signs": {
+      "mercury": "Virgo",
+      "moon": "Scorpio",
+      "saturn": "Pisces"
+    },
+    "mercury_saturn_angle_deg": 177.508219,
+    "western_hard_6deg": true,
+    "vedic_saturn_to_mercury": true,
+    "vedic_saturn_to_moon": false
+  },
+  {
+    "number": 282,
+    "date": "2026-11-04",
+    "direction": "hold",
+    "target_pct": 13.75,
+    "base0_discrepancy_bp": 25,
+    "base1_discrepancy_bp": 0,
+    "base0_next_a5_revision_pp": 0.25,
+    "base1_next_a5_revision_pp": 0,
+    "short_yield_bp": -17,
+    "long_yield_bp": -20,
+    "voluntary_net_change_scaled_pp": 6.563246,
+    "western_signs": {
+      "mercury": "Scorpio",
+      "moon": "Virgo",
+      "saturn": "Aries"
+    },
+    "vedic_signs": {
+      "mercury": "Libra",
+      "moon": "Leo",
+      "saturn": "Pisces"
+    },
+    "mercury_saturn_angle_deg": 147.254503,
+    "western_hard_6deg": false,
+    "vedic_saturn_to_mercury": false,
+    "vedic_saturn_to_moon": false
+  }
+]
