@@ -92,4 +92,4 @@ Compose domain methods around a concrete beneficiary phenomenon, not a mandatory
 
 ## Stock exposure and holder base (v0.5.17)
 
-Extend portfolio allocation through published aggregate stock, cash and holder counts. Use aligned reference periods, rounded-vintage-aware source comparisons, opening accrual stock denominators and explicit residuals; do not infer individual hazard, market valuation or within-person behavior. Issue-level acquisition remains a separate qualification gap. Replay remains research-only; no change to frozen studies or mandatory runtime.
+Extend portfolio allocation through published aggregate stock, cash and holder counts. Use aligned reference periods, rounded-vintage-aware source comparisons, opening accrual stock denominators and explicit residuals; do not infer individual hazard, market valuation or within-person behavior. Actual stock source schema and aggregate coverage through September verified; compatible same-issue quantity/accrual and payout reconciliation remains a separate gap. Replay remains research-only; no change to frozen studies or mandatory runtime.
