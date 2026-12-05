@@ -165,7 +165,10 @@ def compare(stock, cash, opening, closing):
             for group in ("all", label):
                 money[group]["boundary_change"] += delta
                 money[group]["boundary_net_cash"] += net
-            boundaries.append({"key": key, "status": status, "reported_sum_change_brl": delta, "cash_brl": c})
+            boundaries.append({"key": key, "status": status, "reported_sum_change_brl": delta, "cash_brl": c,
+                               "opening_q": a[key][1] if key in a else None,
+                               "closing_q": b[key][1] if key in b else None,
+                               "reported_flow_q": {k: row[k][1] if row[k] is not None and row[k][2] == row[k][3] else None for k in KINDS[:3]}})
             continue
         v0, q0, p0 = a[key]
         v1, q1, p1 = b[key]
@@ -181,7 +184,14 @@ def compare(stock, cash, opening, closing):
         if label in PAYOUT and row["maturity"] is not None:
             counts[label]["payout_maturity_unresolved"] += 1
             bins["payout_maturity_unresolved"] += 1
-            payout_maturity.append({"key": key, "cash_brl": c["maturity"], "reported_maturity_quantity": row["maturity"][1]})
+            pq = {k: row[k][1] if row[k] else ZERO for k in KINDS[:3]}
+            payout_maturity.append({"key": key, "cash_brl": c["maturity"], "reported_maturity_quantity": row["maturity"][1],
+                                    "q_open": q0, "q_close": q1, "reported_flow_q": pq,
+                                    "unreported_categories": [k for k in KINDS[:3] if row[k] is None],
+                                    "complete_reported_quantities": not missing_qty,
+                                    "residual_without_maturity_retirement": (q1-q0)-(pq["sales"]-pq["early"]) if not missing_qty else None,
+                                    "residual_with_maturity_retirement": (q1-q0)-(pq["sales"]-pq["early"]-pq["maturity"]) if not missing_qty else None,
+                                    "reported_pu_open": p0, "reported_pu_close": p1})
             continue
         if missing_qty:
             bins["missing_quantity"] += 1
