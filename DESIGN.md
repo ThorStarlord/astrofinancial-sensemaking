@@ -83,3 +83,8 @@ Represent offered yield, actual security/tenor and family, side/settlement/refer
 ## Observed portfolio allocation (v0.5.15)
 
 Represent issuer-side cash event, exact issue and family, settlement/availability, quantity and cash, voluntary vs contractual payments, reported product availability, effective average price and symmetric decomposition, allocation share and eventual qualified stock denominator. Preserve missing days/issue observations, source revisions, new product choice sets, separate quote and order clocks; aggregate allocation does not establish individual psychology or causal mediation. No required runtime addition.
+
+
+## Integrated research synthesis (v0.5.16)
+
+Compose domain methods around a concrete beneficiary phenomenon, not a mandatory chain or all-method checklist. Distinguish observed identities and decisions, descriptive comparisons, symbolic proposals and untested causal links. Align event identity, horizon and clocks; reused records do not create independent samples. The seven-event case contrasts the two most recent meetings without fitting spent data. The portable method needs only agent judgment; the replay is research-only. Preserve equity, DI/IRS, direct subject-state, native-host and prospective gates.

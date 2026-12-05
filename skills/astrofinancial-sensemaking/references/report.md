@@ -7,7 +7,7 @@ Use only applicable sections. A qualitative report does not require an empirical
 3. Conventional financial context (independent): actual observations, assumptions and risks.
 4. Western interpretation (independent): calculated facts, tradition/source, symbolic meaning and limits.
 5. Vedic interpretation (independent): school, conventions, sourced meanings and limits.
-6. Comparative synthesis: agreements, conflicts, shared geometry, competing financial explanations, falsifiable hypotheses.
+6. Comparative synthesis: agreements, conflicts, shared geometry, competing financial explanations, falsifiable hypotheses. For multi-mechanism questions, distinguish observed and proposed relations, clocks/populations and discriminating observations; see [integrated synthesis](integrated-synthesis.md).
 7. Empirical result: data class, dates, counts, baselines, metrics, uncertainty, negative findings, scope and evidence level. Mark unrun analyses not evaluable.
 8. Conditional prospective scenarios and preregistration proposals, not astrological trade advice.
 9. Research record: method/version, data hashes, claim status, confounding, next warranted inquiry.
