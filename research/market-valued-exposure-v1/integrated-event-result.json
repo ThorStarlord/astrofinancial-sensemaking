@@ -1,0 +1,461 @@
+{
+  "run": 47467749554,
+  "job": 145508654574,
+  "revision": "08bd9dd3e7c286fdc6d81bae27a3d5dcbe33b807",
+  "same_source_digests_as_initial_run": true,
+  "same_endpoint_and_transition_results": true,
+  "quote_source": {
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/precotaxatesourodireto.csv",
+    "sha256": "9e58e3c963e9ce7b3ab810dd13a1336c9fb69e8fc748de9bc73c44333095ae97",
+    "metadata_sha256": "9835617c8f7e94b9afb22095a0aa69bebd94e0d0f4325dd0a1056a233053508e",
+    "bytes": 14750958,
+    "modified": "2026-12-04T10:21:14.180863",
+    "license": "odc-odbl",
+    "encoding": "utf-8-sig",
+    "headers": [
+      "Tipo Titulo",
+      "Data Vencimento",
+      "Data Base",
+      "Taxa Compra Manha",
+      "Taxa Venda Manha",
+      "PU Compra Manha",
+      "PU Venda Manha",
+      "PU Base Manha"
+    ],
+    "source_rows": 179348,
+    "endpoint_rows": {
+      "2026-09-30": 58,
+      "2026-09-17": 58,
+      "2026-09-16": 58,
+      "2026-09-15": 58,
+      "2026-08-31": 58,
+      "2026-08-06": 60,
+      "2026-08-05": 60,
+      "2026-08-04": 60,
+      "2026-07-31": 60,
+      "2026-06-30": 60
+    },
+    "flags": {},
+    "matches_prior": true
+  },
+  "checks": [
+    {
+      "month": "2026-07",
+      "kind": "sales",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "early",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "maturity",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "coupon",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "sales",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "early",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "maturity",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "coupon",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "sales",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "early",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "maturity",
+      "difference": "0.00",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "coupon",
+      "difference": "0",
+      "within_cent": true
+    },
+    {
+      "month": "2026-06",
+      "kind": "stock",
+      "difference": "0E-11",
+      "within_cent": true
+    },
+    {
+      "month": "2026-07",
+      "kind": "stock",
+      "difference": "0E-11",
+      "within_cent": true
+    },
+    {
+      "month": "2026-08",
+      "kind": "stock",
+      "difference": "0E-10",
+      "within_cent": true
+    },
+    {
+      "month": "2026-09",
+      "kind": "stock",
+      "difference": "0E-11",
+      "within_cent": true
+    }
+  ],
+  "events": [
+    {
+      "number": 280,
+      "date": "2026-08-05",
+      "opening_month": "2026-06",
+      "before_dates": [
+        "2026-07-29",
+        "2026-07-30",
+        "2026-07-31",
+        "2026-08-03",
+        "2026-08-04"
+      ],
+      "after_dates": [
+        "2026-08-06",
+        "2026-08-07",
+        "2026-08-10",
+        "2026-08-11",
+        "2026-08-12"
+      ],
+      "quote_dates": [
+        "2026-08-04",
+        "2026-08-05",
+        "2026-08-06"
+      ],
+      "geometry": {
+        "fixed_moon": true,
+        "hard_6deg": false,
+        "mercury_saturn_angle": 99.93763745842739,
+        "number": 280,
+        "reference": "2026-08-05T21:30:00Z",
+        "saturn_to_mercury": false,
+        "saturn_to_moon": false,
+        "vedic": {
+          "mercury": 90.37010635282124,
+          "moon": 16.619924023927663,
+          "saturn": 350.4324688943939
+        },
+        "western": {
+          "mercury": 114.60123983357084,
+          "moon": 40.85105750467726,
+          "saturn": 14.663602375143464
+        }
+      },
+      "survey_and_cash_context": {
+        "number": 280,
+        "date": "2026-08-05",
+        "direction": "cut",
+        "target_pct": 14,
+        "base0_discrepancy_bp": 0,
+        "base1_discrepancy_bp": 0,
+        "base0_next_a5_revision_pp": -0.25,
+        "base1_next_a5_revision_pp": 0,
+        "short_yield_bp": 8,
+        "long_yield_bp": 10,
+        "voluntary_net_change_scaled_pp": -3.463607,
+        "western_signs": {
+          "mercury": "Cancer",
+          "moon": "Taurus",
+          "saturn": "Aries"
+        },
+        "vedic_signs": {
+          "mercury": "Cancer",
+          "moon": "Aries",
+          "saturn": "Pisces"
+        },
+        "mercury_saturn_angle_deg": 99.937637,
+        "western_hard_6deg": false,
+        "vedic_saturn_to_mercury": false,
+        "vedic_saturn_to_moon": false
+      },
+      "issues": {
+        "short": {
+          "maturity": "2028-01-01",
+          "opening_reference_qty": "5150683.15",
+          "opening_reference_accrual": "4248388814.19",
+          "base_pu": [
+            "833.42",
+            "833.64",
+            "833.25"
+          ],
+          "constant_reference_qty_mark_before": "4292682350.8730",
+          "constant_reference_qty_mark_decision": "4293815501.1660",
+          "constant_reference_qty_mark_next": "4291806734.7375",
+          "constant_qty_price_change_before": "1133150.2930",
+          "constant_qty_price_change_after": "-2008766.4285",
+          "retained_flow_decomposition": {
+            "early": {
+              "cash": [
+                9554091.89,
+                8917677.48
+              ],
+              "cash_change_brl": -636414.4100000001,
+              "effective_price": [
+                831.5918197707008,
+                834.4072556196807
+              ],
+              "price_effect_brl": 31218.059471941502,
+              "qty": [
+                11488.92,
+                10687.44
+              ],
+              "quantity_effect_brl": -667632.4694719411
+            },
+            "sales": null
+          },
+          "offered_yield_change_bp": 8
+        },
+        "long": {
+          "maturity": "2032-01-01",
+          "opening_reference_qty": "16871909.92",
+          "opening_reference_accrual": "8237802746.45",
+          "base_pu": [
+            "484.88",
+            "484.91",
+            "482.90"
+          ],
+          "constant_reference_qty_mark_before": "8180851682.0096",
+          "constant_reference_qty_mark_decision": "8181357839.3072",
+          "constant_reference_qty_mark_next": "8147445300.3680",
+          "constant_qty_price_change_before": "506157.2976",
+          "constant_qty_price_change_after": "-33912538.9392",
+          "retained_flow_decomposition": {
+            "early": {
+              "cash": [
+                32352042.94,
+                24770939.68
+              ],
+              "cash_change_brl": -7581103.260000002,
+              "effective_price": [
+                479.4934695927705,
+                482.292902872581
+              ],
+              "price_effect_brl": 166331.22573338548,
+              "qty": [
+                67471.29,
+                51360.78
+              ],
+              "quantity_effect_brl": -7747434.485733382
+            },
+            "sales": {
+              "cash": [
+                126064971.26,
+                156833704.58
+              ],
+              "cash_change_brl": 30768733.320000008,
+              "effective_price": [
+                481.1177186347833,
+                485.43363486893014
+              ],
+              "price_effect_brl": 1262631.6740782093,
+              "qty": [
+                262025.21,
+                323079.6
+              ],
+              "quantity_effect_brl": 29506101.645921785
+            }
+          },
+          "offered_yield_change_bp": 10
+        }
+      }
+    },
+    {
+      "number": 281,
+      "date": "2026-09-16",
+      "opening_month": "2026-08",
+      "before_dates": [
+        "2026-09-09",
+        "2026-09-10",
+        "2026-09-11",
+        "2026-09-14",
+        "2026-09-15"
+      ],
+      "after_dates": [
+        "2026-09-17",
+        "2026-09-18",
+        "2026-09-21",
+        "2026-09-22",
+        "2026-09-23"
+      ],
+      "quote_dates": [
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17"
+      ],
+      "geometry": {
+        "fixed_moon": false,
+        "hard_6deg": true,
+        "mercury_saturn_angle": 177.50821887668513,
+        "number": 281,
+        "reference": "2026-09-16T21:30:00Z",
+        "saturn_to_mercury": true,
+        "saturn_to_moon": false,
+        "vedic": {
+          "mercury": 165.9245683760302,
+          "moon": 218.19549068785707,
+          "saturn": 348.4163494993451
+        },
+        "western": {
+          "mercury": 190.15721284185966,
+          "moon": 242.4281351536865,
+          "saturn": 12.648993965174522
+        }
+      },
+      "survey_and_cash_context": {
+        "number": 281,
+        "date": "2026-09-16",
+        "direction": "cut",
+        "target_pct": 13.75,
+        "base0_discrepancy_bp": 0,
+        "base1_discrepancy_bp": 0,
+        "base0_next_a5_revision_pp": -0.25,
+        "base1_next_a5_revision_pp": -0.25,
+        "short_yield_bp": -4,
+        "long_yield_bp": -15,
+        "voluntary_net_change_scaled_pp": -5.668054,
+        "western_signs": {
+          "mercury": "Libra",
+          "moon": "Sagittarius",
+          "saturn": "Aries"
+        },
+        "vedic_signs": {
+          "mercury": "Virgo",
+          "moon": "Scorpio",
+          "saturn": "Pisces"
+        },
+        "mercury_saturn_angle_deg": 177.508219,
+        "western_hard_6deg": true,
+        "vedic_saturn_to_mercury": true,
+        "vedic_saturn_to_moon": false
+      },
+      "issues": {
+        "short": {
+          "maturity": "2028-01-01",
+          "opening_reference_qty": "5041113.73",
+          "opening_reference_accrual": "4252011486.55",
+          "base_pu": [
+            "847.30",
+            "847.44",
+            "848.26"
+          ],
+          "constant_reference_qty_mark_before": "4271335663.4290",
+          "constant_reference_qty_mark_decision": "4272041419.3512",
+          "constant_reference_qty_mark_next": "4276175132.6098",
+          "constant_qty_price_change_before": "705755.9222",
+          "constant_qty_price_change_after": "4133713.2586",
+          "retained_flow_decomposition": {
+            "early": {
+              "cash": [
+                9262790.17,
+                8583410.25
+              ],
+              "cash_change_brl": -679379.9199999999,
+              "effective_price": [
+                846.3791339928107,
+                849.2590487328509
+              ],
+              "price_effect_brl": 30312.48499799884,
+              "qty": [
+                10944.02,
+                10106.94
+              ],
+              "quantity_effect_brl": -709692.4049979984
+            },
+            "sales": null
+          },
+          "offered_yield_change_bp": -4
+        },
+        "long": {
+          "maturity": "2032-01-01",
+          "opening_reference_qty": "19917358.13",
+          "opening_reference_accrual": "9905811465.28",
+          "base_pu": [
+            "493.81",
+            "492.49",
+            "496.16"
+          ],
+          "constant_reference_qty_mark_before": "9835390618.1753",
+          "constant_reference_qty_mark_decision": "9809099705.4437",
+          "constant_reference_qty_mark_next": "9882196409.7808",
+          "constant_qty_price_change_before": "-26290912.7316",
+          "constant_qty_price_change_after": "73096704.3371",
+          "retained_flow_decomposition": {
+            "early": {
+              "cash": [
+                20097035.02,
+                17347882.97
+              ],
+              "cash_change_brl": -2749152.0500000007,
+              "effective_price": [
+                494.8281602209278,
+                497.12870900408524
+              ],
+              "price_effect_brl": 86857.59889865723,
+              "qty": [
+                40614.17,
+                34896.16
+              ],
+              "quantity_effect_brl": -2836009.648898656
+            },
+            "sales": {
+              "cash": [
+                175796153.43,
+                179599960.15
+              ],
+              "cash_change_brl": 3803806.719999999,
+              "effective_price": [
+                497.448605629255,
+                498.40544950978233
+              ],
+              "price_effect_brl": 341471.13379535143,
+              "qty": [
+                353395.61,
+                360349.11
+              ],
+              "quantity_effect_brl": 3462335.586204648
+            }
+          },
+          "offered_yield_change_bp": -15
+        }
+      }
+    }
+  ]
+}
