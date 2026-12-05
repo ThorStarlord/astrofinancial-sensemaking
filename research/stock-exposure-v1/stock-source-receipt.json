@@ -1,0 +1,204 @@
+{
+  "run": 47459222203,
+  "job": 145480319944,
+  "revision": "30d5622af7a5e87e92d2240ae10e0370330cf583",
+  "source": {
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/4d4dac3b-96d2-4011-92c9-ddf7d8392622/resource/650cdc18-0513-4bb1-9222-003ad1c11ac7/download/estoquetesourodireto.csv",
+    "bytes": 722496,
+    "sha256": "2b28248d914835410f716751003bb223be90f4c63c30c3458e8d95f0a463ad22",
+    "metadata_sha256": "11b97299683180dff17a7d193d107a7a11b47381035f24bd2994356b261d0826",
+    "modified": "2026-11-16T10:20:16.091993",
+    "license": "odc-odbl",
+    "encoding": "utf-8-sig",
+    "header": [
+      "Tipo Titulo",
+      "Vencimento do Titulo",
+      "Mes Estoque",
+      "PU",
+      "Quantidade",
+      "Valor Estoque"
+    ]
+  },
+  "result": {
+    "rows": 9193,
+    "min_month": "2002-01",
+    "max_month": "2026-09",
+    "selected_rows": 240,
+    "duplicate_extra_rows": 0,
+    "flags": {},
+    "max_pu_qty_residual_brl": "94.58143872",
+    "monthly_counts": {
+      "2026-06": 61,
+      "2026-07": 61,
+      "2026-08": 59,
+      "2026-09": 59
+    },
+    "stock_bn": {
+      "2026-06": 262.46903264155,
+      "2026-07": 272.25716209665,
+      "2026-08": 271.9919247297,
+      "2026-09": 279.34882544099
+    },
+    "type_stock_bn": {
+      "2026-06": {
+        "tesouro educa+": 3.37335843282,
+        "tesouro igpm+ com juros semestrais": 0.04521445348,
+        "tesouro ipca+": 91.48661590939,
+        "tesouro ipca+ com juros semestrais": 22.58187063815,
+        "tesouro prefixado": 27.2476777252,
+        "tesouro prefixado com juros semestrais": 5.8962091698,
+        "tesouro renda+": 14.73341912262,
+        "tesouro reserva": 3.50370326654,
+        "tesouro selic": 93.60096392355
+      },
+      "2026-07": {
+        "tesouro educa+": 3.5725266209,
+        "tesouro igpm+ com juros semestrais": 0.04279964645,
+        "tesouro ipca+": 94.1169954942,
+        "tesouro ipca+ com juros semestrais": 22.9787253076,
+        "tesouro prefixado": 28.8246586833,
+        "tesouro prefixado com juros semestrais": 5.77124300187,
+        "tesouro renda+": 15.27116336781,
+        "tesouro reserva": 5.09033866072,
+        "tesouro selic": 96.5887113138
+      },
+      "2026-08": {
+        "tesouro educa+": 3.78627993745,
+        "tesouro igpm+ com juros semestrais": 0.04291532366,
+        "tesouro ipca+": 86.71010536395,
+        "tesouro ipca+ com juros semestrais": 21.91181321839,
+        "tesouro prefixado": 31.07634436871,
+        "tesouro prefixado com juros semestrais": 5.97750471385,
+        "tesouro renda+": 15.58001417013,
+        "tesouro reserva": 6.49361462701,
+        "tesouro selic": 100.41333300655
+      },
+      "2026-09": {
+        "tesouro educa+": 3.87897152033,
+        "tesouro igpm+ com juros semestrais": 0.04369449211,
+        "tesouro ipca+": 88.38622687991,
+        "tesouro ipca+ com juros semestrais": 22.20948608405,
+        "tesouro prefixado": 32.49975256663,
+        "tesouro prefixado com juros semestrais": 6.13818345774,
+        "tesouro renda+": 15.86814187102,
+        "tesouro reserva": 7.46334191355,
+        "tesouro selic": 102.86102665565
+      }
+    }
+  },
+  "publication_rounding_checks": [
+    {
+      "month": "2026-06",
+      "kind": "total",
+      "csv_bn": 262.46903264155,
+      "published_bn": 262.5,
+      "difference_bn": -0.030967358450027405
+    },
+    {
+      "month": "2026-06",
+      "kind": "selic",
+      "csv_bn": 97.10466719009,
+      "published_bn": 97.1,
+      "difference_bn": 0.004667190090003714
+    },
+    {
+      "month": "2026-06",
+      "kind": "fixed",
+      "csv_bn": 33.143886895,
+      "published_bn": 33.1,
+      "difference_bn": 0.04388689499999998
+    },
+    {
+      "month": "2026-06",
+      "kind": "inflation",
+      "csv_bn": 132.22047855646002,
+      "published_bn": 132.2,
+      "difference_bn": 0.02047855646003427
+    },
+    {
+      "month": "2026-07",
+      "kind": "total",
+      "csv_bn": 272.25716209665,
+      "published_bn": 272.3,
+      "difference_bn": -0.042837903350005035
+    },
+    {
+      "month": "2026-07",
+      "kind": "selic",
+      "csv_bn": 101.67904997452,
+      "published_bn": 101.7,
+      "difference_bn": -0.020950025480004797
+    },
+    {
+      "month": "2026-07",
+      "kind": "fixed",
+      "csv_bn": 34.59590168517,
+      "published_bn": 34.6,
+      "difference_bn": -0.0040983148300028915
+    },
+    {
+      "month": "2026-07",
+      "kind": "inflation",
+      "csv_bn": 135.98221043696,
+      "published_bn": 136,
+      "difference_bn": -0.017789563039997347
+    },
+    {
+      "month": "2026-08",
+      "kind": "total",
+      "csv_bn": 271.9919247297,
+      "published_bn": 272,
+      "difference_bn": -0.00807527030002575
+    },
+    {
+      "month": "2026-08",
+      "kind": "selic",
+      "csv_bn": 106.90694763356001,
+      "published_bn": 106.9,
+      "difference_bn": 0.0069476335600029415
+    },
+    {
+      "month": "2026-08",
+      "kind": "fixed",
+      "csv_bn": 37.05384908256,
+      "published_bn": 37.1,
+      "difference_bn": -0.046150917440002104
+    },
+    {
+      "month": "2026-08",
+      "kind": "inflation",
+      "csv_bn": 128.03112801358,
+      "published_bn": 128,
+      "difference_bn": 0.031128013580001834
+    },
+    {
+      "month": "2026-09",
+      "kind": "total",
+      "csv_bn": 279.34882544099,
+      "published_bn": 279.3,
+      "difference_bn": 0.04882544099001507
+    },
+    {
+      "month": "2026-09",
+      "kind": "selic",
+      "csv_bn": 110.32436856919999,
+      "published_bn": 110.3,
+      "difference_bn": 0.024368569199992862
+    },
+    {
+      "month": "2026-09",
+      "kind": "fixed",
+      "csv_bn": 38.63793602437,
+      "published_bn": 38.6,
+      "difference_bn": 0.03793602436999777
+    },
+    {
+      "month": "2026-09",
+      "kind": "inflation",
+      "csv_bn": 130.38652084742,
+      "published_bn": 130.4,
+      "difference_bn": -0.013479152580003984
+    }
+  ],
+  "scope": "Actual source acquired on isolated hosted runner; no raw rows retained. October not in downloaded CSV; receipt confirms June–September aggregate levels to one decimal, not full issue-quantity identity."
+}

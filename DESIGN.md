@@ -88,3 +88,8 @@ Represent issuer-side cash event, exact issue and family, settlement/availabilit
 ## Integrated research synthesis (v0.5.16)
 
 Compose domain methods around a concrete beneficiary phenomenon, not a mandatory chain or all-method checklist. Distinguish observed identities and decisions, descriptive comparisons, symbolic proposals and untested causal links. Align event identity, horizon and clocks; reused records do not create independent samples. The seven-event case contrasts the two most recent meetings without fitting spent data. The portable method needs only agent judgment; the replay is research-only. Preserve equity, DI/IRS, direct subject-state, native-host and prospective gates.
+
+
+## Stock exposure and holder base (v0.5.17)
+
+Extend portfolio allocation through published aggregate stock, cash and holder counts. Use aligned reference periods, rounded-vintage-aware source comparisons, opening accrual stock denominators and explicit residuals; do not infer individual hazard, market valuation or within-person behavior. Actual stock source schema and aggregate coverage through September verified; compatible same-issue quantity/accrual and payout reconciliation remains a separate gap. Replay remains research-only; no change to frozen studies or mandatory runtime.
