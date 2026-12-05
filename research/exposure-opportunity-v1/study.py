@@ -161,6 +161,29 @@ def compare(stock, cash, quote, opening, closing):
                 key=lambda r:r["early_qty_intensity_pct"], reverse=True)[:3]}
 
 
+
+def renda_alias_sensitivity(stock, cash, quote, opening, closing):
+    """One explicit label-only mapping; require exact month and maturity.
+    No inferred conversion-to-maturity mapping or general fuzzy matching.
+    """
+    stock_keys = {k for k in stock if k[0] == opening and k[1] == "tesouro renda+"}
+    sales_keys = {k for k in cash["sales"] if k[0] == closing and k[1] == "tesouro renda+"}
+    quoted = {k for k in quote if k[0] == closing and k[1] == "tesouro renda+ aposentadoria extra"}
+    mapped = {(closing, "tesouro renda+", k[2]): k for k in quoted}
+    require(not any(k in quote for k in mapped), "alias collides with exact quote")
+    covered = [k for k in sorted(sales_keys) if k in mapped and quote[mapped[k]][1] > 0
+               and (opening, k[1], k[2]) in stock_keys]
+    unmatched = sorted(sales_keys - set(covered))
+    return {"month": closing, "opening_renda_keys": len(stock_keys),
+            "renda_purchase_keys": len(sales_keys), "long_label_quote_keys": len(quoted),
+            "matched_exact_maturity_keys": len(covered),
+            "matched_maturities": [k[2] for k in covered],
+            "unmatched_purchase_keys": unmatched,
+            "matched_purchase_cash_brl": sum((cash["sales"][k][0] for k in covered), ZERO),
+            "remaining_no_exact_quote_purchase_cash_brl": sum((v[0] for k,v in cash["sales"].items()
+                if k[0] == closing and k not in quote and k not in covered), ZERO)}
+
+
 def main():
     with ThreadPoolExecutor(max_workers=2) as ex:
         kinds = ("stock", "sales", "early", "maturity")
@@ -180,7 +203,7 @@ def main():
         for current, former in (("opening_stock_brl","opening_stock"),("purchase_cash_brl","sales"),("early_cash_brl","early"),("maturity_cash_brl","maturity")):
             diff = r["totals"][current] - D(p["totals_brl"][former])
             checks.append({"month":r["month"],"metric":current,"difference_brl":diff,"within_cent":abs(diff)<=D(".01")})
-    print("RESULT "+json.dumps({"sources":{**receipts,"quotes":receipt},"checks":checks,"months":months},
+    print("RESULT "+json.dumps({"sources":{**receipts,"quotes":receipt},"checks":checks,"months":months,"renda_alias_sensitivity":[renda_alias_sensitivity(stock,cash,q,a,b) for a,b in zip(MONTHS,MONTHS[1:])]},
           default=str,separators=(",",":")),flush=True)
 
 
