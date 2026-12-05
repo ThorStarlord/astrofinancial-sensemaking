@@ -1,4 +1,4 @@
-# Astrofinancial Sensemaking — Research-driven skill 0.5.20
+# Astrofinancial Sensemaking — Research-driven skill 0.5.21
 
 A tool-enhanced Agent Skill for independent research combining Western and Vedic astrological interpretation, conventional financial research, and exploratory empirical investigation. Astrology is not established as a reliable forecasting mechanism. The aim is to evaluate hypotheses, not execute trades or promise an edge.
 
@@ -160,3 +160,8 @@ The [executed inquiry](research/exposure-opportunity-v1/README.md) aligns July�
 ## Market-valued patrimonial exposure (v0.5.20)
 
 The [executed inquiry](research/market-valued-exposure-v1/README.md) reconciles six official aggregate resources and 236 exact month-end D0 reference-price rows with June–September 2026 stock quantities. All 16 monthly checks match prior observations; all source digests match. The qualified label mapping covers 236 of 240 stock records (97.33–98.67% of accrual stock by month); Reserva is separately excluded under its par-pricing convention. Contrasts market-reference and accrual valuation, continuing quantity and price effects, and same-numerator cash intensity. A second executed comparison aligns two retained Copom cases with same-issue constant-reference-quantity repricing, observed cash quantities and independent Western/Vedic interpretations. Not a closing portfolio balance, return, actor-level behavior or celestial fit. Research-only runner, no new mandatory runtime or frozen-study changes.
+
+
+## Integrated financial reflexivity (v0.5.21)
+
+The [UK gilt/LDI crisis inquiry](research/reflexive-material-feedback-v1/README.md) applies the existing valuation, agency, subjectivity and synthesis methods to a documented material feedback mechanism: repricing, leveraged balance sheets, collateral deadlines, constrained sales, illiquidity and targeted institutional intervention. Distinguishes pension liability coverage from fund-level NAV and usable liquidity. Seven calculated tropical/Lahiri date references and 23 daily slow-aspect samples support separate symbolic readings; the slow configuration spans different financial phases and is not a discriminating trigger. No inferred participant beliefs, causal effect size, celestial prediction, new mandatory runtime or change to frozen studies.
