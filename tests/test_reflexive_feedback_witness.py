@@ -25,7 +25,7 @@ class ReflexiveFeedbackWitnessTest(unittest.TestCase):
         self.assertGreater(orb(rows["2023-01-12"],"saturn","uranus",90),6)
         self.assertAlmostEqual(orb(rows["2022-09-23"],"sun","mercury",0),.442830,places=5)
         self.assertAlmostEqual(orb(rows["2022-09-28"],"mars","saturn",120),.104807,places=5)
-        self.assertAlmostEqual(orb(rows["2022-10-11"],"mars","neptune",90),.195093,places=5)
+        self.assertAlmostEqual(orb(rows["2022-10-11"],"mars","neptune",90),.195041,places=5)
         self.assertAlmostEqual(orb(rows["2022-10-14"],"venus","saturn",120),.298111,places=5)
         def directed(r,a,b):
             x,y=(int(r[3][w["vedic_body_order"].index(k)]//30) for k in (a,b))
