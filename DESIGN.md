@@ -108,3 +108,8 @@ Treat offering menu, quote coverage, actor eligibility, holdings, orders/settlem
 ## Market-valued patrimonial exposure (v0.5.20)
 
 Distinguish reported accrual stock from a market-reference mark of reported quantities at exact reference prices. Require date, unit and issue compatibility; retain covered and unmarked populations, product-specific valuation conventions and source vintages. Compare continuing-key price/quantity effects and identical cash numerators on matched accrual/mark denominators. No imputation of missing prices, inference of contemporaneous account balances, portfolio return, actor eligibility or risk sensitivity. Research-only execution.
+
+
+## Material feedback and reflexivity (v0.5.21)
+
+Reuse portfolio allocation, institutional agency, collective subjectivity and integrated synthesis rather than expand the runtime. A marked asset balance is not usable liquidity or net funding capacity: distinguish liabilities, collateral eligibility, deadlines, transfer and intermediary capacity at the actual actor level. Document observed feedback links and policy damping; a forced-action loop can operate without measured belief revision. Western and Vedic interpretations can motivate different contextual questions without assigning return direction or replacing missing links. The UK gilt case supplies the worked example.
