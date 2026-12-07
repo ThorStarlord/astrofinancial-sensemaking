@@ -1,0 +1,920 @@
+{
+  "metric_order": [
+    "gross",
+    "attributable"
+  ],
+  "rows": [
+    {
+      "quarter": "2023Q1",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        5820.49,
+        2123.28
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2023Q1",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        -7084,
+        704
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2023Q1",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        -1455,
+        -6405
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2023Q1",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        765.169,
+        93.095
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2023Q2",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        4199.652,
+        160.689
+      ],
+      "W": "neither",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2023Q2",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        3522,
+        1163
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2023Q2",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        -38180,
+        -25548
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2023Q2",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        251.485,
+        201.889
+      ],
+      "W": "neither",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2023Q3",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        3358.666,
+        526.126
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2023Q3",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        3097,
+        266
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2023Q3",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        -20521,
+        -19471
+      ],
+      "W": "neither",
+      "V": "same_body_joint"
+    },
+    {
+      "quarter": "2023Q3",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        1044.417,
+        836.51
+      ],
+      "W": "mixed",
+      "V": "same_body_joint"
+    },
+    {
+      "quarter": "2023Q4",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        1023.356,
+        -579.537
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2023Q4",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        2817,
+        1270
+      ],
+      "W": "neither",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2023Q4",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        -4011,
+        -12298
+      ],
+      "W": "neither",
+      "V": "same_body_joint"
+    },
+    {
+      "quarter": "2023Q4",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        1602.469,
+        621.339
+      ],
+      "W": "mixed",
+      "V": "same_body_joint"
+    },
+    {
+      "quarter": "2024Q1",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        4482.942,
+        1338.325
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2024Q1",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        5459,
+        2456
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2024Q1",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        -12610,
+        -14456
+      ],
+      "W": "neither",
+      "V": "same_body_joint"
+    },
+    {
+      "quarter": "2024Q1",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        -20.522,
+        -116.512
+      ],
+      "W": "mixed",
+      "V": "same_body_joint"
+    },
+    {
+      "quarter": "2024Q2",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        3401.961,
+        334.049
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2024Q2",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        2349,
+        1454
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2024Q2",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        3366,
+        -31387
+      ],
+      "W": "neither",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2024Q2",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        936.326,
+        579.04
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2024Q3",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        2909.596,
+        -2769.048
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2024Q3",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        2912,
+        2008
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2024Q3",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        263,
+        5930
+      ],
+      "W": "neither",
+      "V": "neither"
+    },
+    {
+      "quarter": "2024Q3",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        -969.479,
+        -741.675
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2024Q4",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        4971.217,
+        -2405.431
+      ],
+      "W": "same_body_joint",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2024Q4",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        493,
+        2062
+      ],
+      "W": "neither",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2024Q4",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        -14490,
+        -48087
+      ],
+      "W": "neither",
+      "V": "neither"
+    },
+    {
+      "quarter": "2024Q4",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        -592.26,
+        5400.848
+      ],
+      "W": "mixed",
+      "V": "second_only"
+    },
+    {
+      "quarter": "2025Q1",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        -1930.896,
+        -4590.718
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2025Q1",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        2120,
+        696
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2025Q1",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        8,
+        11509
+      ],
+      "W": "neither",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2025Q1",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        -411.624,
+        1027.106
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2025Q2",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        -1378.044,
+        -5914.874
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2025Q2",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        -3083,
+        1064
+      ],
+      "W": "neither",
+      "V": "neither"
+    },
+    {
+      "quarter": "2025Q2",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        -4368,
+        29257
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2025Q2",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        -1889.888,
+        -739.335
+      ],
+      "W": "mixed",
+      "V": "first_only"
+    },
+    {
+      "quarter": "2025Q3",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        -791.418,
+        -3028.71
+      ],
+      "W": "mixed",
+      "V": "first_only"
+    },
+    {
+      "quarter": "2025Q3",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        592,
+        940
+      ],
+      "W": "mixed",
+      "V": "neither"
+    },
+    {
+      "quarter": "2025Q3",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        -5461,
+        150
+      ],
+      "W": "mixed",
+      "V": "same_body_joint"
+    },
+    {
+      "quarter": "2025Q3",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        -615.794,
+        -538.444
+      ],
+      "W": "mixed",
+      "V": "first_only"
+    },
+    {
+      "quarter": "2025Q4",
+      "ticker": "BBAS3",
+      "changes_million_brl": [
+        596.629,
+        873.566
+      ],
+      "W": "neither",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2025Q4",
+      "ticker": "ITUB4",
+      "changes_million_brl": [
+        3579,
+        1072
+      ],
+      "W": "neither",
+      "V": "neither"
+    },
+    {
+      "quarter": "2025Q4",
+      "ticker": "PETR4",
+      "changes_million_brl": [
+        357,
+        32607
+      ],
+      "W": "mixed",
+      "V": "mixed"
+    },
+    {
+      "quarter": "2025Q4",
+      "ticker": "PRIO3",
+      "changes_million_brl": [
+        -1242.564,
+        -7799.454
+      ],
+      "W": "neither",
+      "V": "first_only"
+    }
+  ],
+  "matched_constant_groups": [
+    {
+      "ticker": "BBAS3",
+      "tradition": "V",
+      "mode": "second_only",
+      "rows": [
+        [
+          "2023Q1",
+          5820.49,
+          2123.28
+        ],
+        [
+          "2023Q2",
+          4199.652,
+          160.689
+        ],
+        [
+          "2023Q3",
+          3358.666,
+          526.126
+        ],
+        [
+          "2023Q4",
+          1023.356,
+          -579.537
+        ],
+        [
+          "2024Q1",
+          4482.942,
+          1338.325
+        ],
+        [
+          "2024Q2",
+          3401.961,
+          334.049
+        ],
+        [
+          "2024Q3",
+          2909.596,
+          -2769.048
+        ],
+        [
+          "2024Q4",
+          4971.217,
+          -2405.431
+        ]
+      ],
+      "reversal": [
+        false,
+        true
+      ]
+    },
+    {
+      "ticker": "BBAS3",
+      "tradition": "W",
+      "mode": "neither",
+      "rows": [
+        [
+          "2023Q2",
+          4199.652,
+          160.689
+        ],
+        [
+          "2025Q4",
+          596.629,
+          873.566
+        ]
+      ],
+      "reversal": [
+        false,
+        false
+      ]
+    },
+    {
+      "ticker": "ITUB4",
+      "tradition": "V",
+      "mode": "neither",
+      "rows": [
+        [
+          "2025Q2",
+          -3083,
+          1064
+        ],
+        [
+          "2025Q3",
+          592,
+          940
+        ],
+        [
+          "2025Q4",
+          3579,
+          1072
+        ]
+      ],
+      "reversal": [
+        true,
+        false
+      ]
+    },
+    {
+      "ticker": "ITUB4",
+      "tradition": "V",
+      "mode": "second_only",
+      "rows": [
+        [
+          "2023Q2",
+          3522,
+          1163
+        ],
+        [
+          "2023Q3",
+          3097,
+          266
+        ],
+        [
+          "2023Q4",
+          2817,
+          1270
+        ],
+        [
+          "2024Q1",
+          5459,
+          2456
+        ],
+        [
+          "2024Q2",
+          2349,
+          1454
+        ],
+        [
+          "2024Q3",
+          2912,
+          2008
+        ],
+        [
+          "2024Q4",
+          493,
+          2062
+        ]
+      ],
+      "reversal": [
+        false,
+        false
+      ]
+    },
+    {
+      "ticker": "ITUB4",
+      "tradition": "W",
+      "mode": "neither",
+      "rows": [
+        [
+          "2023Q4",
+          2817,
+          1270
+        ],
+        [
+          "2024Q4",
+          493,
+          2062
+        ],
+        [
+          "2025Q2",
+          -3083,
+          1064
+        ],
+        [
+          "2025Q4",
+          3579,
+          1072
+        ]
+      ],
+      "reversal": [
+        true,
+        false
+      ]
+    },
+    {
+      "ticker": "PETR4",
+      "tradition": "V",
+      "mode": "neither",
+      "rows": [
+        [
+          "2024Q3",
+          263,
+          5930
+        ],
+        [
+          "2024Q4",
+          -14490,
+          -48087
+        ]
+      ],
+      "reversal": [
+        true,
+        true
+      ]
+    },
+    {
+      "ticker": "PETR4",
+      "tradition": "V",
+      "mode": "same_body_joint",
+      "rows": [
+        [
+          "2023Q3",
+          -20521,
+          -19471
+        ],
+        [
+          "2023Q4",
+          -4011,
+          -12298
+        ],
+        [
+          "2024Q1",
+          -12610,
+          -14456
+        ],
+        [
+          "2025Q3",
+          -5461,
+          150
+        ]
+      ],
+      "reversal": [
+        false,
+        true
+      ]
+    },
+    {
+      "ticker": "PETR4",
+      "tradition": "W",
+      "mode": "neither",
+      "rows": [
+        [
+          "2023Q3",
+          -20521,
+          -19471
+        ],
+        [
+          "2023Q4",
+          -4011,
+          -12298
+        ],
+        [
+          "2024Q1",
+          -12610,
+          -14456
+        ],
+        [
+          "2024Q2",
+          3366,
+          -31387
+        ],
+        [
+          "2024Q3",
+          263,
+          5930
+        ],
+        [
+          "2024Q4",
+          -14490,
+          -48087
+        ],
+        [
+          "2025Q1",
+          8,
+          11509
+        ]
+      ],
+      "reversal": [
+        true,
+        true
+      ]
+    },
+    {
+      "ticker": "PRIO3",
+      "tradition": "V",
+      "mode": "first_only",
+      "rows": [
+        [
+          "2025Q2",
+          -1889.888,
+          -739.335
+        ],
+        [
+          "2025Q3",
+          -615.794,
+          -538.444
+        ],
+        [
+          "2025Q4",
+          -1242.564,
+          -7799.454
+        ]
+      ],
+      "reversal": [
+        false,
+        false
+      ]
+    },
+    {
+      "ticker": "PRIO3",
+      "tradition": "V",
+      "mode": "same_body_joint",
+      "rows": [
+        [
+          "2023Q3",
+          1044.417,
+          836.51
+        ],
+        [
+          "2023Q4",
+          1602.469,
+          621.339
+        ],
+        [
+          "2024Q1",
+          -20.522,
+          -116.512
+        ]
+      ],
+      "reversal": [
+        true,
+        true
+      ]
+    },
+    {
+      "ticker": "PRIO3",
+      "tradition": "V",
+      "mode": "second_only",
+      "rows": [
+        [
+          "2024Q3",
+          -969.479,
+          -741.675
+        ],
+        [
+          "2024Q4",
+          -592.26,
+          5400.848
+        ]
+      ],
+      "reversal": [
+        false,
+        true
+      ]
+    },
+    {
+      "ticker": "PRIO3",
+      "tradition": "W",
+      "mode": "neither",
+      "rows": [
+        [
+          "2023Q2",
+          251.485,
+          201.889
+        ],
+        [
+          "2025Q4",
+          -1242.564,
+          -7799.454
+        ]
+      ],
+      "reversal": [
+        true,
+        true
+      ]
+    }
+  ],
+  "shared": {
+    "2023Q1": {
+      "days": 90,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2023Q2": {
+      "days": 91,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2023Q3": {
+      "days": 92,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2023Q4": {
+      "days": 92,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2024Q1": {
+      "days": 91,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2024Q2": {
+      "days": 91,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2024Q3": {
+      "days": 92,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2024Q4": {
+      "days": 92,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2025Q1": {
+      "days": 90,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2025Q2": {
+      "days": 91,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2025Q3": {
+      "days": 92,
+      "W_JS_trine": 0,
+      "V_Guru_to_Shani": 0
+    },
+    "2025Q4": {
+      "days": 92,
+      "W_JS_trine": 69,
+      "V_Guru_to_Shani": 47
+    }
+  },
+  "limitations": "Current-vintage CVM accounting, already inspected; mixed Q4 filing vintages, not historical information set. Constant role category is not identical complete sky geometry. Sign reversals refute a uniform sign mapping for the selected category, not every astrological claim."
+}

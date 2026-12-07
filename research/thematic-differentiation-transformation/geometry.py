@@ -43,6 +43,8 @@ def main():
     tw=np.array([g.pos(t,range(10)) for t in ts]);tv=np.array([g.pos(t,range(7),True) for t in ts])
     windows={'all':np.ones(len(days),bool),'2009-18':days<'2019','2019-25':(days>='2019')&(days<'2026'),'2026':(days>='2026')&(days<'2027'),'2027':days>='2027'}
     assert sum(int(m.sum()) for n,m in windows.items() if n!='all')==len(days)
+    windows['2009-25']=days<'2026'
+    windows['through_asof']=days<='2026-12-07'
     out={'provider':g.swe.version,'windows':{n:int(m.sum()) for n,m in windows.items()},'companies':{},'comparisons':{},'vedic_equivalence':[],'quarters':{},'events':{}}
     cs={};sign_vectors={};natal={}
     old=json.loads((OLD.parent/'geometry-witness.json').read_text())
