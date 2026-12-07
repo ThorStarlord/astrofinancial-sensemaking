@@ -169,3 +169,7 @@ The [UK gilt/LDI crisis inquiry](research/reflexive-material-feedback-v1/README.
 ## Astrological thematic and relational interpretation
 
 The [portable thematic method](skills/astrofinancial-sensemaking/references/thematic-interpretation.md) develops planetary, zodiac and house significations, Western mundane and corporate distinctions, independent Vedic natural/functional lordship, whole-chart relations and qualified timing. The [worked comparison](research/thematic-interpretation/README.md) preserves date-only BB/Petrobras limits and compares two officially timed 2025 FOMC release charts using tropical/Lahiri whole-sign and quadrant sensitivity. The narrow supplied-geometry classifier adds house occupation and classical house-lord paths without a new mandatory dependency. Symbolic research only; no predictive or empirical advantage established.
+
+## Astrological thematic systems and dynamic interaction
+
+The [thematic systems method](skills/astrofinancial-sensemaking/references/thematic-systems.md) composes differentiated house domains, actual carrier lords, independent Western aspects and Vedic directed contacts, and structural versus temporal changes alongside separate financial mechanisms. The [UK gilt scheduled-auction inquiry](research/thematic-systems/README.md) executes 17 windows across four frame/system conventions and shows that instrument/time-slot confounding defeats an attractive asset-specific house interpretation. Research-only replay; no new mandatory runtime, financial fit or causal claim.
