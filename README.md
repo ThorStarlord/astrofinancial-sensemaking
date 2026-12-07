@@ -211,3 +211,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Astrological thematic intelligence and economic systems
 
 [Five-industry, ten-company comparative inquiry](research/astrological-thematic-intelligence/README.md): actual tropical and Lahiri chart profiles, present and 2027 geometry, 74-issuer dyad incidence, source-linked financial mechanisms, rival thematic architectures and generative cross-industry possibilities. Distinguishes joint, distributed and convergent contacts; all 26 evaluable pair/class screens fail the exclusive-episode heuristic. No predictive fit or new mandatory Skill.
+
+## Astrological thematic differentiation and transformation
+
+[Executed long-window and institutional-development inquiry](research/thematic-differentiation-transformation/README.md): 6,939 dates, exhaustive 144-state Vedic equivalence, seven historical-only stricter Western Jupiter pair-support cases, 48 known financial comparisons, and documented BB credit/renegotiation and Petrobras portfolio transformations. Identical geometry and different meaning, constructive arrangements and realized outcomes, and incremental-information limits remain separate.
