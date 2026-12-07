@@ -1,0 +1,3 @@
+# Data notice
+
+Attribution: Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), Programa de Monitoramento da Qualidade dos Combustíveis, Vendas de derivados de petróleo e etanol, Produção de etanol anidro e hidratado, Série histórica mensal do Levantamento de Preços. Sources and hashes in aggregate-result.json. Only original numerical aggregate analysis and source receipts retained; no full source archives or station-identifying records redistributed. Underlying official source content remains subject to its own applicable terms; no new license asserted over it. Code and authored prose under repository license.
