@@ -1,0 +1,17 @@
+name: SHED adaptation research
+on:
+  push:
+    branches: [research/subjective-cost-adaptation]
+permissions:
+  contents: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/subjective-cost-adaptation/study.py --self-test
+      - run: python research/subjective-cost-adaptation/study.py

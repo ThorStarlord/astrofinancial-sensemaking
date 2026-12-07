@@ -1,5 +1,8 @@
 name: Foundation validation
-on: [push, pull_request]
+on:
+  push:
+    branches-ignore: [research/subjective-cost-adaptation]
+  pull_request:
 permissions:
   contents: read
 jobs:
