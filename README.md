@@ -201,3 +201,5 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Subjective experience and the cost of behavioral adaptation
 
 [SHED adaptation-cost study](research/subjective-cost-adaptation/README.md) executes 2023–2025 weighted cross-sections and adjacent-year panels, contrasting full payment with or without difficulty, compensating actions and later financial experience. Includes data-vintage and panel-weight qualification, imputation sensitivity, and an independent astronomical collection-window support check. No inferred causal cost or celestial exposure.
+
+- [Redistribution of financial burdens](research/redistribution-financial-burdens/README.md): executed Brazilian credit stock/flow, borrower-cohort evidence, fuel mix and blend scenarios, issuer bridges, and bounded independent date-window geometry.

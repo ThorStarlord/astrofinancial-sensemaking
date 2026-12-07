@@ -1,0 +1,108 @@
+{
+  "engine": "2.10.03",
+  "ephemeris": "Moshier",
+  "sidereal": "Lahiri",
+  "local_offset": "-03:00",
+  "step_hours": 3,
+  "sample_count": 48,
+  "western_order": [
+    "Mercury",
+    "Venus",
+    "Jupiter"
+  ],
+  "vedic_order": [
+    "Saturn_to_Mercury",
+    "Saturn_to_Venus",
+    "Saturn_to_Jupiter",
+    "Jupiter_to_Saturn"
+  ],
+  "rows": [
+    [
+      "2025-03-12",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "2025-03-21",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "2025-06-25",
+      [
+        2,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "2025-07-02",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0
+      ]
+    ],
+    [
+      "2025-07-24",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0
+      ]
+    ],
+    [
+      "2025-08-01",
+      [
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "local_script_git_blob": "e705cafea9ba38b148753a0dc6bcf161b5385c28",
+  "local_full_result_git_blob": "b4898b82ee8bf982159c50df6eb395b8ad43766a",
+  "scope": "Observed local execution; compact summary of the generated full output, not an exact event time or a test of association."
+}
