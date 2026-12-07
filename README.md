@@ -193,3 +193,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Subjective judgment and material action
 
 [Judgment quality and successive horizons](research/subjective-judgment-action/README.md) reanalyses retained matched household observations using delayed historical base rates, calibration/resolution decomposition, and a changed travel-opportunity case. It implements a three-wave linked follow-up with synthetic controls; real microdata execution remains blocked. No new participant evidence or astrological fit is claimed.
+
+## Longitudinal human judgment and behavioral adaptation
+
+[Executed successive-horizon research](research/longitudinal-behavioral-adaptation/README.md) resolves the earlier workbook blocker: exact source recovered, 5,412 matched three-wave origins and 28,529 complete category chains. Historical bin calibration and past-purchase/current-judgment joint estimates improve tested retrospective comparators. A financial-circumstances extension loses most apparent benefit under matched shrinkage and unsplit re-estimation. Three isolated actual research jobs; source-linked aggregate outputs, no new participant profiles or celestial fit.

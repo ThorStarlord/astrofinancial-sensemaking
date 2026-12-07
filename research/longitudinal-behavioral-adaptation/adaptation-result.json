@@ -1,0 +1,746 @@
+{
+  "categories": {
+    "appliances": {
+      "budget_change": {
+        "suppressed_partition": true
+      },
+      "income_change": {
+        "suppressed_partition": true
+      },
+      "initial_probability_and_purchase": {
+        "(0, 0)": {
+          "carry_brier": 0.07845060893098715,
+          "first_occurrence": 0,
+          "n": 3695,
+          "p": 0.04372395128552065,
+          "q": 0.0826820027063603,
+          "q_brier": 0.08909020297699523,
+          "q_minus_p": 0.03895805142083898,
+          "second_occurrence": 0.08119079837618404
+        },
+        "(0, 1)": {
+          "carry_brier": 0.24779241706161173,
+          "first_occurrence": 1,
+          "n": 422,
+          "p": 0.0674881516587679,
+          "q": 0.15580568720379157,
+          "q_brier": 0.24881066350710923,
+          "q_minus_p": 0.08831753554502358,
+          "second_occurrence": 0.28672985781990523
+        },
+        "(1, 0)": {
+          "carry_brier": 0.2409953846153847,
+          "first_occurrence": 0,
+          "n": 325,
+          "p": 0.4792923076923079,
+          "q": 0.24883076923076924,
+          "q_brier": 0.17504461538461527,
+          "q_minus_p": -0.23046153846153838,
+          "second_occurrence": 0.1723076923076923
+        },
+        "(1, 1)": {
+          "carry_brier": 0.24640677966101687,
+          "first_occurrence": 1,
+          "n": 118,
+          "p": 0.49288135593220317,
+          "q": 0.2915254237288137,
+          "q_brier": 0.225164406779661,
+          "q_minus_p": -0.20135593220338985,
+          "second_occurrence": 0.3813559322033898
+        },
+        "(2, 0)": {
+          "carry_brier": 0.717132098765432,
+          "first_occurrence": 0,
+          "n": 81,
+          "p": 0.9361728395061725,
+          "q": 0.32802469135802476,
+          "q_brier": 0.18546790123456786,
+          "q_minus_p": -0.6081481481481483,
+          "second_occurrence": 0.19753086419753085
+        },
+        "(2, 1)": {
+          "carry_brier": 0.5599666666666667,
+          "first_occurrence": 1,
+          "n": 66,
+          "p": 0.9457575757575754,
+          "q": 0.32166666666666666,
+          "q_brier": 0.33008030303030306,
+          "q_minus_p": -0.6240909090909089,
+          "second_occurrence": 0.3939393939393939
+        }
+      },
+      "overall_triples": {
+        "carry_brier": 0.12680866794136358,
+        "first_occurrence": 0.12874442319949012,
+        "n": 4707,
+        "p": 0.11519439133205975,
+        "q": 0.1135181644359477,
+        "q_brier": 0.11779339281920485,
+        "q_minus_p": -0.001676226896112174,
+        "second_occurrence": 0.11982154238368388
+      },
+      "pair_count": 13041,
+      "pair_evaluation": {
+        "base": 0.11301431319133,
+        "calibrated": 0.10771198232093426,
+        "n": 7614,
+        "raw": 0.12373437417914368,
+        "waves": 14
+      },
+      "previous_purchase": {
+        "0": {
+          "carry_brier": 0.10394689100219387,
+          "first_occurrence": 0,
+          "n": 4101,
+          "p": 0.09586930017069108,
+          "q": 0.10069495245062275,
+          "q_brier": 0.09780558400390074,
+          "q_minus_p": 0.004825652279931713,
+          "second_occurrence": 0.09070958302852963
+        },
+        "1": {
+          "carry_brier": 0.28152178217821777,
+          "first_occurrence": 1,
+          "n": 606,
+          "p": 0.2459735973597357,
+          "q": 0.20029702970296998,
+          "q_brier": 0.25305742574257434,
+          "q_minus_p": -0.04567656765676565,
+          "second_occurrence": 0.31683168316831684
+        }
+      },
+      "triple_count": 4707,
+      "triple_evaluation": {
+        "base": 0.11239487369918011,
+        "carry_p": 0.1303577762619373,
+        "joint": 0.10431650142503827,
+        "n": 2932,
+        "past_purchase": 0.10670918216379,
+        "q_bin": 0.10855338840139056,
+        "raw_q": 0.12172019099590731,
+        "waves": 14
+      }
+    },
+    "electronics": {
+      "budget_change": {
+        "suppressed_partition": true
+      },
+      "income_change": {
+        "suppressed_partition": true
+      },
+      "initial_probability_and_purchase": {
+        "(0, 0)": {
+          "carry_brier": 0.13136099337748255,
+          "first_occurrence": 0,
+          "n": 3020,
+          "p": 0.0586622516556288,
+          "q": 0.12109271523178858,
+          "q_brier": 0.14039397350993313,
+          "q_minus_p": 0.06243046357615894,
+          "second_occurrence": 0.1466887417218543
+        },
+        "(0, 1)": {
+          "carry_brier": 0.2750652503793623,
+          "first_occurrence": 1,
+          "n": 659,
+          "p": 0.09083459787556929,
+          "q": 0.1908649468892258,
+          "q_brier": 0.268488315629742,
+          "q_minus_p": 0.10003034901365704,
+          "second_occurrence": 0.330804248861912
+        },
+        "(1, 0)": {
+          "carry_brier": 0.2577522177419353,
+          "first_occurrence": 0,
+          "n": 496,
+          "p": 0.49276209677419425,
+          "q": 0.2671169354838709,
+          "q_brier": 0.24219536290322605,
+          "q_minus_p": -0.22564516129032264,
+          "second_occurrence": 0.26814516129032256
+        },
+        "(1, 1)": {
+          "carry_brier": 0.2696618705035972,
+          "first_occurrence": 1,
+          "n": 278,
+          "p": 0.5034532374100721,
+          "q": 0.3227697841726619,
+          "q_brier": 0.29263417266187075,
+          "q_minus_p": -0.18068345323740997,
+          "second_occurrence": 0.4676258992805755
+        },
+        "(2, 0)": {
+          "carry_brier": 0.6383651612903228,
+          "first_occurrence": 0,
+          "n": 155,
+          "p": 0.9313548387096777,
+          "q": 0.32729032258064517,
+          "q_brier": 0.2781361290322581,
+          "q_minus_p": -0.6040645161290322,
+          "second_occurrence": 0.2838709677419355
+        },
+        "(2, 1)": {
+          "carry_brier": 0.37253749999999997,
+          "first_occurrence": 1,
+          "n": 112,
+          "p": 0.9312499999999997,
+          "q": 0.3946428571428572,
+          "q_brier": 0.3012178571428571,
+          "q_minus_p": -0.5366071428571427,
+          "second_occurrence": 0.5714285714285714
+        }
+      },
+      "overall_triples": {
+        "carry_brier": 0.1952245974576265,
+        "first_occurrence": 0.22224576271186441,
+        "n": 4720,
+        "p": 0.1843326271186445,
+        "q": 0.17131991525423812,
+        "q_brier": 0.18628226694915218,
+        "q_minus_p": -0.013012711864406841,
+        "second_occurrence": 0.21864406779661016
+      },
+      "pair_count": 13085,
+      "pair_evaluation": {
+        "base": 0.16951173217334645,
+        "calibrated": 0.16142985417317138,
+        "n": 7658,
+        "raw": 0.18926922499347107,
+        "waves": 14
+      },
+      "previous_purchase": {
+        "0": {
+          "carry_brier": 0.16984524652683117,
+          "first_occurrence": 0,
+          "n": 3671,
+          "p": 0.15416235358213115,
+          "q": 0.14952873876328066,
+          "q_brier": 0.15996453282484283,
+          "q_minus_p": -0.004633614818850431,
+          "second_occurrence": 0.1688913102696813
+        },
+        "1": {
+          "carry_brier": 0.28404022878932295,
+          "first_occurrence": 1,
+          "n": 1049,
+          "p": 0.28991420400381346,
+          "q": 0.24757864632983803,
+          "q_brier": 0.27838179218303105,
+          "q_minus_p": -0.042335557673975246,
+          "second_occurrence": 0.39275500476644426
+        }
+      },
+      "triple_count": 4720,
+      "triple_evaluation": {
+        "base": 0.1698366924488453,
+        "carry_p": 0.19316244482173173,
+        "joint": 0.15570642619657243,
+        "n": 2945,
+        "past_purchase": 0.16095486406149437,
+        "q_bin": 0.16168092327715403,
+        "raw_q": 0.18635653650254672,
+        "waves": 14
+      }
+    },
+    "furniture": {
+      "budget_change": {
+        "suppressed_partition": true
+      },
+      "income_change": {
+        "suppressed_partition": true
+      },
+      "initial_probability_and_purchase": {
+        "(0, 0)": {
+          "carry_brier": 0.06751270447110078,
+          "first_occurrence": 0,
+          "n": 3668,
+          "p": 0.04239912758996703,
+          "q": 0.08317884405670695,
+          "q_brier": 0.07543287895310738,
+          "q_minus_p": 0.04077971646673934,
+          "second_occurrence": 0.0697928026172301
+        },
+        "(0, 1)": {
+          "carry_brier": 0.2114760252365931,
+          "first_occurrence": 1,
+          "n": 317,
+          "p": 0.07574132492113564,
+          "q": 0.18914826498422727,
+          "q_brier": 0.21757160883280754,
+          "q_minus_p": 0.11340694006309153,
+          "second_occurrence": 0.23974763406940064
+        },
+        "(1, 0)": {
+          "carry_brier": 0.24651078947368438,
+          "first_occurrence": 0,
+          "n": 380,
+          "p": 0.4782894736842115,
+          "q": 0.27328157894862304,
+          "q_brier": 0.19652628684214807,
+          "q_minus_p": -0.2050078947355872,
+          "second_occurrence": 0.19473684210526315
+        },
+        "(1, 1)": {
+          "carry_brier": 0.25498120300751864,
+          "first_occurrence": 1,
+          "n": 133,
+          "p": 0.5214285714285712,
+          "q": 0.38451127819548886,
+          "q_brier": 0.23573533834586466,
+          "q_minus_p": -0.13691729323308274,
+          "second_occurrence": 0.43609022556390975
+        },
+        "(2, 0)": {
+          "carry_brier": 0.6983333333333336,
+          "first_occurrence": 0,
+          "n": 96,
+          "p": 0.9343749999999997,
+          "q": 0.29291666666666666,
+          "q_brier": 0.18523333333333328,
+          "q_minus_p": -0.6414583333333331,
+          "second_occurrence": 0.21875
+        },
+        "(2, 1)": {
+          "carry_brier": 0.5472240963855421,
+          "first_occurrence": 1,
+          "n": 83,
+          "p": 0.9595180722891566,
+          "q": 0.47602409638554216,
+          "q_brier": 0.3438180722891566,
+          "q_minus_p": -0.4834939759036144,
+          "second_occurrence": 0.42168674698795183
+        }
+      },
+      "overall_triples": {
+        "carry_brier": 0.11860609364977512,
+        "first_occurrence": 0.11396194141543725,
+        "n": 4677,
+        "p": 0.12828094932649195,
+        "q": 0.12565255505676298,
+        "q_brier": 0.1064806690186044,
+        "q_minus_p": -0.0026283942697291414,
+        "second_occurrence": 0.11118238186871926
+      },
+      "pair_count": 12972,
+      "pair_evaluation": {
+        "base": 0.10189197371693925,
+        "calibrated": 0.09387659944408075,
+        "n": 7552,
+        "raw": 0.11092055415783893,
+        "waves": 14
+      },
+      "previous_purchase": {
+        "0": {
+          "carry_brier": 0.09854022683397622,
+          "first_occurrence": 0,
+          "n": 4144,
+          "p": 0.10303330115830212,
+          "q": 0.10546983590745182,
+          "q_brier": 0.08908064406370994,
+          "q_minus_p": 0.00243653474914981,
+          "second_occurrence": 0.0847007722007722
+        },
+        "1": {
+          "carry_brier": 0.27461538461538465,
+          "first_occurrence": 1,
+          "n": 533,
+          "p": 0.324577861163227,
+          "q": 0.2825703564727953,
+          "q_brier": 0.24176341463414674,
+          "q_minus_p": -0.04200750469043151,
+          "second_occurrence": 0.3170731707317073
+        }
+      },
+      "triple_count": 4677,
+      "triple_evaluation": {
+        "base": 0.10040907895430992,
+        "carry_p": 0.11929697282421747,
+        "joint": 0.09170713174691587,
+        "n": 2907,
+        "past_purchase": 0.0956827575648516,
+        "q_bin": 0.09367226474238824,
+        "raw_q": 0.11102270381836948,
+        "waves": 14
+      }
+    },
+    "home_repairs": {
+      "budget_change": {
+        "suppressed_partition": true
+      },
+      "income_change": {
+        "suppressed_partition": true
+      },
+      "initial_probability_and_purchase": {
+        "(0, 0)": {
+          "carry_brier": 0.10498153185397198,
+          "first_occurrence": 0,
+          "n": 2794,
+          "p": 0.06515390121689285,
+          "q": 0.1232999284180391,
+          "q_brier": 0.11073106657122347,
+          "q_minus_p": 0.05814602720114537,
+          "second_occurrence": 0.11811023622047244
+        },
+        "(0, 1)": {
+          "carry_brier": 0.28353065134099636,
+          "first_occurrence": 1,
+          "n": 522,
+          "p": 0.11406130268199263,
+          "q": 0.3550191570881226,
+          "q_brier": 0.27364291187739487,
+          "q_minus_p": 0.24095785440613027,
+          "second_occurrence": 0.3563218390804598
+        },
+        "(1, 0)": {
+          "carry_brier": 0.2655605678233444,
+          "first_occurrence": 0,
+          "n": 634,
+          "p": 0.4921766561514203,
+          "q": 0.3307413249211356,
+          "q_brier": 0.21939668769716106,
+          "q_minus_p": -0.16143533123028406,
+          "second_occurrence": 0.2634069400630915
+        },
+        "(1, 1)": {
+          "carry_brier": 0.2599091370558374,
+          "first_occurrence": 1,
+          "n": 394,
+          "p": 0.5234010152284264,
+          "q": 0.48083756345177664,
+          "q_brier": 0.29103883248730983,
+          "q_minus_p": -0.04256345177664976,
+          "second_occurrence": 0.5304568527918782
+        },
+        "(2, 0)": {
+          "carry_brier": 0.6099892000000002,
+          "first_occurrence": 0,
+          "n": 250,
+          "p": 0.9523600000000008,
+          "q": 0.4566800000000001,
+          "q_brier": 0.2940468000000001,
+          "q_minus_p": -0.4956799999999999,
+          "second_occurrence": 0.344
+        },
+        "(2, 1)": {
+          "carry_brier": 0.403309310344828,
+          "first_occurrence": 1,
+          "n": 290,
+          "p": 0.959344827586208,
+          "q": 0.6143448275862072,
+          "q_brier": 0.3261296551724141,
+          "q_minus_p": -0.34500000000000003,
+          "second_occurrence": 0.5689655172413793
+        }
+      },
+      "overall_triples": {
+        "carry_brier": 0.20097215397215307,
+        "first_occurrence": 0.24692874692874692,
+        "n": 4884,
+        "p": 0.2612899262899258,
+        "q": 0.25005937755937646,
+        "q_brier": 0.17896812039311996,
+        "q_minus_p": -0.011230548730548748,
+        "second_occurrence": 0.23402948402948404
+      },
+      "pair_count": 13355,
+      "pair_evaluation": {
+        "base": 0.185933761248381,
+        "calibrated": 0.16221914654978478,
+        "n": 7907,
+        "raw": 0.18617928734033157,
+        "waves": 14
+      },
+      "previous_purchase": {
+        "0": {
+          "carry_brier": 0.16698779227841182,
+          "first_occurrence": 0,
+          "n": 3678,
+          "p": 0.19906742794997379,
+          "q": 0.18171832517672692,
+          "q_brier": 0.14192272974442577,
+          "q_minus_p": -0.017349102773246354,
+          "second_occurrence": 0.1585100598151169
+        },
+        "1": {
+          "carry_brier": 0.30461600331674915,
+          "first_occurrence": 1,
+          "n": 1206,
+          "p": 0.4510530679933668,
+          "q": 0.45848258706467676,
+          "q_brier": 0.2919473466003312,
+          "q_minus_p": 0.007429519071310123,
+          "second_occurrence": 0.46434494195688225
+        }
+      },
+      "triple_count": 4884,
+      "triple_evaluation": {
+        "base": 0.1834231042149579,
+        "carry_p": 0.19948918657198195,
+        "joint": 0.15593601465071324,
+        "n": 3098,
+        "past_purchase": 0.16698080739363505,
+        "q_bin": 0.16013595773705774,
+        "raw_q": 0.17975416397675922,
+        "waves": 14
+      }
+    },
+    "vacations": {
+      "budget_change": {
+        "suppressed_partition": true
+      },
+      "income_change": {
+        "suppressed_partition": true
+      },
+      "initial_probability_and_purchase": {
+        "(0, 0)": {
+          "carry_brier": 0.11465693293142389,
+          "first_occurrence": 0,
+          "n": 2654,
+          "p": 0.046183119819140674,
+          "q": 0.1432403918613416,
+          "q_brier": 0.11735146948002992,
+          "q_minus_p": 0.09705727204220066,
+          "second_occurrence": 0.12434061793519216
+        },
+        "(0, 1)": {
+          "carry_brier": 0.3454870212765955,
+          "first_occurrence": 1,
+          "n": 470,
+          "p": 0.09585106382978732,
+          "q": 0.400659574468085,
+          "q_brier": 0.28541127659574494,
+          "q_minus_p": 0.3048085106382978,
+          "second_occurrence": 0.4127659574468085
+        },
+        "(1, 0)": {
+          "carry_brier": 0.2661512820512821,
+          "first_occurrence": 0,
+          "n": 507,
+          "p": 0.49974358974359034,
+          "q": 0.3532347140039445,
+          "q_brier": 0.23187830374753476,
+          "q_minus_p": -0.1465088757396449,
+          "second_occurrence": 0.24260355029585798
+        },
+        "(1, 1)": {
+          "carry_brier": 0.2525558904109588,
+          "first_occurrence": 1,
+          "n": 365,
+          "p": 0.5398082191780823,
+          "q": 0.5206301369863013,
+          "q_brier": 0.24094657534246589,
+          "q_minus_p": -0.019178082191780806,
+          "second_occurrence": 0.5698630136986301
+        },
+        "(2, 0)": {
+          "carry_brier": 0.6465574712643669,
+          "first_occurrence": 0,
+          "n": 348,
+          "p": 0.9609770114942535,
+          "q": 0.42548850574712666,
+          "q_brier": 0.26477902298850586,
+          "q_minus_p": -0.5354885057471266,
+          "second_occurrence": 0.3132183908045977
+        },
+        "(2, 1)": {
+          "carry_brier": 0.368012411347517,
+          "first_occurrence": 1,
+          "n": 564,
+          "p": 0.9565248226950347,
+          "q": 0.6561524822695034,
+          "q_brier": 0.28569911347517724,
+          "q_minus_p": -0.3003723404255319,
+          "second_occurrence": 0.5975177304964538
+        }
+      },
+      "overall_triples": {
+        "carry_brier": 0.22949490627546804,
+        "first_occurrence": 0.2850448247758761,
+        "n": 4908,
+        "p": 0.30397718011409736,
+        "q": 0.29660350448247574,
+        "q_brier": 0.18426636104319388,
+        "q_minus_p": -0.007373675631621835,
+        "second_occurrence": 0.2650774246128769
+      },
+      "pair_count": 13382,
+      "pair_evaluation": {
+        "base": 0.20095352282722168,
+        "calibrated": 0.16152453777190107,
+        "n": 7931,
+        "raw": 0.18894510150044153,
+        "waves": 14
+      },
+      "previous_purchase": {
+        "0": {
+          "carry_brier": 0.18929615275007064,
+          "first_occurrence": 0,
+          "n": 3509,
+          "p": 0.20243944143630715,
+          "q": 0.20157309774864637,
+          "q_brier": 0.14851986320889107,
+          "q_minus_p": -0.000866343687660292,
+          "second_occurrence": 0.16015958962667426
+        },
+        "1": {
+          "carry_brier": 0.3303222301644025,
+          "first_occurrence": 1,
+          "n": 1399,
+          "p": 0.5586561829878481,
+          "q": 0.5349606862044318,
+          "q_brier": 0.2739264474624731,
+          "q_minus_p": -0.02369549678341673,
+          "second_occurrence": 0.5282344531808435
+        }
+      },
+      "triple_count": 4908,
+      "triple_evaluation": {
+        "base": 0.19798244770646126,
+        "carry_p": 0.22785314304041052,
+        "joint": 0.14904538345972068,
+        "n": 3118,
+        "past_purchase": 0.16849695701539494,
+        "q_bin": 0.15766163568827476,
+        "raw_q": 0.1817248236048749,
+        "waves": 14
+      }
+    },
+    "vehicles": {
+      "budget_change": {
+        "suppressed_partition": true
+      },
+      "income_change": {
+        "suppressed_partition": true
+      },
+      "initial_probability_and_purchase": {
+        "(0, 0)": {
+          "carry_brier": 0.07580404547858235,
+          "first_occurrence": 0,
+          "n": 3782,
+          "p": 0.03155208884188243,
+          "q": 0.06766790058170272,
+          "q_brier": 0.07531078794288684,
+          "q_minus_p": 0.036115811739820196,
+          "second_occurrence": 0.07800105764145955
+        },
+        "(0, 1)": {
+          "carry_brier": 0.22904629080118694,
+          "first_occurrence": 1,
+          "n": 337,
+          "p": 0.050385756676557855,
+          "q": 0.1514540059347182,
+          "q_brier": 0.21642967359050455,
+          "q_minus_p": 0.10106824925816027,
+          "second_occurrence": 0.24925816023738873
+        },
+        "(1, 0)": {
+          "carry_brier": 0.2428504918032789,
+          "first_occurrence": 0,
+          "n": 305,
+          "p": 0.47154098360655744,
+          "q": 0.2879672131147539,
+          "q_brier": 0.18054327868852454,
+          "q_minus_p": -0.18357377049180318,
+          "second_occurrence": 0.20655737704918034
+        },
+        "(1, 1)": {
+          "carry_brier": 0.2631064516129032,
+          "first_occurrence": 1,
+          "n": 93,
+          "p": 0.5248387096774193,
+          "q": 0.10870967741935485,
+          "q_brier": 0.30322903225806463,
+          "q_minus_p": -0.41612903225806464,
+          "second_occurrence": 0.3118279569892473
+        },
+        "(2, 0)": {
+          "carry_brier": 0.7345689655172415,
+          "first_occurrence": 0,
+          "n": 58,
+          "p": 0.932758620689655,
+          "q": 0.31137931034482763,
+          "q_brier": 0.25642413793103447,
+          "q_minus_p": -0.6213793103448275,
+          "second_occurrence": 0.1724137931034483
+        },
+        "(2, 1)": {
+          "carry_brier": 0.7229310344827587,
+          "first_occurrence": 1,
+          "n": 58,
+          "p": 0.9517241379310344,
+          "q": 0.13017241379310346,
+          "q_brier": 0.13208793103448274,
+          "q_minus_p": -0.8215517241379309,
+          "second_occurrence": 0.20689655172413793
+        }
+      },
+      "overall_triples": {
+        "carry_brier": 0.11805586013382216,
+        "first_occurrence": 0.10533131879991366,
+        "n": 4633,
+        "p": 0.0945909777681855,
+        "q": 0.09292251241096552,
+        "q_brier": 0.10005652924670781,
+        "q_minus_p": -0.0016684653572199503,
+        "second_occurrence": 0.10641053313188
+      },
+      "pair_count": 12910,
+      "pair_evaluation": {
+        "base": 0.09524902817405932,
+        "calibrated": 0.08941439509703732,
+        "n": 7496,
+        "raw": 0.10199811899679823,
+        "waves": 14
+      },
+      "previous_purchase": {
+        "0": {
+          "carry_brier": 0.09731370325693549,
+          "first_occurrence": 0,
+          "n": 4145,
+          "p": 0.07653799758745505,
+          "q": 0.08728829915560979,
+          "q_brier": 0.08558834740651333,
+          "q_minus_p": 0.010750301568154392,
+          "second_occurrence": 0.0887816646562123
+        },
+        "1": {
+          "carry_brier": 0.2942366803278687,
+          "first_occurrence": 1,
+          "n": 488,
+          "p": 0.2479303278688522,
+          "q": 0.14077868852459025,
+          "q_brier": 0.22294713114754122,
+          "q_minus_p": -0.10715163934426228,
+          "second_occurrence": 0.25614754098360654
+        }
+      },
+      "triple_count": 4633,
+      "triple_evaluation": {
+        "base": 0.09192385268242685,
+        "carry_p": 0.11372702231520228,
+        "joint": 0.08543587528869262,
+        "n": 2868,
+        "past_purchase": 0.0896275099117139,
+        "q_bin": 0.08629401536505765,
+        "raw_q": 0.09342329149232917,
+        "waves": 14
+      }
+    }
+  },
+  "coverage": {
+    "eligible_pairs": 25168,
+    "eligible_triples": 24199,
+    "matched_pairs": 14114,
+    "matched_triples": 5412
+  },
+  "lag_months": 28,
+  "method": "Unweighted matched household reports; retrospective later-horizon prediction comparison, 28-month history lag proxy; not authenticated historical vintage, causal learning, or astrological test.",
+  "shrinkage_count": 50,
+  "source": {
+    "attribution": "Source: Survey of Consumer Expectations, ©2013-2020 Federal Reserve Bank of New York. The SCE data are available without charge at https://www.newyorkfed.org/microeconomics/sce and may be used subject to license terms posted there. The New York Fed disclaims any responsibility for this analysis and interpretation of Survey of Consumer Expectations data.",
+    "bytes": 9948596,
+    "sha256": "28a7db5ab148914c03e5a54883f583ce628ed1ee178f188f29c2c70a0f615ad2",
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/microeconomics/interactive/downloads/sce-household-spending-microdata.xlsx",
+    "workbook_notice": "Source:  Survey of Consumer Expectations, © 2013-26 Federal Reserve Bank of New York (FRBNY).   The SCE data are available without charge at www.newyorkfed.org and may be used subject to license terms posted there.  FRBNY disclaims any responsibility or legal liability for this analysis and interpretation of Survey of Consumer Expectations data."
+  }
+}
