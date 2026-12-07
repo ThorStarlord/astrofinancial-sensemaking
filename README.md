@@ -185,3 +185,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Substantive financial mechanism and thematic mediation
 
 [BB credit-risk realization and Petrobras investment-to-cash realization](research/financial-mechanism-thematic-mediation/README.md) exercises the existing methods using 2024–25 disclosures, Itaú and PRIO cash/stock bridges, guidance and capital decisions, and a first-half 2026 changed case. Includes executed financial reconciliation, independent Western/Lahiri replay, reporting-vintage and structural-zero constraints. No predictive model, causal mediation claim or new mandatory Skill.
+
+## Human-mediated thematic realization
+
+[March 2023 US banking stress](research/human-mediated-thematic-realization/README.md) compares published household information experiments, attention and actual interbank payment evidence with executed lending-stock and Treasury-yield comparisons and independent Western/Lahiri release-chart histories. Preserves co-timed but institutionally distinct decisions, timing counterexamples, and the difference between communication, belief, action and material capacity. No new fitted model, participant-data linkage or mandatory Skill.
