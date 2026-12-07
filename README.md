@@ -197,3 +197,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Longitudinal human judgment and behavioral adaptation
 
 [Executed successive-horizon research](research/longitudinal-behavioral-adaptation/README.md) resolves the earlier workbook blocker: exact source recovered, 5,412 matched three-wave origins and 28,529 complete category chains. Historical bin calibration and past-purchase/current-judgment joint estimates improve tested retrospective comparators. A financial-circumstances extension loses most apparent benefit under matched shrinkage and unsplit re-estimation. Three isolated actual research jobs; source-linked aggregate outputs, no new participant profiles or celestial fit.
+
+## Subjective experience and the cost of behavioral adaptation
+
+[SHED adaptation-cost study](research/subjective-cost-adaptation/README.md) executes 2023–2025 weighted cross-sections and adjacent-year panels, contrasting full payment with or without difficulty, compensating actions and later financial experience. Includes data-vintage and panel-weight qualification, imputation sensitivity, and an independent astronomical collection-window support check. No inferred causal cost or celestial exposure.
