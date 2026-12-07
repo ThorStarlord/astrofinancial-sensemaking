@@ -1,0 +1,1944 @@
+{
+  "n": 74,
+  "atlas_index_blob": "68d3704805ff5a8946f92f8fa5003d17a940a866",
+  "chart_blobs": {
+    "research/corporate-natal-resonance/charts-1.json": "1196357b39b9900814ae27c8bb34e19beba5f5bf",
+    "research/corporate-natal-resonance/charts-2.json": "e9ec60f3c46a950082aa2ef3a76b67cc13ae5b53",
+    "research/corporate-natal-resonance/charts-3.json": "27bacb2efce6a711d1b5ea9331ef0a9dfd7c1183"
+  },
+  "method": "Count issuers, not securities, on each originally declared constitution_chart; stable five-degree major aspects; no alternate anchors, no sector enrichment, no price test.",
+  "pairs": {
+    "Jupiter-Neptune": {
+      "count": 18,
+      "by_type": {
+        "conjunction": 0,
+        "sextile": 6,
+        "square": 6,
+        "trine": 5,
+        "opposition": 1
+      },
+      "hits": [
+        {
+          "issuer": "AXIA Energia S.A.",
+          "tickers": [
+            "AXIA3"
+          ],
+          "date": "1962-06-11",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "ISA ENERGIA BRASIL",
+          "tickers": [
+            "ISAE4"
+          ],
+          "date": "1999-02-04",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "BRADESPAR S.A.",
+          "tickers": [
+            "BRAP4"
+          ],
+          "date": "2000-03-30",
+          "aspect": "square"
+        },
+        {
+          "issuer": "ENEVA S.A",
+          "tickers": [
+            "ENEV3"
+          ],
+          "date": "2001-04-25",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "EMBRAER S.A.",
+          "tickers": [
+            "EMBJ3"
+          ],
+          "date": "2005-09-08",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+          "tickers": [
+            "MULT3"
+          ],
+          "date": "2005-12-30",
+          "aspect": "square"
+        },
+        {
+          "issuer": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+          "tickers": [
+            "TAEE11"
+          ],
+          "date": "2006-01-23",
+          "aspect": "square"
+        },
+        {
+          "issuer": "Cury Construtora e Incorporadora S.A.",
+          "tickers": [
+            "CURY3"
+          ],
+          "date": "2007-04-20",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "YDUQS PARTICIPACOES S.A.",
+          "tickers": [
+            "YDUQ3"
+          ],
+          "date": "2007-03-31",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "CSN MINERAÇÃO S.A.",
+          "tickers": [
+            "CMIN3"
+          ],
+          "date": "2007-04-12",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "Localiza Rent a Car S.A.",
+          "tickers": [
+            "RENT3"
+          ],
+          "date": "1973-09-28",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+          "tickers": [
+            "VAMO3"
+          ],
+          "date": "2015-09-21",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+          "tickers": [
+            "PETR3",
+            "PETR4"
+          ],
+          "date": "1953-10-03",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "Vivara Participações S.A.",
+          "tickers": [
+            "VIVA3"
+          ],
+          "date": "2019-05-23",
+          "aspect": "square"
+        },
+        {
+          "issuer": "CIA SANEAMENTO BASICO EST SAO PAULO",
+          "tickers": [
+            "SBSP3"
+          ],
+          "date": "1973-09-06",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
+          "tickers": [
+            "USIM5"
+          ],
+          "date": "1954-04-09",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "CIA PARANAENSE DE ENERGIA - COPEL",
+          "tickers": [
+            "CPLE3"
+          ],
+          "date": "1954-10-26",
+          "aspect": "square"
+        },
+        {
+          "issuer": "WEG S.A.",
+          "tickers": [
+            "WEGE3"
+          ],
+          "date": "1961-06-30",
+          "aspect": "square"
+        }
+      ]
+    },
+    "Mercury-Uranus": {
+      "count": 21,
+      "by_type": {
+        "conjunction": 4,
+        "sextile": 10,
+        "square": 3,
+        "trine": 2,
+        "opposition": 2
+      },
+      "hits": [
+        {
+          "issuer": "TELEFÔNICA BRASIL S.A",
+          "tickers": [
+            "VIVT3"
+          ],
+          "date": "1998-05-22",
+          "aspect": "square"
+        },
+        {
+          "issuer": "ISA ENERGIA BRASIL",
+          "tickers": [
+            "ISAE4"
+          ],
+          "date": "1999-02-04",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "SENDAS DISTRIBUIDORA S.A.",
+          "tickers": [
+            "ASAI3"
+          ],
+          "date": "2004-01-05",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "EMBRAER S.A.",
+          "tickers": [
+            "EMBJ3"
+          ],
+          "date": "2005-09-08",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "YDUQS PARTICIPACOES S.A.",
+          "tickers": [
+            "YDUQ3"
+          ],
+          "date": "2007-03-31",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "Brava Energia S.A.",
+          "tickers": [
+            "BRAV3"
+          ],
+          "date": "2010-06-08",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "DIRECIONAL ENGENHARIA S.A.",
+          "tickers": [
+            "DIRR3"
+          ],
+          "date": "1981-02-19",
+          "aspect": "square"
+        },
+        {
+          "issuer": "Localiza Rent a Car S.A.",
+          "tickers": [
+            "RENT3"
+          ],
+          "date": "1973-09-28",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
+          "tickers": [
+            "CMIG4"
+          ],
+          "date": "1952-05-22",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
+          "tickers": [
+            "CSMG3"
+          ],
+          "date": "1963-07-05",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+          "tickers": [
+            "VAMO3"
+          ],
+          "date": "2015-09-21",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "CIA SIDERURGICA NACIONAL",
+          "tickers": [
+            "CSNA3"
+          ],
+          "date": "1941-04-09",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "C&A MODAS S.A.",
+          "tickers": [
+            "CEAB3"
+          ],
+          "date": "1981-01-12",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "MAGAZINE LUIZA S.A.",
+          "tickers": [
+            "MGLU3"
+          ],
+          "date": "1957-10-30",
+          "aspect": "square"
+        },
+        {
+          "issuer": "IGUATEMI S.A.",
+          "tickers": [
+            "IGTI11"
+          ],
+          "date": "1946-03-12",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "BCO BRADESCO S.A.",
+          "tickers": [
+            "BBDC3",
+            "BBDC4"
+          ],
+          "date": "1943-01-05",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "ITAU UNIBANCO HOLDING S.A.",
+          "tickers": [
+            "ITUB4"
+          ],
+          "date": "1943-09-09",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "CONSTRUTORA TENDA S.A.",
+          "tickers": [
+            "TEND3"
+          ],
+          "date": "1993-12-01",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "NATURA COSMÉTICOS S.A.",
+          "tickers": [
+            "NATU3"
+          ],
+          "date": "1969-08-28",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+          "tickers": [
+            "CYRE3"
+          ],
+          "date": "1993-12-01",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "METALURGICA GERDAU S.A.",
+          "tickers": [
+            "GOAU4"
+          ],
+          "date": "1901-02-01",
+          "aspect": "sextile"
+        }
+      ]
+    },
+    "Venus-Neptune": {
+      "count": 7,
+      "by_type": {
+        "conjunction": 2,
+        "sextile": 1,
+        "square": 1,
+        "trine": 2,
+        "opposition": 1
+      },
+      "hits": [
+        {
+          "issuer": "TIM S.A.",
+          "tickers": [
+            "TIMS3"
+          ],
+          "date": "1998-03-09",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+          "tickers": [
+            "HAPV3"
+          ],
+          "date": "2001-08-30",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "PRIO S.A.",
+          "tickers": [
+            "PRIO3"
+          ],
+          "date": "2008-10-13",
+          "aspect": "square"
+        },
+        {
+          "issuer": "VALE S.A.",
+          "tickers": [
+            "VALE3"
+          ],
+          "date": "1943-01-11",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "GERDAU S.A.",
+          "tickers": [
+            "GGBR4"
+          ],
+          "date": "1961-11-20",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "FLEURY S.A.",
+          "tickers": [
+            "FLRY3"
+          ],
+          "date": "1964-10-23",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "NATURA COSMÉTICOS S.A.",
+          "tickers": [
+            "NATU3"
+          ],
+          "date": "1969-08-28",
+          "aspect": "trine"
+        }
+      ]
+    },
+    "Mars-Pluto": {
+      "count": 13,
+      "by_type": {
+        "conjunction": 2,
+        "sextile": 2,
+        "square": 2,
+        "trine": 6,
+        "opposition": 1
+      },
+      "hits": [
+        {
+          "issuer": "AXIA Energia S.A.",
+          "tickers": [
+            "AXIA3"
+          ],
+          "date": "1962-06-11",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "RUMO S.A.",
+          "tickers": [
+            "RAIL3"
+          ],
+          "date": "1997-09-30",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "TIM S.A.",
+          "tickers": [
+            "TIMS3"
+          ],
+          "date": "1998-03-09",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "CPFL ENERGIA S.A.",
+          "tickers": [
+            "CPFE3"
+          ],
+          "date": "1998-03-20",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "ENGIE BRASIL ENERGIA S.A.",
+          "tickers": [
+            "EGIE3"
+          ],
+          "date": "1998-01-29",
+          "aspect": "square"
+        },
+        {
+          "issuer": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+          "tickers": [
+            "SMFT3"
+          ],
+          "date": "2005-07-19",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "YDUQS PARTICIPACOES S.A.",
+          "tickers": [
+            "YDUQ3"
+          ],
+          "date": "2007-03-31",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "Brava Energia S.A.",
+          "tickers": [
+            "BRAV3"
+          ],
+          "date": "2010-06-08",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "SUZANO S.A.",
+          "tickers": [
+            "SUZB3"
+          ],
+          "date": "1987-12-08",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "CIA SIDERURGICA NACIONAL",
+          "tickers": [
+            "CSNA3"
+          ],
+          "date": "1941-04-09",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "ITAU UNIBANCO HOLDING S.A.",
+          "tickers": [
+            "ITUB4"
+          ],
+          "date": "1943-09-09",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "ITAÚSA S.A.",
+          "tickers": [
+            "ITSA4"
+          ],
+          "date": "1966-05-06",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "Raia Drogasil S.A.",
+          "tickers": [
+            "RADL3"
+          ],
+          "date": "1935-03-28",
+          "aspect": "square"
+        }
+      ]
+    },
+    "Jupiter-Saturn": {
+      "count": 18,
+      "by_type": {
+        "conjunction": 4,
+        "sextile": 2,
+        "square": 5,
+        "trine": 6,
+        "opposition": 1
+      },
+      "hits": [
+        {
+          "issuer": "COGNA EDUCAÇÃO S.A.",
+          "tickers": [
+            "COGN3"
+          ],
+          "date": "1966-04-11",
+          "aspect": "square"
+        },
+        {
+          "issuer": "MARFRIG GLOBAL FOODS S.A.",
+          "tickers": [
+            "MBRF3"
+          ],
+          "date": "2000-06-06",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+          "tickers": [
+            "MULT3"
+          ],
+          "date": "2005-12-30",
+          "aspect": "square"
+        },
+        {
+          "issuer": "MRV ENGENHARIA E PARTICIPACOES S.A.",
+          "tickers": [
+            "MRVE3"
+          ],
+          "date": "2006-05-31",
+          "aspect": "square"
+        },
+        {
+          "issuer": "Cury Construtora e Incorporadora S.A.",
+          "tickers": [
+            "CURY3"
+          ],
+          "date": "2007-04-20",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "YDUQS PARTICIPACOES S.A.",
+          "tickers": [
+            "YDUQ3"
+          ],
+          "date": "2007-03-31",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "CSN MINERAÇÃO S.A.",
+          "tickers": [
+            "CMIN3"
+          ],
+          "date": "2007-04-12",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "PRIO S.A.",
+          "tickers": [
+            "PRIO3"
+          ],
+          "date": "2008-10-13",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "Brava Energia S.A.",
+          "tickers": [
+            "BRAV3"
+          ],
+          "date": "2010-06-08",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "SUZANO S.A.",
+          "tickers": [
+            "SUZB3"
+          ],
+          "date": "1987-12-08",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "DIRECIONAL ENGENHARIA S.A.",
+          "tickers": [
+            "DIRR3"
+          ],
+          "date": "1981-02-19",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
+          "tickers": [
+            "CSMG3"
+          ],
+          "date": "1963-07-05",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "Auren Energia S.A.",
+          "tickers": [
+            "AURE3"
+          ],
+          "date": "2017-08-01",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+          "tickers": [
+            "PETR3",
+            "PETR4"
+          ],
+          "date": "1953-10-03",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "CIA SIDERURGICA NACIONAL",
+          "tickers": [
+            "CSNA3"
+          ],
+          "date": "1941-04-09",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "C&A MODAS S.A.",
+          "tickers": [
+            "CEAB3"
+          ],
+          "date": "1981-01-12",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "FLEURY S.A.",
+          "tickers": [
+            "FLRY3"
+          ],
+          "date": "1964-10-23",
+          "aspect": "square"
+        },
+        {
+          "issuer": "ITAÚSA S.A.",
+          "tickers": [
+            "ITSA4"
+          ],
+          "date": "1966-05-06",
+          "aspect": "square"
+        }
+      ]
+    },
+    "Saturn-Uranus": {
+      "count": 15,
+      "by_type": {
+        "conjunction": 1,
+        "sextile": 4,
+        "square": 5,
+        "trine": 3,
+        "opposition": 2
+      },
+      "hits": [
+        {
+          "issuer": "ENERGISA S.A.",
+          "tickers": [
+            "ENGI11"
+          ],
+          "date": "1995-08-09",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "EQUATORIAL S.A.",
+          "tickers": [
+            "EQTL3"
+          ],
+          "date": "1999-06-16",
+          "aspect": "square"
+        },
+        {
+          "issuer": "BRADESPAR S.A.",
+          "tickers": [
+            "BRAP4"
+          ],
+          "date": "2000-03-30",
+          "aspect": "square"
+        },
+        {
+          "issuer": "MARFRIG GLOBAL FOODS S.A.",
+          "tickers": [
+            "MBRF3"
+          ],
+          "date": "2000-06-06",
+          "aspect": "square"
+        },
+        {
+          "issuer": "ALLOS S.A.",
+          "tickers": [
+            "ALOS3"
+          ],
+          "date": "2003-07-08",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "PRIO S.A.",
+          "tickers": [
+            "PRIO3"
+          ],
+          "date": "2008-10-13",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "Brava Energia S.A.",
+          "tickers": [
+            "BRAV3"
+          ],
+          "date": "2010-06-08",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "SUZANO S.A.",
+          "tickers": [
+            "SUZB3"
+          ],
+          "date": "1987-12-08",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "AZZAS 2154 S.A.",
+          "tickers": [
+            "AZZA3"
+          ],
+          "date": "1972-09-01",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
+          "tickers": [
+            "CMIG4"
+          ],
+          "date": "1952-05-22",
+          "aspect": "square"
+        },
+        {
+          "issuer": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+          "tickers": [
+            "PETR3",
+            "PETR4"
+          ],
+          "date": "1953-10-03",
+          "aspect": "square"
+        },
+        {
+          "issuer": "MAGAZINE LUIZA S.A.",
+          "tickers": [
+            "MGLU3"
+          ],
+          "date": "1957-10-30",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "Raia Drogasil S.A.",
+          "tickers": [
+            "RADL3"
+          ],
+          "date": "1935-03-28",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "MARCOPOLO S.A.",
+          "tickers": [
+            "POMO4"
+          ],
+          "date": "1949-08-06",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "KLABIN S.A.",
+          "tickers": [
+            "KLBN11"
+          ],
+          "date": "1978-11-08",
+          "aspect": "sextile"
+        }
+      ]
+    },
+    "Saturn-Pluto": {
+      "count": 14,
+      "by_type": {
+        "conjunction": 1,
+        "sextile": 4,
+        "square": 4,
+        "trine": 2,
+        "opposition": 3
+      },
+      "hits": [
+        {
+          "issuer": "ENERGISA S.A.",
+          "tickers": [
+            "ENGI11"
+          ],
+          "date": "1995-08-09",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "HYPERA S.A.",
+          "tickers": [
+            "HYPE3"
+          ],
+          "date": "2001-12-01",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+          "tickers": [
+            "HAPV3"
+          ],
+          "date": "2001-08-30",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "Localiza Rent a Car S.A.",
+          "tickers": [
+            "RENT3"
+          ],
+          "date": "1973-09-28",
+          "aspect": "square"
+        },
+        {
+          "issuer": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
+          "tickers": [
+            "BBSE3"
+          ],
+          "date": "2012-12-20",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+          "tickers": [
+            "PETR3",
+            "PETR4"
+          ],
+          "date": "1953-10-03",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "VALE S.A.",
+          "tickers": [
+            "VALE3"
+          ],
+          "date": "1943-01-11",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "Vivara Participações S.A.",
+          "tickers": [
+            "VIVA3"
+          ],
+          "date": "2019-05-23",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "VIBRA ENERGIA S/A",
+          "tickers": [
+            "VBBR3"
+          ],
+          "date": "1971-11-12",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "CIA SANEAMENTO BASICO EST SAO PAULO",
+          "tickers": [
+            "SBSP3"
+          ],
+          "date": "1973-09-06",
+          "aspect": "square"
+        },
+        {
+          "issuer": "BCO BRADESCO S.A.",
+          "tickers": [
+            "BBDC3",
+            "BBDC4"
+          ],
+          "date": "1943-01-05",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "CONSTRUTORA TENDA S.A.",
+          "tickers": [
+            "TEND3"
+          ],
+          "date": "1993-12-01",
+          "aspect": "square"
+        },
+        {
+          "issuer": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+          "tickers": [
+            "CYRE3"
+          ],
+          "date": "1993-12-01",
+          "aspect": "square"
+        },
+        {
+          "issuer": "LOJAS RENNER S.A.",
+          "tickers": [
+            "LREN3"
+          ],
+          "date": "1965-06-10",
+          "aspect": "opposition"
+        }
+      ]
+    },
+    "Mercury-Pluto": {
+      "count": 18,
+      "by_type": {
+        "conjunction": 3,
+        "sextile": 3,
+        "square": 4,
+        "trine": 5,
+        "opposition": 3
+      },
+      "hits": [
+        {
+          "issuer": "BCO BRASIL S.A.",
+          "tickers": [
+            "BBAS3"
+          ],
+          "date": "1808-10-12",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "ENERGISA S.A.",
+          "tickers": [
+            "ENGI11"
+          ],
+          "date": "1995-08-09",
+          "aspect": "square"
+        },
+        {
+          "issuer": "BRADESPAR S.A.",
+          "tickers": [
+            "BRAP4"
+          ],
+          "date": "2000-03-30",
+          "aspect": "square"
+        },
+        {
+          "issuer": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+          "tickers": [
+            "SMFT3"
+          ],
+          "date": "2005-07-19",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+          "tickers": [
+            "MULT3"
+          ],
+          "date": "2005-12-30",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "MRV ENGENHARIA E PARTICIPACOES S.A.",
+          "tickers": [
+            "MRVE3"
+          ],
+          "date": "2006-05-31",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "CSN MINERAÇÃO S.A.",
+          "tickers": [
+            "CMIN3"
+          ],
+          "date": "2007-04-12",
+          "aspect": "square"
+        },
+        {
+          "issuer": "DIRECIONAL ENGENHARIA S.A.",
+          "tickers": [
+            "DIRR3"
+          ],
+          "date": "1981-02-19",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+          "tickers": [
+            "VAMO3"
+          ],
+          "date": "2015-09-21",
+          "aspect": "square"
+        },
+        {
+          "issuer": "VALE S.A.",
+          "tickers": [
+            "VALE3"
+          ],
+          "date": "1943-01-11",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "GERDAU S.A.",
+          "tickers": [
+            "GGBR4"
+          ],
+          "date": "1961-11-20",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "IGUATEMI S.A.",
+          "tickers": [
+            "IGTI11"
+          ],
+          "date": "1946-03-12",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "BCO BRADESCO S.A.",
+          "tickers": [
+            "BBDC3",
+            "BBDC4"
+          ],
+          "date": "1943-01-05",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "ITAU UNIBANCO HOLDING S.A.",
+          "tickers": [
+            "ITUB4"
+          ],
+          "date": "1943-09-09",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "CONSTRUTORA TENDA S.A.",
+          "tickers": [
+            "TEND3"
+          ],
+          "date": "1993-12-01",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+          "tickers": [
+            "CYRE3"
+          ],
+          "date": "1993-12-01",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "WEG S.A.",
+          "tickers": [
+            "WEGE3"
+          ],
+          "date": "1961-06-30",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "METALURGICA GERDAU S.A.",
+          "tickers": [
+            "GOAU4"
+          ],
+          "date": "1901-02-01",
+          "aspect": "trine"
+        }
+      ]
+    },
+    "Saturn-Neptune": {
+      "count": 16,
+      "by_type": {
+        "conjunction": 1,
+        "sextile": 2,
+        "square": 5,
+        "trine": 4,
+        "opposition": 4
+      },
+      "hits": [
+        {
+          "issuer": "AXIA Energia S.A.",
+          "tickers": [
+            "AXIA3"
+          ],
+          "date": "1962-06-11",
+          "aspect": "square"
+        },
+        {
+          "issuer": "ENERGISA S.A.",
+          "tickers": [
+            "ENGI11"
+          ],
+          "date": "1995-08-09",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "TELEFÔNICA BRASIL S.A",
+          "tickers": [
+            "VIVT3"
+          ],
+          "date": "1998-05-22",
+          "aspect": "square"
+        },
+        {
+          "issuer": "COGNA EDUCAÇÃO S.A.",
+          "tickers": [
+            "COGN3"
+          ],
+          "date": "1966-04-11",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+          "tickers": [
+            "MOTV3"
+          ],
+          "date": "1998-09-23",
+          "aspect": "square"
+        },
+        {
+          "issuer": "ISA ENERGIA BRASIL",
+          "tickers": [
+            "ISAE4"
+          ],
+          "date": "1999-02-04",
+          "aspect": "square"
+        },
+        {
+          "issuer": "Cury Construtora e Incorporadora S.A.",
+          "tickers": [
+            "CURY3"
+          ],
+          "date": "2007-04-20",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "YDUQS PARTICIPACOES S.A.",
+          "tickers": [
+            "YDUQ3"
+          ],
+          "date": "2007-03-31",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "CSN MINERAÇÃO S.A.",
+          "tickers": [
+            "CMIN3"
+          ],
+          "date": "2007-04-12",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+          "tickers": [
+            "PETR3",
+            "PETR4"
+          ],
+          "date": "1953-10-03",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "VALE S.A.",
+          "tickers": [
+            "VALE3"
+          ],
+          "date": "1943-01-11",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "Vivara Participações S.A.",
+          "tickers": [
+            "VIVA3"
+          ],
+          "date": "2019-05-23",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "VIBRA ENERGIA S/A",
+          "tickers": [
+            "VBBR3"
+          ],
+          "date": "1971-11-12",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "BCO BRADESCO S.A.",
+          "tickers": [
+            "BBDC3",
+            "BBDC4"
+          ],
+          "date": "1943-01-05",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "KLABIN S.A.",
+          "tickers": [
+            "KLBN11"
+          ],
+          "date": "1978-11-08",
+          "aspect": "square"
+        },
+        {
+          "issuer": "LOJAS RENNER S.A.",
+          "tickers": [
+            "LREN3"
+          ],
+          "date": "1965-06-10",
+          "aspect": "trine"
+        }
+      ]
+    },
+    "Sun-Jupiter": {
+      "count": 13,
+      "by_type": {
+        "conjunction": 2,
+        "sextile": 5,
+        "square": 1,
+        "trine": 4,
+        "opposition": 1
+      },
+      "hits": [
+        {
+          "issuer": "EQUATORIAL S.A.",
+          "tickers": [
+            "EQTL3"
+          ],
+          "date": "1999-06-16",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+          "tickers": [
+            "HAPV3"
+          ],
+          "date": "2001-08-30",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "SENDAS DISTRIBUIDORA S.A.",
+          "tickers": [
+            "ASAI3"
+          ],
+          "date": "2004-01-05",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+          "tickers": [
+            "MULT3"
+          ],
+          "date": "2005-12-30",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "CSN MINERAÇÃO S.A.",
+          "tickers": [
+            "CMIN3"
+          ],
+          "date": "2007-04-12",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "SUZANO S.A.",
+          "tickers": [
+            "SUZB3"
+          ],
+          "date": "1987-12-08",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "Localiza Rent a Car S.A.",
+          "tickers": [
+            "RENT3"
+          ],
+          "date": "1973-09-28",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "VALE S.A.",
+          "tickers": [
+            "VALE3"
+          ],
+          "date": "1943-01-11",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "GERDAU S.A.",
+          "tickers": [
+            "GGBR4"
+          ],
+          "date": "1961-11-20",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "COSAN S.A.",
+          "tickers": [
+            "CSAN3"
+          ],
+          "date": "1966-07-08",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "TOTVS S.A.",
+          "tickers": [
+            "TOTS3"
+          ],
+          "date": "1983-12-13",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
+          "tickers": [
+            "USIM5"
+          ],
+          "date": "1954-04-09",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "CIA PARANAENSE DE ENERGIA - COPEL",
+          "tickers": [
+            "CPLE3"
+          ],
+          "date": "1954-10-26",
+          "aspect": "square"
+        }
+      ]
+    },
+    "Jupiter-Pluto": {
+      "count": 22,
+      "by_type": {
+        "conjunction": 2,
+        "sextile": 5,
+        "square": 8,
+        "trine": 5,
+        "opposition": 2
+      },
+      "hits": [
+        {
+          "issuer": "BCO BRASIL S.A.",
+          "tickers": [
+            "BBAS3"
+          ],
+          "date": "1808-10-12",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "AXIA Energia S.A.",
+          "tickers": [
+            "AXIA3"
+          ],
+          "date": "1962-06-11",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "TIM S.A.",
+          "tickers": [
+            "TIMS3"
+          ],
+          "date": "1998-03-09",
+          "aspect": "square"
+        },
+        {
+          "issuer": "CPFL ENERGIA S.A.",
+          "tickers": [
+            "CPFE3"
+          ],
+          "date": "1998-03-20",
+          "aspect": "square"
+        },
+        {
+          "issuer": "ENEVA S.A",
+          "tickers": [
+            "ENEV3"
+          ],
+          "date": "2001-04-25",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "ALLOS S.A.",
+          "tickers": [
+            "ALOS3"
+          ],
+          "date": "2003-07-08",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "Rede D'Or São Luiz S.A.",
+          "tickers": [
+            "RDOR3"
+          ],
+          "date": "2003-12-16",
+          "aspect": "square"
+        },
+        {
+          "issuer": "SENDAS DISTRIBUIDORA S.A.",
+          "tickers": [
+            "ASAI3"
+          ],
+          "date": "2004-01-05",
+          "aspect": "square"
+        },
+        {
+          "issuer": "EMBRAER S.A.",
+          "tickers": [
+            "EMBJ3"
+          ],
+          "date": "2005-09-08",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+          "tickers": [
+            "B3SA3"
+          ],
+          "date": "2007-12-14",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "Brava Energia S.A.",
+          "tickers": [
+            "BRAV3"
+          ],
+          "date": "2010-06-08",
+          "aspect": "square"
+        },
+        {
+          "issuer": "AZZAS 2154 S.A.",
+          "tickers": [
+            "AZZA3"
+          ],
+          "date": "1972-09-01",
+          "aspect": "square"
+        },
+        {
+          "issuer": "Localiza Rent a Car S.A.",
+          "tickers": [
+            "RENT3"
+          ],
+          "date": "1973-09-28",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+          "tickers": [
+            "VAMO3"
+          ],
+          "date": "2015-09-21",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "Auren Energia S.A.",
+          "tickers": [
+            "AURE3"
+          ],
+          "date": "2017-08-01",
+          "aspect": "square"
+        },
+        {
+          "issuer": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+          "tickers": [
+            "PETR3",
+            "PETR4"
+          ],
+          "date": "1953-10-03",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "ULTRAPAR PARTICIPACOES S.A.",
+          "tickers": [
+            "UGPA3"
+          ],
+          "date": "1953-12-20",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "CIA SANEAMENTO BASICO EST SAO PAULO",
+          "tickers": [
+            "SBSP3"
+          ],
+          "date": "1973-09-06",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "COSAN S.A.",
+          "tickers": [
+            "CSAN3"
+          ],
+          "date": "1966-07-08",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
+          "tickers": [
+            "USIM5"
+          ],
+          "date": "1954-04-09",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "Raia Drogasil S.A.",
+          "tickers": [
+            "RADL3"
+          ],
+          "date": "1935-03-28",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "LOJAS RENNER S.A.",
+          "tickers": [
+            "LREN3"
+          ],
+          "date": "1965-06-10",
+          "aspect": "square"
+        }
+      ]
+    },
+    "Mercury-Mars": {
+      "count": 9,
+      "by_type": {
+        "conjunction": 2,
+        "sextile": 2,
+        "square": 4,
+        "trine": 1,
+        "opposition": 0
+      },
+      "hits": [
+        {
+          "issuer": "RUMO S.A.",
+          "tickers": [
+            "RAIL3"
+          ],
+          "date": "1997-09-30",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "TIM S.A.",
+          "tickers": [
+            "TIMS3"
+          ],
+          "date": "1998-03-09",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+          "tickers": [
+            "HAPV3"
+          ],
+          "date": "2001-08-30",
+          "aspect": "square"
+        },
+        {
+          "issuer": "Brava Energia S.A.",
+          "tickers": [
+            "BRAV3"
+          ],
+          "date": "2010-06-08",
+          "aspect": "square"
+        },
+        {
+          "issuer": "TOTVS S.A.",
+          "tickers": [
+            "TOTS3"
+          ],
+          "date": "1983-12-13",
+          "aspect": "square"
+        },
+        {
+          "issuer": "ITAU UNIBANCO HOLDING S.A.",
+          "tickers": [
+            "ITUB4"
+          ],
+          "date": "1943-09-09",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "WEG S.A.",
+          "tickers": [
+            "WEGE3"
+          ],
+          "date": "1961-06-30",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "KLABIN S.A.",
+          "tickers": [
+            "KLBN11"
+          ],
+          "date": "1978-11-08",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "LOJAS RENNER S.A.",
+          "tickers": [
+            "LREN3"
+          ],
+          "date": "1965-06-10",
+          "aspect": "square"
+        }
+      ]
+    },
+    "Mercury-Saturn": {
+      "count": 19,
+      "by_type": {
+        "conjunction": 4,
+        "sextile": 4,
+        "square": 4,
+        "trine": 6,
+        "opposition": 1
+      },
+      "hits": [
+        {
+          "issuer": "AXIA Energia S.A.",
+          "tickers": [
+            "AXIA3"
+          ],
+          "date": "1962-06-11",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "CPFL ENERGIA S.A.",
+          "tickers": [
+            "CPFE3"
+          ],
+          "date": "1998-03-20",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "COGNA EDUCAÇÃO S.A.",
+          "tickers": [
+            "COGN3"
+          ],
+          "date": "1966-04-11",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "EQUATORIAL S.A.",
+          "tickers": [
+            "EQTL3"
+          ],
+          "date": "1999-06-16",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "BRADESPAR S.A.",
+          "tickers": [
+            "BRAP4"
+          ],
+          "date": "2000-03-30",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "Rede D'Or São Luiz S.A.",
+          "tickers": [
+            "RDOR3"
+          ],
+          "date": "2003-12-16",
+          "aspect": "opposition"
+        },
+        {
+          "issuer": "Cury Construtora e Incorporadora S.A.",
+          "tickers": [
+            "CURY3"
+          ],
+          "date": "2007-04-20",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "Brava Energia S.A.",
+          "tickers": [
+            "BRAV3"
+          ],
+          "date": "2010-06-08",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "AZZAS 2154 S.A.",
+          "tickers": [
+            "AZZA3"
+          ],
+          "date": "1972-09-01",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "BCO BTG PACTUAL S.A.",
+          "tickers": [
+            "BPAC11"
+          ],
+          "date": "1979-01-18",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "PETROLEO BRASILEIRO S.A. PETROBRAS",
+          "tickers": [
+            "PETR3",
+            "PETR4"
+          ],
+          "date": "1953-10-03",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "VALE S.A.",
+          "tickers": [
+            "VALE3"
+          ],
+          "date": "1943-01-11",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "TOTVS S.A.",
+          "tickers": [
+            "TOTS3"
+          ],
+          "date": "1983-12-13",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "BCO BRADESCO S.A.",
+          "tickers": [
+            "BBDC3",
+            "BBDC4"
+          ],
+          "date": "1943-01-05",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "CONSTRUTORA TENDA S.A.",
+          "tickers": [
+            "TEND3"
+          ],
+          "date": "1993-12-01",
+          "aspect": "square"
+        },
+        {
+          "issuer": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+          "tickers": [
+            "CYRE3"
+          ],
+          "date": "1993-12-01",
+          "aspect": "square"
+        },
+        {
+          "issuer": "CIA PARANAENSE DE ENERGIA - COPEL",
+          "tickers": [
+            "CPLE3"
+          ],
+          "date": "1954-10-26",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "BCO SANTANDER (BRASIL) S.A.",
+          "tickers": [
+            "SANB11"
+          ],
+          "date": "1985-08-09",
+          "aspect": "square"
+        },
+        {
+          "issuer": "LOJAS RENNER S.A.",
+          "tickers": [
+            "LREN3"
+          ],
+          "date": "1965-06-10",
+          "aspect": "square"
+        }
+      ]
+    },
+    "Mars-Saturn": {
+      "count": 16,
+      "by_type": {
+        "conjunction": 2,
+        "sextile": 4,
+        "square": 6,
+        "trine": 3,
+        "opposition": 1
+      },
+      "hits": [
+        {
+          "issuer": "AXIA Energia S.A.",
+          "tickers": [
+            "AXIA3"
+          ],
+          "date": "1962-06-11",
+          "aspect": "square"
+        },
+        {
+          "issuer": "ALLOS S.A.",
+          "tickers": [
+            "ALOS3"
+          ],
+          "date": "2003-07-08",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "SENDAS DISTRIBUIDORA S.A.",
+          "tickers": [
+            "ASAI3"
+          ],
+          "date": "2004-01-05",
+          "aspect": "square"
+        },
+        {
+          "issuer": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+          "tickers": [
+            "MULT3"
+          ],
+          "date": "2005-12-30",
+          "aspect": "square"
+        },
+        {
+          "issuer": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+          "tickers": [
+            "B3SA3"
+          ],
+          "date": "2007-12-14",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "Localiza Rent a Car S.A.",
+          "tickers": [
+            "RENT3"
+          ],
+          "date": "1973-09-28",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+          "tickers": [
+            "VAMO3"
+          ],
+          "date": "2015-09-21",
+          "aspect": "square"
+        },
+        {
+          "issuer": "VIBRA ENERGIA S/A",
+          "tickers": [
+            "VBBR3"
+          ],
+          "date": "1971-11-12",
+          "aspect": "square"
+        },
+        {
+          "issuer": "CIA SANEAMENTO BASICO EST SAO PAULO",
+          "tickers": [
+            "SBSP3"
+          ],
+          "date": "1973-09-06",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "C&A MODAS S.A.",
+          "tickers": [
+            "CEAB3"
+          ],
+          "date": "1981-01-12",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "COSAN S.A.",
+          "tickers": [
+            "CSAN3"
+          ],
+          "date": "1966-07-08",
+          "aspect": "square"
+        },
+        {
+          "issuer": "IGUATEMI S.A.",
+          "tickers": [
+            "IGTI11"
+          ],
+          "date": "1946-03-12",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "MINERVA S.A.",
+          "tickers": [
+            "BEEF3"
+          ],
+          "date": "1992-03-09",
+          "aspect": "conjunction"
+        },
+        {
+          "issuer": "MARCOPOLO S.A.",
+          "tickers": [
+            "POMO4"
+          ],
+          "date": "1949-08-06",
+          "aspect": "sextile"
+        },
+        {
+          "issuer": "METALURGICA GERDAU S.A.",
+          "tickers": [
+            "GOAU4"
+          ],
+          "date": "1901-02-01",
+          "aspect": "trine"
+        },
+        {
+          "issuer": "LOJAS RENNER S.A.",
+          "tickers": [
+            "LREN3"
+          ],
+          "date": "1965-06-10",
+          "aspect": "opposition"
+        }
+      ]
+    }
+  }
+}
