@@ -207,3 +207,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Observed fuel composition and supply transmission
 
 [Executed E27/E30/E32 inquiry](research/observed-fuel-composition/README.md) uses 16,290 distinct laboratory ethanol assays, 45 months of sales/production and 890 state-month price/share changes. Separates measured composition, legal standards, grade scenarios, actual upstream production and issuer attribution. No causal or celestial forecast claim.
+
+## Astrological thematic intelligence and economic systems
+
+[Five-industry, ten-company comparative inquiry](research/astrological-thematic-intelligence/README.md): actual tropical and Lahiri chart profiles, present and 2027 geometry, 74-issuer dyad incidence, source-linked financial mechanisms, rival thematic architectures and generative cross-industry possibilities. Distinguishes joint, distributed and convergent contacts; all 26 evaluable pair/class screens fail the exclusive-episode heuristic. No predictive fit or new mandatory Skill.
