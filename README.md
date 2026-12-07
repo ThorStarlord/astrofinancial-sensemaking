@@ -177,3 +177,7 @@ The [thematic systems method](skills/astrofinancial-sensemaking/references/thema
 ## Astrological thematic evolution
 
 The [thematic evolution method](skills/astrofinancial-sensemaking/references/thematic-evolution.md) develops emergence, persistence, recurrence, incomplete approaches and transformation of symbolic relations over months/years. The [executed seven-year comparison](research/thematic-evolution/README.md) uses 2,557 dates, the retained 56 Copom decisions, a 288-day fixed FOMC reference and date-qualified BB/Petrobras relationships, with orb/house/clock distinctions and structural joint-contact feasibility. It is qualitative research, not a new empirical model or forecasting claim; no new mandatory dependency.
+
+## Integrated longitudinal corporate practice
+
+[BBAS3 × PETR4, 2019–2025](research/integrated-bb-petrobras-longitudinal/README.md) exercises the existing financial, Western and Vedic thematic methods on 28 accounting quarters, two focal companies and sector peers, 2,557 daily reference dates and eight date-qualified anchor candidates. It contrasts credit-loss recognition, operating cash/production and accounting realization; retains alternative-anchor and filing-clock sensitivity and structural zero results. This is historical interpretive practice with executed geometry, not an empirical return model or new mandatory skill.
