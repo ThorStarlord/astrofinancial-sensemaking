@@ -12,6 +12,8 @@ Apply the pinned [market-environment method](https://github.com/tradermonty/clau
 
 ## Two independent interpretive branches and three clocks
 
+When a chart anchor supports actual houses, compose thematic occupation and lordship with the timing method in [thematic interpretation](thematic-interpretation.md); distinguish timed release charts from natal transit activation.
+
 Western: use verified geometry to select actual station, ingress, aspect or eclipse windows; calculate stable natal pair contacts when an issuer anchor supports them. A station is an apparent speed sign change, not an aspect; an ingress instant alone is not a full location-dependent mundane chart. Use [pinned mundane method](https://github.com/aryaminus/astro/blob/82df4c1c285cb470625373a716bab86c343e4b6e/skills/astrology/references/specialty-systems.md#L315-L355) as a traditional symbolic source, not a forecasting law. Retain alternative anchor interpretations. Group repeated slow-pair exact passes and contiguous activation as episodes, not independent samples.
 
 Vedic: obtain actual sidereal longitudes under a stated convention; independently interpret rashi lordship, dignity, Nakshatra, and qualified Gochar (transit) relationships using directed sign-count contacts where applicable. Distinguish entry into an exaltation sign from exact strength. Do not duplicate a Western angular aspect by shifting the entire zodiac. A rashi and mansion boundary can be the same event. Omit houses, Dashas, Vargas or local sunrise Panchanga if necessary inputs are unavailable. Broader methods may be recovered from qualified upstreams when the question warrants them, not automatically applied.
