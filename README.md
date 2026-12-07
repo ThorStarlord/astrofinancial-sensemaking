@@ -173,3 +173,7 @@ The [portable thematic method](skills/astrofinancial-sensemaking/references/them
 ## Astrological thematic systems and dynamic interaction
 
 The [thematic systems method](skills/astrofinancial-sensemaking/references/thematic-systems.md) composes differentiated house domains, actual carrier lords, independent Western aspects and Vedic directed contacts, and structural versus temporal changes alongside separate financial mechanisms. The [UK gilt scheduled-auction inquiry](research/thematic-systems/README.md) executes 17 windows across four frame/system conventions and shows that instrument/time-slot confounding defeats an attractive asset-specific house interpretation. Research-only replay; no new mandatory runtime, financial fit or causal claim.
+
+## Astrological thematic evolution
+
+The [thematic evolution method](skills/astrofinancial-sensemaking/references/thematic-evolution.md) develops emergence, persistence, recurrence, incomplete approaches and transformation of symbolic relations over months/years. The [executed seven-year comparison](research/thematic-evolution/README.md) uses 2,557 dates, the retained 56 Copom decisions, a 288-day fixed FOMC reference and date-qualified BB/Petrobras relationships, with orbit/house/clock distinctions and structural joint-contact feasibility. It is qualitative research, not a new empirical model or forecasting claim; no new mandatory dependency.

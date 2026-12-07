@@ -39,6 +39,8 @@ Investigate what actually changes: a carrier planet crosses sign/house, a direct
 
 For a qualified timed chart, compare a justified reference interval and declared primary convention to meaningful alternatives. A stable path requires the same ordered house and carrier sequence at every sampled instant, not just the same endpoints. Distinguish stable direct relations from stable longer paths. A common configuration shared by two asset groups cannot distinguish them unless a separate anchor or conditional interaction genuinely varies. Scheduled operational time is distinct from actual order, auction execution, publication and settlement. If an asset class always uses a particular time slot, house-based differences can be inseparable from the schedule. Test same-clock comparisons, paired same-date windows and calendar/time-only rivals before attributing specificity to a chart. Reassigning labels to the same schedule cannot create new geometry.
 
+For months-to-years investigations, use [thematic evolution](thematic-evolution.md) to distinguish persistence, recurrence, incomplete approaches, carrier changes and independent economic phases. The earlier chart topology and a later transit network are different objects.
+
 ## Turn composition into a discriminating question
 
 Compare a minimal placement/aspect reading with the relational reading using the same evidence; ask whether the new method exposes a different question, an ordinary confounder, a genuinely changed relation, or merely a richer description of known facts. Prefer a small contrast with a clear alternative. For example:
