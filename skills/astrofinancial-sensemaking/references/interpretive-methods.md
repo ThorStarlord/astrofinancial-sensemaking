@@ -18,6 +18,8 @@ Use [corporate anchors and comparative interpretation](anchor-analysis.md) to di
 
 For relationship-centered readings, use [institutional transmission and relational astrology](event-transmission.md) for a sourced traditional domicile path, Vedic sign-lord paths and a bounded, directed full sign-count graha-drishti convention. These are agent-applied methods from supplied positions, not new CLI features or qualified degree-strength calculations.
 
+For house and planetary thematic depth, including actual lordship, house occupation and cross-domain chart synthesis, apply [thematic interpretation](thematic-interpretation.md). The separate supplied-geometry classifier does not change the limitations of the existing geometry command.
+
 ## Turn a source into an investigable proposition
 
 Retain source, school, exact observation, interpretive scope, competing interpretation, and separate falsifiable hypothesis. Example: a mundane symbolic interpretation about instability could motivate a hypothesis about future absolute returns; select the time window and comparison before seeing reserved data. This mapping is a new research proposition, not a traditional rule, statistical result or financial recommendation. Omit the interpretation when the necessary chart factors or source are absent.

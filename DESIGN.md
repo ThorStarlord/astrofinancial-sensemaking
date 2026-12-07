@@ -113,3 +113,7 @@ Distinguish reported accrual stock from a market-reference mark of reported quan
 ## Material feedback and reflexivity (v0.5.21)
 
 Reuse portfolio allocation, institutional agency, collective subjectivity and integrated synthesis rather than expand the runtime. A marked asset balance is not usable liquidity or net funding capacity: distinguish liabilities, collateral eligibility, deadlines, transfer and intermediary capacity at the actual actor level. Document observed feedback links and policy damping; a forced-action loop can operate without measured belief revision. Western and Vedic interpretations can motivate different contextual questions without assigning return direction or replacing missing links. The UK gilt case supplies the worked example.
+
+## Thematic chart interpretation
+
+Add a portable supplied-geometry house classifier, separate from the existing ephemeris/snapshot interfaces. Its classical cusp-ruler and occupation results are mathematical relations, not a complete astrological judgment. Keep external calculation providers optional and separately licensed. The source-linked thematic method composes planet, sign, house, lordship, relationship and timing with independent economic analysis; compare alternate chart conventions and date/time uncertainty, and preserve absent houses for date-only anchors. The timed FOMC replay is research-only; no financial fit, new mandatory runtime or automatic scoring.
