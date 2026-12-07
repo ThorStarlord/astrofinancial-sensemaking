@@ -37,3 +37,6 @@ The [UK gilt/LDI crisis inquiry](https://github.com/ThorStarlord/astrofinancial-
 
 
 For symbolic systems alongside actual feedback mechanisms, use [thematic systems](thematic-systems.md). A house-lord path is not the same as the financial feedback path, and scheduled instrument/clock confounding can defeat an apparent chart-based distinction. Preserve simpler readings and meaningful counterexamples.
+
+
+For extended historical or prospective thematic development, [thematic evolution](thematic-evolution.md) composes actual financial phase histories with independent symbolic state histories; use meaningful evidence and changed cases rather than treating daily repetitions as new causal or statistical observations.

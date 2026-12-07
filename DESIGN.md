@@ -121,3 +121,7 @@ Add a portable supplied-geometry house classifier, separate from the existing ep
 ## Thematic systems
 
 Treat house-lord pathways as typed symbolic relations (source house, actual carrier, occupied house), not causal graphs or transitive aspects. Retain separately calculated contact relationships, interval and system sensitivity, and ordinary financial feedback. Compare chart reference changes to stable background geometry and explicit schedule rivals. No automatic score or mandatory graph runtime; the UK scheduled-auction research replay is optional and its outputs are not market evidence.
+
+## Thematic evolution
+
+Use typed symbolic state histories, contiguous runs, angular residual and root-bracket sensitivity, fixed-chart carrier histories, and robust date-only issuer edges. Keep exact-pass timing, calendar sampling, state runs, physical cycles and independently observed financial events separate. Check geometric feasibility and avoid changing the anchor or comparison to fit known outcomes. Research-only replay with external provider; no automatic thematic scores, new mandatory graph runtime or fitted financial model.
