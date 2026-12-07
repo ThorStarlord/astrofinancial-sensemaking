@@ -1,0 +1,84 @@
+{
+  "categories": {
+    "appliances": {
+      "budget_matched_shrinkage_no_group_outcomes": 0.10369371641498448,
+      "budget_split": 0.10399325126942845,
+      "budget_unsplit_second_estimation": 0.10351962722970012,
+      "income_matched_shrinkage_no_group_outcomes": 0.10374102523098061,
+      "income_split": 0.10400154817566132,
+      "income_unsplit_second_estimation": 0.10351962722970012,
+      "joint": 0.10431650142503827,
+      "n": 2932,
+      "waves": 14
+    },
+    "electronics": {
+      "budget_matched_shrinkage_no_group_outcomes": 0.1552477666989878,
+      "budget_split": 0.15517085935598587,
+      "budget_unsplit_second_estimation": 0.15509450201134378,
+      "income_matched_shrinkage_no_group_outcomes": 0.1551250433105434,
+      "income_split": 0.15499017587299505,
+      "income_unsplit_second_estimation": 0.15509450201134378,
+      "joint": 0.15570642619657243,
+      "n": 2945,
+      "waves": 14
+    },
+    "furniture": {
+      "budget_matched_shrinkage_no_group_outcomes": 0.0911405427621255,
+      "budget_split": 0.09112468988595715,
+      "budget_unsplit_second_estimation": 0.09107972019452942,
+      "income_matched_shrinkage_no_group_outcomes": 0.09120353566096004,
+      "income_split": 0.09138324877041877,
+      "income_unsplit_second_estimation": 0.09107972019452942,
+      "joint": 0.09170713174691587,
+      "n": 2907,
+      "waves": 14
+    },
+    "home_repairs": {
+      "budget_matched_shrinkage_no_group_outcomes": 0.1547413362889523,
+      "budget_split": 0.15507814828458655,
+      "budget_unsplit_second_estimation": 0.15456890620996475,
+      "income_matched_shrinkage_no_group_outcomes": 0.15452085455942918,
+      "income_split": 0.15475320037889181,
+      "income_unsplit_second_estimation": 0.15456890620996475,
+      "joint": 0.15593601465071324,
+      "n": 3098,
+      "waves": 14
+    },
+    "vacations": {
+      "budget_matched_shrinkage_no_group_outcomes": 0.14743518989691493,
+      "budget_split": 0.1473801120999864,
+      "budget_unsplit_second_estimation": 0.1473172229669204,
+      "income_matched_shrinkage_no_group_outcomes": 0.14762688560252615,
+      "income_split": 0.14800801544128486,
+      "income_unsplit_second_estimation": 0.1473172229669204,
+      "joint": 0.14904538345972068,
+      "n": 3118,
+      "waves": 14
+    },
+    "vehicles": {
+      "budget_matched_shrinkage_no_group_outcomes": 0.0846554368889598,
+      "budget_split": 0.08472242143113014,
+      "budget_unsplit_second_estimation": 0.08439108417538872,
+      "income_matched_shrinkage_no_group_outcomes": 0.08463621032539445,
+      "income_split": 0.08478088791765587,
+      "income_unsplit_second_estimation": 0.08439108417538872,
+      "joint": 0.08543587528869262,
+      "n": 2868,
+      "waves": 14
+    }
+  },
+  "coverage": {
+    "eligible_pairs": 25168,
+    "eligible_triples": 24199,
+    "matched_pairs": 14114,
+    "matched_triples": 5412
+  },
+  "method": "Same historical cells and n per subgroup, but substitute parent-cell outcome mean for subgroup mean. Control includes flag-dependent shrinkage but excludes its group-specific historical outcomes.",
+  "source": {
+    "attribution": "Source: Survey of Consumer Expectations, ©2013-2020 Federal Reserve Bank of New York. The SCE data are available without charge at https://www.newyorkfed.org/microeconomics/sce and may be used subject to license terms posted there. The New York Fed disclaims any responsibility for this analysis and interpretation of Survey of Consumer Expectations data.",
+    "bytes": 9948596,
+    "sha256": "28a7db5ab148914c03e5a54883f583ce628ed1ee178f188f29c2c70a0f615ad2",
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/microeconomics/interactive/downloads/sce-household-spending-microdata.xlsx",
+    "workbook_notice": "Source:  Survey of Consumer Expectations, © 2013-26 Federal Reserve Bank of New York (FRBNY).   The SCE data are available without charge at www.newyorkfed.org and may be used subject to license terms posted there.  FRBNY disclaims any responsibility or legal liability for this analysis and interpretation of Survey of Consumer Expectations data."
+  }
+}

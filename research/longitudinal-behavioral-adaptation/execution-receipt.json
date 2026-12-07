@@ -1,0 +1,41 @@
+{
+  "source_revision": "b93f1102e84d98b8d08bf12e54798ab84ae97e78",
+  "source_sha256": "28a7db5ab148914c03e5a54883f583ce628ed1ee178f188f29c2c70a0f615ad2",
+  "connector_checks": 265,
+  "runs": [
+    {
+      "run_id": 47803182512,
+      "job_id": 146574252753,
+      "revision": "53a5bbca1e4c3a485d15391fe5b03a66aa6fa7f0",
+      "output": "adaptation-result.json",
+      "status": "success"
+    },
+    {
+      "run_id": 47803471027,
+      "job_id": 146575220713,
+      "revision": "be51a6bc07c2f994e18ee2ee910b621351d74e6b",
+      "output": "circumstances-result.json",
+      "status": "success"
+    },
+    {
+      "run_id": 47803724236,
+      "job_id": 146576094126,
+      "revision": "17932c9252de7cf80b9c21f226144f82c8107eaa",
+      "output": "control-result.json",
+      "status": "success"
+    }
+  ],
+  "control_wins": {
+    "budgetUnsplit": 0,
+    "incomeUnsplit": 1,
+    "budgetMatched": 3,
+    "incomeMatched": 1
+  },
+  "coverage": {
+    "pairTotal": 78745,
+    "evalTotal": 46158,
+    "tripTotal": 28529,
+    "tripEval": 17868
+  },
+  "verification": "Exact original workbook hash in all runs; synthetic checks and hosted actual analyses succeeded; connector aggregate checks only."
+}
