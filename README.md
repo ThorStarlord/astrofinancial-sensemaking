@@ -189,3 +189,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Human-mediated thematic realization
 
 [March 2023 US banking stress](research/human-mediated-thematic-realization/README.md) compares published household information experiments, attention and actual interbank payment evidence with executed lending-stock and Treasury-yield comparisons and independent Western/Lahiri release-chart histories. Preserves co-timed but institutionally distinct decisions, timing counterexamples, and the difference between communication, belief, action and material capacity. No new fitted model, participant-data linkage or mandatory Skill.
+
+## Subjective judgment and material action
+
+[Judgment quality and successive horizons](research/subjective-judgment-action/README.md) reanalyses retained matched household observations using delayed historical base rates, calibration/resolution decomposition, and a changed travel-opportunity case. It implements a three-wave linked follow-up with synthetic controls; real microdata execution remains blocked. No new participant evidence or astrological fit is claimed.
