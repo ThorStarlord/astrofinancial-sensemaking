@@ -48,5 +48,4 @@ def run():
         result[str(year)]={'first_local_date':first,'last_local_date':last,'first_utc':start.isoformat(),'last_utc':end.isoformat(),'samples':len(rows),'counts':counts,'vedic_rashis':{b:sorted(set(r['vedic_rashi'][b] for r in rows)) for b in BODIES},'rows':rows}
     return {'provider':swe.version,'method':'Six-hour UTC samples over enlarged whole field-date bounds, not exact roots or individual exposure. Tropical major angular pairs at 3 degrees; Lahiri Shani directed third/seventh/tenth sign-count contacts. No financial or survey data joined.', 'windows':result}
 
-
 if __name__=='__main__':print(json.dumps(run(),indent=2,sort_keys=True))
