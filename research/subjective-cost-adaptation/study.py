@@ -177,15 +177,18 @@ def trans(a,b):
 
 def panel(old,new,year):
     keys=set(old)&set(new);positive={k for k,r in new.items() if r[2] is not None and r[2]>0}
-    if keys!=positive:raise ValueError('panel ID/positive panel-weight population mismatch')
-    pairs=[(old[k][0],new[k][0],new[k][2],old[k][3],new[k][3]) for k in sorted(keys)]
-    if abs(sum(x[2] for x in pairs)-len(pairs))>1:raise ValueError('panel weight sum mismatch')
+    expected={2024:4015,2025:4419}[year]
+    linkage={'common_ids':len(keys),'positive_weights':len(positive),'matched_positive':len(keys&positive),'positive_missing_prior':len(positive-keys),'matches_without_positive_weight':len(keys-positive),'positive_weight_sum':sum(new[k][2] for k in positive),'expected_positive_codebook':expected}
+    # Full documented positive-weight subset must be matched. Extra linked records without a panel weight are excluded, not imputed.
+    if positive-keys or len(positive)!=expected or abs(linkage['positive_weight_sum']-expected)>1:
+        return {'status':'not_evaluable_panel_weight_linkage','linkage':linkage}
+    pairs=[(old[k][0],new[k][0],new[k][2],old[k][3],new[k][3]) for k in sorted(positive)]
     retained=[p for p in pairs if p[0]['ef5c']==p[1]['ef5c']==1 and p[0]['i20']<=2 and p[1]['i20']<=2 and p[1]['i21_b']>=2]
     def summarize(pp):
         return stats([(w,trans(a,b)) for a,b,w,fa,fb in pp])
     def groups(pp):
         return partition([(w,trans(a,b),profile(b)) for a,b,w,fa,fb in pp],range(4),lambda x:x[2])
-    out={'matched_n':len(pairs),'earlier_n':len(old),'later_n':len(new),'all':summarize(pairs),'maintained_nominal_position':{'overall':summarize(retained),'later_profiles':groups(retained)}}
+    out={'status':'executed','linkage':linkage,'matched_n':len(pairs),'earlier_n':len(old),'later_n':len(new),'all':summarize(pairs),'maintained_nominal_position':{'overall':summarize(retained),'later_profiles':groups(retained)}}
     if year==2025:
         paid=[p for p in pairs if p[0]['ef5c']==p[1]['ef5c']==1]
         out['both_years_paid_bills']={'overall':summarize(paid),'later_difficulty':partition([(w,trans(a,b),b['ef5d']) for a,b,w,fa,fb in paid],(0,1),lambda x:x[2])}
