@@ -78,6 +78,8 @@ A transit in a natal house requires a qualified natal Ascendant/house frame; a p
 
 Compare Western and Vedic readings on their own terms before synthesis. Related geometries and similar themes are not independent evidence; disagreements in house or ruler conventions can be informative sensitivity, not something to erase.
 
+For interdependent domains, typed paths, changing chart topology and financial feedback, see [thematic systems](thematic-systems.md). Its schedule-confounding comparison distinguishes relational composition from asset-specific discrimination.
+
 ## Evaluate added interpretive value
 
 First compare the same financial question with and without the new house relations, holding available facts constant. Identify what new domain, relation or competing interpretation results, and whether it changes a research question or merely renames a known fact. Preserve a null result. For empirical work register the chart identity, time/location, convention, selected relation, comparison group, outcome, window, ordinary financial controls and eligible data before reserved outcomes are inspected. Check exclusive exposure and clustered event support before estimation. Distinguish symbolic E0, registered hypothesis and evidence; no trade decisions from the symbolism. See the repository's [worked BB/Petrobras and FOMC case](https://github.com/ThorStarlord/astrofinancial-sensemaking/tree/main/research/thematic-interpretation).

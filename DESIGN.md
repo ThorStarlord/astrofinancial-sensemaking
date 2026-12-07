@@ -117,3 +117,7 @@ Reuse portfolio allocation, institutional agency, collective subjectivity and in
 ## Thematic chart interpretation
 
 Add a portable supplied-geometry house classifier, separate from the existing ephemeris/snapshot interfaces. Its classical cusp-ruler and occupation results are mathematical relations, not a complete astrological judgment. Keep external calculation providers optional and separately licensed. The source-linked thematic method composes planet, sign, house, lordship, relationship and timing with independent economic analysis; compare alternate chart conventions and date/time uncertainty, and preserve absent houses for date-only anchors. The timed FOMC replay is research-only; no financial fit, new mandatory runtime or automatic scoring.
+
+## Thematic systems
+
+Treat house-lord pathways as typed symbolic relations (source house, actual carrier, occupied house), not causal graphs or transitive aspects. Retain separately calculated contact relationships, interval and system sensitivity, and ordinary financial feedback. Compare chart reference changes to stable background geometry and explicit schedule rivals. No automatic score or mandatory graph runtime; the UK scheduled-auction research replay is optional and its outputs are not market evidence.
