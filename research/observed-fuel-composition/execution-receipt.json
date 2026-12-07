@@ -1,0 +1,26 @@
+{
+  "base": "7a1e603cfb62d09ec6dea87987f29a97e15217e6",
+  "execution": {
+    "run_id": 47836384221,
+    "job_id": 146688309986,
+    "revision": "d322f6255af63620e9285b6a473dd1bfa538c6f7",
+    "success": true,
+    "aggregate_checks": 454,
+    "prior_quarter_checks": 24,
+    "output": "aggregate-result.json",
+    "source_scope": {
+      "lab_archives": 5,
+      "months": 9,
+      "unique_tests": 16290,
+      "sales_months": 45,
+      "price_contrast_months": 33
+    }
+  },
+  "geometry": {
+    "provider": "2.10.03",
+    "samples": 32,
+    "script_blob": "cc077c8d52b6693d0a1184ec3bba88b1d6833b6a",
+    "witness_blob": "e1e1250a53f51dee7bb03d3c85d571e436cd3099",
+    "full_output_sha256": "e8cf3264e8bd6496df1054b6245bcda45055c7eda21340d1803cd73890f76a95"
+  }
+}

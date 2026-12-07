@@ -1,0 +1,3730 @@
+{
+  "lab": {
+    "2024": {
+      "diagnostic": {
+        "ethanol_test_rows": 14488,
+        "identical_duplicate_test_rows": 7651,
+        "rows_in_selected_csv": 334653,
+        "unique_valid_samples": 6837,
+        "valid_test_rows_before_dedup": 14488
+      },
+      "ethanol_test_units": {
+        "% VOLUME": 14488
+      },
+      "members": [
+        {
+          "bytes": 29485530,
+          "month": "2024-07",
+          "name": "PMQC_2024_07.csv",
+          "sha256": "a7dfe8d015eddf3f8da16a8121afff941adb237778b5cbdf20ea1f931a328f5b"
+        },
+        {
+          "bytes": 25904021,
+          "month": "2024-08",
+          "name": "PMQC_2024_08.csv",
+          "sha256": "3d0a3b6e3329c13b58757aa96bc30534f921e3b03e3ec592c4e06b7ef90345ba"
+        },
+        {
+          "bytes": 27227057,
+          "month": "2024-09",
+          "name": "PMQC_2024_09.csv",
+          "sha256": "11d0868fd2865c025c0a1a772793678b0b9979d6cede3d7b30d7bba2416633f8"
+        }
+      ],
+      "months": {
+        "2024-07": {
+          "additized": {
+            "above_target_plus_1pp": 22,
+            "below_target_minus_1pp": 2,
+            "days_16_end": {
+              "mean": 27.595588235294116,
+              "n": 136
+            },
+            "days_1_15": {
+              "mean": 27.405797101449274,
+              "n": 207
+            },
+            "distinct_grade_samples_any_test": 343,
+            "distinct_grade_samples_ethanol_test": 343,
+            "histogram": {
+              "22.0": 1,
+              "25.0": 1,
+              "26.0": 31,
+              "27.0": 141,
+              "28.0": 147,
+              "29.0": 16,
+              "30.0": 3,
+              "31.0": 1,
+              "32.0": 1,
+              "33.0": 1
+            },
+            "max": 33,
+            "mean": 27.481049562682216,
+            "median": 27,
+            "min": 22,
+            "n": 343,
+            "near_target_1pp": 319,
+            "source_nonconforming": 8,
+            "states": {
+              "AL": {
+                "mean": 28.4375,
+                "n": 16
+              },
+              "BA": {
+                "mean": 27.666666666666668,
+                "n": 3
+              },
+              "CE": {
+                "mean": 28.208333333333332,
+                "n": 24
+              },
+              "DF": {
+                "mean": 27.157894736842106,
+                "n": 19
+              },
+              "ES": {
+                "mean": 26.9,
+                "n": 10
+              },
+              "GO": {
+                "mean": 27.551020408163264,
+                "n": 49
+              },
+              "MA": {
+                "mean": 27.25,
+                "n": 8
+              },
+              "MG": {
+                "mean": 27.9,
+                "n": 30
+              },
+              "MS": {
+                "mean": 27.4,
+                "n": 5
+              },
+              "PA": {
+                "mean": 26.6,
+                "n": 5
+              },
+              "PB": {
+                "mean": 28,
+                "n": 5
+              },
+              "PE": {
+                "mean": 27.42105263157895,
+                "n": 19
+              },
+              "PR": {
+                "mean": 27.13888888888889,
+                "n": 36
+              },
+              "RJ": {
+                "mean": 27.35,
+                "n": 20
+              },
+              "RN": {
+                "mean": 28,
+                "n": 1
+              },
+              "RS": {
+                "mean": 27.6,
+                "n": 5
+              },
+              "SC": {
+                "mean": 27.085714285714285,
+                "n": 35
+              },
+              "SE": {
+                "mean": 27.333333333333332,
+                "n": 15
+              },
+              "SP": {
+                "mean": 27.42105263157895,
+                "n": 38
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "common": {
+            "above_target_plus_1pp": 174,
+            "below_target_minus_1pp": 3,
+            "days_16_end": {
+              "mean": 27.62384105960265,
+              "n": 755
+            },
+            "days_1_15": {
+              "mean": 27.586120401337794,
+              "n": 1196
+            },
+            "distinct_grade_samples_any_test": 1951,
+            "distinct_grade_samples_ethanol_test": 1951,
+            "histogram": {
+              "23.0": 2,
+              "25.0": 1,
+              "26.0": 85,
+              "27.0": 860,
+              "28.0": 829,
+              "29.0": 149,
+              "30.0": 8,
+              "31.0": 8,
+              "33.0": 4,
+              "35.0": 2,
+              "37.0": 1,
+              "38.0": 1,
+              "50.0": 1
+            },
+            "max": 50,
+            "mean": 27.60071758072783,
+            "median": 28,
+            "min": 23,
+            "n": 1951,
+            "near_target_1pp": 1774,
+            "source_nonconforming": 29,
+            "states": {
+              "AL": {
+                "mean": 28.205128205128204,
+                "n": 39
+              },
+              "AP": {
+                "mean": 26.85185185185185,
+                "n": 27
+              },
+              "BA": {
+                "mean": 27.523255813953487,
+                "n": 86
+              },
+              "CE": {
+                "mean": 28.11320754716981,
+                "n": 53
+              },
+              "DF": {
+                "mean": 27.327272727272728,
+                "n": 55
+              },
+              "ES": {
+                "mean": 27.385964912280702,
+                "n": 57
+              },
+              "GO": {
+                "mean": 27.592334494773517,
+                "n": 287
+              },
+              "MA": {
+                "mean": 27.428571428571427,
+                "n": 70
+              },
+              "MG": {
+                "mean": 27.876237623762375,
+                "n": 202
+              },
+              "MS": {
+                "mean": 27.289473684210527,
+                "n": 38
+              },
+              "PA": {
+                "mean": 27.17808219178082,
+                "n": 73
+              },
+              "PB": {
+                "mean": 28.15686274509804,
+                "n": 51
+              },
+              "PE": {
+                "mean": 27.63157894736842,
+                "n": 57
+              },
+              "PR": {
+                "mean": 27.520661157024794,
+                "n": 121
+              },
+              "RJ": {
+                "mean": 27.588785046728972,
+                "n": 107
+              },
+              "RN": {
+                "mean": 28.036363636363635,
+                "n": 55
+              },
+              "RS": {
+                "mean": 27.939393939393938,
+                "n": 99
+              },
+              "SC": {
+                "mean": 26.955223880597014,
+                "n": 67
+              },
+              "SE": {
+                "mean": 27.77777777777778,
+                "n": 36
+              },
+              "SP": {
+                "mean": 27.506738544474395,
+                "n": 371
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "premium": {
+            "above_target_plus_1pp": 0,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": null,
+              "n": 0
+            },
+            "days_1_15": {
+              "mean": 25.5,
+              "n": 2
+            },
+            "distinct_grade_samples_any_test": 2,
+            "distinct_grade_samples_ethanol_test": 2,
+            "histogram": {
+              "25.0": 1,
+              "26.0": 1
+            },
+            "max": 26,
+            "mean": 25.5,
+            "median": 25.5,
+            "min": 25,
+            "n": 2,
+            "near_target_1pp": 2,
+            "source_nonconforming": 0,
+            "states": {
+              "MG": {
+                "mean": 25,
+                "n": 1
+              },
+              "PE": {
+                "mean": 26,
+                "n": 1
+              }
+            },
+            "unknown_source_conformity": 0
+          }
+        },
+        "2024-08": {
+          "additized": {
+            "above_target_plus_1pp": 26,
+            "below_target_minus_1pp": 3,
+            "days_16_end": {
+              "mean": 27.398058252427184,
+              "n": 103
+            },
+            "days_1_15": {
+              "mean": 27.85024154589372,
+              "n": 207
+            },
+            "distinct_grade_samples_any_test": 310,
+            "distinct_grade_samples_ethanol_test": 310,
+            "histogram": {
+              "25.0": 3,
+              "26.0": 15,
+              "27.0": 126,
+              "28.0": 140,
+              "29.0": 18,
+              "30.0": 2,
+              "31.0": 1,
+              "33.0": 2,
+              "35.0": 1,
+              "36.0": 1,
+              "50.0": 1
+            },
+            "max": 50,
+            "mean": 27.7,
+            "median": 28,
+            "min": 25,
+            "n": 310,
+            "near_target_1pp": 281,
+            "source_nonconforming": 8,
+            "states": {
+              "AL": {
+                "mean": 28.823529411764707,
+                "n": 17
+              },
+              "BA": {
+                "mean": 27.25,
+                "n": 4
+              },
+              "CE": {
+                "mean": 28.08695652173913,
+                "n": 23
+              },
+              "DF": {
+                "mean": 27.9,
+                "n": 10
+              },
+              "ES": {
+                "mean": 27.333333333333332,
+                "n": 12
+              },
+              "GO": {
+                "mean": 27.76923076923077,
+                "n": 52
+              },
+              "MA": {
+                "mean": 27,
+                "n": 4
+              },
+              "MG": {
+                "mean": 27.857142857142858,
+                "n": 28
+              },
+              "MS": {
+                "mean": 26.90909090909091,
+                "n": 11
+              },
+              "PA": {
+                "mean": 26.75,
+                "n": 4
+              },
+              "PB": {
+                "mean": 28.333333333333332,
+                "n": 3
+              },
+              "PE": {
+                "mean": 27.75,
+                "n": 16
+              },
+              "PR": {
+                "mean": 27.942857142857143,
+                "n": 35
+              },
+              "RJ": {
+                "mean": 27.235294117647058,
+                "n": 17
+              },
+              "RN": {
+                "mean": 28,
+                "n": 1
+              },
+              "SC": {
+                "mean": 27.4375,
+                "n": 32
+              },
+              "SE": {
+                "mean": 27.666666666666668,
+                "n": 12
+              },
+              "SP": {
+                "mean": 27.310344827586206,
+                "n": 29
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "common": {
+            "above_target_plus_1pp": 235,
+            "below_target_minus_1pp": 9,
+            "days_16_end": {
+              "mean": 27.540277777777778,
+              "n": 720
+            },
+            "days_1_15": {
+              "mean": 27.822259136212626,
+              "n": 1204
+            },
+            "distinct_grade_samples_any_test": 1924,
+            "distinct_grade_samples_ethanol_test": 1924,
+            "histogram": {
+              "25.0": 9,
+              "26.0": 73,
+              "27.0": 810,
+              "28.0": 797,
+              "29.0": 191,
+              "30.0": 19,
+              "31.0": 6,
+              "32.0": 2,
+              "33.0": 6,
+              "34.0": 2,
+              "36.0": 1,
+              "37.0": 1,
+              "41.0": 2,
+              "44.0": 2,
+              "46.0": 1,
+              "49.0": 1,
+              "55.0": 1
+            },
+            "max": 55,
+            "mean": 27.716735966735968,
+            "median": 28,
+            "min": 25,
+            "n": 1924,
+            "near_target_1pp": 1680,
+            "source_nonconforming": 44,
+            "states": {
+              "AL": {
+                "mean": 28.789473684210527,
+                "n": 38
+              },
+              "AP": {
+                "mean": 27.11111111111111,
+                "n": 27
+              },
+              "BA": {
+                "mean": 28.435294117647057,
+                "n": 85
+              },
+              "CE": {
+                "mean": 28.166666666666668,
+                "n": 54
+              },
+              "DF": {
+                "mean": 27.82051282051282,
+                "n": 39
+              },
+              "ES": {
+                "mean": 27.2,
+                "n": 55
+              },
+              "GO": {
+                "mean": 27.847389558232933,
+                "n": 249
+              },
+              "MA": {
+                "mean": 27.164383561643834,
+                "n": 73
+              },
+              "MG": {
+                "mean": 27.995121951219513,
+                "n": 205
+              },
+              "MS": {
+                "mean": 27.106382978723403,
+                "n": 47
+              },
+              "PA": {
+                "mean": 27.16216216216216,
+                "n": 74
+              },
+              "PB": {
+                "mean": 28.314814814814813,
+                "n": 54
+              },
+              "PE": {
+                "mean": 28.16393442622951,
+                "n": 61
+              },
+              "PR": {
+                "mean": 27.231404958677686,
+                "n": 121
+              },
+              "RJ": {
+                "mean": 27.635416666666668,
+                "n": 96
+              },
+              "RN": {
+                "mean": 28,
+                "n": 55
+              },
+              "RS": {
+                "mean": 28.192307692307693,
+                "n": 104
+              },
+              "SC": {
+                "mean": 27.314285714285713,
+                "n": 70
+              },
+              "SE": {
+                "mean": 27.794871794871796,
+                "n": 39
+              },
+              "SP": {
+                "mean": 27.45767195767196,
+                "n": 378
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "premium": {
+            "above_target_plus_1pp": 0,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": null,
+              "n": 0
+            },
+            "days_1_15": {
+              "mean": 26,
+              "n": 2
+            },
+            "distinct_grade_samples_any_test": 2,
+            "distinct_grade_samples_ethanol_test": 2,
+            "histogram": {
+              "26.0": 2
+            },
+            "max": 26,
+            "mean": 26,
+            "median": 26,
+            "min": 26,
+            "n": 2,
+            "near_target_1pp": 2,
+            "source_nonconforming": 0,
+            "states": {
+              "DF": {
+                "mean": 26,
+                "n": 2
+              }
+            },
+            "unknown_source_conformity": 0
+          }
+        },
+        "2024-09": {
+          "additized": {
+            "above_target_plus_1pp": 18,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": 27.435714285714287,
+              "n": 140
+            },
+            "days_1_15": {
+              "mean": 27.517241379310345,
+              "n": 203
+            },
+            "distinct_grade_samples_any_test": 343,
+            "distinct_grade_samples_ethanol_test": 343,
+            "histogram": {
+              "26.0": 23,
+              "27.0": 167,
+              "28.0": 135,
+              "29.0": 12,
+              "30.0": 3,
+              "32.0": 1,
+              "35.0": 2
+            },
+            "max": 35,
+            "mean": 27.483965014577258,
+            "median": 27,
+            "min": 26,
+            "n": 343,
+            "near_target_1pp": 325,
+            "source_nonconforming": 6,
+            "states": {
+              "AL": {
+                "mean": 28,
+                "n": 10
+              },
+              "BA": {
+                "mean": 27.25,
+                "n": 4
+              },
+              "CE": {
+                "mean": 28,
+                "n": 22
+              },
+              "DF": {
+                "mean": 27.40909090909091,
+                "n": 22
+              },
+              "ES": {
+                "mean": 27.25,
+                "n": 4
+              },
+              "GO": {
+                "mean": 27.636363636363637,
+                "n": 44
+              },
+              "MA": {
+                "mean": 27,
+                "n": 6
+              },
+              "MG": {
+                "mean": 27.80851063829787,
+                "n": 47
+              },
+              "MS": {
+                "mean": 27,
+                "n": 9
+              },
+              "PA": {
+                "mean": 26.857142857142858,
+                "n": 7
+              },
+              "PB": {
+                "mean": 28,
+                "n": 1
+              },
+              "PE": {
+                "mean": 28.045454545454547,
+                "n": 22
+              },
+              "PR": {
+                "mean": 27.20689655172414,
+                "n": 29
+              },
+              "RJ": {
+                "mean": 27.652173913043477,
+                "n": 23
+              },
+              "RN": {
+                "mean": 28,
+                "n": 5
+              },
+              "RS": {
+                "mean": 27,
+                "n": 1
+              },
+              "SC": {
+                "mean": 27.02777777777778,
+                "n": 36
+              },
+              "SE": {
+                "mean": 27.2,
+                "n": 15
+              },
+              "SP": {
+                "mean": 27.11111111111111,
+                "n": 36
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "common": {
+            "above_target_plus_1pp": 113,
+            "below_target_minus_1pp": 5,
+            "days_16_end": {
+              "mean": 27.481026785714285,
+              "n": 896
+            },
+            "days_1_15": {
+              "mean": 27.491541353383457,
+              "n": 1064
+            },
+            "distinct_grade_samples_any_test": 1960,
+            "distinct_grade_samples_ethanol_test": 1960,
+            "histogram": {
+              "20.0": 1,
+              "25.0": 4,
+              "26.0": 157,
+              "27.0": 973,
+              "28.0": 712,
+              "29.0": 79,
+              "30.0": 21,
+              "31.0": 4,
+              "33.0": 1,
+              "34.0": 1,
+              "35.0": 1,
+              "36.0": 1,
+              "40.0": 1,
+              "48.0": 1,
+              "49.0": 1,
+              "62.0": 1,
+              "83.0": 1
+            },
+            "max": 83,
+            "mean": 27.48673469387755,
+            "median": 27,
+            "min": 20,
+            "n": 1960,
+            "near_target_1pp": 1842,
+            "source_nonconforming": 36,
+            "states": {
+              "AL": {
+                "mean": 28.044444444444444,
+                "n": 45
+              },
+              "AP": {
+                "mean": 27.4,
+                "n": 25
+              },
+              "BA": {
+                "mean": 27.564705882352943,
+                "n": 85
+              },
+              "CE": {
+                "mean": 28,
+                "n": 55
+              },
+              "DF": {
+                "mean": 27.103448275862068,
+                "n": 58
+              },
+              "ES": {
+                "mean": 27.158730158730158,
+                "n": 63
+              },
+              "GO": {
+                "mean": 27.60144927536232,
+                "n": 276
+              },
+              "MA": {
+                "mean": 27.197183098591548,
+                "n": 71
+              },
+              "MG": {
+                "mean": 27.892473118279568,
+                "n": 186
+              },
+              "MS": {
+                "mean": 26.62,
+                "n": 50
+              },
+              "PA": {
+                "mean": 27.04225352112676,
+                "n": 71
+              },
+              "PB": {
+                "mean": 28.2,
+                "n": 55
+              },
+              "PE": {
+                "mean": 28.472727272727273,
+                "n": 55
+              },
+              "PR": {
+                "mean": 27.35433070866142,
+                "n": 127
+              },
+              "RJ": {
+                "mean": 27.452830188679247,
+                "n": 106
+              },
+              "RN": {
+                "mean": 28.02,
+                "n": 50
+              },
+              "RS": {
+                "mean": 28.009708737864077,
+                "n": 103
+              },
+              "SC": {
+                "mean": 27.21212121212121,
+                "n": 66
+              },
+              "SE": {
+                "mean": 27.61111111111111,
+                "n": 36
+              },
+              "SP": {
+                "mean": 27.045092838196286,
+                "n": 377
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "premium": {
+            "above_target_plus_1pp": 0,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": 25.5,
+              "n": 2
+            },
+            "days_1_15": {
+              "mean": null,
+              "n": 0
+            },
+            "distinct_grade_samples_any_test": 2,
+            "distinct_grade_samples_ethanol_test": 2,
+            "histogram": {
+              "25.0": 1,
+              "26.0": 1
+            },
+            "max": 26,
+            "mean": 25.5,
+            "median": 25.5,
+            "min": 25,
+            "n": 2,
+            "near_target_1pp": 2,
+            "source_nonconforming": 0,
+            "states": {
+              "DF": {
+                "mean": 26,
+                "n": 1
+              },
+              "GO": {
+                "mean": 25,
+                "n": 1
+              }
+            },
+            "unknown_source_conformity": 0
+          }
+        }
+      },
+      "receipt": {
+        "bytes": 28180006,
+        "sha256": "75e70fd54d57bae280eeae5829a696fc88004896680d42350256bc010bb5f8ca",
+        "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pmqc/pmqc_2024.zip"
+      },
+      "status": "executed",
+      "unrecognized_gasoline_labels": {}
+    },
+    "2025": {
+      "diagnostic": {
+        "ethanol_test_rows": 10621,
+        "identical_duplicate_test_rows": 5890,
+        "rows_in_selected_csv": 235341,
+        "unique_valid_samples": 4731,
+        "valid_test_rows_before_dedup": 10621
+      },
+      "ethanol_test_units": {
+        "% VOLUME": 10621
+      },
+      "members": [
+        {
+          "bytes": 8016475,
+          "month": "2025-07",
+          "name": "PMQC_2025_07.csv",
+          "sha256": "7f4ad732d9522d1a09a74b7c4e32ff86baaf9cb29ab439cf18b6efb1fa8c3646"
+        },
+        {
+          "bytes": 25719168,
+          "month": "2025-08",
+          "name": "PMQC_2025_08.csv",
+          "sha256": "f64904fb8bd34042e7cb3277c84fa714111d4eeb0f2560fdf74f7b3edc258115"
+        },
+        {
+          "bytes": 24440775,
+          "month": "2025-09",
+          "name": "PMQC_2025_09.csv",
+          "sha256": "8e0631896f066a75c2d73007090fea95a46e5a13fc425319683491b582db5f01"
+        }
+      ],
+      "months": {
+        "2025-07": {
+          "additized": {
+            "above_target_plus_1pp": 1,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": 27.36,
+              "n": 25
+            },
+            "days_1_15": {
+              "mean": 27.310344827586206,
+              "n": 29
+            },
+            "distinct_grade_samples_any_test": 54,
+            "distinct_grade_samples_ethanol_test": 54,
+            "histogram": {
+              "26.0": 8,
+              "27.0": 21,
+              "28.0": 24,
+              "29.0": 1
+            },
+            "max": 29,
+            "mean": 27.333333333333332,
+            "median": 27,
+            "min": 26,
+            "n": 54,
+            "near_target_1pp": 53,
+            "source_nonconforming": 0,
+            "states": {
+              "DF": {
+                "mean": 27.31578947368421,
+                "n": 19
+              },
+              "GO": {
+                "mean": 27.34285714285714,
+                "n": 35
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "common": {
+            "above_target_plus_1pp": 2,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": 27.45108695652174,
+              "n": 184
+            },
+            "days_1_15": {
+              "mean": 27.327956989247312,
+              "n": 186
+            },
+            "distinct_grade_samples_any_test": 370,
+            "distinct_grade_samples_ethanol_test": 370,
+            "histogram": {
+              "26.0": 33,
+              "27.0": 163,
+              "28.0": 172,
+              "29.0": 1,
+              "30.0": 1
+            },
+            "max": 30,
+            "mean": 27.38918918918919,
+            "median": 27,
+            "min": 26,
+            "n": 370,
+            "near_target_1pp": 368,
+            "source_nonconforming": 1,
+            "states": {
+              "DF": {
+                "mean": 27.226666666666667,
+                "n": 75
+              },
+              "GO": {
+                "mean": 27.43050847457627,
+                "n": 295
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "premium": {
+            "days_16_end": {
+              "mean": null,
+              "n": 0
+            },
+            "days_1_15": {
+              "mean": null,
+              "n": 0
+            },
+            "distinct_grade_samples_any_test": 0,
+            "distinct_grade_samples_ethanol_test": 0,
+            "n": 0,
+            "states": {}
+          }
+        },
+        "2025-08": {
+          "additized": {
+            "above_target_plus_1pp": 11,
+            "below_target_minus_1pp": 67,
+            "days_16_end": {
+              "mean": 30.238095238095237,
+              "n": 105
+            },
+            "days_1_15": {
+              "mean": 29.317073170731707,
+              "n": 205
+            },
+            "distinct_grade_samples_any_test": 311,
+            "distinct_grade_samples_ethanol_test": 310,
+            "histogram": {
+              "26.0": 2,
+              "27.0": 30,
+              "28.0": 35,
+              "29.0": 47,
+              "30.0": 107,
+              "31.0": 78,
+              "32.0": 11
+            },
+            "max": 32,
+            "mean": 29.629032258064516,
+            "median": 30,
+            "min": 26,
+            "n": 310,
+            "near_target_1pp": 232,
+            "source_nonconforming": 3,
+            "states": {
+              "AL": {
+                "mean": 29.615384615384617,
+                "n": 13
+              },
+              "BA": {
+                "mean": 30.333333333333332,
+                "n": 3
+              },
+              "CE": {
+                "mean": 29.8125,
+                "n": 16
+              },
+              "DF": {
+                "mean": 29.857142857142858,
+                "n": 21
+              },
+              "ES": {
+                "mean": 30,
+                "n": 13
+              },
+              "GO": {
+                "mean": 29.676470588235293,
+                "n": 34
+              },
+              "MA": {
+                "mean": 28.846153846153847,
+                "n": 13
+              },
+              "MG": {
+                "mean": 29.58974358974359,
+                "n": 39
+              },
+              "MS": {
+                "mean": 29.75,
+                "n": 4
+              },
+              "PA": {
+                "mean": 29.6,
+                "n": 5
+              },
+              "PB": {
+                "mean": 30,
+                "n": 2
+              },
+              "PE": {
+                "mean": 30.636363636363637,
+                "n": 11
+              },
+              "PR": {
+                "mean": 28.166666666666668,
+                "n": 24
+              },
+              "RJ": {
+                "mean": 29.448275862068964,
+                "n": 29
+              },
+              "RN": {
+                "mean": 30.666666666666668,
+                "n": 3
+              },
+              "RS": {
+                "mean": 31,
+                "n": 3
+              },
+              "SC": {
+                "mean": 29.5,
+                "n": 20
+              },
+              "SE": {
+                "mean": 30,
+                "n": 13
+              },
+              "SP": {
+                "mean": 29.954545454545453,
+                "n": 44
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "common": {
+            "above_target_plus_1pp": 94,
+            "below_target_minus_1pp": 220,
+            "days_16_end": {
+              "mean": 30.71122112211221,
+              "n": 606
+            },
+            "days_1_15": {
+              "mean": 29.82314049586777,
+              "n": 1210
+            },
+            "distinct_grade_samples_any_test": 1816,
+            "distinct_grade_samples_ethanol_test": 1816,
+            "histogram": {
+              "25.0": 2,
+              "26.0": 7,
+              "27.0": 70,
+              "28.0": 141,
+              "29.0": 263,
+              "30.0": 513,
+              "31.0": 726,
+              "32.0": 65,
+              "33.0": 21,
+              "34.0": 3,
+              "35.0": 1,
+              "37.0": 1,
+              "39.0": 1,
+              "48.0": 1,
+              "70.0": 1
+            },
+            "max": 70,
+            "mean": 30.119493392070485,
+            "median": 30,
+            "min": 25,
+            "n": 1816,
+            "near_target_1pp": 1502,
+            "source_nonconforming": 45,
+            "states": {
+              "AL": {
+                "mean": 30.46875,
+                "n": 32
+              },
+              "AP": {
+                "mean": 29.724137931034484,
+                "n": 29
+              },
+              "BA": {
+                "mean": 30.151162790697676,
+                "n": 86
+              },
+              "CE": {
+                "mean": 30.48936170212766,
+                "n": 47
+              },
+              "DF": {
+                "mean": 29.923076923076923,
+                "n": 65
+              },
+              "ES": {
+                "mean": 30,
+                "n": 42
+              },
+              "GO": {
+                "mean": 30.277591973244146,
+                "n": 299
+              },
+              "MA": {
+                "mean": 29.68,
+                "n": 50
+              },
+              "MG": {
+                "mean": 29.875,
+                "n": 192
+              },
+              "MS": {
+                "mean": 29.904761904761905,
+                "n": 21
+              },
+              "PA": {
+                "mean": 29.623376623376622,
+                "n": 77
+              },
+              "PB": {
+                "mean": 30.17391304347826,
+                "n": 46
+              },
+              "PE": {
+                "mean": 30.71698113207547,
+                "n": 53
+              },
+              "PR": {
+                "mean": 29.299065420560748,
+                "n": 107
+              },
+              "RJ": {
+                "mean": 29.76530612244898,
+                "n": 98
+              },
+              "RN": {
+                "mean": 29.795454545454547,
+                "n": 44
+              },
+              "RS": {
+                "mean": 30.928571428571427,
+                "n": 84
+              },
+              "SC": {
+                "mean": 30.076923076923077,
+                "n": 65
+              },
+              "SE": {
+                "mean": 30.5,
+                "n": 28
+              },
+              "SP": {
+                "mean": 30.373219373219374,
+                "n": 351
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "premium": {
+            "above_target_plus_1pp": 2,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": null,
+              "n": 0
+            },
+            "days_1_15": {
+              "mean": 26.333333333333332,
+              "n": 3
+            },
+            "distinct_grade_samples_any_test": 3,
+            "distinct_grade_samples_ethanol_test": 3,
+            "histogram": {
+              "25.0": 1,
+              "27.0": 2
+            },
+            "max": 27,
+            "mean": 26.333333333333332,
+            "median": 27,
+            "min": 25,
+            "n": 3,
+            "near_target_1pp": 1,
+            "source_nonconforming": 0,
+            "states": {
+              "MG": {
+                "mean": 26,
+                "n": 2
+              },
+              "SE": {
+                "mean": 27,
+                "n": 1
+              }
+            },
+            "unknown_source_conformity": 0
+          }
+        },
+        "2025-09": {
+          "additized": {
+            "above_target_plus_1pp": 22,
+            "below_target_minus_1pp": 3,
+            "days_16_end": {
+              "mean": 30.974137931034484,
+              "n": 116
+            },
+            "days_1_15": {
+              "mean": 30.51530612244898,
+              "n": 196
+            },
+            "distinct_grade_samples_any_test": 312,
+            "distinct_grade_samples_ethanol_test": 312,
+            "histogram": {
+              "25.0": 2,
+              "28.0": 1,
+              "29.0": 33,
+              "30.0": 83,
+              "31.0": 171,
+              "32.0": 18,
+              "33.0": 2,
+              "35.0": 1,
+              "71.0": 1
+            },
+            "max": 71,
+            "mean": 30.685897435897434,
+            "median": 31,
+            "min": 25,
+            "n": 312,
+            "near_target_1pp": 287,
+            "source_nonconforming": 7,
+            "states": {
+              "AL": {
+                "mean": 31.454545454545453,
+                "n": 11
+              },
+              "AP": {
+                "mean": 31,
+                "n": 1
+              },
+              "BA": {
+                "mean": 30.6,
+                "n": 5
+              },
+              "CE": {
+                "mean": 30.8125,
+                "n": 16
+              },
+              "DF": {
+                "mean": 30.73913043478261,
+                "n": 23
+              },
+              "ES": {
+                "mean": 30,
+                "n": 11
+              },
+              "GO": {
+                "mean": 30.86842105263158,
+                "n": 38
+              },
+              "MA": {
+                "mean": 29.545454545454547,
+                "n": 11
+              },
+              "MG": {
+                "mean": 30.548387096774192,
+                "n": 31
+              },
+              "MS": {
+                "mean": 31,
+                "n": 4
+              },
+              "PA": {
+                "mean": 30.25,
+                "n": 4
+              },
+              "PB": {
+                "mean": 30.4,
+                "n": 5
+              },
+              "PE": {
+                "mean": 30.333333333333332,
+                "n": 12
+              },
+              "PR": {
+                "mean": 30.25,
+                "n": 24
+              },
+              "RJ": {
+                "mean": 30.70967741935484,
+                "n": 31
+              },
+              "RN": {
+                "mean": 30,
+                "n": 4
+              },
+              "RS": {
+                "mean": 31,
+                "n": 2
+              },
+              "SC": {
+                "mean": 30.285714285714285,
+                "n": 21
+              },
+              "SE": {
+                "mean": 30.818181818181817,
+                "n": 11
+              },
+              "SP": {
+                "mean": 31.340425531914892,
+                "n": 47
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "common": {
+            "above_target_plus_1pp": 140,
+            "below_target_minus_1pp": 5,
+            "days_16_end": {
+              "mean": 30.74702380952381,
+              "n": 672
+            },
+            "days_1_15": {
+              "mean": 30.783375314861463,
+              "n": 1191
+            },
+            "distinct_grade_samples_any_test": 1863,
+            "distinct_grade_samples_ethanol_test": 1863,
+            "histogram": {
+              "21.0": 1,
+              "25.0": 1,
+              "27.0": 2,
+              "28.0": 1,
+              "29.0": 128,
+              "30.0": 398,
+              "31.0": 1192,
+              "32.0": 106,
+              "33.0": 22,
+              "34.0": 6,
+              "35.0": 2,
+              "36.0": 1,
+              "37.0": 1,
+              "56.0": 1,
+              "72.0": 1
+            },
+            "max": 72,
+            "mean": 30.770263016639827,
+            "median": 31,
+            "min": 21,
+            "n": 1863,
+            "near_target_1pp": 1718,
+            "source_nonconforming": 36,
+            "states": {
+              "AL": {
+                "mean": 31.34285714285714,
+                "n": 35
+              },
+              "AP": {
+                "mean": 30.321428571428573,
+                "n": 28
+              },
+              "BA": {
+                "mean": 30.773809523809526,
+                "n": 84
+              },
+              "CE": {
+                "mean": 31.104166666666668,
+                "n": 48
+              },
+              "DF": {
+                "mean": 31.054545454545455,
+                "n": 55
+              },
+              "ES": {
+                "mean": 30.11111111111111,
+                "n": 45
+              },
+              "GO": {
+                "mean": 31.01290322580645,
+                "n": 310
+              },
+              "MA": {
+                "mean": 30.50943396226415,
+                "n": 53
+              },
+              "MG": {
+                "mean": 30.675,
+                "n": 200
+              },
+              "MS": {
+                "mean": 30,
+                "n": 46
+              },
+              "PA": {
+                "mean": 30.435897435897434,
+                "n": 78
+              },
+              "PB": {
+                "mean": 30.790697674418606,
+                "n": 43
+              },
+              "PE": {
+                "mean": 30.725490196078432,
+                "n": 51
+              },
+              "PR": {
+                "mean": 30.438095238095237,
+                "n": 105
+              },
+              "RJ": {
+                "mean": 30.632653061224488,
+                "n": 98
+              },
+              "RN": {
+                "mean": 30.906976744186046,
+                "n": 43
+              },
+              "RS": {
+                "mean": 31.08235294117647,
+                "n": 85
+              },
+              "SC": {
+                "mean": 30.682539682539684,
+                "n": 63
+              },
+              "SE": {
+                "mean": 30.774193548387096,
+                "n": 31
+              },
+              "SP": {
+                "mean": 30.859116022099446,
+                "n": 362
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "premium": {
+            "above_target_plus_1pp": 1,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": null,
+              "n": 0
+            },
+            "days_1_15": {
+              "mean": 28.333333333333332,
+              "n": 3
+            },
+            "distinct_grade_samples_any_test": 3,
+            "distinct_grade_samples_ethanol_test": 3,
+            "histogram": {
+              "25.0": 1,
+              "26.0": 1,
+              "34.0": 1
+            },
+            "max": 34,
+            "mean": 28.333333333333332,
+            "median": 26,
+            "min": 25,
+            "n": 3,
+            "near_target_1pp": 2,
+            "source_nonconforming": 1,
+            "states": {
+              "MG": {
+                "mean": 30,
+                "n": 2
+              },
+              "SC": {
+                "mean": 25,
+                "n": 1
+              }
+            },
+            "unknown_source_conformity": 0
+          }
+        }
+      },
+      "receipt": {
+        "bytes": 24513334,
+        "sha256": "c25d8dcf0c93560085572c49327a077202c6ac33d24c87303c4bb34b60d383c2",
+        "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pmqc/pmqc_2025.zip"
+      },
+      "status": "executed",
+      "unrecognized_gasoline_labels": {}
+    },
+    "2026-07": {
+      "diagnostic": {
+        "ethanol_test_rows": 3073,
+        "identical_duplicate_test_rows": 1516,
+        "rows_in_selected_csv": 66074,
+        "unique_valid_samples": 1557,
+        "valid_test_rows_before_dedup": 3073
+      },
+      "ethanol_test_units": {
+        "% VOLUME": 3073
+      },
+      "members": [
+        {
+          "bytes": 15944872,
+          "month": "2026-07",
+          "name": "PMQC_2026_07.csv",
+          "sha256": "2d7dac6a9d7ca4fae64f97d26b16b5002020dafa40a389df6268f033edd1a481"
+        }
+      ],
+      "months": {
+        "2026-07": {
+          "additized": {
+            "above_target_plus_1pp": 13,
+            "below_target_minus_1pp": 1,
+            "days_16_end": {
+              "mean": 30.928571428571427,
+              "n": 70
+            },
+            "days_1_15": {
+              "mean": 30.716129032258063,
+              "n": 155
+            },
+            "distinct_grade_samples_any_test": 225,
+            "distinct_grade_samples_ethanol_test": 225,
+            "histogram": {
+              "28.0": 1,
+              "29.0": 5,
+              "30.0": 51,
+              "31.0": 155,
+              "32.0": 11,
+              "33.0": 2
+            },
+            "max": 33,
+            "mean": 30.782222222222224,
+            "median": 31,
+            "min": 28,
+            "n": 225,
+            "near_target_1pp": 211,
+            "source_nonconforming": 2,
+            "states": {
+              "AL": {
+                "mean": 30.875,
+                "n": 16
+              },
+              "CE": {
+                "mean": 30.88888888888889,
+                "n": 18
+              },
+              "ES": {
+                "mean": 31.058823529411764,
+                "n": 17
+              },
+              "MA": {
+                "mean": 30.714285714285715,
+                "n": 7
+              },
+              "MG": {
+                "mean": 30.86111111111111,
+                "n": 36
+              },
+              "PA": {
+                "mean": 30.333333333333332,
+                "n": 6
+              },
+              "PB": {
+                "mean": 31,
+                "n": 3
+              },
+              "PE": {
+                "mean": 31.071428571428573,
+                "n": 14
+              },
+              "PR": {
+                "mean": 30.642857142857142,
+                "n": 28
+              },
+              "RJ": {
+                "mean": 30.62857142857143,
+                "n": 35
+              },
+              "RN": {
+                "mean": 30.666666666666668,
+                "n": 9
+              },
+              "SC": {
+                "mean": 30.75,
+                "n": 12
+              },
+              "SE": {
+                "mean": 30.642857142857142,
+                "n": 14
+              },
+              "SP": {
+                "mean": 30.8,
+                "n": 10
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "common": {
+            "above_target_plus_1pp": 89,
+            "below_target_minus_1pp": 1,
+            "days_16_end": {
+              "mean": 30.920081967213115,
+              "n": 488
+            },
+            "days_1_15": {
+              "mean": 30.81516587677725,
+              "n": 844
+            },
+            "distinct_grade_samples_any_test": 1333,
+            "distinct_grade_samples_ethanol_test": 1332,
+            "histogram": {
+              "23.0": 1,
+              "29.0": 52,
+              "30.0": 233,
+              "31.0": 957,
+              "32.0": 65,
+              "33.0": 19,
+              "34.0": 1,
+              "35.0": 2,
+              "39.0": 1,
+              "59.0": 1
+            },
+            "max": 59,
+            "mean": 30.853603603603602,
+            "median": 31,
+            "min": 23,
+            "n": 1332,
+            "near_target_1pp": 1242,
+            "source_nonconforming": 25,
+            "states": {
+              "AL": {
+                "mean": 31.133333333333333,
+                "n": 30
+              },
+              "AP": {
+                "mean": 30.482758620689655,
+                "n": 29
+              },
+              "BA": {
+                "mean": 31.181818181818183,
+                "n": 88
+              },
+              "CE": {
+                "mean": 31.130434782608695,
+                "n": 46
+              },
+              "ES": {
+                "mean": 31.026315789473685,
+                "n": 38
+              },
+              "MA": {
+                "mean": 30.473684210526315,
+                "n": 57
+              },
+              "MG": {
+                "mean": 30.674285714285713,
+                "n": 175
+              },
+              "PA": {
+                "mean": 30.75,
+                "n": 76
+              },
+              "PB": {
+                "mean": 31.266666666666666,
+                "n": 45
+              },
+              "PE": {
+                "mean": 30.74,
+                "n": 50
+              },
+              "PR": {
+                "mean": 30.679611650485437,
+                "n": 103
+              },
+              "RJ": {
+                "mean": 30.74468085106383,
+                "n": 94
+              },
+              "RN": {
+                "mean": 31.105263157894736,
+                "n": 38
+              },
+              "RS": {
+                "mean": 30.7816091954023,
+                "n": 87
+              },
+              "SC": {
+                "mean": 30.66216216216216,
+                "n": 74
+              },
+              "SE": {
+                "mean": 30.607142857142858,
+                "n": 28
+              },
+              "SP": {
+                "mean": 31.029197080291972,
+                "n": 274
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "premium": {
+            "days_16_end": {
+              "mean": null,
+              "n": 0
+            },
+            "days_1_15": {
+              "mean": null,
+              "n": 0
+            },
+            "distinct_grade_samples_any_test": 0,
+            "distinct_grade_samples_ethanol_test": 0,
+            "n": 0,
+            "states": {}
+          }
+        }
+      },
+      "receipt": {
+        "bytes": 832245,
+        "sha256": "25d2fbe363e8b9b7365098e6d488214f710ba2357211f123139503c98ebf10d8",
+        "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pmqc/pmqc_2026_07.zip"
+      },
+      "status": "executed",
+      "unrecognized_gasoline_labels": {}
+    },
+    "2026-08": {
+      "diagnostic": {
+        "ethanol_test_rows": 2985,
+        "identical_duplicate_test_rows": 1405,
+        "rows_in_selected_csv": 64782,
+        "unique_valid_samples": 1580,
+        "valid_test_rows_before_dedup": 2985
+      },
+      "ethanol_test_units": {
+        "% VOLUME": 2985
+      },
+      "members": [
+        {
+          "bytes": 15618362,
+          "month": "2026-08",
+          "name": "PMQC_2026_08.csv",
+          "sha256": "7792648bc3f37dcc4995ff57c61f17b497e56c738bb4bb85c58b747c8f3aeafe"
+        }
+      ],
+      "months": {
+        "2026-08": {
+          "additized": {
+            "above_target_plus_1pp": 6,
+            "below_target_minus_1pp": 14,
+            "days_16_end": {
+              "mean": 32.36666666666667,
+              "n": 90
+            },
+            "days_1_15": {
+              "mean": 31.875,
+              "n": 168
+            },
+            "distinct_grade_samples_any_test": 258,
+            "distinct_grade_samples_ethanol_test": 258,
+            "histogram": {
+              "29.0": 4,
+              "30.0": 10,
+              "31.0": 64,
+              "32.0": 80,
+              "33.0": 94,
+              "34.0": 4,
+              "35.0": 2
+            },
+            "max": 35,
+            "mean": 32.04651162790697,
+            "median": 32,
+            "min": 29,
+            "n": 258,
+            "near_target_1pp": 238,
+            "source_nonconforming": 7,
+            "states": {
+              "AL": {
+                "mean": 32,
+                "n": 11
+              },
+              "BA": {
+                "mean": 32,
+                "n": 2
+              },
+              "CE": {
+                "mean": 31.94736842105263,
+                "n": 19
+              },
+              "ES": {
+                "mean": 32.09090909090909,
+                "n": 11
+              },
+              "MA": {
+                "mean": 32.27272727272727,
+                "n": 11
+              },
+              "MG": {
+                "mean": 32.19565217391305,
+                "n": 46
+              },
+              "PA": {
+                "mean": 31.428571428571427,
+                "n": 7
+              },
+              "PB": {
+                "mean": 32.25,
+                "n": 4
+              },
+              "PE": {
+                "mean": 32.57142857142857,
+                "n": 14
+              },
+              "PR": {
+                "mean": 31.636363636363637,
+                "n": 22
+              },
+              "RJ": {
+                "mean": 32.073170731707314,
+                "n": 41
+              },
+              "RN": {
+                "mean": 33,
+                "n": 2
+              },
+              "RS": {
+                "mean": 31.5,
+                "n": 2
+              },
+              "SC": {
+                "mean": 31.5,
+                "n": 28
+              },
+              "SE": {
+                "mean": 32.06666666666667,
+                "n": 15
+              },
+              "SP": {
+                "mean": 32.52173913043478,
+                "n": 23
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "common": {
+            "above_target_plus_1pp": 61,
+            "below_target_minus_1pp": 27,
+            "days_16_end": {
+              "mean": 32.789579158316634,
+              "n": 499
+            },
+            "days_1_15": {
+              "mean": 32.06380368098159,
+              "n": 815
+            },
+            "distinct_grade_samples_any_test": 1314,
+            "distinct_grade_samples_ethanol_test": 1314,
+            "histogram": {
+              "29.0": 4,
+              "30.0": 23,
+              "31.0": 297,
+              "32.0": 394,
+              "33.0": 535,
+              "34.0": 34,
+              "35.0": 17,
+              "36.0": 3,
+              "37.0": 1,
+              "41.0": 1,
+              "43.0": 1,
+              "50.0": 1,
+              "51.0": 1,
+              "66.0": 1,
+              "71.0": 1
+            },
+            "max": 71,
+            "mean": 32.339421613394215,
+            "median": 32,
+            "min": 29,
+            "n": 1314,
+            "near_target_1pp": 1226,
+            "source_nonconforming": 62,
+            "states": {
+              "AL": {
+                "mean": 32.31428571428572,
+                "n": 35
+              },
+              "AP": {
+                "mean": 32.310344827586206,
+                "n": 29
+              },
+              "BA": {
+                "mean": 32.724137931034484,
+                "n": 87
+              },
+              "CE": {
+                "mean": 32.333333333333336,
+                "n": 45
+              },
+              "ES": {
+                "mean": 32.8,
+                "n": 45
+              },
+              "MA": {
+                "mean": 32.45283018867924,
+                "n": 53
+              },
+              "MG": {
+                "mean": 32.34782608695652,
+                "n": 184
+              },
+              "PA": {
+                "mean": 31.69333333333333,
+                "n": 75
+              },
+              "PB": {
+                "mean": 32.77272727272727,
+                "n": 44
+              },
+              "PE": {
+                "mean": 32.816326530612244,
+                "n": 49
+              },
+              "PR": {
+                "mean": 31.925925925925927,
+                "n": 108
+              },
+              "RJ": {
+                "mean": 32.23863636363637,
+                "n": 88
+              },
+              "RN": {
+                "mean": 32.022222222222226,
+                "n": 45
+              },
+              "RS": {
+                "mean": 31.51764705882353,
+                "n": 85
+              },
+              "SC": {
+                "mean": 31.473684210526315,
+                "n": 57
+              },
+              "SE": {
+                "mean": 31.6,
+                "n": 25
+              },
+              "SP": {
+                "mean": 32.92307692307692,
+                "n": 260
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "premium": {
+            "above_target_plus_1pp": 0,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": 24.75,
+              "n": 4
+            },
+            "days_1_15": {
+              "mean": 25,
+              "n": 4
+            },
+            "distinct_grade_samples_any_test": 8,
+            "distinct_grade_samples_ethanol_test": 8,
+            "histogram": {
+              "24.0": 2,
+              "25.0": 5,
+              "26.0": 1
+            },
+            "max": 26,
+            "mean": 24.875,
+            "median": 25,
+            "min": 24,
+            "n": 8,
+            "near_target_1pp": 8,
+            "source_nonconforming": 0,
+            "states": {
+              "MG": {
+                "mean": 25.333333333333332,
+                "n": 3
+              },
+              "PE": {
+                "mean": 25,
+                "n": 1
+              },
+              "PR": {
+                "mean": 25,
+                "n": 1
+              },
+              "SC": {
+                "mean": 24,
+                "n": 1
+              },
+              "SE": {
+                "mean": 24.5,
+                "n": 2
+              }
+            },
+            "unknown_source_conformity": 0
+          }
+        }
+      },
+      "receipt": {
+        "bytes": 830151,
+        "sha256": "4d8ea72a3459fae0961ce8a8be73e5b0d3d42a6d83d2712e50a8fe53d04674a9",
+        "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pmqc/pmqc_2026_08.zip"
+      },
+      "status": "executed",
+      "unrecognized_gasoline_labels": {}
+    },
+    "2026-09": {
+      "diagnostic": {
+        "ethanol_test_rows": 3080,
+        "identical_duplicate_test_rows": 1495,
+        "rows_in_selected_csv": 66225,
+        "unique_valid_samples": 1585,
+        "valid_test_rows_before_dedup": 3080
+      },
+      "ethanol_test_units": {
+        "% VOLUME": 3080
+      },
+      "members": [
+        {
+          "bytes": 15937906,
+          "month": "2026-09",
+          "name": "PMQC_2026_09.csv",
+          "sha256": "cecf8ac7d4eadddc65c7238f19c7a63498af3fc0273abbfc9828803a2cf67b7d"
+        }
+      ],
+      "months": {
+        "2026-09": {
+          "additized": {
+            "above_target_plus_1pp": 23,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": 32.78703703703704,
+              "n": 108
+            },
+            "days_1_15": {
+              "mean": 32.75471698113208,
+              "n": 159
+            },
+            "distinct_grade_samples_any_test": 267,
+            "distinct_grade_samples_ethanol_test": 267,
+            "histogram": {
+              "31.0": 13,
+              "32.0": 70,
+              "33.0": 161,
+              "34.0": 14,
+              "35.0": 7,
+              "36.0": 2
+            },
+            "max": 36,
+            "mean": 32.767790262172284,
+            "median": 33,
+            "min": 31,
+            "n": 267,
+            "near_target_1pp": 244,
+            "source_nonconforming": 23,
+            "states": {
+              "AL": {
+                "mean": 33.18181818181818,
+                "n": 11
+              },
+              "AP": {
+                "mean": 33,
+                "n": 1
+              },
+              "BA": {
+                "mean": 33.333333333333336,
+                "n": 6
+              },
+              "CE": {
+                "mean": 32.65,
+                "n": 20
+              },
+              "ES": {
+                "mean": 32.8125,
+                "n": 16
+              },
+              "MA": {
+                "mean": 33.61538461538461,
+                "n": 13
+              },
+              "MG": {
+                "mean": 32.76086956521739,
+                "n": 46
+              },
+              "PA": {
+                "mean": 33.142857142857146,
+                "n": 7
+              },
+              "PB": {
+                "mean": 32.5,
+                "n": 2
+              },
+              "PE": {
+                "mean": 33.15,
+                "n": 20
+              },
+              "PR": {
+                "mean": 32,
+                "n": 35
+              },
+              "RJ": {
+                "mean": 32.95,
+                "n": 40
+              },
+              "RN": {
+                "mean": 33,
+                "n": 2
+              },
+              "RS": {
+                "mean": 32,
+                "n": 1
+              },
+              "SC": {
+                "mean": 32.10526315789474,
+                "n": 19
+              },
+              "SE": {
+                "mean": 32.92857142857143,
+                "n": 14
+              },
+              "SP": {
+                "mean": 33,
+                "n": 14
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "common": {
+            "above_target_plus_1pp": 95,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": 33.01913875598086,
+              "n": 418
+            },
+            "days_1_15": {
+              "mean": 32.83835005574136,
+              "n": 897
+            },
+            "distinct_grade_samples_any_test": 1316,
+            "distinct_grade_samples_ethanol_test": 1315,
+            "histogram": {
+              "31.0": 39,
+              "32.0": 336,
+              "33.0": 845,
+              "34.0": 62,
+              "35.0": 19,
+              "36.0": 3,
+              "37.0": 4,
+              "38.0": 1,
+              "39.0": 1,
+              "41.0": 1,
+              "59.0": 1,
+              "63.0": 1,
+              "71.0": 1,
+              "72.0": 1
+            },
+            "max": 72,
+            "mean": 32.895817490494295,
+            "median": 33,
+            "min": 31,
+            "n": 1315,
+            "near_target_1pp": 1220,
+            "source_nonconforming": 95,
+            "states": {
+              "AL": {
+                "mean": 33.22857142857143,
+                "n": 35
+              },
+              "AP": {
+                "mean": 32.92857142857143,
+                "n": 28
+              },
+              "BA": {
+                "mean": 33.46987951807229,
+                "n": 83
+              },
+              "CE": {
+                "mean": 33.18181818181818,
+                "n": 44
+              },
+              "ES": {
+                "mean": 32.95,
+                "n": 40
+              },
+              "MA": {
+                "mean": 33.3921568627451,
+                "n": 51
+              },
+              "MG": {
+                "mean": 32.62162162162162,
+                "n": 185
+              },
+              "PA": {
+                "mean": 32.74666666666667,
+                "n": 75
+              },
+              "PB": {
+                "mean": 33.13333333333333,
+                "n": 45
+              },
+              "PE": {
+                "mean": 33.25,
+                "n": 44
+              },
+              "PR": {
+                "mean": 32.14736842105263,
+                "n": 95
+              },
+              "RJ": {
+                "mean": 33.31460674157304,
+                "n": 89
+              },
+              "RN": {
+                "mean": 32.82222222222222,
+                "n": 45
+              },
+              "RS": {
+                "mean": 32.54651162790697,
+                "n": 86
+              },
+              "SC": {
+                "mean": 32.059701492537314,
+                "n": 67
+              },
+              "SE": {
+                "mean": 32.964285714285715,
+                "n": 28
+              },
+              "SP": {
+                "mean": 33.10181818181818,
+                "n": 275
+              }
+            },
+            "unknown_source_conformity": 0
+          },
+          "premium": {
+            "above_target_plus_1pp": 0,
+            "below_target_minus_1pp": 0,
+            "days_16_end": {
+              "mean": 26,
+              "n": 1
+            },
+            "days_1_15": {
+              "mean": 25.5,
+              "n": 2
+            },
+            "distinct_grade_samples_any_test": 3,
+            "distinct_grade_samples_ethanol_test": 3,
+            "histogram": {
+              "25.0": 1,
+              "26.0": 2
+            },
+            "max": 26,
+            "mean": 25.666666666666668,
+            "median": 26,
+            "min": 25,
+            "n": 3,
+            "near_target_1pp": 3,
+            "source_nonconforming": 0,
+            "states": {
+              "MG": {
+                "mean": 26,
+                "n": 2
+              },
+              "PR": {
+                "mean": 25,
+                "n": 1
+              }
+            },
+            "unknown_source_conformity": 0
+          }
+        }
+      },
+      "receipt": {
+        "bytes": 838040,
+        "sha256": "98721074799569affbbcbd99e173f42e26cb1107fceed707af7fe4975e95c6ab",
+        "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/pmqc/pmqc_2026_09.zip"
+      },
+      "status": "executed",
+      "unrecognized_gasoline_labels": {}
+    }
+  },
+  "matched_state_comparisons": [
+    {
+      "equal_state_change_pp": -0.04410781557360029,
+      "grade": "common",
+      "jul_n": 1951,
+      "matched_states": [
+        "AL",
+        "AP",
+        "BA",
+        "CE",
+        "DF",
+        "ES",
+        "GO",
+        "MA",
+        "MG",
+        "MS",
+        "PA",
+        "PB",
+        "PE",
+        "PR",
+        "RJ",
+        "RN",
+        "RS",
+        "SC",
+        "SE",
+        "SP"
+      ],
+      "raw_change_pp": -0.11398288685028035,
+      "sep_n": 1960,
+      "year": 2024
+    },
+    {
+      "equal_state_change_pp": 0.00841716667548747,
+      "grade": "additized",
+      "jul_n": 343,
+      "matched_states": [
+        "AL",
+        "CE",
+        "DF",
+        "GO",
+        "MG",
+        "PE",
+        "PR",
+        "RJ",
+        "SC",
+        "SE",
+        "SP"
+      ],
+      "raw_change_pp": 0.002915451895042054,
+      "sep_n": 343,
+      "year": 2024
+    },
+    {
+      "equal_state_change_pp": null,
+      "grade": "premium",
+      "jul_n": 2,
+      "matched_states": [],
+      "raw_change_pp": 0,
+      "sep_n": 2,
+      "year": 2024
+    },
+    {
+      "equal_state_change_pp": 3.7051367695544837,
+      "grade": "common",
+      "jul_n": 370,
+      "matched_states": [
+        "DF",
+        "GO"
+      ],
+      "raw_change_pp": 3.3810738274506384,
+      "sep_n": 1863,
+      "year": 2025
+    },
+    {
+      "equal_state_change_pp": 3.474452435436419,
+      "grade": "additized",
+      "jul_n": 54,
+      "matched_states": [
+        "DF",
+        "GO"
+      ],
+      "raw_change_pp": 3.352564102564102,
+      "sep_n": 312,
+      "year": 2025
+    },
+    {
+      "equal_state_change_pp": 2.0817746581735643,
+      "grade": "common",
+      "jul_n": 1332,
+      "matched_states": [
+        "AL",
+        "AP",
+        "BA",
+        "CE",
+        "ES",
+        "MA",
+        "MG",
+        "PA",
+        "PB",
+        "PE",
+        "PR",
+        "RJ",
+        "RN",
+        "RS",
+        "SC",
+        "SE",
+        "SP"
+      ],
+      "raw_change_pp": 2.0422138868906927,
+      "sep_n": 1315,
+      "year": 2026
+    },
+    {
+      "equal_state_change_pp": 1.931948451837569,
+      "grade": "additized",
+      "jul_n": 225,
+      "matched_states": [
+        "AL",
+        "CE",
+        "ES",
+        "MG",
+        "PE",
+        "PR",
+        "RJ",
+        "SC",
+        "SE",
+        "SP"
+      ],
+      "raw_change_pp": 1.98556803995006,
+      "sep_n": 267,
+      "year": 2026
+    }
+  ],
+  "prices": {
+    "diagnostics": [
+      {
+        "selected_rows": 2429,
+        "sheet": "ESTADOS - DESDE JANEIRO DE 2013",
+        "status": "matched"
+      }
+    ],
+    "matched_state_counts": {
+      "2023-01": 27,
+      "2023-02": 27,
+      "2023-03": 27,
+      "2023-04": 27,
+      "2023-05": 27,
+      "2023-06": 27,
+      "2023-07": 27,
+      "2023-08": 27,
+      "2023-09": 27,
+      "2023-10": 27,
+      "2023-11": 27,
+      "2023-12": 27,
+      "2024-01": 27,
+      "2024-02": 27,
+      "2024-03": 27,
+      "2024-04": 27,
+      "2024-05": 27,
+      "2024-06": 27,
+      "2024-07": 27,
+      "2024-08": 27,
+      "2024-09": 27,
+      "2024-10": 27,
+      "2024-11": 27,
+      "2024-12": 27,
+      "2025-01": 27,
+      "2025-02": 27,
+      "2025-03": 27,
+      "2025-04": 27,
+      "2025-05": 27,
+      "2025-06": 27,
+      "2025-07": 27,
+      "2025-08": 27,
+      "2025-09": 27,
+      "2025-10": 27,
+      "2025-11": 27,
+      "2025-12": 27,
+      "2026-01": 26,
+      "2026-02": 27,
+      "2026-03": 27,
+      "2026-04": 27,
+      "2026-05": 27,
+      "2026-06": 27,
+      "2026-07": 27,
+      "2026-08": 27,
+      "2026-09": 27
+    },
+    "receipt": {
+      "bytes": 2868051,
+      "sha256": "405055d334abbe4e44e906e9ffc3f572caf54f229e04864e41c898af39138a6e",
+      "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/arquivos-precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/mensal/mensal-estados-desde-jan2013.xlsx"
+    },
+    "status": "executed"
+  },
+  "production": {
+    "months": {
+      "2023-01": {
+        "anhydrous": 330257.793,
+        "hydrated_production": 313992.7360000001
+      },
+      "2023-02": {
+        "anhydrous": 252832.58399999997,
+        "hydrated_production": 293407.335
+      },
+      "2023-03": {
+        "anhydrous": 308561.419,
+        "hydrated_production": 509050.2889999999
+      },
+      "2023-04": {
+        "anhydrous": 647370.228,
+        "hydrated_production": 1280443.925
+      },
+      "2023-05": {
+        "anhydrous": 1752501.8969999999,
+        "hydrated_production": 2444311.827
+      },
+      "2023-06": {
+        "anhydrous": 1740680.566,
+        "hydrated_production": 2248146.2389999996
+      },
+      "2023-07": {
+        "anhydrous": 1973391.869,
+        "hydrated_production": 2911504.1939999997
+      },
+      "2023-08": {
+        "anhydrous": 1874568.662,
+        "hydrated_production": 3013103.95
+      },
+      "2023-09": {
+        "anhydrous": 1790458.414,
+        "hydrated_production": 2842595.1509999996
+      },
+      "2023-10": {
+        "anhydrous": 1538758.1719999998,
+        "hydrated_production": 2373953.553
+      },
+      "2023-11": {
+        "anhydrous": 1178046.2010000001,
+        "hydrated_production": 2004793.5590000006
+      },
+      "2023-12": {
+        "anhydrous": 578446.494,
+        "hydrated_production": 1246968.159
+      },
+      "2024-01": {
+        "anhydrous": 347927.297,
+        "hydrated_production": 500492.56
+      },
+      "2024-02": {
+        "anhydrous": 254178.92699999994,
+        "hydrated_production": 488971.6219999999
+      },
+      "2024-03": {
+        "anhydrous": 248186.93300000002,
+        "hydrated_production": 728347.927
+      },
+      "2024-04": {
+        "anhydrous": 619323.3489999999,
+        "hydrated_production": 1797512.7290000003
+      },
+      "2024-05": {
+        "anhydrous": 1557733.429,
+        "hydrated_production": 2657627.296
+      },
+      "2024-06": {
+        "anhydrous": 1814497.276,
+        "hydrated_production": 2897574.27
+      },
+      "2024-07": {
+        "anhydrous": 1815253.5960000001,
+        "hydrated_production": 3054918.156
+      },
+      "2024-08": {
+        "anhydrous": 1742548.027,
+        "hydrated_production": 3270095.1650000005
+      },
+      "2024-09": {
+        "anhydrous": 1693034.3750000002,
+        "hydrated_production": 3315007.1980000003
+      },
+      "2024-10": {
+        "anhydrous": 1394945.383,
+        "hydrated_production": 2649905.934
+      },
+      "2024-11": {
+        "anhydrous": 863541.338,
+        "hydrated_production": 1733454.613
+      },
+      "2024-12": {
+        "anhydrous": 458521.018,
+        "hydrated_production": 1057712.8640000003
+      },
+      "2025-01": {
+        "anhydrous": 369144.645,
+        "hydrated_production": 602221.5149999999
+      },
+      "2025-02": {
+        "anhydrous": 280964.437,
+        "hydrated_production": 572146.472
+      },
+      "2025-03": {
+        "anhydrous": 267539.61399999994,
+        "hydrated_production": 815368.9550000001
+      },
+      "2025-04": {
+        "anhydrous": 474171.04799999995,
+        "hydrated_production": 1520598.0299999998
+      },
+      "2025-05": {
+        "anhydrous": 1443175.879,
+        "hydrated_production": 2492022.741
+      },
+      "2025-06": {
+        "anhydrous": 1461630.0749999997,
+        "hydrated_production": 2352100.566
+      },
+      "2025-07": {
+        "anhydrous": 1789164.144,
+        "hydrated_production": 2861587.5000000005
+      },
+      "2025-08": {
+        "anhydrous": 1880785.946,
+        "hydrated_production": 2938927.2589999996
+      },
+      "2025-09": {
+        "anhydrous": 1803376.748,
+        "hydrated_production": 3034633.085
+      },
+      "2025-10": {
+        "anhydrous": 1643590.2500000002,
+        "hydrated_production": 2700923.33
+      },
+      "2025-11": {
+        "anhydrous": 1106145.5699999998,
+        "hydrated_production": 1836495.678
+      },
+      "2025-12": {
+        "anhydrous": 688126.129,
+        "hydrated_production": 1007650.5370000001
+      },
+      "2026-01": {
+        "anhydrous": 572127.246,
+        "hydrated_production": 669303.3470000002
+      },
+      "2026-02": {
+        "anhydrous": 457518.38700000005,
+        "hydrated_production": 593056.7499999999
+      },
+      "2026-03": {
+        "anhydrous": 505497.65099999995,
+        "hydrated_production": 917000.846
+      },
+      "2026-04": {
+        "anhydrous": 999533.346,
+        "hydrated_production": 2427703.3589999997
+      },
+      "2026-05": {
+        "anhydrous": 1682975.2240000002,
+        "hydrated_production": 2794101.146
+      },
+      "2026-06": {
+        "anhydrous": 1581448.6480000003,
+        "hydrated_production": 2442848.977
+      },
+      "2026-07": {
+        "anhydrous": 1940749.892,
+        "hydrated_production": 3172802.3719999995
+      },
+      "2026-08": {
+        "anhydrous": 1962944.1930000004,
+        "hydrated_production": 3287411.3899999997
+      },
+      "2026-09": {
+        "anhydrous": 1514518.047,
+        "hydrated_production": 2578471.566
+      }
+    },
+    "other_product_labels": {},
+    "receipt": {
+      "bytes": 490192,
+      "sha256": "b2d0edbebeecb58d5e78d69d52675d83661386157204c8486e842d9a9987c169",
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/arquivos-producao-de-biocombustiveis/producao-etanol-anidro-hidratado-m3-2012-2026.csv"
+    },
+    "status": "executed"
+  },
+  "sales": {
+    "months": {
+      "2023-01": {
+        "gasoline": 3757409.0199999996,
+        "hydrated": 1061790.7519999999
+      },
+      "2023-02": {
+        "gasoline": 3788872.7229999993,
+        "hydrated": 1100555.839
+      },
+      "2023-03": {
+        "gasoline": 3896160.163999999,
+        "hydrated": 1268764.4770000002
+      },
+      "2023-04": {
+        "gasoline": 3675673.8680000002,
+        "hydrated": 1171959.346
+      },
+      "2023-05": {
+        "gasoline": 4179565.2779999995,
+        "hydrated": 1212017.8889999997
+      },
+      "2023-06": {
+        "gasoline": 3845007.5970000005,
+        "hydrated": 1181194.0050000006
+      },
+      "2023-07": {
+        "gasoline": 3790703.1820000005,
+        "hydrated": 1169198.9959999996
+      },
+      "2023-08": {
+        "gasoline": 3892903.5309999995,
+        "hydrated": 1411478.362
+      },
+      "2023-09": {
+        "gasoline": 3694909.12,
+        "hydrated": 1520952.8809999998
+      },
+      "2023-10": {
+        "gasoline": 3715699.23,
+        "hydrated": 1623059.1330000004
+      },
+      "2023-11": {
+        "gasoline": 3673113.7620000015,
+        "hydrated": 1631958.8350000002
+      },
+      "2023-12": {
+        "gasoline": 4119696.808,
+        "hydrated": 1880481.0350000001
+      },
+      "2024-01": {
+        "gasoline": 3711808.6280000005,
+        "hydrated": 1778223.0010000004
+      },
+      "2024-02": {
+        "gasoline": 3262264.325,
+        "hydrated": 1732044.2389999996
+      },
+      "2024-03": {
+        "gasoline": 3626015.531,
+        "hydrated": 1892195.857
+      },
+      "2024-04": {
+        "gasoline": 3643087.3779999996,
+        "hydrated": 1827891.0890000006
+      },
+      "2024-05": {
+        "gasoline": 3645688.9039999996,
+        "hydrated": 1850932.1870000002
+      },
+      "2024-06": {
+        "gasoline": 3514468.713,
+        "hydrated": 1669252.8949999993
+      },
+      "2024-07": {
+        "gasoline": 3766270.306000001,
+        "hydrated": 1752336.187
+      },
+      "2024-08": {
+        "gasoline": 3809057.6859999993,
+        "hydrated": 1780946.6449999998
+      },
+      "2024-09": {
+        "gasoline": 3651906.9089999995,
+        "hydrated": 1756389.0599999998
+      },
+      "2024-10": {
+        "gasoline": 3927613.148,
+        "hydrated": 1884260.3179999997
+      },
+      "2024-11": {
+        "gasoline": 3737121.135,
+        "hydrated": 1825826.7589999998
+      },
+      "2024-12": {
+        "gasoline": 4110015.374000001,
+        "hydrated": 1988460.2459999998
+      },
+      "2025-01": {
+        "gasoline": 3841733.1089999997,
+        "hydrated": 1835715.8650000002
+      },
+      "2025-02": {
+        "gasoline": 3412735.5999999996,
+        "hydrated": 1713343.441
+      },
+      "2025-03": {
+        "gasoline": 3700842.4120000005,
+        "hydrated": 1779394.9189999998
+      },
+      "2025-04": {
+        "gasoline": 3813003.344,
+        "hydrated": 1828095.3380000002
+      },
+      "2025-05": {
+        "gasoline": 3810733.247999999,
+        "hydrated": 1777340.2099999995
+      },
+      "2025-06": {
+        "gasoline": 3706679.2169999997,
+        "hydrated": 1653542.219
+      },
+      "2025-07": {
+        "gasoline": 3916883.2670000005,
+        "hydrated": 1708685.9050000003
+      },
+      "2025-08": {
+        "gasoline": 3869714.6149999998,
+        "hydrated": 1696943.42
+      },
+      "2025-09": {
+        "gasoline": 3946697.9269999997,
+        "hydrated": 1752385.6039999998
+      },
+      "2025-10": {
+        "gasoline": 4145225.442,
+        "hydrated": 1844931.9919999999
+      },
+      "2025-11": {
+        "gasoline": 3850786.8129999996,
+        "hydrated": 1686101.1549999998
+      },
+      "2025-12": {
+        "gasoline": 4639249.557,
+        "hydrated": 1962222.342
+      },
+      "2026-01": {
+        "gasoline": 3918219.8320000004,
+        "hydrated": 1650990.051
+      },
+      "2026-02": {
+        "gasoline": 3763892.298,
+        "hydrated": 1517005.1020000002
+      },
+      "2026-03": {
+        "gasoline": 4175202.6659999997,
+        "hydrated": 1800016.0279999997
+      },
+      "2026-04": {
+        "gasoline": 3940074.4,
+        "hydrated": 1841266.9969999997
+      },
+      "2026-05": {
+        "gasoline": 3855061.887,
+        "hydrated": 1799043.9639999995
+      },
+      "2026-06": {
+        "gasoline": 3876406.469,
+        "hydrated": 1831439.047
+      },
+      "2026-07": {
+        "gasoline": 4002511.7480000006,
+        "hydrated": 1919315.052
+      },
+      "2026-08": {
+        "gasoline": 3886332.8759999997,
+        "hydrated": 2055477.8969999996
+      },
+      "2026-09": {
+        "gasoline": 3874431.6130000004,
+        "hydrated": 2034955.9100000001
+      }
+    },
+    "other_product_labels": {
+      "GASOLINA DE AVIACAO": 1215,
+      "GLP": 1215,
+      "OLEO COMBUSTIVEL": 1215,
+      "OLEO DIESEL": 1215,
+      "QUEROSENE DE AVIACAO": 1215,
+      "QUEROSENE ILUMINANTE": 1215
+    },
+    "receipt": {
+      "bytes": 5914301,
+      "sha256": "e2cb513e145c552c6c697969fda16a3b000ef9a3337226a1c80ba08f0a6b9228",
+      "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/vdpb/vendas-derivados-petroleo-e-etanol/vendas-combustiveis-m3-1990-2025.csv"
+    },
+    "status": "executed"
+  },
+  "volume_comparison": {
+    "monthly": {
+      "2023-01": {
+        "all_common_A_m3": 2742908.5845999997,
+        "all_common_anhydrous_m3": 1014500.4354,
+        "all_premium_A_m3": 2818056.7649999997,
+        "anhydrous": 330257.793,
+        "common_grade_target_pct": 27,
+        "gasoline": 3757409.0199999996,
+        "hydrated": 1061790.7519999999,
+        "hydrated_production": 313992.7360000001,
+        "hydrated_share": 0.2203251166654479,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -112722.27059999987
+      },
+      "2023-02": {
+        "all_common_A_m3": 2765877.0877899993,
+        "all_common_anhydrous_m3": 1022995.6352099999,
+        "all_premium_A_m3": 2841654.5422499995,
+        "anhydrous": 252832.58399999997,
+        "common_grade_target_pct": 27,
+        "gasoline": 3788872.7229999993,
+        "hydrated": 1100555.839,
+        "hydrated_production": 293407.335,
+        "hydrated_share": 0.225088847304852,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -113666.18168999987
+      },
+      "2023-03": {
+        "all_common_A_m3": 2844196.919719999,
+        "all_common_anhydrous_m3": 1051963.2442799998,
+        "all_premium_A_m3": 2922120.122999999,
+        "anhydrous": 308561.419,
+        "common_grade_target_pct": 27,
+        "gasoline": 3896160.163999999,
+        "hydrated": 1268764.4770000002,
+        "hydrated_production": 509050.2889999999,
+        "hydrated_share": 0.24565014306856378,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -116884.80491999985
+      },
+      "2023-04": {
+        "all_common_A_m3": 2683241.92364,
+        "all_common_anhydrous_m3": 992431.9443600001,
+        "all_premium_A_m3": 2756755.401,
+        "anhydrous": 647370.228,
+        "common_grade_target_pct": 27,
+        "gasoline": 3675673.8680000002,
+        "hydrated": 1171959.346,
+        "hydrated_production": 1280443.925,
+        "hydrated_share": 0.24175908000122057,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -110270.2160399999
+      },
+      "2023-05": {
+        "all_common_A_m3": 3051082.6529399995,
+        "all_common_anhydrous_m3": 1128482.62506,
+        "all_premium_A_m3": 3134673.9584999997,
+        "anhydrous": 1752501.8969999999,
+        "common_grade_target_pct": 27,
+        "gasoline": 4179565.2779999995,
+        "hydrated": 1212017.8889999997,
+        "hydrated_production": 2444311.827,
+        "hydrated_share": 0.22479814396972278,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -125386.95833999987
+      },
+      "2023-06": {
+        "all_common_A_m3": 2806855.5458100005,
+        "all_common_anhydrous_m3": 1038152.0511900003,
+        "all_premium_A_m3": 2883755.6977500003,
+        "anhydrous": 1740680.566,
+        "common_grade_target_pct": 27,
+        "gasoline": 3845007.5970000005,
+        "hydrated": 1181194.0050000006,
+        "hydrated_production": 2248146.2389999996,
+        "hydrated_share": 0.23500728751707567,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -115350.2279099999
+      },
+      "2023-07": {
+        "all_common_A_m3": 2767213.32286,
+        "all_common_anhydrous_m3": 1023489.8591400002,
+        "all_premium_A_m3": 2843027.3865000005,
+        "anhydrous": 1973391.869,
+        "common_grade_target_pct": 27,
+        "gasoline": 3790703.1820000005,
+        "hydrated": 1169198.9959999996,
+        "hydrated_production": 2911504.1939999997,
+        "hydrated_share": 0.23573025314613363,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -113721.09545999991
+      },
+      "2023-08": {
+        "all_common_A_m3": 2841819.5776299997,
+        "all_common_anhydrous_m3": 1051083.95337,
+        "all_premium_A_m3": 2919677.6482499996,
+        "anhydrous": 1874568.662,
+        "common_grade_target_pct": 27,
+        "gasoline": 3892903.5309999995,
+        "hydrated": 1411478.362,
+        "hydrated_production": 3013103.95,
+        "hydrated_share": 0.2660966707285305,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -116787.10592999987
+      },
+      "2023-09": {
+        "all_common_A_m3": 2697283.6576,
+        "all_common_anhydrous_m3": 997625.4624000001,
+        "all_premium_A_m3": 2771181.84,
+        "anhydrous": 1790458.414,
+        "common_grade_target_pct": 27,
+        "gasoline": 3694909.12,
+        "hydrated": 1520952.8809999998,
+        "hydrated_production": 2842595.1509999996,
+        "hydrated_share": 0.2916014420451305,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -110847.2735999999
+      },
+      "2023-10": {
+        "all_common_A_m3": 2712460.4379,
+        "all_common_anhydrous_m3": 1003238.7921000001,
+        "all_premium_A_m3": 2786774.4225,
+        "anhydrous": 1538758.1719999998,
+        "common_grade_target_pct": 27,
+        "gasoline": 3715699.23,
+        "hydrated": 1623059.1330000004,
+        "hydrated_production": 2373953.553,
+        "hydrated_share": 0.30401434615369205,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -111470.97689999989
+      },
+      "2023-11": {
+        "all_common_A_m3": 2681373.046260001,
+        "all_common_anhydrous_m3": 991740.7157400005,
+        "all_premium_A_m3": 2754835.321500001,
+        "anhydrous": 1178046.2010000001,
+        "common_grade_target_pct": 27,
+        "gasoline": 3673113.7620000015,
+        "hydrated": 1631958.8350000002,
+        "hydrated_production": 2004793.5590000006,
+        "hydrated_share": 0.30762233789653826,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -110193.41285999994
+      },
+      "2023-12": {
+        "all_common_A_m3": 3007378.66984,
+        "all_common_anhydrous_m3": 1112318.13816,
+        "all_premium_A_m3": 3089772.606,
+        "anhydrous": 578446.494,
+        "common_grade_target_pct": 27,
+        "gasoline": 4119696.808,
+        "hydrated": 1880481.0350000001,
+        "hydrated_production": 1246968.159,
+        "hydrated_share": 0.31340421637565785,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -123590.90423999989
+      },
+      "2024-01": {
+        "all_common_A_m3": 2709620.2984400005,
+        "all_common_anhydrous_m3": 1002188.3295600002,
+        "all_premium_A_m3": 2783856.4710000004,
+        "anhydrous": 347927.297,
+        "common_grade_target_pct": 27,
+        "gasoline": 3711808.6280000005,
+        "hydrated": 1778223.0010000004,
+        "hydrated_production": 500492.56,
+        "hydrated_share": 0.32390031991926804,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -111354.25883999991
+      },
+      "2024-02": {
+        "all_common_A_m3": 2381452.95725,
+        "all_common_anhydrous_m3": 880811.3677500001,
+        "all_premium_A_m3": 2446698.2437500004,
+        "anhydrous": 254178.92699999994,
+        "common_grade_target_pct": 27,
+        "gasoline": 3262264.325,
+        "hydrated": 1732044.2389999996,
+        "hydrated_production": 488971.6219999999,
+        "hydrated_share": 0.3468036099100744,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -97867.92974999991
+      },
+      "2024-03": {
+        "all_common_A_m3": 2646991.33763,
+        "all_common_anhydrous_m3": 979024.1933700001,
+        "all_premium_A_m3": 2719511.64825,
+        "anhydrous": 248186.93300000002,
+        "common_grade_target_pct": 27,
+        "gasoline": 3626015.531,
+        "hydrated": 1892195.857,
+        "hydrated_production": 728347.927,
+        "hydrated_share": 0.34290021239759,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -108780.46592999989
+      },
+      "2024-04": {
+        "all_common_A_m3": 2659453.7859399994,
+        "all_common_anhydrous_m3": 983633.5920599999,
+        "all_premium_A_m3": 2732315.5335,
+        "anhydrous": 619323.3489999999,
+        "common_grade_target_pct": 27,
+        "gasoline": 3643087.3779999996,
+        "hydrated": 1827891.0890000006,
+        "hydrated_production": 1797512.7290000003,
+        "hydrated_share": 0.3341067964397091,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -109292.62133999988
+      },
+      "2024-05": {
+        "all_common_A_m3": 2661352.8999199998,
+        "all_common_anhydrous_m3": 984336.00408,
+        "all_premium_A_m3": 2734266.678,
+        "anhydrous": 1557733.429,
+        "common_grade_target_pct": 27,
+        "gasoline": 3645688.9039999996,
+        "hydrated": 1850932.1870000002,
+        "hydrated_production": 2657627.296,
+        "hydrated_share": 0.3367400001485749,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -109370.66711999988
+      },
+      "2024-06": {
+        "all_common_A_m3": 2565562.16049,
+        "all_common_anhydrous_m3": 948906.5525100001,
+        "all_premium_A_m3": 2635851.53475,
+        "anhydrous": 1814497.276,
+        "common_grade_target_pct": 27,
+        "gasoline": 3514468.713,
+        "hydrated": 1669252.8949999993,
+        "hydrated_production": 2897574.27,
+        "hydrated_share": 0.322018237326606,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -105434.0613899999
+      },
+      "2024-07": {
+        "all_common_A_m3": 2749377.3233800004,
+        "all_common_anhydrous_m3": 1016892.9826200003,
+        "all_premium_A_m3": 2824702.7295000004,
+        "anhydrous": 1815253.5960000001,
+        "common_grade_target_pct": 27,
+        "gasoline": 3766270.306000001,
+        "hydrated": 1752336.187,
+        "hydrated_production": 3054918.156,
+        "hydrated_share": 0.31753236785821315,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -112988.10917999991
+      },
+      "2024-08": {
+        "all_common_A_m3": 2780612.1107799993,
+        "all_common_anhydrous_m3": 1028445.5752199999,
+        "all_premium_A_m3": 2856793.2644999996,
+        "anhydrous": 1742548.027,
+        "common_grade_target_pct": 27,
+        "gasoline": 3809057.6859999993,
+        "hydrated": 1780946.6449999998,
+        "hydrated_production": 3270095.1650000005,
+        "hydrated_share": 0.3185948596002975,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -114271.73057999987
+      },
+      "2024-09": {
+        "all_common_A_m3": 2665892.0435699997,
+        "all_common_anhydrous_m3": 986014.8654299999,
+        "all_premium_A_m3": 2738930.1817499995,
+        "anhydrous": 1693034.3750000002,
+        "common_grade_target_pct": 27,
+        "gasoline": 3651906.9089999995,
+        "hydrated": 1756389.0599999998,
+        "hydrated_production": 3315007.1980000003,
+        "hydrated_share": 0.3247583102085218,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -109557.20726999988
+      },
+      "2024-10": {
+        "all_common_A_m3": 2867157.59804,
+        "all_common_anhydrous_m3": 1060455.54996,
+        "all_premium_A_m3": 2945709.861,
+        "anhydrous": 1394945.383,
+        "common_grade_target_pct": 27,
+        "gasoline": 3927613.148,
+        "hydrated": 1884260.3179999997,
+        "hydrated_production": 2649905.934,
+        "hydrated_share": 0.32420876487127565,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -117828.39443999989
+      },
+      "2024-11": {
+        "all_common_A_m3": 2728098.42855,
+        "all_common_anhydrous_m3": 1009022.70645,
+        "all_premium_A_m3": 2802840.85125,
+        "anhydrous": 863541.338,
+        "common_grade_target_pct": 27,
+        "gasoline": 3737121.135,
+        "hydrated": 1825826.7589999998,
+        "hydrated_production": 1733454.613,
+        "hydrated_share": 0.3282120907458566,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -112113.63404999989
+      },
+      "2024-12": {
+        "all_common_A_m3": 3000311.2230200004,
+        "all_common_anhydrous_m3": 1109704.1509800004,
+        "all_premium_A_m3": 3082511.5305000003,
+        "anhydrous": 458521.018,
+        "common_grade_target_pct": 27,
+        "gasoline": 4110015.374000001,
+        "hydrated": 1988460.2459999998,
+        "hydrated_production": 1057712.8640000003,
+        "hydrated_share": 0.32605857101056995,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -123300.46121999991
+      },
+      "2025-01": {
+        "all_common_A_m3": 2804465.16957,
+        "all_common_anhydrous_m3": 1037267.93943,
+        "all_premium_A_m3": 2881299.83175,
+        "anhydrous": 369144.645,
+        "common_grade_target_pct": 27,
+        "gasoline": 3841733.1089999997,
+        "hydrated": 1835715.8650000002,
+        "hydrated_production": 602221.5149999999,
+        "hydrated_share": 0.3233346302902414,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -115251.99326999988
+      },
+      "2025-02": {
+        "all_common_A_m3": 2491296.988,
+        "all_common_anhydrous_m3": 921438.612,
+        "all_premium_A_m3": 2559551.6999999997,
+        "anhydrous": 280964.437,
+        "common_grade_target_pct": 27,
+        "gasoline": 3412735.5999999996,
+        "hydrated": 1713343.441,
+        "hydrated_production": 572146.472,
+        "hydrated_share": 0.334240542780581,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -102382.0679999999
+      },
+      "2025-03": {
+        "all_common_A_m3": 2701614.96076,
+        "all_common_anhydrous_m3": 999227.4512400002,
+        "all_premium_A_m3": 2775631.8090000004,
+        "anhydrous": 267539.61399999994,
+        "common_grade_target_pct": 27,
+        "gasoline": 3700842.4120000005,
+        "hydrated": 1779394.9189999998,
+        "hydrated_production": 815368.9550000001,
+        "hydrated_share": 0.32469304001389054,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -111025.2723599999
+      },
+      "2025-04": {
+        "all_common_A_m3": 2783492.44112,
+        "all_common_anhydrous_m3": 1029510.9028800001,
+        "all_premium_A_m3": 2859752.508,
+        "anhydrous": 474171.04799999995,
+        "common_grade_target_pct": 27,
+        "gasoline": 3813003.344,
+        "hydrated": 1828095.3380000002,
+        "hydrated_production": 1520598.0299999998,
+        "hydrated_share": 0.32406725020308735,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -114390.1003199999
+      },
+      "2025-05": {
+        "all_common_A_m3": 2781835.2710399996,
+        "all_common_anhydrous_m3": 1028897.9769599999,
+        "all_premium_A_m3": 2858049.9359999993,
+        "anhydrous": 1443175.879,
+        "common_grade_target_pct": 27,
+        "gasoline": 3810733.247999999,
+        "hydrated": 1777340.2099999995,
+        "hydrated_production": 2492022.741,
+        "hydrated_share": 0.3180595644202786,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -114321.99743999986
+      },
+      "2025-06": {
+        "all_common_A_m3": 2705875.8284099996,
+        "all_common_anhydrous_m3": 1000803.38859,
+        "all_premium_A_m3": 2780009.4127499997,
+        "anhydrous": 1461630.0749999997,
+        "common_grade_target_pct": 27,
+        "gasoline": 3706679.2169999997,
+        "hydrated": 1653542.219,
+        "hydrated_production": 2352100.566,
+        "hydrated_share": 0.30848393834899773,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -111200.37650999989
+      },
+      "2025-07": {
+        "all_common_A_m3": 2859324.7849100004,
+        "all_common_anhydrous_m3": 1057558.4820900003,
+        "all_premium_A_m3": 2937662.45025,
+        "anhydrous": 1789164.144,
+        "common_grade_target_pct": 27,
+        "gasoline": 3916883.2670000005,
+        "hydrated": 1708685.9050000003,
+        "hydrated_production": 2861587.5000000005,
+        "hydrated_share": 0.3037356492752055,
+        "policy_difference_vs_E27_m3": 0,
+        "policy_difference_vs_E30_m3": -117506.4980099999
+      },
+      "2025-08": {
+        "all_common_A_m3": 2708800.2304999996,
+        "all_common_anhydrous_m3": 1160914.3845,
+        "all_premium_A_m3": 2902285.9612499997,
+        "anhydrous": 1880785.946,
+        "common_grade_target_pct": 30,
+        "gasoline": 3869714.6149999998,
+        "hydrated": 1696943.42,
+        "hydrated_production": 2938927.2589999996,
+        "hydrated_share": 0.304840608014823,
+        "policy_difference_vs_E27_m3": 116091.43844999989,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2025-09": {
+        "all_common_A_m3": 2762688.5489,
+        "all_common_anhydrous_m3": 1184009.3780999999,
+        "all_premium_A_m3": 2960023.44525,
+        "anhydrous": 1803376.748,
+        "common_grade_target_pct": 30,
+        "gasoline": 3946697.9269999997,
+        "hydrated": 1752385.6039999998,
+        "hydrated_production": 3034633.085,
+        "hydrated_share": 0.3074855096381636,
+        "policy_difference_vs_E27_m3": 118400.93780999987,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2025-10": {
+        "all_common_A_m3": 2901657.8093999997,
+        "all_common_anhydrous_m3": 1243567.6326,
+        "all_premium_A_m3": 3108919.0815,
+        "anhydrous": 1643590.2500000002,
+        "common_grade_target_pct": 30,
+        "gasoline": 4145225.442,
+        "hydrated": 1844931.9919999999,
+        "hydrated_production": 2700923.33,
+        "hydrated_share": 0.30799390705963875,
+        "policy_difference_vs_E27_m3": 124356.76325999988,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2025-11": {
+        "all_common_A_m3": 2695550.7690999997,
+        "all_common_anhydrous_m3": 1155236.0439,
+        "all_premium_A_m3": 2888090.10975,
+        "anhydrous": 1106145.5699999998,
+        "common_grade_target_pct": 30,
+        "gasoline": 3850786.8129999996,
+        "hydrated": 1686101.1549999998,
+        "hydrated_production": 1836495.678,
+        "hydrated_share": 0.30452145045099094,
+        "policy_difference_vs_E27_m3": 115523.60438999988,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2025-12": {
+        "all_common_A_m3": 3247474.6898999996,
+        "all_common_anhydrous_m3": 1391774.8671,
+        "all_premium_A_m3": 3479437.16775,
+        "anhydrous": 688126.129,
+        "common_grade_target_pct": 30,
+        "gasoline": 4639249.557,
+        "hydrated": 1962222.342,
+        "hydrated_production": 1007650.5370000001,
+        "hydrated_share": 0.29724012644774567,
+        "policy_difference_vs_E27_m3": 139177.48670999988,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2026-01": {
+        "all_common_A_m3": 2742753.8824,
+        "all_common_anhydrous_m3": 1175465.9496000002,
+        "all_premium_A_m3": 2938664.8740000003,
+        "anhydrous": 572127.246,
+        "common_grade_target_pct": 30,
+        "gasoline": 3918219.8320000004,
+        "hydrated": 1650990.051,
+        "hydrated_production": 669303.3470000002,
+        "hydrated_share": 0.2964496015924347,
+        "policy_difference_vs_E27_m3": 117546.5949599999,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2026-02": {
+        "all_common_A_m3": 2634724.6086,
+        "all_common_anhydrous_m3": 1129167.6894,
+        "all_premium_A_m3": 2822919.2235,
+        "anhydrous": 457518.38700000005,
+        "common_grade_target_pct": 30,
+        "gasoline": 3763892.298,
+        "hydrated": 1517005.1020000002,
+        "hydrated_production": 593056.7499999999,
+        "hydrated_share": 0.287262748562394,
+        "policy_difference_vs_E27_m3": 112916.76893999989,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2026-03": {
+        "all_common_A_m3": 2922641.8661999996,
+        "all_common_anhydrous_m3": 1252560.7998,
+        "all_premium_A_m3": 3131401.9995,
+        "anhydrous": 505497.65099999995,
+        "common_grade_target_pct": 30,
+        "gasoline": 4175202.6659999997,
+        "hydrated": 1800016.0279999997,
+        "hydrated_production": 917000.846,
+        "hydrated_share": 0.30124688654617465,
+        "policy_difference_vs_E27_m3": 125256.07997999988,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2026-04": {
+        "all_common_A_m3": 2758052.0799999996,
+        "all_common_anhydrous_m3": 1182022.3199999998,
+        "all_premium_A_m3": 2955055.8,
+        "anhydrous": 999533.346,
+        "common_grade_target_pct": 30,
+        "gasoline": 3940074.4,
+        "hydrated": 1841266.9969999997,
+        "hydrated_production": 2427703.3589999997,
+        "hydrated_share": 0.31848439152122254,
+        "policy_difference_vs_E27_m3": 118202.23199999989,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2026-05": {
+        "all_common_A_m3": 2698543.3208999997,
+        "all_common_anhydrous_m3": 1156518.5661,
+        "all_premium_A_m3": 2891296.41525,
+        "anhydrous": 1682975.2240000002,
+        "common_grade_target_pct": 30,
+        "gasoline": 3855061.887,
+        "hydrated": 1799043.9639999995,
+        "hydrated_production": 2794101.146,
+        "hydrated_share": 0.3181836370611661,
+        "policy_difference_vs_E27_m3": 115651.85660999989,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2026-06": {
+        "all_common_A_m3": 2713484.5283,
+        "all_common_anhydrous_m3": 1162921.9407,
+        "all_premium_A_m3": 2907304.85175,
+        "anhydrous": 1581448.6480000003,
+        "common_grade_target_pct": 30,
+        "gasoline": 3876406.469,
+        "hydrated": 1831439.047,
+        "hydrated_production": 2442848.977,
+        "hydrated_share": 0.3208634574755369,
+        "policy_difference_vs_E27_m3": 116292.1940699999,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2026-07": {
+        "all_common_A_m3": 2801758.2236,
+        "all_common_anhydrous_m3": 1200753.5244000002,
+        "all_premium_A_m3": 3001883.8110000007,
+        "anhydrous": 1940749.892,
+        "common_grade_target_pct": 30,
+        "gasoline": 4002511.7480000006,
+        "hydrated": 1919315.052,
+        "hydrated_production": 3172802.3719999995,
+        "hydrated_share": 0.32410860986342926,
+        "policy_difference_vs_E27_m3": 120075.3524399999,
+        "policy_difference_vs_E30_m3": 0
+      },
+      "2026-08": {
+        "all_common_A_m3": 2642706.3556799996,
+        "all_common_anhydrous_m3": 1243626.52032,
+        "all_premium_A_m3": 2914749.6569999997,
+        "anhydrous": 1962944.1930000004,
+        "common_grade_target_pct": 32,
+        "gasoline": 3886332.8759999997,
+        "hydrated": 2055477.8969999996,
+        "hydrated_production": 3287411.3899999997,
+        "hydrated_share": 0.34593459393561204,
+        "policy_difference_vs_E27_m3": 194316.64379999993,
+        "policy_difference_vs_E30_m3": 77726.65752000007
+      },
+      "2026-09": {
+        "all_common_A_m3": 2634613.49684,
+        "all_common_anhydrous_m3": 1239818.1161600002,
+        "all_premium_A_m3": 2905823.7097500004,
+        "anhydrous": 1514518.047,
+        "common_grade_target_pct": 32,
+        "gasoline": 3874431.6130000004,
+        "hydrated": 2034955.9100000001,
+        "hydrated_production": 2578471.566,
+        "hydrated_share": 0.3443598684431717,
+        "policy_difference_vs_E27_m3": 193721.58065,
+        "policy_difference_vs_E30_m3": 77488.63226000007
+      }
+    },
+    "price_share_yoy": [
+      {
+        "month": "2024-01",
+        "n": 27,
+        "opposite_sign": 27,
+        "r": -0.4900852922048954,
+        "same_sign": 0
+      },
+      {
+        "month": "2024-02",
+        "n": 27,
+        "opposite_sign": 27,
+        "r": -0.2931461570639009,
+        "same_sign": 0
+      },
+      {
+        "month": "2024-03",
+        "n": 27,
+        "opposite_sign": 26,
+        "r": -0.4641344446103306,
+        "same_sign": 1
+      },
+      {
+        "month": "2024-04",
+        "n": 27,
+        "opposite_sign": 26,
+        "r": -0.1826601804368346,
+        "same_sign": 1
+      },
+      {
+        "month": "2024-05",
+        "n": 27,
+        "opposite_sign": 27,
+        "r": -0.11341488432774686,
+        "same_sign": 0
+      },
+      {
+        "month": "2024-06",
+        "n": 27,
+        "opposite_sign": 27,
+        "r": 0.3385842952011888,
+        "same_sign": 0
+      },
+      {
+        "month": "2024-07",
+        "n": 27,
+        "opposite_sign": 24,
+        "r": 0.3406593617806591,
+        "same_sign": 3
+      },
+      {
+        "month": "2024-08",
+        "n": 27,
+        "opposite_sign": 16,
+        "r": 0.1094619849581924,
+        "same_sign": 11
+      },
+      {
+        "month": "2024-09",
+        "n": 27,
+        "opposite_sign": 17,
+        "r": -0.13201921275696502,
+        "same_sign": 10
+      },
+      {
+        "month": "2024-10",
+        "n": 27,
+        "opposite_sign": 19,
+        "r": -0.18320241413304422,
+        "same_sign": 8
+      },
+      {
+        "month": "2024-11",
+        "n": 27,
+        "opposite_sign": 18,
+        "r": -0.2552248335214659,
+        "same_sign": 9
+      },
+      {
+        "month": "2024-12",
+        "n": 27,
+        "opposite_sign": 16,
+        "r": -0.3263969258429018,
+        "same_sign": 11
+      },
+      {
+        "month": "2025-01",
+        "n": 27,
+        "opposite_sign": 18,
+        "r": -0.4719774761126149,
+        "same_sign": 9
+      },
+      {
+        "month": "2025-02",
+        "n": 27,
+        "opposite_sign": 20,
+        "r": -0.665140534611056,
+        "same_sign": 7
+      },
+      {
+        "month": "2025-03",
+        "n": 27,
+        "opposite_sign": 19,
+        "r": -0.6207302528383005,
+        "same_sign": 8
+      },
+      {
+        "month": "2025-04",
+        "n": 27,
+        "opposite_sign": 18,
+        "r": -0.601052465783843,
+        "same_sign": 9
+      },
+      {
+        "month": "2025-05",
+        "n": 27,
+        "opposite_sign": 18,
+        "r": -0.6328802567983,
+        "same_sign": 9
+      },
+      {
+        "month": "2025-06",
+        "n": 27,
+        "opposite_sign": 18,
+        "r": -0.7056712417805571,
+        "same_sign": 9
+      },
+      {
+        "month": "2025-07",
+        "n": 27,
+        "opposite_sign": 20,
+        "r": -0.436051014294396,
+        "same_sign": 7
+      },
+      {
+        "month": "2025-08",
+        "n": 27,
+        "opposite_sign": 17,
+        "r": -0.3616884888378936,
+        "same_sign": 10
+      },
+      {
+        "month": "2025-09",
+        "n": 27,
+        "opposite_sign": 17,
+        "r": -0.4261096574813847,
+        "same_sign": 10
+      },
+      {
+        "month": "2025-10",
+        "n": 27,
+        "opposite_sign": 20,
+        "r": -0.4766663379924673,
+        "same_sign": 7
+      },
+      {
+        "month": "2025-11",
+        "n": 27,
+        "opposite_sign": 25,
+        "r": -0.6027657893606582,
+        "same_sign": 2
+      },
+      {
+        "month": "2025-12",
+        "n": 27,
+        "opposite_sign": 22,
+        "r": -0.6878471261708397,
+        "same_sign": 5
+      },
+      {
+        "month": "2026-01",
+        "n": 26,
+        "opposite_sign": 23,
+        "r": -0.6425862362516838,
+        "same_sign": 3
+      },
+      {
+        "month": "2026-02",
+        "n": 27,
+        "opposite_sign": 26,
+        "r": -0.519878613244638,
+        "same_sign": 1
+      },
+      {
+        "month": "2026-03",
+        "n": 27,
+        "opposite_sign": 20,
+        "r": -0.5694958794787629,
+        "same_sign": 7
+      },
+      {
+        "month": "2026-04",
+        "n": 27,
+        "opposite_sign": 15,
+        "r": -0.49759718095556527,
+        "same_sign": 12
+      },
+      {
+        "month": "2026-05",
+        "n": 27,
+        "opposite_sign": 14,
+        "r": -0.21976191789193925,
+        "same_sign": 13
+      },
+      {
+        "month": "2026-06",
+        "n": 27,
+        "opposite_sign": 22,
+        "r": -0.4271474816423278,
+        "same_sign": 5
+      },
+      {
+        "month": "2026-07",
+        "n": 27,
+        "opposite_sign": 24,
+        "r": -0.45935872593967914,
+        "same_sign": 3
+      },
+      {
+        "month": "2026-08",
+        "n": 27,
+        "opposite_sign": 25,
+        "r": -0.46716550275160745,
+        "same_sign": 2
+      },
+      {
+        "month": "2026-09",
+        "n": 27,
+        "opposite_sign": 25,
+        "r": -0.4283912158345038,
+        "same_sign": 2
+      }
+    ]
+  }
+}
