@@ -181,3 +181,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Integrated longitudinal corporate practice
 
 [BBAS3 × PETR4, 2019–2025](research/integrated-bb-petrobras-longitudinal/README.md) exercises the existing financial, Western and Vedic thematic methods on 28 accounting quarters, two focal companies and sector peers, 2,557 daily reference dates and eight date-qualified anchor candidates. It contrasts credit-loss recognition, operating cash/production and accounting realization; retains alternative-anchor and filing-clock sensitivity and structural zero results. This is historical interpretive practice with executed geometry, not an empirical return model or new mandatory skill.
+
+## Substantive financial mechanism and thematic mediation
+
+[BB credit-risk realization and Petrobras investment-to-cash realization](research/financial-mechanism-thematic-mediation/README.md) exercises the existing methods using 2024–25 disclosures, Itaú and PRIO cash/stock bridges, guidance and capital decisions, and a first-half 2026 changed case. Includes executed financial reconciliation, independent Western/Lahiri replay, reporting-vintage and structural-zero constraints. No predictive model, causal mediation claim or new mandatory Skill.
