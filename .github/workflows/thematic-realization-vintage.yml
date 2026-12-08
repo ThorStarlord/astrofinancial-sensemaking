@@ -1,0 +1,16 @@
+name: Isolated thematic realization vintage audit
+on:
+  push:
+    branches: [research/thematic-realization]
+permissions:
+  contents: read
+jobs:
+  vintage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/thematic-realization/vintage_audit.py
