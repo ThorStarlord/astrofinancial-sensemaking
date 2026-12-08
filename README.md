@@ -215,3 +215,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Astrological thematic differentiation and transformation
 
 [Executed long-window and institutional-development inquiry](research/thematic-differentiation-transformation/README.md): 6,939 dates, exhaustive 144-state Vedic equivalence, seven historical-only stricter Western Jupiter pair-support cases, 48 known financial comparisons, and documented BB credit/renegotiation and Petrobras portfolio transformations. Identical geometry and different meaning, constructive arrangements and realized outcomes, and incremental-information limits remain separate.
+
+## Astrological thematic realization
+
+[Executed realization and vintage qualification inquiry](research/thematic-realization/README.md): twelve original-vintage Petrobras systems, first oil vs revised schedule vs actual capacity, BB credit-cost and restructuring bridges, twenty independent date-window focal comparisons, and two executed CVM archive audits of 68 issuer-references. Distinguishes potential, mediation, realization and frustration; 40 unambiguous original-version candidates, no qualified predictive fit. Fixed prospective operational observations, no trade or causal claim.

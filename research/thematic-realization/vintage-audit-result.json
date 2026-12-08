@@ -1,0 +1,5078 @@
+{
+  "run_id": 47967866918,
+  "job_id": 147146125118,
+  "source_commit": "e1ac6cf149be337db8e5d34a19940a85d61976da",
+  "records": [
+    {
+      "archive": "dfp_2010",
+      "result": {
+        "captions": [
+          [
+            "BBAS3",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ]
+        ],
+        "receipt": {
+          "bytes": 8900829,
+          "members": {
+            "dfp_cia_aberta_2010.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "CATEG_DOC",
+                "ID_DOC",
+                "DT_RECEB",
+                "LINK_DOC"
+              ],
+              "sha256": "984965b0df219f1a0b624661f717e29e420e70949a43cdb9ead59d9849be0f8e"
+            },
+            "dfp_cia_aberta_DRE_con_2010.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "69f32b1dd3369165c850dd33a525d8cc789655011689aa2b034eeb096129e919"
+            },
+            "dfp_cia_aberta_DRE_ind_2010.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "a52a16cfa4db768653dd570e4ac2d01af19c356ebdc28ae504dafb4b5cd5fd02"
+            }
+          },
+          "sha256": "c6a9c95c2510e8a71bb583084492e9c52c3f423a3be56f1c5d2dd4f6960677ff",
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2010.zip"
+        },
+        "results": [
+          {
+            "bb_attributable_codes": [
+              [
+                3,
+                "2010-01-01",
+                [
+                  "3.09.01"
+                ]
+              ]
+            ],
+            "consolidated_versions_any_last_exercise": [
+              3
+            ],
+            "filing_versions": [
+              1,
+              2,
+              3
+            ],
+            "first_date_versions": [
+              1,
+              2
+            ],
+            "first_receipt": "2011-02-17",
+            "individual_versions_any_last_exercise": [
+              3
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 3,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-02-17"
+              ],
+              [
+                2,
+                "2011-02-17"
+              ],
+              [
+                3,
+                "2011-04-30"
+              ]
+            ],
+            "ref": "2010-12-31",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-02-17"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              3
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              6
+            ],
+            "filing_versions": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-02-22",
+            "individual_versions_any_last_exercise": [
+              6
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 6,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-02-22"
+              ],
+              [
+                2,
+                "2011-02-23"
+              ],
+              [
+                3,
+                "2011-02-28"
+              ],
+              [
+                4,
+                "2011-04-05"
+              ],
+              [
+                5,
+                "2011-05-04"
+              ],
+              [
+                6,
+                "2011-09-01"
+              ]
+            ],
+            "ref": "2010-12-31",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-02-22"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              6
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              3
+            ],
+            "filing_versions": [
+              1,
+              2,
+              3
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-02-25",
+            "individual_versions_any_last_exercise": [
+              3
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 3,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-02-25"
+              ],
+              [
+                2,
+                "2011-03-04"
+              ],
+              [
+                3,
+                "2011-03-04"
+              ]
+            ],
+            "ref": "2010-12-31",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-02-25"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              3
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              3
+            ],
+            "filing_versions": [
+              1,
+              2,
+              3
+            ],
+            "first_date_versions": [
+              1,
+              2
+            ],
+            "first_receipt": "2011-03-17",
+            "individual_versions_any_last_exercise": [
+              3
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 3,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-03-17"
+              ],
+              [
+                2,
+                "2011-03-17"
+              ],
+              [
+                3,
+                "2011-05-06"
+              ]
+            ],
+            "ref": "2010-12-31",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-03-17"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "archive": "dfp_2011",
+      "result": {
+        "captions": [
+          [
+            "BBAS3",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ]
+        ],
+        "receipt": {
+          "bytes": 9225478,
+          "members": {
+            "dfp_cia_aberta_2011.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "CATEG_DOC",
+                "ID_DOC",
+                "DT_RECEB",
+                "LINK_DOC"
+              ],
+              "sha256": "114d550ef0b70e8b8e0fb11f569ec13cfc47fb23664b18efb02e300a5b69a636"
+            },
+            "dfp_cia_aberta_DRE_con_2011.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "5892c1842e7b90fd92e3bae7528162a35dcec61beb3aa1345f3a224b31bd1cf7"
+            },
+            "dfp_cia_aberta_DRE_ind_2011.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "f429a5a92f9a9f0617c083dabe6fbeeebeb37e311b09534fab6b1f42703a2a62"
+            }
+          },
+          "sha256": "858423fba40124d7a30abea4e70248f7251e1d2c792e9fcece5a57afd3115f34",
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2011.zip"
+        },
+        "results": [
+          {
+            "bb_attributable_codes": [
+              [
+                4,
+                "2011-01-01",
+                [
+                  "3.09.01"
+                ]
+              ]
+            ],
+            "consolidated_versions_any_last_exercise": [
+              4
+            ],
+            "filing_versions": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "first_date_versions": [
+              1,
+              2
+            ],
+            "first_receipt": "2012-02-14",
+            "individual_versions_any_last_exercise": [
+              4
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 4,
+            "receipts_by_version": [
+              [
+                1,
+                "2012-02-14"
+              ],
+              [
+                2,
+                "2012-02-14"
+              ],
+              [
+                3,
+                "2012-03-30"
+              ],
+              [
+                4,
+                "2012-04-09"
+              ]
+            ],
+            "ref": "2011-12-31",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2012-02-14"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              4
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2012-02-07",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2012-02-07"
+              ],
+              [
+                2,
+                "2020-03-18"
+              ]
+            ],
+            "ref": "2011-12-31",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2012-02-07"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2012-02-09",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2012-02-09"
+              ],
+              [
+                2,
+                "2012-02-14"
+              ]
+            ],
+            "ref": "2011-12-31",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2012-02-09"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2012-03-02",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2012-03-02"
+              ],
+              [
+                2,
+                "2012-03-12"
+              ]
+            ],
+            "ref": "2011-12-31",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2012-03-02"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "archive": "dfp_2015",
+      "result": {
+        "captions": [
+          [
+            "BBAS3",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ]
+        ],
+        "receipt": {
+          "bytes": 8987623,
+          "members": {
+            "dfp_cia_aberta_2015.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "CATEG_DOC",
+                "ID_DOC",
+                "DT_RECEB",
+                "LINK_DOC"
+              ],
+              "sha256": "0e9a02c40ff944f02c2184c9131db92ac608214bc2b46168ad2f57f1356c8791"
+            },
+            "dfp_cia_aberta_DRE_con_2015.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "e935baf2d2bf330db6773763bf147d87effa72dbeb9ad2189b025cbf1fba5607"
+            },
+            "dfp_cia_aberta_DRE_ind_2015.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "24b3f8f1a3f45039f53f0a9932e61878d1a0629cc186a3011b0f1692f79d71ec"
+            }
+          },
+          "sha256": "39a7001be9eaa91a6acc83831c816794df4f92441d7702b80da6c4b234352b4e",
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2015.zip"
+        },
+        "results": [
+          {
+            "bb_attributable_codes": [
+              [
+                3,
+                "2015-01-01",
+                [
+                  "3.09.01"
+                ]
+              ]
+            ],
+            "consolidated_versions_any_last_exercise": [
+              3
+            ],
+            "filing_versions": [
+              1,
+              2,
+              3
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2016-02-25",
+            "individual_versions_any_last_exercise": [
+              3
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 3,
+            "receipts_by_version": [
+              [
+                1,
+                "2016-02-25"
+              ],
+              [
+                2,
+                "2016-03-28"
+              ],
+              [
+                3,
+                "2016-06-02"
+              ]
+            ],
+            "ref": "2015-12-31",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2016-02-25"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              3
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2016-02-02",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2016-02-02"
+              ]
+            ],
+            "ref": "2015-12-31",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2016-02-02"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2016-03-21",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2016-03-21"
+              ]
+            ],
+            "ref": "2015-12-31",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2016-03-21"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2016-03-23",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2016-03-23"
+              ]
+            ],
+            "ref": "2015-12-31",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2016-03-23"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "archive": "dfp_2020",
+      "result": {
+        "captions": [
+          [
+            "BBAS3",
+            "3.01",
+            [
+              "Receitas de Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.03",
+            [
+              "Resultado Bruto de Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.11.01",
+            [
+              "Atribuído aos Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ]
+        ],
+        "receipt": {
+          "bytes": 12637854,
+          "members": {
+            "dfp_cia_aberta_2020.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "CATEG_DOC",
+                "ID_DOC",
+                "DT_RECEB",
+                "LINK_DOC"
+              ],
+              "sha256": "f7188536d48ef0b3c69129eaeafc5f7f903d8793e2cb5f7d49dd3145fcd04a5e"
+            },
+            "dfp_cia_aberta_DRE_con_2020.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "72b3914c76780435143c1a98abd82fe6608dcf6afac8de4c3c381b9f36ae1f6e"
+            },
+            "dfp_cia_aberta_DRE_ind_2020.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "fc23191e498cd8441ba4b67b9c564e7c8eb1ff614ed24afa14321f9b66fba5e3"
+            }
+          },
+          "sha256": "8fb97d1887aed1e1e2d85e54cb133baf9f65b9f46f60fa8720f09c1f7a74362e",
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2020.zip"
+        },
+        "results": [
+          {
+            "bb_attributable_codes": [
+              [
+                2,
+                "2020-01-01",
+                [
+                  "3.11.01"
+                ]
+              ]
+            ],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2021-02-11",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2021-02-11"
+              ],
+              [
+                2,
+                "2021-03-29"
+              ]
+            ],
+            "ref": "2020-12-31",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2021-02-11"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              3
+            ],
+            "filing_versions": [
+              1,
+              2,
+              3
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2021-02-01",
+            "individual_versions_any_last_exercise": [
+              3
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 3,
+            "receipts_by_version": [
+              [
+                1,
+                "2021-02-01"
+              ],
+              [
+                2,
+                "2021-02-02"
+              ],
+              [
+                3,
+                "2021-02-25"
+              ]
+            ],
+            "ref": "2020-12-31",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2021-02-01"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              3
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2021-02-25",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2021-02-25"
+              ],
+              [
+                2,
+                "2021-03-22"
+              ]
+            ],
+            "ref": "2020-12-31",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2021-02-25"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2021-03-02",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2021-03-02"
+              ]
+            ],
+            "ref": "2020-12-31",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2021-03-02"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "archive": "dfp_2025",
+      "result": {
+        "captions": [
+          [
+            "BBAS3",
+            "3.01",
+            [
+              "Receitas de Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.03",
+            [
+              "Resultado Bruto de Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.11.01",
+            [
+              "Atribuído aos Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ]
+        ],
+        "receipt": {
+          "bytes": 12941222,
+          "members": {
+            "dfp_cia_aberta_2025.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "CATEG_DOC",
+                "ID_DOC",
+                "DT_RECEB",
+                "LINK_DOC"
+              ],
+              "sha256": "a00d1a9461015483ae19dd788b3ac6c765a28ffd4de8ab3111a2d1140dffd1d0"
+            },
+            "dfp_cia_aberta_DRE_con_2025.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "98ae8c8a6e3abb3820b4db2e4f06890f11e777651f868eefbe8bbdb74e567a30"
+            },
+            "dfp_cia_aberta_DRE_ind_2025.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "45fd13f537e60a62402cbeec93909f46a90d51f066b4ff7256692b6ca67458f5"
+            }
+          },
+          "sha256": "d8624b54b2ab2f4963b3b3f3ddc8b159b4e5c9216d9788f711148c8570da31f8",
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip"
+        },
+        "results": [
+          {
+            "bb_attributable_codes": [
+              [
+                1,
+                "2025-01-01",
+                [
+                  "3.11.01"
+                ]
+              ]
+            ],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2026-02-11",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2026-02-11"
+              ]
+            ],
+            "ref": "2025-12-31",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2026-02-11"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2026-02-04",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2026-02-04"
+              ],
+              [
+                2,
+                "2026-02-12"
+              ]
+            ],
+            "ref": "2025-12-31",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2026-02-04"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2026-03-05",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2026-03-05"
+              ]
+            ],
+            "ref": "2025-12-31",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2026-03-05"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2026-03-10",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2026-03-10"
+              ]
+            ],
+            "ref": "2025-12-31",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2026-03-10"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "archive": "itr_2011",
+      "result": {
+        "captions": [
+          [
+            "ITUB4",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ]
+        ],
+        "receipt": {
+          "bytes": 24581120,
+          "members": {
+            "itr_cia_aberta_2011.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "CATEG_DOC",
+                "ID_DOC",
+                "DT_RECEB",
+                "LINK_DOC"
+              ],
+              "sha256": "56c56b7ea163fa2525e2afa3aae26a948bcee4dd6f8779aa328d5f6327512a96"
+            },
+            "itr_cia_aberta_DRE_con_2011.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "27ba276d4a85bd0d28103d262f98fa32bbedec6d36a86aea9e3e14314bb40d47"
+            },
+            "itr_cia_aberta_DRE_ind_2011.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "67163403627e951cf022e9550e1809072990e7e2bb7164dc1d4ff6969ae84285"
+            }
+          },
+          "sha256": "11f0d8cc47bad618a6e705a4615f8444d652967cc210dd29af8d18cad11b2a9a",
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2011.zip"
+        },
+        "results": [
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-05-10",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "latest_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-05-10"
+              ]
+            ],
+            "ref": "2011-03-31",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-05-10"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": []
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-08-09",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "latest_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-08-09"
+              ]
+            ],
+            "ref": "2011-06-30",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-08-09"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": []
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-11-03",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "latest_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-11-03"
+              ]
+            ],
+            "ref": "2011-09-30",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-11-03"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": []
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-05-03",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-05-03"
+              ]
+            ],
+            "ref": "2011-03-31",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-05-03"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-08-02",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-08-02"
+              ],
+              [
+                2,
+                "2011-08-03"
+              ]
+            ],
+            "ref": "2011-06-30",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-08-02"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-11-01",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-11-01"
+              ]
+            ],
+            "ref": "2011-09-30",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-11-01"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-05-13",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-05-13"
+              ]
+            ],
+            "ref": "2011-03-31",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-05-13"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-08-15",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-08-15"
+              ]
+            ],
+            "ref": "2011-06-30",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-08-15"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1,
+              2
+            ],
+            "first_receipt": "2011-11-11",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-11-11"
+              ],
+              [
+                2,
+                "2011-11-11"
+              ]
+            ],
+            "ref": "2011-09-30",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-11-11"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-05-14",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-05-14"
+              ]
+            ],
+            "ref": "2011-03-31",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-05-14"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-08-11",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-08-11"
+              ]
+            ],
+            "ref": "2011-06-30",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-08-11"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2011-11-10",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2011-11-10"
+              ]
+            ],
+            "ref": "2011-09-30",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2011-11-10"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "archive": "itr_2015",
+      "result": {
+        "captions": [
+          [
+            "ITUB4",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ]
+        ],
+        "receipt": {
+          "bytes": 24295580,
+          "members": {
+            "itr_cia_aberta_2015.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "CATEG_DOC",
+                "ID_DOC",
+                "DT_RECEB",
+                "LINK_DOC"
+              ],
+              "sha256": "9a917b6c5db09ece79e821510f0c93d06c427cb7e4ac0ea2a183b592e95f8aa5"
+            },
+            "itr_cia_aberta_DRE_con_2015.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "4958d902b8445f14ada7f5ac2f058c98cbf10f2bdf674f702ffd0694145867d0"
+            },
+            "itr_cia_aberta_DRE_ind_2015.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "513e377ade273163ab9f1320c354ba943cb667f9827bf791f096e17f8e1c9f45"
+            }
+          },
+          "sha256": "2755f06e74668144620b4265e59db8149284252a1b3a5bb6404c0db22b21c64b",
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2015.zip"
+        },
+        "results": [
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-05-14",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "latest_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-05-14"
+              ]
+            ],
+            "ref": "2015-03-31",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-05-14"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": []
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-08-13",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "latest_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-08-13"
+              ]
+            ],
+            "ref": "2015-06-30",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-08-13"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": []
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-11-12",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "latest_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-11-12"
+              ]
+            ],
+            "ref": "2015-09-30",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-11-12"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": []
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-05-05",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-05-05"
+              ]
+            ],
+            "ref": "2015-03-31",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-05-05"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-08-04",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-08-04"
+              ]
+            ],
+            "ref": "2015-06-30",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-08-04"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-11-03",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-11-03"
+              ]
+            ],
+            "ref": "2015-09-30",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-11-03"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-05-15",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-05-15"
+              ]
+            ],
+            "ref": "2015-03-31",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-05-15"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-08-06",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-08-06"
+              ]
+            ],
+            "ref": "2015-06-30",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-08-06"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-11-12",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-11-12"
+              ]
+            ],
+            "ref": "2015-09-30",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-11-12"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-05-14",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-05-14"
+              ]
+            ],
+            "ref": "2015-03-31",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-05-14"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-08-20",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-08-20"
+              ]
+            ],
+            "ref": "2015-06-30",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-08-20"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2015-11-12",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2015-11-12"
+              ]
+            ],
+            "ref": "2015-09-30",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2015-11-12"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "archive": "itr_2020",
+      "result": {
+        "captions": [
+          [
+            "ITUB4",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ]
+        ],
+        "receipt": {
+          "bytes": 27151708,
+          "members": {
+            "itr_cia_aberta_2020.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "CATEG_DOC",
+                "ID_DOC",
+                "DT_RECEB",
+                "LINK_DOC"
+              ],
+              "sha256": "3efe4790aa6ff2244234b03b04f0c4e7137b32a17cd08e134cf23fe45e4244fb"
+            },
+            "itr_cia_aberta_DRE_con_2020.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "0c1747603863792905f8f5d4a132679524718b645ce91d14e94e4a0b2921879d"
+            },
+            "itr_cia_aberta_DRE_ind_2020.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "d67bc9cab56cd6a4d39b2651d6709fc0a9da19960c2512487768d50f49d6f400"
+            }
+          },
+          "sha256": "4ca11b431eb21aa98f813a3c18086ca600f234f5eb0dcec0c51a8641fccbca0a",
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2020.zip"
+        },
+        "results": [
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-05-07",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "latest_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-05-07"
+              ]
+            ],
+            "ref": "2020-03-31",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-05-07"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": []
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-08-06",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "latest_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-08-06"
+              ]
+            ],
+            "ref": "2020-06-30",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-08-06"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": []
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-11-05",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "latest_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-11-05"
+              ]
+            ],
+            "ref": "2020-09-30",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-11-05"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": []
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-05-04",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-05-04"
+              ]
+            ],
+            "ref": "2020-03-31",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-05-04"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-08-03",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-08-03"
+              ]
+            ],
+            "ref": "2020-06-30",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-08-03"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-11-03",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-11-03"
+              ]
+            ],
+            "ref": "2020-09-30",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-11-03"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-05-14",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-05-14"
+              ]
+            ],
+            "ref": "2020-03-31",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-05-14"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-07-30",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-07-30"
+              ]
+            ],
+            "ref": "2020-06-30",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-07-30"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-10-28",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-10-28"
+              ]
+            ],
+            "ref": "2020-09-30",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-10-28"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-05-15",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-05-15"
+              ],
+              [
+                2,
+                "2020-11-04"
+              ]
+            ],
+            "ref": "2020-03-31",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-05-15"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-08-03",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-08-03"
+              ],
+              [
+                2,
+                "2020-08-28"
+              ]
+            ],
+            "ref": "2020-06-30",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-08-03"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2020-11-18",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2020-11-18"
+              ]
+            ],
+            "ref": "2020-09-30",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2020-11-18"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "archive": "itr_2025",
+      "result": {
+        "captions": [
+          [
+            "BBAS3",
+            "3.01",
+            [
+              "Receitas de Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.03",
+            [
+              "Resultado Bruto de Intermediação Financeira"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.09.01",
+            [
+              "Atribuído aos Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "BBAS3",
+            "3.11.01",
+            [
+              "Atribuído aos Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.01",
+            [
+              "Receitas da Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.03",
+            [
+              "Resultado Bruto Intermediação Financeira"
+            ]
+          ],
+          [
+            "ITUB4",
+            "3.09.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PETR4",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.01",
+            [
+              "Receita de Venda de Bens e/ou Serviços"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.03",
+            [
+              "Resultado Bruto"
+            ]
+          ],
+          [
+            "PRIO3",
+            "3.11.01",
+            [
+              "Atribuído a Sócios da Empresa Controladora"
+            ]
+          ]
+        ],
+        "receipt": {
+          "bytes": 31744356,
+          "members": {
+            "itr_cia_aberta_2025.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "CATEG_DOC",
+                "ID_DOC",
+                "DT_RECEB",
+                "LINK_DOC"
+              ],
+              "sha256": "c81088995da89d8a99fdbea7f07d1d7e13c1ab71c43bb82f42314dd52697d6fc"
+            },
+            "itr_cia_aberta_DRE_con_2025.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "0819cdbda24a6b334b0bd39d2ee10841fa4cfc967af7f7c6fcf48736106a4e15"
+            },
+            "itr_cia_aberta_DRE_ind_2025.csv": {
+              "fields": [
+                "CNPJ_CIA",
+                "DT_REFER",
+                "VERSAO",
+                "DENOM_CIA",
+                "CD_CVM",
+                "GRUPO_DFP",
+                "MOEDA",
+                "ESCALA_MOEDA",
+                "ORDEM_EXERC",
+                "DT_INI_EXERC",
+                "DT_FIM_EXERC",
+                "CD_CONTA",
+                "DS_CONTA",
+                "VL_CONTA",
+                "ST_CONTA_FIXA"
+              ],
+              "sha256": "0801f68949598aee71930a686662f02eb4cbdb3db52f4dacffde73b48924d87e"
+            }
+          },
+          "sha256": "6df2922b90783a5e65314c3e48f3acde34564854f050ea7dd0433bffb0a99f1b",
+          "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2025.zip"
+        },
+        "results": [
+          {
+            "bb_attributable_codes": [
+              [
+                1,
+                "2025-01-01",
+                [
+                  "3.11.01"
+                ]
+              ]
+            ],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-05-15",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-05-15"
+              ]
+            ],
+            "ref": "2025-03-31",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-05-15"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [
+              [
+                1,
+                "2025-01-01",
+                [
+                  "3.11.01"
+                ]
+              ],
+              [
+                1,
+                "2025-04-01",
+                [
+                  "3.11.01"
+                ]
+              ]
+            ],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-08-14",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-08-14"
+              ]
+            ],
+            "ref": "2025-06-30",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-08-14"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [
+              [
+                1,
+                "2025-01-01",
+                [
+                  "3.09.01",
+                  "3.11.01"
+                ]
+              ],
+              [
+                1,
+                "2025-07-01",
+                [
+                  "3.09.01",
+                  "3.11.01"
+                ]
+              ]
+            ],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-11-12",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 2,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 2,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-11-12"
+              ]
+            ],
+            "ref": "2025-09-30",
+            "ticker": "BBAS3",
+            "v1_direct": {
+              "attributable": 2,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-11-12"
+            ],
+            "v1_ytd": {
+              "attributable": 2,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-05-08",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-05-08"
+              ]
+            ],
+            "ref": "2025-03-31",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-05-08"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-08-05",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-08-05"
+              ]
+            ],
+            "ref": "2025-06-30",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-08-05"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-11-04",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-11-04"
+              ]
+            ],
+            "ref": "2025-09-30",
+            "ticker": "ITUB4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-11-04"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-05-12",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-05-12"
+              ]
+            ],
+            "ref": "2025-03-31",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-05-12"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              2
+            ],
+            "filing_versions": [
+              1,
+              2
+            ],
+            "first_date_versions": [
+              1,
+              2
+            ],
+            "first_receipt": "2025-08-07",
+            "individual_versions_any_last_exercise": [
+              2
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 2,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-08-07"
+              ],
+              [
+                2,
+                "2025-08-07"
+              ]
+            ],
+            "ref": "2025-06-30",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-08-07"
+            ],
+            "v1_ytd": {
+              "attributable": 0,
+              "gross": 0,
+              "revenue": 0
+            },
+            "versions_with_accounts": [
+              2
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-11-06",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-11-06"
+              ]
+            ],
+            "ref": "2025-09-30",
+            "ticker": "PETR4",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-11-06"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-05-06",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-05-06"
+              ]
+            ],
+            "ref": "2025-03-31",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-05-06"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-08-05",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-08-05"
+              ]
+            ],
+            "ref": "2025-06-30",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-08-05"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          },
+          {
+            "bb_attributable_codes": [],
+            "consolidated_versions_any_last_exercise": [
+              1
+            ],
+            "filing_versions": [
+              1
+            ],
+            "first_date_versions": [
+              1
+            ],
+            "first_receipt": "2025-11-04",
+            "individual_versions_any_last_exercise": [
+              1
+            ],
+            "latest_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "latest_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "receipt_count": 1,
+            "receipts_by_version": [
+              [
+                1,
+                "2025-11-04"
+              ]
+            ],
+            "ref": "2025-09-30",
+            "ticker": "PRIO3",
+            "v1_direct": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "v1_on_first": true,
+            "v1_receipts": [
+              "2025-11-04"
+            ],
+            "v1_ytd": {
+              "attributable": 1,
+              "gross": 1,
+              "revenue": 1
+            },
+            "versions_with_accounts": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "n": 68,
+    "first_receipts": 68,
+    "v1_complete": 40,
+    "latest_complete": 58,
+    "revised": 18,
+    "revised_no_v1_consolidated": 18,
+    "same_day_multiple": 5,
+    "consolidated_missing": 9,
+    "individual_missing": 0
+  }
+}
