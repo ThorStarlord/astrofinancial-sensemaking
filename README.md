@@ -223,3 +223,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Thematic development and economic feedback
 
 [Executed feedback inquiry](research/thematic-development-feedback/README.md): 2023–25 Petrobras reserve and standardized-measure bridges, developed-reserve conversion, decommissioning provision, BB exact prudential-capital/RWA decomposition and fixed-threshold sensitivity, seven independently sampled Western/Lahiri release-date cases, and recovery of all 28 unresolved original CVM filing locators. Three sampled document archives delivered; subsequent inspection blocked, no original values newly qualified. Retains material feedback observations and limitations without a predictive fit.
+
+## Transformation of economic conditions
+
+[Executed capability and governance inquiry](research/thematic-transformation-conditions/README.md): actual Petrobras partnership, investment, governance and conditional acquisition milestones; BB guarantee-supported credit, service composition and information capability; twelve independently sampled issuer-date windows, six anchor candidates, explicit adjacent-anchor and same-day discrimination limits. No causal or predictive fit.
