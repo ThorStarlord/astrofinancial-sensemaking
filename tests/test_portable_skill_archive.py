@@ -67,3 +67,41 @@ class PortableArchiveTests(unittest.TestCase):
                     write_verified_zip(target, [("SKILL.md", b"next")])
             self.assertEqual(target.read_bytes(), previous)
             self.assertEqual(list(root.iterdir()), [target])
+
+    def test_tracked_source_adapter_preserves_layout_and_rejects_symlink_parent(self):
+        import shutil
+        import subprocess
+        import sys
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            source_tools = Path(__file__).resolve().parents[1] / "tools"
+            tools = root / "tools"
+            tools.mkdir()
+            for name in ("portable_skill_archive.py", "package_skill.py"):
+                shutil.copyfile(source_tools / name, tools / name)
+            skill = root / "skills/astrofinancial-sensemaking"
+            (skill / "references").mkdir(parents=True)
+            (skill / "SKILL.md").write_bytes(b"entry")
+            (skill / "references/example.md").write_bytes(b"tracked")
+            subprocess.run(["git", "init", "-q", str(root)], check=True)
+            subprocess.run(["git", "add", "skills"], cwd=root, check=True)
+            (skill / "untracked.txt").write_bytes(b"not selected")
+            target = root / "skill.zip"
+            command = [sys.executable, str(tools / "package_skill.py"), "--output", str(target)]
+            subprocess.run(command, cwd=root, check=True, capture_output=True)
+            before = target.read_bytes()
+            with ZipFile(target) as archive:
+                self.assertEqual(archive.namelist(), [
+                    "astrofinancial-sensemaking/SKILL.md",
+                    "astrofinancial-sensemaking/references/example.md",
+                ])
+            outside = root / "outside"
+            (skill / "references").rename(outside)
+            try:
+                (skill / "references").symlink_to(outside, target_is_directory=True)
+            except (OSError, NotImplementedError):
+                self.skipTest("host does not permit symlinks")
+            result = subprocess.run(command, cwd=root, capture_output=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertEqual(target.read_bytes(), before)
