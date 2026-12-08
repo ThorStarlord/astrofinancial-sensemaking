@@ -219,3 +219,7 @@ The [thematic evolution method](skills/astrofinancial-sensemaking/references/the
 ## Astrological thematic realization
 
 [Executed realization and vintage qualification inquiry](research/thematic-realization/README.md): twelve original-vintage Petrobras systems, first oil vs revised schedule vs actual capacity, BB credit-cost and restructuring bridges, twenty independent date-window focal comparisons, and two executed CVM archive audits of 68 issuer-references. Distinguishes potential, mediation, realization and frustration; 40 unambiguous original-version candidates, no qualified predictive fit. Fixed prospective operational observations, no trade or causal claim.
+
+## Thematic development and economic feedback
+
+[Executed feedback inquiry](research/thematic-development-feedback/README.md): 2023–25 Petrobras reserve and standardized-measure bridges, developed-reserve conversion, decommissioning provision, BB exact prudential-capital/RWA decomposition and fixed-threshold sensitivity, seven independently sampled Western/Lahiri release-date cases, and recovery of all 28 unresolved original CVM filing locators. Three sampled document archives delivered; subsequent inspection blocked, no original values newly qualified. Retains material feedback observations and limitations without a predictive fit.

@@ -1,0 +1,495 @@
+{
+  "run": 47980081097,
+  "job": 147186978728,
+  "head": "d3ba50bdcb2db5b3166d511eb815fb0849c6c9d6",
+  "archives": [
+    {
+      "archive": "dfp_2010",
+      "locators": [
+        {
+          "archive": "dfp_2010",
+          "id_doc": "4822",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=4822",
+          "reason": "revised",
+          "receipt": "2011-02-17",
+          "ref": "2010-12-31",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "dfp_2010",
+          "id_doc": "4874",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=4874",
+          "reason": "revised",
+          "receipt": "2011-02-22",
+          "ref": "2010-12-31",
+          "ticker": "ITUB4"
+        },
+        {
+          "archive": "dfp_2010",
+          "id_doc": "5007",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=5007",
+          "reason": "revised",
+          "receipt": "2011-02-25",
+          "ref": "2010-12-31",
+          "ticker": "PETR4"
+        },
+        {
+          "archive": "dfp_2010",
+          "id_doc": "5306",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=5306",
+          "reason": "revised",
+          "receipt": "2011-03-17",
+          "ref": "2010-12-31",
+          "ticker": "PRIO3"
+        }
+      ],
+      "receipt": {
+        "bytes": 8900829,
+        "sha256": "c6a9c95c2510e8a71bb583084492e9c52c3f423a3be56f1c5d2dd4f6960677ff",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2010.zip"
+      }
+    },
+    {
+      "archive": "dfp_2011",
+      "locators": [
+        {
+          "archive": "dfp_2011",
+          "id_doc": "14283",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=14283",
+          "reason": "revised",
+          "receipt": "2012-02-14",
+          "ref": "2011-12-31",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "dfp_2011",
+          "id_doc": "14118",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=14118",
+          "reason": "revised",
+          "receipt": "2012-02-07",
+          "ref": "2011-12-31",
+          "ticker": "ITUB4"
+        },
+        {
+          "archive": "dfp_2011",
+          "id_doc": "14205",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=14205",
+          "reason": "revised",
+          "receipt": "2012-02-09",
+          "ref": "2011-12-31",
+          "ticker": "PETR4"
+        },
+        {
+          "archive": "dfp_2011",
+          "id_doc": "14675",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=14675",
+          "reason": "revised",
+          "receipt": "2012-03-02",
+          "ref": "2011-12-31",
+          "ticker": "PRIO3"
+        }
+      ],
+      "receipt": {
+        "bytes": 9225478,
+        "sha256": "858423fba40124d7a30abea4e70248f7251e1d2c792e9fcece5a57afd3115f34",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2011.zip"
+      }
+    },
+    {
+      "archive": "dfp_2015",
+      "locators": [
+        {
+          "archive": "dfp_2015",
+          "id_doc": "53614",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=53614",
+          "reason": "revised",
+          "receipt": "2016-02-25",
+          "ref": "2015-12-31",
+          "ticker": "BBAS3"
+        }
+      ],
+      "receipt": {
+        "bytes": 8987623,
+        "sha256": "39a7001be9eaa91a6acc83831c816794df4f92441d7702b80da6c4b234352b4e",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2015.zip"
+      }
+    },
+    {
+      "archive": "dfp_2020",
+      "locators": [
+        {
+          "archive": "dfp_2020",
+          "id_doc": "100120",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100120",
+          "reason": "revised",
+          "receipt": "2021-02-11",
+          "ref": "2020-12-31",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "dfp_2020",
+          "id_doc": "99841",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=99841",
+          "reason": "revised",
+          "receipt": "2021-02-01",
+          "ref": "2020-12-31",
+          "ticker": "ITUB4"
+        },
+        {
+          "archive": "dfp_2020",
+          "id_doc": "100433",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=100433",
+          "reason": "revised",
+          "receipt": "2021-02-25",
+          "ref": "2020-12-31",
+          "ticker": "PETR4"
+        }
+      ],
+      "receipt": {
+        "bytes": 12637854,
+        "sha256": "8fb97d1887aed1e1e2d85e54cb133baf9f65b9f46f60fa8720f09c1f7a74362e",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2020.zip"
+      }
+    },
+    {
+      "archive": "dfp_2025",
+      "locators": [
+        {
+          "archive": "dfp_2025",
+          "id_doc": "154591",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=154591",
+          "reason": "revised",
+          "receipt": "2026-02-04",
+          "ref": "2025-12-31",
+          "ticker": "ITUB4"
+        }
+      ],
+      "receipt": {
+        "bytes": 12941222,
+        "sha256": "d8624b54b2ab2f4963b3b3f3ddc8b159b4e5c9216d9788f711148c8570da31f8",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip"
+      }
+    },
+    {
+      "archive": "itr_2011",
+      "locators": [
+        {
+          "archive": "itr_2011",
+          "id_doc": "7439",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=7439",
+          "reason": "consolidated_absent",
+          "receipt": "2011-05-10",
+          "ref": "2011-03-31",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "itr_2011",
+          "id_doc": "10616",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=10616",
+          "reason": "consolidated_absent",
+          "receipt": "2011-08-09",
+          "ref": "2011-06-30",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "itr_2011",
+          "id_doc": "12306",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=12306",
+          "reason": "consolidated_absent",
+          "receipt": "2011-11-03",
+          "ref": "2011-09-30",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "itr_2011",
+          "id_doc": "10455",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=10455",
+          "reason": "revised",
+          "receipt": "2011-08-02",
+          "ref": "2011-06-30",
+          "ticker": "ITUB4"
+        },
+        {
+          "archive": "itr_2011",
+          "id_doc": "12788",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=12788",
+          "reason": "revised",
+          "receipt": "2011-11-11",
+          "ref": "2011-09-30",
+          "ticker": "PETR4"
+        }
+      ],
+      "receipt": {
+        "bytes": 24581120,
+        "sha256": "11f0d8cc47bad618a6e705a4615f8444d652967cc210dd29af8d18cad11b2a9a",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2011.zip"
+      }
+    },
+    {
+      "archive": "itr_2015",
+      "locators": [
+        {
+          "archive": "itr_2015",
+          "id_doc": "47093",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=47093",
+          "reason": "consolidated_absent",
+          "receipt": "2015-05-14",
+          "ref": "2015-03-31",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "itr_2015",
+          "id_doc": "49766",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=49766",
+          "reason": "consolidated_absent",
+          "receipt": "2015-08-13",
+          "ref": "2015-06-30",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "itr_2015",
+          "id_doc": "51558",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=51558",
+          "reason": "consolidated_absent",
+          "receipt": "2015-11-12",
+          "ref": "2015-09-30",
+          "ticker": "BBAS3"
+        }
+      ],
+      "receipt": {
+        "bytes": 24295580,
+        "sha256": "2755f06e74668144620b4265e59db8149284252a1b3a5bb6404c0db22b21c64b",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2015.zip"
+      }
+    },
+    {
+      "archive": "itr_2020",
+      "locators": [
+        {
+          "archive": "itr_2020",
+          "id_doc": "92782",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=92782",
+          "reason": "consolidated_absent",
+          "receipt": "2020-05-07",
+          "ref": "2020-03-31",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "itr_2020",
+          "id_doc": "95714",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=95714",
+          "reason": "consolidated_absent",
+          "receipt": "2020-08-06",
+          "ref": "2020-06-30",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "itr_2020",
+          "id_doc": "98051",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=98051",
+          "reason": "consolidated_absent",
+          "receipt": "2020-11-05",
+          "ref": "2020-09-30",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "itr_2020",
+          "id_doc": "93166",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=93166",
+          "reason": "revised",
+          "receipt": "2020-05-15",
+          "ref": "2020-03-31",
+          "ticker": "PRIO3"
+        },
+        {
+          "archive": "itr_2020",
+          "id_doc": "95623",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=95623",
+          "reason": "revised",
+          "receipt": "2020-08-03",
+          "ref": "2020-06-30",
+          "ticker": "PRIO3"
+        }
+      ],
+      "receipt": {
+        "bytes": 27151708,
+        "sha256": "4ca11b431eb21aa98f813a3c18086ca600f234f5eb0dcec0c51a8641fccbca0a",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2020.zip"
+      }
+    },
+    {
+      "archive": "itr_2025",
+      "locators": [
+        {
+          "archive": "itr_2025",
+          "id_doc": "153047",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=153047",
+          "reason": "ambiguous",
+          "receipt": "2025-11-12",
+          "ref": "2025-09-30",
+          "ticker": "BBAS3"
+        },
+        {
+          "archive": "itr_2025",
+          "id_doc": "150783",
+          "link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=150783",
+          "reason": "revised",
+          "receipt": "2025-08-07",
+          "ref": "2025-06-30",
+          "ticker": "PETR4"
+        }
+      ],
+      "receipt": {
+        "bytes": 31744356,
+        "sha256": "6df2922b90783a5e65314c3e48f3acde34564854f050ea7dd0433bffb0a99f1b",
+        "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2025.zip"
+      }
+    }
+  ],
+  "probes": [
+    {
+      "disposition": "unavailable",
+      "error": "TimeoutError: The read operation timed out",
+      "id_doc": "5007",
+      "ref": "2010-12-31",
+      "request_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=5007",
+      "source_link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=5007",
+      "ticker": "PETR4"
+    },
+    {
+      "disposition": "unavailable",
+      "error": "TimeoutError: The read operation timed out",
+      "id_doc": "7439",
+      "ref": "2011-03-31",
+      "request_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=7439",
+      "source_link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=7439",
+      "ticker": "BBAS3"
+    },
+    {
+      "bytes": 8123839,
+      "content_type": "text/html",
+      "disposition": "archive_delivered_unqualified_contents",
+      "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=47093",
+      "format": "zip",
+      "id_doc": "47093",
+      "member_count": 5,
+      "members": [
+        {
+          "name": "001023201501010104.fca",
+          "size": 31433
+        },
+        {
+          "name": "001023201503310301.itr",
+          "size": 3930797
+        },
+        {
+          "name": "47093_001023_08122026003639.pdf",
+          "size": 8464256
+        },
+        {
+          "name": "FormularioCadastral.xml",
+          "size": 7583
+        },
+        {
+          "name": "FormularioDemonstracaoFinanceiraITR.xml",
+          "size": 7563
+        }
+      ],
+      "ref": "2015-03-31",
+      "request_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=47093",
+      "sha256": "5118fe2fbdd6e19caaf8206b06ce0236b2859d483c6d4da06ce69074cb17fd95",
+      "source_link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=47093",
+      "status": 200,
+      "ticker": "BBAS3"
+    },
+    {
+      "bytes": 8500462,
+      "content_type": "text/html",
+      "disposition": "archive_delivered_unqualified_contents",
+      "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=92782",
+      "format": "zip",
+      "id_doc": "92782",
+      "member_count": 4,
+      "members": [
+        {
+          "name": "001023202003310301.itr",
+          "size": 3483102
+        },
+        {
+          "name": "92782_001023_08122026003639.pdf",
+          "size": 8388608
+        },
+        {
+          "name": "FormularioCadastral.xml",
+          "size": 7614
+        },
+        {
+          "name": "FormularioDemonstracaoFinanceiraITR.xml",
+          "size": 7628
+        }
+      ],
+      "ref": "2020-03-31",
+      "request_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=92782",
+      "sha256": "9001c1097ced218bca07caf8508e85e89b9c12fa6ba49baf2d9673e427c58d0c",
+      "source_link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=92782",
+      "status": 200,
+      "ticker": "BBAS3"
+    },
+    {
+      "bytes": 11044370,
+      "content_type": "text/html",
+      "disposition": "archive_delivered_unqualified_contents",
+      "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=93166",
+      "format": "zip",
+      "id_doc": "93166",
+      "member_count": 4,
+      "members": [
+        {
+          "name": "022187202003310301.itr",
+          "size": 4518133
+        },
+        {
+          "name": "93166_022187_08122026003704.pdf",
+          "size": 8388608
+        },
+        {
+          "name": "FormularioCadastral.xml",
+          "size": 7610
+        },
+        {
+          "name": "FormularioDemonstracaoFinanceiraITR.xml",
+          "size": 7624
+        }
+      ],
+      "ref": "2020-03-31",
+      "request_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=93166",
+      "sha256": "bb98965119cfc5e7e63681e03a22851a8892c7f5e00a1dcb7fb6f2838aed01f8",
+      "source_link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=93166",
+      "status": 200,
+      "ticker": "PRIO3"
+    },
+    {
+      "bytes": 297,
+      "content_type": "text/html; charset=utf-8",
+      "disposition": "bytes_not_verified_document",
+      "final_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=153047",
+      "format": "other",
+      "id_doc": "153047",
+      "ref": "2025-09-30",
+      "request_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=153047",
+      "sha256": "a3c50413490bac3046ecc1fb5d45a7c1b6c3ea164cc9ce59cd59acd92b75848e",
+      "source_link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=153047",
+      "status": 200,
+      "ticker": "BBAS3"
+    },
+    {
+      "disposition": "unavailable",
+      "error": "TimeoutError: The read operation timed out",
+      "id_doc": "150783",
+      "ref": "2025-06-30",
+      "request_url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=150783",
+      "source_link": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=150783",
+      "ticker": "PETR4"
+    }
+  ]
+}
