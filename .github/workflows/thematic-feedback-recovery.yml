@@ -1,0 +1,16 @@
+name: Isolated original filing recovery
+on:
+  push:
+    branches: [research/thematic-development-feedback]
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python research/thematic-development-feedback/recover.py
