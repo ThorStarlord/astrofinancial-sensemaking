@@ -13,4 +13,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python research/thematic-development-feedback/recover.py
+      - run: python research/thematic-development-feedback/inspect_original.py
